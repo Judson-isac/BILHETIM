@@ -1,0 +1,2343 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns:fb="http://ogp.me/ns/fb#">
+    <head>
+        <meta property="og:title" content="Bilhetim - Pesquisa hoje (5): Vereadores mais citados em Ananin"/>
+<meta property="og:type" content="blog"/>
+<meta property="og:url" content="http://www.bilhetim.com.br/institucional/leitura/ID/1999"/>
+<meta property="og:image" content="http://www.bilhetim.com.br/imagem/site/imagem/site/miniatura.gif"/>
+<meta property="og:site_name" content=""/>
+<meta property="fb:admins" content="felipecslima"/>
+<meta property="og:description" content=""/>
+<title>Bilhetim - Pesquisa hoje (5): Vereadores mais citados em Ananin</title>
+
+        <meta name="language" content="pt-br" />
+        <meta http-equiv="imagetoolbar" content="no"/>
+        <meta http-equiv="Pragma" content="no-cache"/>
+        <link rel="shortcut icon" href="/imagem/icone/favicon.gif" type="image/gif" />
+        <link rel="alternate" type="application/rss+xml" title="Site &raquo; Feed" href="/feed/" />
+        <link href="/library/shadowbox-3.0.3/shadowbox.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="/css/site.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="/library/validationEngine2.1/css/validationEngine.jquery.css" media="screen" rel="stylesheet" type="text/css" /><script type="text/javascript" src="/library/jquery-1.5.2.min.js"></script>
+<script type="text/javascript" src="/js/bootstrap_site.js"></script>
+<script type="text/javascript" src="/library/validationEngine2.1/jquery.validationEngine.js"></script>
+<script type="text/javascript" src="/library/validationEngine2.1/languages/jquery.validationEngine-pt.js"></script>
+<script type="text/javascript" src="/library/meio.mask.js"></script>
+<script type="text/javascript" src="/library/shadowbox-3.0.3/shadowbox.js"></script>        <script>
+            $(function(){
+                $(function(){
+                    $("#BUSCA form a").click(function(){
+                        $("#BUSCA form").submit();
+                    });
+                });
+               
+                if ("indexindex"=="institucionalleitura") {
+                    $('.slide_home').cycle({
+                        fx:     'fade',
+                        timeout: 9000,
+                        pager:  '#NAV',
+                        pagerAnchorBuilder: function(idx, slide) { 
+                            return '#NAV li:eq(' + idx + ') a'; 
+                        } 
+                    });
+                }
+
+               
+            });
+            (function(d, s, id) {
+                var js, fjs = d.getElementsByTagName(s)[0];
+                if (d.getElementById(id)) return;
+                js = d.createElement(s); js.id = id;
+                js.src = "//connect.facebook.net/pt_BR/all.js#xfbml=1";
+                fjs.parentNode.insertBefore(js, fjs);
+            }
+            (document, 'script', 'facebook-jssdk'));
+        </script>
+    </head>
+    <body>
+        <div id="fb-root"></div>
+        <div id="CORPO">
+            <div id="TOPO">
+                <a href="/"><img src="/imagem/site/topo_marca.gif"></a>
+            </div>
+            <div id="MENU">
+    <ul>
+        <li class="home ">
+            <a href="/index/">&nbsp;</a>
+        </li>
+        <li class="biografia ">
+            <a href="/institucional/biografia/">&nbsp;</a>
+        </li>
+        <li class="artigo ">
+            <a href="/institucional/artigos/">&nbsp;</a>
+        </li>
+        <li class="fale ">
+            <a href="/institucional/fale/">&nbsp;</a>
+        </li>
+<!--        <li class="anuncie ">
+            <a href="/institucional/anuncie/">&nbsp;</a>
+        </li>-->
+    </ul>
+    <div class="clear"></div>
+</div>
+<div id="BUSCA">
+    <form action="/institucional/busca/manter/true" method="POST" id="FRM" name="FRM">
+        <input type="text" name="BUSCA" id="BUSCA" class="validate[required]" autocomplete="off" placeholder="Faça sua pesquisa aqui"/>
+        <a href="javascript:void(0)"></a>
+    </form>
+</div>            <div id="CONTEUDO">
+                <div id="CONTEUDO_CENTRAL">
+                                                            <div class="meio">
+    <div class="left">
+        <div class="post">
+            <div class="agrupado">
+                <div class="post_texto">
+                    <h1>
+                        Pesquisa hoje (5): Vereadores mais citados em Ananin                    </h1>
+                    <h3> </h3>
+                    <h2>
+                        <img src="/imagem/site/post_home_data.gif"/>
+                        em 
+                                                    <a href="/institucional/busca/ID_TAG/799">
+                                <b>Ananindeua</b>
+                            </a> 
+                                                    <a href="/institucional/busca/ID_TAG/789">
+                                <b>Pesquisas</b>
+                            </a> 
+                                                por Edir Veiga 
+                        <b>05 de outubro, 2012 - 13h00</b>
+                    </h2>
+                    <div class="texto">
+                        <p class="jImgFormat">
+                            <p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<table border="0" cellpadding="0" cellspacing="0" style="width:268px;" width="268">
+	<colgroup>
+		<col />
+		<col />
+	</colgroup>
+	<tbody>
+		<tr height="23">
+			<td height="23" style="height:23px;width:181px;">
+				&nbsp;</td>
+			<td style="width:87px;">
+				<strong>Percentagem</strong></td>
+		</tr>
+		<tr height="21">
+			<td height="21" style="height:21px;width:181px;">
+				<strong>Ainda n&atilde;o tem candidato</strong></td>
+			<td style="width:87px;">
+				<strong>22.3</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Chico Barros</strong></td>
+			<td style="width:87px;">
+				<strong>2.5</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Ray</strong></td>
+			<td style="width:87px;">
+				<strong>2.5</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Francy</strong></td>
+			<td style="width:87px;">
+				<strong>2.4</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Miro</strong></td>
+			<td style="width:87px;">
+				<strong>2.4</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Nilse</strong></td>
+			<td style="width:87px;">
+				<strong>1.7</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Socorro Araujo</strong></td>
+			<td style="width:87px;">
+				<strong>1.6</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Livio Junior</strong></td>
+			<td style="width:87px;">
+				<strong>1.4</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Marlon</strong></td>
+			<td style="width:87px;">
+				<strong>1.3</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Braga</strong></td>
+			<td style="width:87px;">
+				<strong>1.2</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Dr. Daniel</strong></td>
+			<td style="width:87px;">
+				<strong>1.2</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Gordo</strong></td>
+			<td style="width:87px;">
+				<strong>1.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Luis Vasconcelos</strong></td>
+			<td style="width:87px;">
+				<strong>1.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Branco/Nulo</strong></td>
+			<td style="width:87px;">
+				<strong>1.3</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Carlucio</strong></td>
+			<td style="width:87px;">
+				<strong>1.0</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Alex Melul</strong></td>
+			<td style="width:87px;">
+				<strong>.8</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Rui Begot</strong></td>
+			<td style="width:87px;">
+				<strong>.8</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Abra&atilde;o Rego</strong></td>
+			<td style="width:87px;">
+				<strong>.7</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Babalu</strong></td>
+			<td style="width:87px;">
+				<strong>.7</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Kadu</strong></td>
+			<td style="width:87px;">
+				<strong>.7</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Matheus</strong></td>
+			<td style="width:87px;">
+				<strong>.7</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Miranda</strong></td>
+			<td style="width:87px;">
+				<strong>.7</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Neide</strong></td>
+			<td style="width:87px;">
+				<strong>.7</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Rosivaldo Rodrigues</strong></td>
+			<td style="width:87px;">
+				<strong>.7</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Tabajara</strong></td>
+			<td style="width:87px;">
+				<strong>.7</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Arnoldo</strong></td>
+			<td style="width:87px;">
+				<strong>.6</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Barbara</strong></td>
+			<td style="width:87px;">
+				<strong>.6</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Erick Monteiro</strong></td>
+			<td style="width:87px;">
+				<strong>.6</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Glauberdan</strong></td>
+			<td style="width:87px;">
+				<strong>.6</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Matheus da farmacia</strong></td>
+			<td style="width:87px;">
+				<strong>.6</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Nice</strong></td>
+			<td style="width:87px;">
+				<strong>.6</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Papai Reinaldo</strong></td>
+			<td style="width:87px;">
+				<strong>.6</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Pastor Arlindo</strong></td>
+			<td style="width:87px;">
+				<strong>.6</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Alan Indio</strong></td>
+			<td style="width:87px;">
+				<strong>.5</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Bruno</strong></td>
+			<td style="width:87px;">
+				<strong>.5</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Chico Ceara</strong></td>
+			<td style="width:87px;">
+				<strong>.5</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Dona Sonia</strong></td>
+			<td style="width:87px;">
+				<strong>.5</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Fabio Figueira</strong></td>
+			<td style="width:87px;">
+				<strong>.5</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Gilberto</strong></td>
+			<td style="width:87px;">
+				<strong>.5</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Hariete</strong></td>
+			<td style="width:87px;">
+				<strong>.5</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Ivanildo Dent.</strong></td>
+			<td style="width:87px;">
+				<strong>.5</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Loro Franco</strong></td>
+			<td style="width:87px;">
+				<strong>.5</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Muca</strong></td>
+			<td style="width:87px;">
+				<strong>.5</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Soldado</strong></td>
+			<td style="width:87px;">
+				<strong>.5</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Beto</strong></td>
+			<td style="width:87px;">
+				<strong>.4</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Clovis Begot</strong></td>
+			<td style="width:87px;">
+				<strong>.4</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Cristal</strong></td>
+			<td style="width:87px;">
+				<strong>.4</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Daniel Cal</strong></td>
+			<td style="width:87px;">
+				<strong>.4</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Djanira</strong></td>
+			<td style="width:87px;">
+				<strong>.4</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Epitacio Cabral</strong></td>
+			<td style="width:87px;">
+				<strong>.4</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Fabricio</strong></td>
+			<td style="width:87px;">
+				<strong>.4</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Heli</strong></td>
+			<td style="width:87px;">
+				<strong>.4</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Jean</strong></td>
+			<td style="width:87px;">
+				<strong>.4</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Jerson Moura</strong></td>
+			<td style="width:87px;">
+				<strong>.4</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Luis Cavalcante</strong></td>
+			<td style="width:87px;">
+				<strong>.4</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Luis Claudio</strong></td>
+			<td style="width:87px;">
+				<strong>.4</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Manasses</strong></td>
+			<td style="width:87px;">
+				<strong>.4</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Paturi</strong></td>
+			<td style="width:87px;">
+				<strong>.4</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Pitote</strong></td>
+			<td style="width:87px;">
+				<strong>.4</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Reginaldo Sousa</strong></td>
+			<td style="width:87px;">
+				<strong>.4</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Ze da farmacia</strong></td>
+			<td style="width:87px;">
+				<strong>.4</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Barroso</strong></td>
+			<td style="width:87px;">
+				<strong>.3</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Beto Ribeiro</strong></td>
+			<td style="width:87px;">
+				<strong>.3</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Clovis Bergot</strong></td>
+			<td style="width:87px;">
+				<strong>.3</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Dora</strong></td>
+			<td style="width:87px;">
+				<strong>.3</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Edmilson</strong></td>
+			<td style="width:87px;">
+				<strong>.3</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Elias Barreto</strong></td>
+			<td style="width:87px;">
+				<strong>.3</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Eliomar</strong></td>
+			<td style="width:87px;">
+				<strong>.3</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Fabio</strong></td>
+			<td style="width:87px;">
+				<strong>.3</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Fabio Junior</strong></td>
+			<td style="width:87px;">
+				<strong>.3</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Fabricio Nunes</strong></td>
+			<td style="width:87px;">
+				<strong>.3</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>France Pereira</strong></td>
+			<td style="width:87px;">
+				<strong>.3</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Leila Freire</strong></td>
+			<td style="width:87px;">
+				<strong>.3</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Levi Monteiro</strong></td>
+			<td style="width:87px;">
+				<strong>.3</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Louro Frango</strong></td>
+			<td style="width:87px;">
+				<strong>.3</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Marcio Dias</strong></td>
+			<td style="width:87px;">
+				<strong>.3</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Marinete Sena</strong></td>
+			<td style="width:87px;">
+				<strong>.3</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Neto Vicente</strong></td>
+			<td style="width:87px;">
+				<strong>.3</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Noberto</strong></td>
+			<td style="width:87px;">
+				<strong>.3</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Piaui</strong></td>
+			<td style="width:87px;">
+				<strong>.3</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Prof. Junior</strong></td>
+			<td style="width:87px;">
+				<strong>.3</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Rui Bego</strong></td>
+			<td style="width:87px;">
+				<strong>.3</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Sergio Rato</strong></td>
+			<td style="width:87px;">
+				<strong>.3</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Silvio Pivo</strong></td>
+			<td style="width:87px;">
+				<strong>.3</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Tabosa</strong></td>
+			<td style="width:87px;">
+				<strong>.3</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Weberto</strong></td>
+			<td style="width:87px;">
+				<strong>.3</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Alacy</strong></td>
+			<td style="width:87px;">
+				<strong>.2</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Alexandre Gomes</strong></td>
+			<td style="width:87px;">
+				<strong>.2</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Arlindo</strong></td>
+			<td style="width:87px;">
+				<strong>.2</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Augusto Soares</strong></td>
+			<td style="width:87px;">
+				<strong>.2</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Bitote</strong></td>
+			<td style="width:87px;">
+				<strong>.2</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Bossa</strong></td>
+			<td style="width:87px;">
+				<strong>.2</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Cesar</strong></td>
+			<td style="width:87px;">
+				<strong>.2</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Chico B</strong></td>
+			<td style="width:87px;">
+				<strong>.2</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Clovis Beget</strong></td>
+			<td style="width:87px;">
+				<strong>.2</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Damasceno</strong></td>
+			<td style="width:87px;">
+				<strong>.2</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Dr. Dora</strong></td>
+			<td style="width:87px;">
+				<strong>.2</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Eladir</strong></td>
+			<td style="width:87px;">
+				<strong>.2</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Emerson</strong></td>
+			<td style="width:87px;">
+				<strong>.2</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Everaldo Batista</strong></td>
+			<td style="width:87px;">
+				<strong>.2</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Felipe Bastos</strong></td>
+			<td style="width:87px;">
+				<strong>.2</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Fernando Gato</strong></td>
+			<td style="width:87px;">
+				<strong>.2</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Gordo do Aura</strong></td>
+			<td style="width:87px;">
+				<strong>.2</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Helder Jr.</strong></td>
+			<td style="width:87px;">
+				<strong>.2</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Ioio</strong></td>
+			<td style="width:87px;">
+				<strong>.2</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Iolete</strong></td>
+			<td style="width:87px;">
+				<strong>.2</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Ir&aacute;</strong></td>
+			<td style="width:87px;">
+				<strong>.2</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Jango</strong></td>
+			<td style="width:87px;">
+				<strong>.2</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Joaquim g&aacute;s</strong></td>
+			<td style="width:87px;">
+				<strong>.2</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Juli&atilde;o</strong></td>
+			<td style="width:87px;">
+				<strong>.2</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Junior</strong></td>
+			<td style="width:87px;">
+				<strong>.2</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Kelly Andrade</strong></td>
+			<td style="width:87px;">
+				<strong>.2</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Lidia Rodrigues</strong></td>
+			<td style="width:87px;">
+				<strong>.2</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Mamusk</strong></td>
+			<td style="width:87px;">
+				<strong>.2</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Manuel Luis</strong></td>
+			<td style="width:87px;">
+				<strong>.2</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Mariete</strong></td>
+			<td style="width:87px;">
+				<strong>.2</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>papai Reinaldo</strong></td>
+			<td style="width:87px;">
+				<strong>.2</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Patrick</strong></td>
+			<td style="width:87px;">
+				<strong>.2</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Paulo Holanda</strong></td>
+			<td style="width:87px;">
+				<strong>.2</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Prof. Duarte</strong></td>
+			<td style="width:87px;">
+				<strong>.2</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Prof. Ulisses</strong></td>
+			<td style="width:87px;">
+				<strong>.2</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Reginaldo</strong></td>
+			<td style="width:87px;">
+				<strong>.2</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Renildo Viana</strong></td>
+			<td style="width:87px;">
+				<strong>.2</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Rosivaldo</strong></td>
+			<td style="width:87px;">
+				<strong>.2</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Ruy Begot</strong></td>
+			<td style="width:87px;">
+				<strong>.2</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Sorriso</strong></td>
+			<td style="width:87px;">
+				<strong>.2</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Tcheco do Frango</strong></td>
+			<td style="width:87px;">
+				<strong>.2</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Valter Pinheiro</strong></td>
+			<td style="width:87px;">
+				<strong>.2</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Wagner Xavier</strong></td>
+			<td style="width:87px;">
+				<strong>.2</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Abra&atilde;o</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Abra&atilde;o Rei</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Adriana</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Afonso</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Afonso Almeida</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Albery</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Aldo Napole&atilde;o</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Alen Marques</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>ALex Melul</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Alexandre</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Ana Rita</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Anderson</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Andre</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Antonio Valente</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Anubia</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Ariete</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Arlem</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Arley Couto</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Arlindo Silva</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>B. Maia</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Bab&aacute;</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Barabara</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Beto Andrade</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Beto Ribeira</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Braeja</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Branco</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>bruno</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Bruno Mesquita</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Cadu</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Camar&atilde;o</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Carlucia</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Ceara pe descal&ccedil;o</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Cheiro do Pov&atilde;o</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Chico</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Chico Barris</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Chico Barro</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Chico Melo</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Chiquinho</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Claudio Barbalho</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Cleber Costa</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Clobis Bergot</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Closs</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Cloves Begot</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Daniel</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Daniel Fontineli</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Daniel Raiol</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Deusa Brito</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Deusuite Maia</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Dr. Andre</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Dr. Andrea</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Duarte</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Dusuithe</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Edeomar</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Edir</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Edomar</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Efrain Paturi</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Elder Jr.</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Eli</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Eliana</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Eliomar Faustino</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Eraldo</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Eriete</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Everaldo Aquino</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Ezac</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Fabio Figueiras</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Fabio Fugueira</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Fabio moto taxi</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Fabio mototaxi</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Felipe (PT)</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Fernado Gato</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Fpabio</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Francisca Aviz</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Francy Pereira</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Fred</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Gleidson</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Gleidson Sousa</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Haveraldo</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Helder Junior</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Isac</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Jade Lima</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Jango Fran&ccedil;o</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Jo</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Joclau</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Jorge Cerique</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Jorge Gon&ccedil;alves</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Jorge Henrique</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Kelly</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Kim</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Lauberdan</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Lauro Franco PC</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Leal Vasconcelos</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Leila Freira</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Levi</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Levy Monteiro</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Lico Barros</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Lidia</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Lino Jose</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Lino Jos&eacute;</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Livio Jr.</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Loro do Frango</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Louro Franco</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Luciana Melo</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Luciano Melo</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Luis</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Lurdinah do Una</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Manoel Luis</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Marcelo (PSOL)</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Marcio</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>M&aacute;rcio Campos</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Marcondes</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Marconi</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Marconio</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Marcos</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Mariem</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Matheus fama</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Michely</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Milton Cesar</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Minoel</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Moises Moreira</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Monte Sinai</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Naise</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Nelma</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Nemias</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Nete</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Neusa</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Nezico</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Nilsa sales</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Palica</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Papai reinaldo</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Pastor DIvino</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Pastor Manoel</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Pastora Rai</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Pateu</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Paulo</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Paulo do Carmo</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>PC</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Pedro</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Pedro Soares</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Polica</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Prof Junior</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Prof. Abra&atilde;o</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Prof. Damasceno</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Prof. Djanira</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Prof. Herbeio</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Prof. Leila Freire</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Prof. Ruth</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Prof. Wagner</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Rai</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Raita</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Ray Tavares</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>reginaldo Sousa</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Reinaldo</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Rob&atilde;o</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Roberto Pioneiro</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Ronaldo</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Rosana Silva</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Rosivaldo Batista</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Sandra Batista</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Sergio Farias</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Sergio Plantacura</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Sergio rato</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Silvio Junior</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Silvio Pino</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Simoni</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Socorro</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Sonia</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Sula</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>tabajara</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Tony</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Usiel</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Vagner</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Vanderley</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Viana</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Vitorio</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Walter</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Walter Castro</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Wellington Sales</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:181px;">
+				<strong>Zip g&aacute;s</strong></td>
+			<td style="width:87px;">
+				<strong>.1</strong></td>
+		</tr>
+		<tr height="21">
+			<td height="21" style="height:21px;width:181px;">
+				<strong>Total</strong></td>
+			<td style="width:87px;">
+				<strong>100.0</strong></td>
+		</tr>
+	</tbody>
+</table>
+<p>
+	Registro:&nbsp;<span style="color: rgb(0, 0, 0); font-family: verdana; font-size: 11px; ">&nbsp;PA-00222/2012</span></p>
+<p>
+	Margem de erro: 3%</p>
+<p>
+	Per&iacute;odo de campo: de 02 a 04 de outubro de 2012</p>
+<p>
+	Pessoas ouvidas: 1063</p>
+<p>
+	Empresa contratada: Veiga Consultoria e Pesquias LTDA</p>
+                        </p>
+                    </div>
+
+
+                                        <div class="clear"></div>
+
+                    <div class="outros">
+                        <img src="/imagem/site/post_bg_outros.gif">
+                        <div class="post_outros">
+                                                            <h3>
+                                    <a href="/institucional/leitura/ID/1985"> Pioneiro amplia liderança</a><br/>
+                                    <spam class="data_post">
+                                        <img src="/imagem/site/post_home_data.gif"/>
+                                            <!--                                            <a href="/institucional/busca/ID_TAG/">
+                                                <b></b>
+                                            </a> -->
+                                                                                por Edir Veiga <b>25 de setembro, 2012 - 13h23</b>
+                                    </spam>
+                                </h3>
+                                                    </div>
+                    </div>
+                    <div class="comentario">
+    <p>(0) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM1999">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME1999"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL1999" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM1999" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/institucional/leitura/ID/1999"/>
+        <input type="hidden" name="ID_PAGINA" value="1999"/>
+      
+    </form>
+    </div>
+
+                </div>
+                <div class="share_post">
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=Pesquisa+hoje+(5):+Vereadores+mais+citados+em+Ananin&lang=&url=http%3A%2F%2Fmigre.me%2Fb1DDv'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=Pesquisa+hoje+%285%29%3A+Vereadores+mais+citados+em+Ananin&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2Fb1DDv&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                <div class="clear"></div>
+            </div>
+
+        </div>
+    </div>
+    <div class="right">
+    <div class="count_redes">
+        <div class="twitter">
+            <div>
+                <a  href="https://twitter.com/share" class="twitter-share-button" data-url="http://www.bilhetim.com.br" data-via="felipecslima">Tweet</a>
+                <script>!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0];if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src="//platform.twitter.com/widgets.js";fjs.parentNode.insertBefore(js,fjs);}}(document,"script","twitter-wjs");</script>
+
+            </div>
+            <img src="/imagem/site/lateral_direita_twitter_topo.jpg"><br/>
+        </div>
+        <div class="facebook">
+            <div>
+                <div style="border: medium none;height: 25px;margin-left: -2px;margin-top: 38px;overflow: hidden;width: 83px;" class="fb-like" data-href="http://www.bilhetim.com.br/" data-send="false" data-layout="button_count" data-width="83" data-show-faces="false"></div>
+            </div>
+            <img src="/imagem/site/lateral_direita_facebook_topo.jpg">
+        </div>
+    </div>
+<!--    <img src="/imagem/site/label_video.gif" alt="" /><br/><br/>
+    <iframe width="314" height="236" src="http://www.youtube.com/embed/dYwLBaqWdhs" frameborder="0" allowfullscreen></iframe>-->
+    <div class="bilhetim">
+        <h2></h2>
+        <img src="/imagem/site/caricatura.gif"/>
+        <p>
+            Este Blog é um espaço de informação sintética sobre fatos políticos Nacional e estadual e sobre a vida da comunidade da UFPA. 
+            Quem quiser acompanhar ensaios, artigos, debates políticos e acadêmicos deve
+            acessar <a href="/institucional/artigos/">aqui</a>.   
+        </p>
+        <br/>
+
+        <div class="clear"></div>
+    </div>
+    <div class="tema">
+    <h2></h2>
+                <a href="/institucional/temas/manter/true/ID_TAG/8" class="a4">Política</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/803" class="a0">eleições</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/2" class="a0"> Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/31" class="a0">Belém</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/792" class="a0">Pesquisa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/789" class="a1">Pesquisas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/801" class="a0">Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/799" class="a0">Ananindeua</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/781" class="a1">Brasil</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/785" class="a0">Política Internacional</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/807" class="a1">Greve</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/798" class="a1">PT</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/879" class="a1">Resultado</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/788" class="a1">UFPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/784" class="a1">Blog</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/786" class="a1">Europa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/603" class="a0">Universidades</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/796" class="a0">Candidatos</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/810" class="a1">Mensalão</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/828" class="a1">Recife</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/780" class="a0">Politica Brasil</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/787" class="a0">EUA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/889" class="a0">Debate</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/184" class="a0">Pará</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/797" class="a0">Partidos</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/855" class="a1">Encontro Internacional</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/825" class="a0">PSOL</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/893" class="a1">Horário Eleitoral</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/829" class="a1">Porto Alegre</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/845" class="a0">Opinião Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/666" class="a1">Alianças</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/802" class="a0">Código Florestal</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/821" class="a1">Protesto feminino</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/888" class="a0">Radicais</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/857" class="a1">Edmilson</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/106" class="a1">Férias</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/834" class="a0">Aliança Política</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/884" class="a0">Universidade</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/804" class="a0">Educação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/859" class="a0">Evento</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/875" class="a0">Inelegíveis</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/812" class="a1">Jordy</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/897" class="a0">UEPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/833" class="a0">Lula</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/849" class="a0">Investigação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/819" class="a1">Reitor</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/836" class="a0">São Paulo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/852" class="a0">Projeto</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/886" class="a0">Governo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/822" class="a1">Serra</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/839" class="a1">Brasília</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/871" class="a1">Sites</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/790" class="a1">Marketing Político</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/842" class="a1">Renúncia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/858" class="a1">Crise</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/874" class="a1">Maluf</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/793" class="a1">PMDB</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/811" class="a1">CPI</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/861" class="a1">Denúncia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/877" class="a1">Aquecimento Global</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/896" class="a1">GOIANÉSIA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/814" class="a1">Emprego</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/832" class="a1">Rio de Janeiro</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/848" class="a1">Comemoração</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/864" class="a1">ONGs</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/881" class="a1">Ministro da saúde</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/817" class="a1">Real</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/835" class="a1">Ceará</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/851" class="a1">Ana Júlia Carepa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/867" class="a1">Disputa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/885" class="a1">Maneschy</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/838" class="a1">Fortaleza</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/854" class="a1">Medicina</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/870" class="a1">Fragmentação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/805" class="a1">Vestibular</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/824" class="a1">Paraná</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/841" class="a1">Helder</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/873" class="a1">Haddad</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/892" class="a1">Telefonia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/844" class="a1">Ficha Limpa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/860" class="a1">ONU</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/876" class="a1">Rio + 20</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/895" class="a1">São Domingos do Capim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/795" class="a1">Capanema</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/813" class="a1">Crítica</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/831" class="a1">Chico</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/847" class="a1">Bispo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/863" class="a1">Econimia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/898" class="a1">Marituba</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/816" class="a1">Economia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/850" class="a1">Perillo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/866" class="a1">Castanhal</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/820" class="a1">Rio Grande do Sul</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/837" class="a1">Acusação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/853" class="a1">Marabá</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/869" class="a1">Dudu</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/887" class="a1">Corrupção</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/823" class="a1">Familismo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/840" class="a1">ALEPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/856" class="a1">Escola Bosque</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/872" class="a1">Hackers</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/890" class="a1">Poliítica</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/94" class="a1">entrevista</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/791" class="a1">PSDB</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/809" class="a1">Egito</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/827" class="a1">PSTU</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/843" class="a1">Candidatura</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/894" class="a1">Pequisa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/593" class="a1">Informática</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/794" class="a1">Salinas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/830" class="a1">Ficha Suja</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/846" class="a1">Igreja</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/862" class="a1">Suestentabilidade</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/878" class="a1">OAB</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/762" class="a1">Campanhas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/815" class="a1">Homens</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/865" class="a1">Ambiente</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/882" class="a1">Religião</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/800" class="a1">Copa 2014</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/868" class="a1">Portal da Amazônia</a>
+    </div>    <script>
+    $(function(){
+        $("#PERIODO").change(function(){
+            $("#FRM_ARQUIVO").submit();
+        });
+    });
+</script>
+<div class="arquivo">
+    <h2></h2>
+    <form action="/institucional/periodo/manter/true" method="post" id="FRM_ARQUIVO" name="FRM_ARQUIVO">
+        <select name="PERIODO" id="PERIODO"> 
+            <option>Selecione o periodo</option>
+                            <optgroup label="2016">
+                                            <option value="10#2016">outubro</option>
+                                            <option value="9#2016">setembro</option>
+                                            <option value="5#2016">maio</option>
+                                            <option value="4#2016">abril</option>
+                                            <option value="3#2016">março</option>
+                                            <option value="2#2016">fevereiro</option>
+                                    </optgroup>
+                            <optgroup label="2015">
+                                            <option value="12#2015">dezembro</option>
+                                            <option value="11#2015">novembro</option>
+                                            <option value="10#2015">outubro</option>
+                                            <option value="9#2015">setembro</option>
+                                            <option value="8#2015">agosto</option>
+                                            <option value="7#2015">julho</option>
+                                            <option value="5#2015">maio</option>
+                                            <option value="4#2015">abril</option>
+                                            <option value="3#2015">março</option>
+                                            <option value="2#2015">fevereiro</option>
+                                            <option value="1#2015">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2014">
+                                            <option value="12#2014">dezembro</option>
+                                            <option value="10#2014">outubro</option>
+                                            <option value="9#2014">setembro</option>
+                                            <option value="8#2014">agosto</option>
+                                            <option value="6#2014">junho</option>
+                                            <option value="5#2014">maio</option>
+                                            <option value="4#2014">abril</option>
+                                            <option value="3#2014">março</option>
+                                            <option value="2#2014">fevereiro</option>
+                                            <option value="1#2014">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2013">
+                                            <option value="12#2013">dezembro</option>
+                                            <option value="11#2013">novembro</option>
+                                            <option value="10#2013">outubro</option>
+                                            <option value="9#2013">setembro</option>
+                                            <option value="8#2013">agosto</option>
+                                            <option value="7#2013">julho</option>
+                                            <option value="6#2013">junho</option>
+                                            <option value="5#2013">maio</option>
+                                            <option value="4#2013">abril</option>
+                                            <option value="3#2013">março</option>
+                                            <option value="2#2013">fevereiro</option>
+                                            <option value="1#2013">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2012">
+                                            <option value="12#2012">dezembro</option>
+                                            <option value="11#2012">novembro</option>
+                                            <option value="10#2012">outubro</option>
+                                            <option value="9#2012">setembro</option>
+                                            <option value="8#2012">agosto</option>
+                                            <option value="7#2012">julho</option>
+                                            <option value="6#2012">junho</option>
+                                            <option value="5#2012">maio</option>
+                                            <option value="4#2012">abril</option>
+                                            <option value="3#2012">março</option>
+                                            <option value="2#2012">fevereiro</option>
+                                            <option value="1#2012">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2011">
+                                            <option value="12#2011">dezembro</option>
+                                            <option value="11#2011">novembro</option>
+                                            <option value="10#2011">outubro</option>
+                                    </optgroup>
+                    </select>
+    </form>
+</div>
+                <div class="mais_lido">
+    <h2></h2>
+            <div>
+            <span class="n_1"></span>
+            <a href="/institucional/leitura/ID/2636">BELÉM 2016:  EDMILSON LIDERA </a>
+        </div>
+                    <div>
+            <span class="n_2"></span>
+            <a href="/institucional/leitura/ID/852">PM-RJ em estado de greve:  políticos em campanha podem contaminar movimento.</a>
+        </div>
+                    <div>
+            <span class="n_3"></span>
+            <a href="/institucional/leitura/ID/2113">Jefferson Lima no canal 14: alma de cidadão</a>
+        </div>
+                    <div>
+            <span class="n_4"></span>
+            <a href="/institucional/leitura/ID/2021">Belém: Nova pesquisa de intenção de votos do 2º turno</a>
+        </div>
+                    <div>
+            <span class="n_5"></span>
+            <a href="/institucional/leitura/ID/1890">Ananindeua 2012: veja corrida eleitoral</a>
+        </div>
+            
+</div>    
+        
+    
+    <div class="visitantes">
+        <!--        <h2></h2>
+                Start of StatCounter Code for Default Guide 
+                <script type="text/javascript">
+                    var sc_project=7962314; 
+                    var sc_invisible=0; 
+                    var sc_security="9e953207"; 
+                </script>
+                <script type="text/javascript"
+                src="http://www.statcounter.com/counter/counter.js"></script>
+                <noscript><div class="statcounter"><a title="tumblr stats"
+                                                      href="http://statcounter.com/tumblr/" target="_blank"><img
+                            class="statcounter"
+                            src="http://c.statcounter.com/7962314/0/9e953207/0/"
+                            alt="tumblr stats"></a></div></noscript>
+                 End of StatCounter Code for Default Guide 
+                <a
+                    href="http://statcounter.com/p7962314/?guest=1">Statitica</a>-->
+
+    </div>
+</div>
+
+    <div class="paginacao">
+    </div>
+
+                </div>
+                <div class="clear"></div>
+            </div>
+            <div id="RODAPE">
+<!--    <img src="/imagem/site/rodape.jpg"/>-->
+    <div>
+        <p>
+        Este Blog é um espaço de informação sintética sobre fatos políticos Nacional e estadual e sobre a vida da comunidade da UFPA. 
+        Quem quiser acompanhar ensaios, artigos, debates políticos e acadêmicos deve
+        acessar <a href="/institucional/artigos/">aqui</a>.
+        </p>
+    </div>
+    <div>
+        <ul>
+            <li><a href="/index/">Home</a></li>
+            <li><a href="/institucional/biografia/">Biografia</a></li>
+            <li><a href="/institucional/artigos">Artigos</a></li>
+            <li><a href="/institucional/fale">Fale com o Edir</a></li>
+            <li><a href="/institucional/anuncie">Anuncie Aqui</a></li>
+        </ul>
+    </div>
+    <a target="blank" href="http://libradesign.com.br">&nbsp;</a>
+</div>        </div>
+    </body>
+</html>

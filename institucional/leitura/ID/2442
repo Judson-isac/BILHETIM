@@ -1,0 +1,551 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns:fb="http://ogp.me/ns/fb#">
+    <head>
+        <meta property="og:title" content="Bilhetim - PT-Pará: a esquerda,o veto ao PMDB e o moralismo."/>
+<meta property="og:type" content="blog"/>
+<meta property="og:url" content="http://www.bilhetim.com.br/institucional/leitura/ID/2442"/>
+<meta property="og:image" content="http://www.bilhetim.com.br/imagem/site/imagem/site/miniatura.gif"/>
+<meta property="og:site_name" content=""/>
+<meta property="fb:admins" content="felipecslima"/>
+<meta property="og:description" content=""/>
+<title>Bilhetim - PT-Pará: a esquerda,o veto ao PMDB e o moralismo.</title>
+
+        <meta name="language" content="pt-br" />
+        <meta http-equiv="imagetoolbar" content="no"/>
+        <meta http-equiv="Pragma" content="no-cache"/>
+        <link rel="shortcut icon" href="/imagem/icone/favicon.gif" type="image/gif" />
+        <link rel="alternate" type="application/rss+xml" title="Site &raquo; Feed" href="/feed/" />
+        <link href="/library/shadowbox-3.0.3/shadowbox.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="/css/site.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="/library/validationEngine2.1/css/validationEngine.jquery.css" media="screen" rel="stylesheet" type="text/css" /><script type="text/javascript" src="/library/jquery-1.5.2.min.js"></script>
+<script type="text/javascript" src="/js/bootstrap_site.js"></script>
+<script type="text/javascript" src="/library/validationEngine2.1/jquery.validationEngine.js"></script>
+<script type="text/javascript" src="/library/validationEngine2.1/languages/jquery.validationEngine-pt.js"></script>
+<script type="text/javascript" src="/library/meio.mask.js"></script>
+<script type="text/javascript" src="/library/shadowbox-3.0.3/shadowbox.js"></script>        <script>
+            $(function(){
+                $(function(){
+                    $("#BUSCA form a").click(function(){
+                        $("#BUSCA form").submit();
+                    });
+                });
+               
+                if ("indexindex"=="institucionalleitura") {
+                    $('.slide_home').cycle({
+                        fx:     'fade',
+                        timeout: 9000,
+                        pager:  '#NAV',
+                        pagerAnchorBuilder: function(idx, slide) { 
+                            return '#NAV li:eq(' + idx + ') a'; 
+                        } 
+                    });
+                }
+
+               
+            });
+            (function(d, s, id) {
+                var js, fjs = d.getElementsByTagName(s)[0];
+                if (d.getElementById(id)) return;
+                js = d.createElement(s); js.id = id;
+                js.src = "//connect.facebook.net/pt_BR/all.js#xfbml=1";
+                fjs.parentNode.insertBefore(js, fjs);
+            }
+            (document, 'script', 'facebook-jssdk'));
+        </script>
+    </head>
+    <body>
+        <div id="fb-root"></div>
+        <div id="CORPO">
+            <div id="TOPO">
+                <a href="/"><img src="/imagem/site/topo_marca.gif"></a>
+            </div>
+            <div id="MENU">
+    <ul>
+        <li class="home ">
+            <a href="/index/">&nbsp;</a>
+        </li>
+        <li class="biografia ">
+            <a href="/institucional/biografia/">&nbsp;</a>
+        </li>
+        <li class="artigo ">
+            <a href="/institucional/artigos/">&nbsp;</a>
+        </li>
+        <li class="fale ">
+            <a href="/institucional/fale/">&nbsp;</a>
+        </li>
+<!--        <li class="anuncie ">
+            <a href="/institucional/anuncie/">&nbsp;</a>
+        </li>-->
+    </ul>
+    <div class="clear"></div>
+</div>
+<div id="BUSCA">
+    <form action="/institucional/busca/manter/true" method="POST" id="FRM" name="FRM">
+        <input type="text" name="BUSCA" id="BUSCA" class="validate[required]" autocomplete="off" placeholder="Faça sua pesquisa aqui"/>
+        <a href="javascript:void(0)"></a>
+    </form>
+</div>            <div id="CONTEUDO">
+                <div id="CONTEUDO_CENTRAL">
+                                                            <div class="meio">
+    <div class="left">
+        <div class="post">
+            <div class="agrupado">
+                <div class="post_texto">
+                    <h1>
+                        PT-Pará: a esquerda,o veto ao PMDB e o moralismo.                    </h1>
+                    <h3> </h3>
+                    <h2>
+                        <img src="/imagem/site/post_home_data.gif"/>
+                        em 
+                                                por Edir Veiga 
+                        <b>19 de fevereiro, 2014 - 12h33</b>
+                    </h2>
+                    <div class="texto">
+                        <p class="jImgFormat">
+                            <p>
+	Resolvi fazer esta reflex&atilde;o depois de ver um conjunto de di&aacute;logo nas redes sociais que buscavam demonizar as alian&ccedil;as pol&iacute;ticas, e desqualificar o debate pela quest&atilde;o &eacute;tico-moral. O meu objetivo neste texto &eacute; fazer um r&aacute;pido balan&ccedil;o da governabilidade no Brasil e os limites dos programas partid&aacute;rios no contexto de um presidencialismo de coaliz&atilde;o, como &eacute; o caso brasileiro.</p>
+<p>
+	Antes de iniciar minha an&aacute;lise devo dizer que &eacute; uma quest&atilde;o prescricionista para todo agente pol&iacute;tico ou social que nosso pa&iacute;s chegue ao n&iacute;vel da Finl&acirc;ndia em torno do controle da corrup&ccedil;&atilde;o e ao mesmo tempo chegue &agrave; maturidade democr&aacute;tica ao n&iacute;vel das democracias centen&aacute;rias como a americana e a inglesa.&nbsp;</p>
+<p>
+	Portanto, espero nas pr&oacute;ximas d&eacute;cadas que a conjun&ccedil;&atilde;o de diversos fatores como: c&oacute;digo penal dur&iacute;ssimo contra a corrup&ccedil;&atilde;o e o peculato, transpar&ecirc;ncia p&uacute;blica, controle social, desenvolvimento econ&ocirc;mico e social de base estadual e municipal, distribui&ccedil;&atilde;o de renda em escala equitativa, acompanhada de uma revolu&ccedil;&atilde;o na educa&ccedil;&atilde;o e na ci&ecirc;ncia e tecnologia venham a transformar nosso pa&iacute;s num lugar perfeito para se nascer, viver e morrer.</p>
+<p>
+	Mas vamos discutir a rela&ccedil;&atilde;o entre o sistema pol&iacute;tico, governabilidade parlamentar e a rela&ccedil;&atilde;o entre o programa partid&aacute;rio e os programas dos governos de coaliz&atilde;o no Brasil. Este debate visa dar um choque de realismo pol&iacute;tico em quem gosta de debater com argumentos os grandes temas nacionais e estaduais.</p>
+<p>
+	Nenhum partido presidencial conseguiu at&eacute; hoje chegar a 20% de assentos parlamentares na c&acirc;mara dos deputados, e dificilmente chegar&aacute; a este percentual de representa&ccedil;&atilde;o, neste quadro de atomiza&ccedil;&atilde;o partid&aacute;ria brasileira, que dos 30 partidos legalizados conta com pelo menos oito com peso congressual.</p>
+<p>
+	Todos os presidentes buscam construir uma coaliz&atilde;o com poder de mudan&ccedil;a constitucional ou seja, tem em sua base pelo menos 400 parlamentares. Nenhum governo fica apenas no limite de 308 deputados que s&atilde;o os tr&ecirc;s quintos necess&aacute;rios &agrave; mudan&ccedil;a constitucional, todos querem ter uma &ldquo;folga&rdquo; para n&atilde;o terem surpresas indesejadas nos grandes temas de interesse do governo. Esta mesma din&acirc;mica deve ser imaginada para a l&oacute;gica do funcionamento dos subsistemas pol&iacute;ticos estaduais.</p>
+<p>
+	Pois bem, mesmo que um governo ganhe uma elei&ccedil;&atilde;o, digamos em alian&ccedil;a com 8 partidos, dificilmente chegaria &agrave; maioria constitucional com a folga estrat&eacute;gica necess&aacute;ria do n&uacute;mero de deputados em sua base parlamentar. Assim sendo, normalmente a coaliz&atilde;o eleitoral &eacute; ampliada no momento de montagem de governo, ou seja, na coaliz&atilde;o de governo entram partidos de todas as matizes ideol&oacute;gicas, inclusive, &agrave;queles que disputaram aquela elei&ccedil;&atilde;o em outras coaliz&otilde;es eleitorais.</p>
+<p>
+	Em s&iacute;ntese, o sistema pol&iacute;tica brasileiro transforma programa partid&aacute;rio de conte&uacute;do popular em programa de centro. Ou seja, o lobo &eacute; transformado em coelhinho. E parece que esta realidade vem se mostrando inescap&aacute;vel no Brasil. Ningu&eacute;m ousa governar com minoria no parlamento, sob pena de ver seus projetos reprovados no parlamento, e vir a correr s&eacute;rio risco de retalia&ccedil;&atilde;o pol&iacute;tica pelas oposi&ccedil;&otilde;es mais sect&aacute;rias. Inclusive com risco e cassa&ccedil;&otilde;es e impeachment.</p>
+<p>
+	N&atilde;o cabe no escopo desta breve an&aacute;lise refletir sobre os limites do presidencialismo de coaliz&atilde;o no contexto da desigualdade social brasileira e a incapacidade dos governos em produzirem reformas na dimens&atilde;o que a maioria da sociedade espera e precisa.</p>
+<p>
+	Mas voltando &agrave; tem&aacute;tica da rela&ccedil;&atilde;o entre sistema pol&iacute;tico e a l&oacute;gica partid&aacute;ria no parlamento, devo dizer que qualquer discurso que brade contra as amplas coaliz&otilde;es est&aacute; sendo pouco objetivo frente &agrave;&nbsp;&nbsp; l&oacute;gica do sistema pol&iacute;tico brasileiro. N&atilde;o tem escapat&oacute;ria: ou tem maioria parlamentar ou n&atilde;o governa.</p>
+<p>
+	O discurso anticoliga&ccedil;&atilde;o pode servir para as disputas intrapartid&aacute;rias mas n&atilde;o tem validade para o cotidiano do funcionamento dos governos partid&aacute;rios. Caso o discurso fosse mais qualificado e a luta contra as coliga&ccedil;&otilde;es ao centro fosse justificado pela t&aacute;tica eleitoral, eu consideraria este argumento v&aacute;lido. N&atilde;o, o discurso contra as coliga&ccedil;&otilde;es, normalmente vem revestido de um discurso quase religioso, onde a desqualifica&ccedil;&atilde;o &eacute;tica e moral dos partidos que podem coligar &eacute; a t&ocirc;nica central. Este debate &eacute; travado principalmente pelos grupos mais &agrave; esquerda dentro do PT.</p>
+<p>
+	&Eacute; bom reafirmar que os partidos que governam no Brasil, seja em n&iacute;vel municipal, estadual ou federal, todos j&aacute; perderam a pureza republicana h&aacute; muito tempo. Isso n&atilde;o foi o desej&aacute;vel, mas aconteceu. Acho estranho os pequenos grupos do PT estarem chamando o PMDB de corrupto. &Eacute; no m&iacute;nimo esdr&uacute;xulo, quando estes mesmo grupos sa&iacute;ram &ldquo;tisnados&rdquo; quando governaram recentemente o Rio Grande do Sul e o Par&aacute;.</p>
+<p>
+	N&atilde;o estou defendendo os partidos e personalidades com hist&oacute;ria de corrup&ccedil;&atilde;o. Estou dizendo que se este discurso fosse sincero, n&atilde;o sobraria nenhum partido governante no espectro pol&iacute;tico brasileiro. Creio que as hist&oacute;rias recentes do esc&acirc;ndalo dos an&otilde;es do or&ccedil;amento, o impeachment de Collor, os mensal&otilde;es do DEM, PSDB e PT, deveriam ser usados para que este tipo de comportamento fosse banido por dentro dos partidos pol&iacute;ticos.</p>
+<p>
+	E para finalizar, creio que o sistema pol&iacute;tico brasileiro tem altos e baixos. Os pontos altos se configuram na desradicaliza&ccedil;&atilde;o do sistema pol&iacute;tico nos rinc&otilde;es brasileiros, produzindo altas doses de toler&acirc;ncia entre os grupos pol&iacute;ticos em disputa, onde normalmente, estes grupos pol&iacute;ticos nos munic&iacute;pios com menos de duzentos mil eleitores, j&aacute; organizam as coliga&ccedil;&otilde;es a partir do primeiro turno.</p>
+<p>
+	O ponto negativo &eacute; que o sistema pol&iacute;tico brasileiro conduz ao centrismo program&aacute;tico da coaliz&atilde;o, &nbsp;impedindo que os governos populares produzam reformas na profundidade que exige a&nbsp; sociedade brasileira, na busca da equidade social. Um &nbsp;partido aut&ecirc;ntico quer ganhar elei&ccedil;&atilde;o e governar. E no Brasil, para o bem ou para o mal, &nbsp;s&oacute; se ganha e governa com amplas coaliz&otilde;es....tenho dito. O resto &eacute;...o resto.</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+                        </p>
+                    </div>
+
+
+                                        <div class="clear"></div>
+
+                    <div class="outros">
+                        <img src="/imagem/site/post_bg_outros.gif">
+                        <div class="post_outros">
+                                                    </div>
+                    </div>
+                    <div class="comentario">
+    <p>(6) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2442">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2442"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2442" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2442" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/institucional/leitura/ID/2442"/>
+        <input type="hidden" name="ID_PAGINA" value="2442"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>Magno Ramos (19 de fevereiro, 2014 - 17h06)</h2>
+            </div>
+            <p>
+                Concordo com o autor do artigo com ressalvas: que avanços esses governos de coalizão trouxeram para os que mais precisam,esses partidos que se alinham com quaiquer governo tem exatamente propósitos de impedirem avanços como reforma agrária,investimentos em saúde,educação,moradia.saneamento            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>marcelo (20 de fevereiro, 2014 - 12h08)</h2>
+            </div>
+            <p>
+                Pontos que concordo: não existe partido puro, pois quanto mais ele se aproxima do poder, mais concessões  tem que fazer, mas há dentro desses partidos pessoas que ainda buscam uma retomada de suas essências, o PMDB é um barco a deriva sempre aporta onde tem DAS. Da os estadas unidas como exemplo de democracia é no minimo um equivoco, vigia deus e o mundo, só existe dois partidos que se revezão no poder, nosso problama é o ecesso de legendas partidarias(de aluguel).
+Mas o grande culpado o eleitor que não aprende a votar, e tem alguns que acham que não votando estão isento de responsabilidade. 
+            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Lucia (20 de fevereiro, 2014 - 16h24)</h2>
+            </div>
+            <p>
+                Fico abismada diante da política (melhor seria: politicagem) brasileira.
+
+As "ideologias partidárias" tão bonitas e que nos levavam a nos identificar com determinado partido, foram "queimadas em praça pública" a exemplo de "Lutero", em prol de interesses pessoais através de conchavos, acordos (quase que obscenos) e que me levam a repensar meus conceitos. Não voto em partidos, voto em pessoas.
+
+Todos os partidos se nivelaram e, pior, por baixo. Não existem mais partidos com ideologias antagônicas. 
+
+            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Edir Veiga (23 de fevereiro, 2014 - 10h23)</h2>
+            </div>
+            <p>
+                Dando um banho de ceticismo: o sistema político brasileiro induz o pragmatismo político e a corrupção. O financiamento privado é seu principal estimulador. No Brasil não temos outra saida: ou caminhamos a passo lento na democracia ou cairíamos no chavismo à brasileira, com enormes riscos institucionais. Nas Ditaduras, quem manda é o poder econômico e o País caminha para trás. Nosso sistema eleitoral nunca permite que um partido vencedor tenha pelo menos 40% do congresso nacional. Dai um presidente precisar de 18 partidos para governar. Então, caminhemos com a democracia, a passos lentos, e ficaremos sempre à espera de uma reforma política que torne mais eficaz e eficiente nosso processo decisório na política.            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Moisés Ferreira Pinheiro (24 de fevereiro, 2014 - 02h43)</h2>
+            </div>
+            <p>
+                Sinceramente, não lembro de ao longo dos meus 41 anos de existência ter lido um artigo tão coerente com a realidade político-partidária e imparcial! Não raro, as pessoas quer que escrevam o que lhe agradam, mas, de fato, "não há virgem na zona". Ao invés de proclamar a hipocrisia, você foi contundente na realidade dos fatos!!!            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Marcio Montoril (02 de março, 2014 - 17h00)</h2>
+            </div>
+            <p>
+                A minha ideologia terminou quando o PT ao assumir o poder deixou o discurso da austeridade de lado e preferiu ficar com a podridão do Sistema, ou seja, vc não morre comendo a cobra venenosa, e sim, se tomar o veneno dela.            </p>
+        </div>
+    </div>
+
+                </div>
+                <div class="share_post">
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=PT-Pará:+a+esquerda,o+veto+ao+PMDB+e+o+moralismo.&lang=&url=http%3A%2F%2Fmigre.me%2FhXQJq'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=PT-Par%C3%A1%3A+a+esquerda%2Co+veto+ao+PMDB+e+o+moralismo.&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2FhXQJq&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                <div class="clear"></div>
+            </div>
+
+        </div>
+    </div>
+    <div class="right">
+    <div class="count_redes">
+        <div class="twitter">
+            <div>
+                <a  href="https://twitter.com/share" class="twitter-share-button" data-url="http://www.bilhetim.com.br" data-via="felipecslima">Tweet</a>
+                <script>!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0];if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src="//platform.twitter.com/widgets.js";fjs.parentNode.insertBefore(js,fjs);}}(document,"script","twitter-wjs");</script>
+
+            </div>
+            <img src="/imagem/site/lateral_direita_twitter_topo.jpg"><br/>
+        </div>
+        <div class="facebook">
+            <div>
+                <div style="border: medium none;height: 25px;margin-left: -2px;margin-top: 38px;overflow: hidden;width: 83px;" class="fb-like" data-href="http://www.bilhetim.com.br/" data-send="false" data-layout="button_count" data-width="83" data-show-faces="false"></div>
+            </div>
+            <img src="/imagem/site/lateral_direita_facebook_topo.jpg">
+        </div>
+    </div>
+<!--    <img src="/imagem/site/label_video.gif" alt="" /><br/><br/>
+    <iframe width="314" height="236" src="http://www.youtube.com/embed/dYwLBaqWdhs" frameborder="0" allowfullscreen></iframe>-->
+    <div class="bilhetim">
+        <h2></h2>
+        <img src="/imagem/site/caricatura.gif"/>
+        <p>
+            Este Blog é um espaço de informação sintética sobre fatos políticos Nacional e estadual e sobre a vida da comunidade da UFPA. 
+            Quem quiser acompanhar ensaios, artigos, debates políticos e acadêmicos deve
+            acessar <a href="/institucional/artigos/">aqui</a>.   
+        </p>
+        <br/>
+
+        <div class="clear"></div>
+    </div>
+    <div class="tema">
+    <h2></h2>
+                <a href="/institucional/temas/manter/true/ID_TAG/8" class="a4">Política</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/803" class="a1">eleições</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/2" class="a1"> Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/31" class="a1">Belém</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/792" class="a0">Pesquisa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/789" class="a0">Pesquisas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/801" class="a1">Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/799" class="a1">Ananindeua</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/781" class="a1">Brasil</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/785" class="a0">Política Internacional</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/798" class="a0">PT</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/807" class="a1">Greve</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/879" class="a0">Resultado</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/788" class="a0">UFPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/784" class="a0">Blog</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/786" class="a0">Europa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/603" class="a0">Universidades</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/796" class="a1">Candidatos</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/810" class="a0">Mensalão</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/828" class="a1">Recife</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/780" class="a0">Politica Brasil</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/797" class="a1">Partidos</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/787" class="a1">EUA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/889" class="a1">Debate</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/184" class="a0">Pará</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/666" class="a0">Alianças</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/802" class="a1">Código Florestal</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/821" class="a1">Protesto feminino</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/888" class="a0">Radicais</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/857" class="a1">Edmilson</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/106" class="a1">Férias</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/834" class="a0">Aliança Política</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/884" class="a1">Universidade</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/804" class="a1">Educação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/859" class="a0">Evento</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/875" class="a0">Inelegíveis</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/812" class="a1">Jordy</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/897" class="a0">UEPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/833" class="a1">Lula</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/849" class="a0">Investigação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/819" class="a0">Reitor</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/836" class="a0">São Paulo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/852" class="a0">Projeto</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/886" class="a0">Governo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/855" class="a1">Encontro Internacional</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/825" class="a1">PSOL</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/893" class="a0">Horário Eleitoral</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/829" class="a0">Porto Alegre</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/845" class="a1">Opinião Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/814" class="a1">Emprego</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/832" class="a1">Rio de Janeiro</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/848" class="a1">Comemoração</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/864" class="a1">ONGs</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/881" class="a1">Ministro da saúde</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/817" class="a1">Real</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/835" class="a1">Ceará</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/851" class="a1">Ana Júlia Carepa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/867" class="a1">Disputa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/885" class="a1">Maneschy</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/838" class="a1">Fortaleza</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/854" class="a1">Medicina</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/870" class="a1">Fragmentação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/805" class="a1">Vestibular</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/824" class="a1">Paraná</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/841" class="a1">Helder</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/873" class="a1">Haddad</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/892" class="a1">Telefonia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/844" class="a1">Ficha Limpa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/860" class="a1">ONU</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/876" class="a1">Rio + 20</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/895" class="a1">São Domingos do Capim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/795" class="a1">Capanema</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/813" class="a1">Crítica</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/831" class="a1">Chico</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/847" class="a1">Bispo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/863" class="a1">Econimia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/898" class="a1">Marituba</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/816" class="a1">Economia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/850" class="a1">Perillo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/866" class="a1">Castanhal</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/820" class="a1">Rio Grande do Sul</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/837" class="a1">Acusação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/853" class="a1">Marabá</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/869" class="a1">Dudu</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/887" class="a1">Corrupção</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/823" class="a1">Familismo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/840" class="a1">ALEPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/856" class="a1">Escola Bosque</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/872" class="a1">Hackers</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/890" class="a1">Poliítica</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/791" class="a1">PSDB</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/809" class="a1">Egito</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/827" class="a1">PSTU</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/843" class="a1">Candidatura</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/894" class="a1">Pequisa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/94" class="a1">entrevista</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/794" class="a1">Salinas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/830" class="a1">Ficha Suja</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/846" class="a1">Igreja</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/862" class="a1">Suestentabilidade</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/878" class="a1">OAB</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/593" class="a1">Informática</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/815" class="a1">Homens</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/865" class="a1">Ambiente</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/882" class="a1">Religião</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/762" class="a1">Campanhas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/800" class="a1">Copa 2014</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/868" class="a1">Portal da Amazônia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/822" class="a1">Serra</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/839" class="a1">Brasília</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/871" class="a1">Sites</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/790" class="a1">Marketing Político</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/842" class="a1">Renúncia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/858" class="a1">Crise</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/874" class="a1">Maluf</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/793" class="a1">PMDB</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/811" class="a1">CPI</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/861" class="a1">Denúncia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/877" class="a1">Aquecimento Global</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/896" class="a1">GOIANÉSIA</a>
+    </div>    <script>
+    $(function(){
+        $("#PERIODO").change(function(){
+            $("#FRM_ARQUIVO").submit();
+        });
+    });
+</script>
+<div class="arquivo">
+    <h2></h2>
+    <form action="/institucional/periodo/manter/true" method="post" id="FRM_ARQUIVO" name="FRM_ARQUIVO">
+        <select name="PERIODO" id="PERIODO"> 
+            <option>Selecione o periodo</option>
+                            <optgroup label="2016">
+                                            <option value="10#2016">outubro</option>
+                                            <option value="9#2016">setembro</option>
+                                            <option value="5#2016">maio</option>
+                                            <option value="4#2016">abril</option>
+                                            <option value="3#2016">março</option>
+                                            <option value="2#2016">fevereiro</option>
+                                    </optgroup>
+                            <optgroup label="2015">
+                                            <option value="12#2015">dezembro</option>
+                                            <option value="11#2015">novembro</option>
+                                            <option value="10#2015">outubro</option>
+                                            <option value="9#2015">setembro</option>
+                                            <option value="8#2015">agosto</option>
+                                            <option value="7#2015">julho</option>
+                                            <option value="5#2015">maio</option>
+                                            <option value="4#2015">abril</option>
+                                            <option value="3#2015">março</option>
+                                            <option value="2#2015">fevereiro</option>
+                                            <option value="1#2015">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2014">
+                                            <option value="12#2014">dezembro</option>
+                                            <option value="10#2014">outubro</option>
+                                            <option value="9#2014">setembro</option>
+                                            <option value="8#2014">agosto</option>
+                                            <option value="6#2014">junho</option>
+                                            <option value="5#2014">maio</option>
+                                            <option value="4#2014">abril</option>
+                                            <option value="3#2014">março</option>
+                                            <option value="2#2014">fevereiro</option>
+                                            <option value="1#2014">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2013">
+                                            <option value="12#2013">dezembro</option>
+                                            <option value="11#2013">novembro</option>
+                                            <option value="10#2013">outubro</option>
+                                            <option value="9#2013">setembro</option>
+                                            <option value="8#2013">agosto</option>
+                                            <option value="7#2013">julho</option>
+                                            <option value="6#2013">junho</option>
+                                            <option value="5#2013">maio</option>
+                                            <option value="4#2013">abril</option>
+                                            <option value="3#2013">março</option>
+                                            <option value="2#2013">fevereiro</option>
+                                            <option value="1#2013">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2012">
+                                            <option value="12#2012">dezembro</option>
+                                            <option value="11#2012">novembro</option>
+                                            <option value="10#2012">outubro</option>
+                                            <option value="9#2012">setembro</option>
+                                            <option value="8#2012">agosto</option>
+                                            <option value="7#2012">julho</option>
+                                            <option value="6#2012">junho</option>
+                                            <option value="5#2012">maio</option>
+                                            <option value="4#2012">abril</option>
+                                            <option value="3#2012">março</option>
+                                            <option value="2#2012">fevereiro</option>
+                                            <option value="1#2012">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2011">
+                                            <option value="12#2011">dezembro</option>
+                                            <option value="11#2011">novembro</option>
+                                            <option value="10#2011">outubro</option>
+                                    </optgroup>
+                    </select>
+    </form>
+</div>
+                <div class="mais_lido">
+    <h2></h2>
+            <div>
+            <span class="n_1"></span>
+            <a href="/institucional/leitura/ID/2636">BELÉM 2016:  EDMILSON LIDERA </a>
+        </div>
+                    <div>
+            <span class="n_2"></span>
+            <a href="/institucional/leitura/ID/852">PM-RJ em estado de greve:  políticos em campanha podem contaminar movimento.</a>
+        </div>
+                    <div>
+            <span class="n_3"></span>
+            <a href="/institucional/leitura/ID/2113">Jefferson Lima no canal 14: alma de cidadão</a>
+        </div>
+                    <div>
+            <span class="n_4"></span>
+            <a href="/institucional/leitura/ID/2021">Belém: Nova pesquisa de intenção de votos do 2º turno</a>
+        </div>
+                    <div>
+            <span class="n_5"></span>
+            <a href="/institucional/leitura/ID/1890">Ananindeua 2012: veja corrida eleitoral</a>
+        </div>
+            
+</div>    
+        
+    
+    <div class="visitantes">
+        <!--        <h2></h2>
+                Start of StatCounter Code for Default Guide 
+                <script type="text/javascript">
+                    var sc_project=7962314; 
+                    var sc_invisible=0; 
+                    var sc_security="9e953207"; 
+                </script>
+                <script type="text/javascript"
+                src="http://www.statcounter.com/counter/counter.js"></script>
+                <noscript><div class="statcounter"><a title="tumblr stats"
+                                                      href="http://statcounter.com/tumblr/" target="_blank"><img
+                            class="statcounter"
+                            src="http://c.statcounter.com/7962314/0/9e953207/0/"
+                            alt="tumblr stats"></a></div></noscript>
+                 End of StatCounter Code for Default Guide 
+                <a
+                    href="http://statcounter.com/p7962314/?guest=1">Statitica</a>-->
+
+    </div>
+</div>
+
+    <div class="paginacao">
+    </div>
+
+                </div>
+                <div class="clear"></div>
+            </div>
+            <div id="RODAPE">
+<!--    <img src="/imagem/site/rodape.jpg"/>-->
+    <div>
+        <p>
+        Este Blog é um espaço de informação sintética sobre fatos políticos Nacional e estadual e sobre a vida da comunidade da UFPA. 
+        Quem quiser acompanhar ensaios, artigos, debates políticos e acadêmicos deve
+        acessar <a href="/institucional/artigos/">aqui</a>.
+        </p>
+    </div>
+    <div>
+        <ul>
+            <li><a href="/index/">Home</a></li>
+            <li><a href="/institucional/biografia/">Biografia</a></li>
+            <li><a href="/institucional/artigos">Artigos</a></li>
+            <li><a href="/institucional/fale">Fale com o Edir</a></li>
+            <li><a href="/institucional/anuncie">Anuncie Aqui</a></li>
+        </ul>
+    </div>
+    <a target="blank" href="http://libradesign.com.br">&nbsp;</a>
+</div>        </div>
+    </body>
+</html>

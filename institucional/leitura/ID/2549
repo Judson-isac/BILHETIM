@@ -1,0 +1,535 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns:fb="http://ogp.me/ns/fb#">
+    <head>
+        <meta property="og:title" content="Bilhetim - As pesquisas eleitorais e seus erros."/>
+<meta property="og:type" content="blog"/>
+<meta property="og:url" content="http://www.bilhetim.com.br/institucional/leitura/ID/2549"/>
+<meta property="og:image" content="http://www.bilhetim.com.br/upload/arq_arquivo/689-150.jpg"/>
+<meta property="og:site_name" content=""/>
+<meta property="fb:admins" content="felipecslima"/>
+<meta property="og:description" content="A ciência política não é exata. Todos podem errar."/>
+<title>Bilhetim - As pesquisas eleitorais e seus erros.</title>
+
+        <meta name="language" content="pt-br" />
+        <meta http-equiv="imagetoolbar" content="no"/>
+        <meta http-equiv="Pragma" content="no-cache"/>
+        <link rel="shortcut icon" href="/imagem/icone/favicon.gif" type="image/gif" />
+        <link rel="alternate" type="application/rss+xml" title="Site &raquo; Feed" href="/feed/" />
+        <link href="/library/shadowbox-3.0.3/shadowbox.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="/css/site.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="/library/validationEngine2.1/css/validationEngine.jquery.css" media="screen" rel="stylesheet" type="text/css" /><script type="text/javascript" src="/library/jquery-1.5.2.min.js"></script>
+<script type="text/javascript" src="/js/bootstrap_site.js"></script>
+<script type="text/javascript" src="/library/validationEngine2.1/jquery.validationEngine.js"></script>
+<script type="text/javascript" src="/library/validationEngine2.1/languages/jquery.validationEngine-pt.js"></script>
+<script type="text/javascript" src="/library/meio.mask.js"></script>
+<script type="text/javascript" src="/library/shadowbox-3.0.3/shadowbox.js"></script>        <script>
+            $(function(){
+                $(function(){
+                    $("#BUSCA form a").click(function(){
+                        $("#BUSCA form").submit();
+                    });
+                });
+               
+                if ("indexindex"=="institucionalleitura") {
+                    $('.slide_home').cycle({
+                        fx:     'fade',
+                        timeout: 9000,
+                        pager:  '#NAV',
+                        pagerAnchorBuilder: function(idx, slide) { 
+                            return '#NAV li:eq(' + idx + ') a'; 
+                        } 
+                    });
+                }
+
+               
+            });
+            (function(d, s, id) {
+                var js, fjs = d.getElementsByTagName(s)[0];
+                if (d.getElementById(id)) return;
+                js = d.createElement(s); js.id = id;
+                js.src = "//connect.facebook.net/pt_BR/all.js#xfbml=1";
+                fjs.parentNode.insertBefore(js, fjs);
+            }
+            (document, 'script', 'facebook-jssdk'));
+        </script>
+    </head>
+    <body>
+        <div id="fb-root"></div>
+        <div id="CORPO">
+            <div id="TOPO">
+                <a href="/"><img src="/imagem/site/topo_marca.gif"></a>
+            </div>
+            <div id="MENU">
+    <ul>
+        <li class="home ">
+            <a href="/index/">&nbsp;</a>
+        </li>
+        <li class="biografia ">
+            <a href="/institucional/biografia/">&nbsp;</a>
+        </li>
+        <li class="artigo ">
+            <a href="/institucional/artigos/">&nbsp;</a>
+        </li>
+        <li class="fale ">
+            <a href="/institucional/fale/">&nbsp;</a>
+        </li>
+<!--        <li class="anuncie ">
+            <a href="/institucional/anuncie/">&nbsp;</a>
+        </li>-->
+    </ul>
+    <div class="clear"></div>
+</div>
+<div id="BUSCA">
+    <form action="/institucional/busca/manter/true" method="POST" id="FRM" name="FRM">
+        <input type="text" name="BUSCA" id="BUSCA" class="validate[required]" autocomplete="off" placeholder="Faça sua pesquisa aqui"/>
+        <a href="javascript:void(0)"></a>
+    </form>
+</div>            <div id="CONTEUDO">
+                <div id="CONTEUDO_CENTRAL">
+                                                            <div class="meio">
+    <div class="left">
+        <div class="post">
+            <div class="agrupado">
+                <div class="post_texto">
+                    <h1>
+                        As pesquisas eleitorais e seus erros.                    </h1>
+                    <h3> A ciência política não é exata. Todos podem errar.</h3>
+                    <h2>
+                        <img src="/imagem/site/post_home_data.gif"/>
+                        em 
+                                                por Edir Veiga 
+                        <b>04 de maio, 2015 - 10h35</b>
+                    </h2>
+                    <div class="texto">
+                        <p class="jImgFormat">
+                            <div>
+	<img src="/upload/arq_arquivo/689-400.jpg" width="400" /></div>
+<p>
+	De acordo com metodologia estat&iacute;stica reconhecida internacionalmente quando uma pesquisa quantitativa &eacute; feita obedecendo todos os pressupostos te&oacute;ricos, a chance de que a amostragem represente fielmente o universo pesquisado, dentro da margem de erro prevista &eacute; de&nbsp; 95%. Ou seja, se esta pesquisa for repetida cem vezes ela repetir&aacute; os mesmos resultados em 95 vezes, por&eacute;m, sempre haver&aacute; erros em 5%, ou em 5 vezes, ela alcan&ccedil;ar&aacute; resultados fora da margem de erro.</p>
+<p>
+	<strong>Normalmente uma pesquisa bem executada percorre as seguintes fases:</strong></p>
+<p>
+	1-&Eacute; determinado o objetivo da pesquisa, por exemplo verificar a inten&ccedil;&atilde;o de votos e rejei&ccedil;&atilde;o para uma elei&ccedil;&atilde;o, digamos, municipal.</p>
+<p>
+	2-O pesquisador elabora um question&aacute;rio que busque captar as inten&ccedil;&otilde;es dos entrevistados, sem tentar induzir respostas.</p>
+<p>
+	3-Ent&atilde;o ser&aacute; feito um pr&eacute;-teste, ou seja, o question&aacute;rio &eacute; submetido a 5% do entrevistado a ser pesquisado para verificar se as perguntas s&atilde;o claramente entendidas pelo entrevistado.</p>
+<p>
+	4-Faz-se as corre&ccedil;&otilde;es devidas no question&aacute;rio, se for o caso.</p>
+<p>
+	5-Estabelece-se a amostragem com base na margem de erro desejado, normalmente variando de 2 a 5%, dependendo dos objetivos da pesquisa. Em per&iacute;odo de v&eacute;speras de elei&ccedil;&otilde;es, a margem de erro deve ser de 2%. Mas torna a pesquisa mais cara.</p>
+<p>
+	6-A partir da&iacute; passa-se &agrave; fase de laborat&oacute;rio propriamente dita. Constr&oacute;i-se os discos indutores de respostas estimuladas, tanto para a inten&ccedil;&atilde;o de voto como para obter as rejei&ccedil;&otilde;es dos candidatos.</p>
+<p>
+	7-Estabelece-se a amostragem, aplica-se a estratifica&ccedil;&atilde;o dos eleitores segundo o IBGE e planeja a coleta dos dados de campos, obedecendo r&iacute;gida distribui&ccedil;&atilde;o demogr&aacute;fica, segundo o princ&iacute;pio de que quanto mais for aleat&oacute;ria a coleta de dados, ou seja, mais espalhada poss&iacute;vel, mais chance tem a amostragem de representar o conjunto das opini&otilde;es do universo a ser pesquisado.</p>
+<p>
+	8-Com base no question&aacute;rio, constr&oacute;i-se a m&aacute;scara de entrada no SPSS. Trata-se de uma codifica&ccedil;&atilde;o computacional que far&aacute; com que o programa de computador transforme as respostas em numerais com o objetivo de quantificar percentualmente as respostas e realizar os cruzamentos entre vari&aacute;veis.</p>
+<p>
+	9-Treina-se o pessoal encarregado de coletar os dados de campo.</p>
+<p>
+	10-Ap&oacute;s a coleta, uma equipe de checagem entrar&aacute; em a&ccedil;&atilde;o, ou seja, 20% dos entrevistados dever&atilde;o ser contatados, com&nbsp; o objetivo de&nbsp; verificar a veracidade das informa&ccedil;&otilde;es, para escapar de eventuais fraudes.</p>
+<p>
+	11-Executado a fase de checagem entra em a&ccedil;&atilde;o uma nova equipe. Agora todas as informa&ccedil;&otilde;es ser&atilde;o cuidadosamente digitados no SPSS.</p>
+<p>
+	12-Um checador verificar&aacute; se a digita&ccedil;&atilde;o coincide com os dados de campo. Qualquer erro na digita&ccedil;&atilde;o pode comprometer os resultados da pesquisa.</p>
+<p>
+	13-Executado e checado a digita&ccedil;&atilde;o, ent&atilde;o os dados&nbsp; s&atilde;o tabulados e cruzados entre s&iacute;, sendo &nbsp;feito as tabelas e gr&aacute;ficos necess&aacute;rios para a exposi&ccedil;&atilde;o dos dados de pesquisa.</p>
+<p>
+	14-Agora entra em campo o respons&aacute;vel pelo parecer&nbsp;&nbsp; t&eacute;cnico sobre os resultados da pesquisa a ser apresentado ao cliente. Normalmente este pessoal &eacute; o cientista pol&iacute;tico, que &eacute; capaz de unir teoria e empiria na exposi&ccedil;&atilde;o dos dados da pesquisa.</p>
+<p>
+	Caso seja do interesse do cliente, este cientista poder&aacute; emitir um parecer sobre as estrat&eacute;gias a serem seguidas pelo cliente. Esta &eacute; a parte mais cara da pesquisa....o uso do c&eacute;rebro estrat&eacute;gico do cientista. L&oacute;gico, aquele que tem Know how na &aacute;rea eleitoral.</p>
+<p>
+	&nbsp;</p>
+<p>
+	Recentemente, nas elei&ccedil;&otilde;es de 2014, meu instituto cometeu um erro na predi&ccedil;&atilde;o do segundo turno das elei&ccedil;&otilde;es estaduais. Nosso instituto, &nbsp;em 74 pesquisas anteriores, tinha acertado todos os resultados. No primeiro turno das elei&ccedil;&otilde;es de 2014, foi o &uacute;nico instituto a acertar todos os n&uacute;meros. Mas no segundo turno, erramos na predi&ccedil;&atilde;o por uma diferen&ccedil;a de mais de 10%.</p>
+<p>
+	Do ponto de vista t&eacute;cnico os erros podem ocorrer, afinal, cada pesquisa s&oacute; possui margem de seguran&ccedil;a de 95%. Creio que, desafortunadamente ca&iacute;mos fora da margem de erro. Mas aconteceu pela primeira vez em nossa trajet&oacute;ria de pesquisas. Nesta mesma elei&ccedil;&atilde;o de 2014, o IBOPE tamb&eacute;m caiu fora da margem de erro, em torno de 10% tamb&eacute;m, nas elei&ccedil;&atilde;o para o governo da Bahia.</p>
+<p>
+	Nos meses de janeiro e fevereiro instalei uma auditoria interna para buscar saber onde erramos e porque erramos. Afinal, esta era uma auditoria fundamental que dever&iacute;amos fazer para minimizar erros posteriores. Com a coordena&ccedil;&atilde;o e execu&ccedil;&atilde;o de pessoal da UFPA, na verdade oito pessoas que trabalharam nesta auditoria durante quase dois meses, cheguei as seguintes conclus&otilde;es:</p>
+<p>
+	1-Ap&oacute;s ligarmos para mil entrevistados conseguimos manter contato com apenas 500. Outros 500 n&atilde;o foram localizados.</p>
+<p>
+	2-Em Bel&eacute;m, notamos que houve um enviesamento da pesquisa, onde centrou-se a coleta de dados mais nas periferias dos bairros do que no centro. Ou seja, a amostragem perdeu aleatoriedade.</p>
+<p>
+	3-20% das pessoas contatadas afirmaram que apesar de terem declarados ao entrevistadores sua inten&ccedil;&atilde;o de voto para o candidato do PMDB Helder, na hora do voto mudaram de opini&atilde;o e votaram no candidato do PSDB, Jatene.</p>
+<p>
+	4- Outros 20% afirmaram que declararam ao entrevistador voto em Jatene, mas nos registros de pesquisas apareciam como inten&ccedil;&atilde;o de voto em Helder.</p>
+<p>
+	&nbsp;</p>
+<p>
+	<strong>Minhas observa&ccedil;&otilde;es.</strong></p>
+<p>
+	&Eacute; not&oacute;rio que houve falha tanto na coleta &nbsp;como na checagem destes dados. Outra quest&atilde;o que parece &oacute;bvia &eacute; a volatilidade das opini&otilde;es dentre os eleitores de baixa renda. A literatura cient&iacute;fica registra que em elei&ccedil;&otilde;es ultra polarizada, como aquela de 2014 no Par&aacute;, o eleitor muitas vezes &ldquo;engana&rdquo; o entrevistador, devido &agrave; forte press&atilde;o em curso. Como tamb&eacute;m, o eleitor indeciso tende a votar naquele candidato que lhe parece mais confi&aacute;vel. Foi o caso dos indecisos no Par&aacute;, onde o candidato Jatene entre o primeiro e o segundo turno,&nbsp; viu sua vota&ccedil;&atilde;o crescer neste segmento.</p>
+<p>
+	Dos 10% de eleitores que votaram Branco ou Nulo no primeiro turno, notadamente eleitores de esquerda, no segundo turno este eleitorado decidiu votar, e somente 5% vieram a manter o voto Branco e Nulo, e quem amealhou este 5% foi claramente o candidato Jatene, que cresceu em Bel&eacute;m e Ananindeua, enquanto Helder, manteve seus votos do primeiro turno nestas duas grandes cidades do Par&aacute;.</p>
+<p>
+	Outra quest&atilde;o que torna as pesquisas imponder&aacute;veis neste tipo de elei&ccedil;&atilde;o ocorreu nas periferias de Bel&eacute;m e em muitos munic&iacute;pios do interior onde Jatene viu sua vota&ccedil;&atilde;o crescer. Esta quest&atilde;o diz respeito ao modelo de campanha aqui realizada. Uma campanha onde existia um governador candidato a reelei&ccedil;&atilde;o. A patronagem campeou, como fartamente denunciada pela imprensa cuja den&uacute;ncia chegou at&eacute; o Minist&eacute;rio P&uacute;blico.</p>
+<p>
+	Ou seja, a distribui&ccedil;&atilde;o do cheque moradia e do programa asfalto na cidade foram fundamentais dentre a maioria do eleitorado, notadamente o mais pobre. Os funcion&aacute;rios do governo&nbsp; chegavam num bairro, tipo Guam&aacute; (Riacho Doce),&nbsp; distribu&iacute;am de forma bem espalhada entre as casas, 50 cheques moradias. Nesta localidade, Cadastravam ent&atilde;o mais 500 fam&iacute;lias, e diziam, j&aacute; distribu&iacute;mos 50, se Jatene ganhar, entregaremos mais 450 na comunidade.&nbsp; As filas na COHAB dobravam as esquinas, a imprensa denunciava....mas ficou por isso mesmo.</p>
+<p>
+	&nbsp;Em 24 hs aquela comunidade, que estava dividida entre amarelo e azul, amarelava totalmente. Esta cena se repetiu em todas as comunidades carentes da regi&atilde;o metropolitana, e em algumas cidades do sul, oeste e nordeste do Par&aacute;. Esta mesma t&aacute;tica foi usada na distribui&ccedil;&atilde;o do asfalto pr&eacute;-eleitoral. Neste caso, n&atilde;o tem pesquisa s&eacute;ria que consiga auferir as inten&ccedil;&otilde;es de votos.</p>
+<p>
+	Este mesmo fen&ocirc;meno foi vis&iacute;vel em cidades como Santar&eacute;m, Marab&aacute; e at&eacute; em Vizeu. O candidato governista, sem viajar pelo interior no segundo turno viu&nbsp; sua vota&ccedil;&atilde;o ampliar em mais de 2% entre o primeiro e o segundo turno. E os autores das benessess foram deputados eleitos que foram deslocados para estas localidades armados de cheques moradias. Sem falarmos da gorda &ldquo;boca de urna&rdquo; governista em v&eacute;spera das elei&ccedil;&otilde;es.</p>
+<p>
+	Dito isto. Posso informar que meu estilo de administrar as pesquisas eleitorais mudou profundamente. Antes eu descentralizava toda a execu&ccedil;&atilde;o da pesquisa, afinal trabalhava com pessoas que eu concedia ampl&iacute;ssima confian&ccedil;a h&aacute; muitos anos. Ap&oacute;s os graves erros metodol&oacute;gicos detectados, mudei toda a equipe. Chamei novos auxiliares ligados &agrave; ci&ecirc;ncia pol&iacute;tica e passei a centralizar pessoalmente toda a a&ccedil;&atilde;o metodol&oacute;gica nas pesquisas que vemos realizando. Notadamente pesquisas informais de checagem de inten&ccedil;&otilde;es de votos.</p>
+<p>
+	Estas s&atilde;o algumas informa&ccedil;&otilde;es que eu devia aos eleitores do meu blog, aos amigos, alunos e colegas da ci&ecirc;ncia pol&iacute;tica.</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+                        </p>
+                    </div>
+
+
+                    
+                        <div class="galeria">
+                                                            <a rel="shadowbox[galeria2549]" href="/upload/arq_arquivo/689-400.jpg">
+                                    <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/689-60.jpg" width="60" height="60" style="margin-left:0px;margin-top:0px"/></div> 
+                                </a>
+                                                    </div>
+                                        <div class="clear"></div>
+
+                    <div class="outros">
+                        <img src="/imagem/site/post_bg_outros.gif">
+                        <div class="post_outros">
+                                                    </div>
+                    </div>
+                    <div class="comentario">
+    <p>(0) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2549">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2549"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2549" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2549" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/institucional/leitura/ID/2549"/>
+        <input type="hidden" name="ID_PAGINA" value="2549"/>
+      
+    </form>
+    </div>
+
+                </div>
+                <div class="share_post">
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=As+pesquisas+eleitorais+e+seus+erros.&lang=&url=http%3A%2F%2Fmigre.me%2FpJmzQ'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=As+pesquisas+eleitorais+e+seus+erros.&amp;p[summary]=A+ci%C3%AAncia+pol%C3%ADtica+n%C3%A3o+%C3%A9+exata.+Todos+podem+errar.&amp;p[url]=http%3A%2F%2Fmigre.me%2FpJmzQ&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                <div class="clear"></div>
+            </div>
+
+        </div>
+    </div>
+    <div class="right">
+    <div class="count_redes">
+        <div class="twitter">
+            <div>
+                <a  href="https://twitter.com/share" class="twitter-share-button" data-url="http://www.bilhetim.com.br" data-via="felipecslima">Tweet</a>
+                <script>!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0];if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src="//platform.twitter.com/widgets.js";fjs.parentNode.insertBefore(js,fjs);}}(document,"script","twitter-wjs");</script>
+
+            </div>
+            <img src="/imagem/site/lateral_direita_twitter_topo.jpg"><br/>
+        </div>
+        <div class="facebook">
+            <div>
+                <div style="border: medium none;height: 25px;margin-left: -2px;margin-top: 38px;overflow: hidden;width: 83px;" class="fb-like" data-href="http://www.bilhetim.com.br/" data-send="false" data-layout="button_count" data-width="83" data-show-faces="false"></div>
+            </div>
+            <img src="/imagem/site/lateral_direita_facebook_topo.jpg">
+        </div>
+    </div>
+<!--    <img src="/imagem/site/label_video.gif" alt="" /><br/><br/>
+    <iframe width="314" height="236" src="http://www.youtube.com/embed/dYwLBaqWdhs" frameborder="0" allowfullscreen></iframe>-->
+    <div class="bilhetim">
+        <h2></h2>
+        <img src="/imagem/site/caricatura.gif"/>
+        <p>
+            Este Blog é um espaço de informação sintética sobre fatos políticos Nacional e estadual e sobre a vida da comunidade da UFPA. 
+            Quem quiser acompanhar ensaios, artigos, debates políticos e acadêmicos deve
+            acessar <a href="/institucional/artigos/">aqui</a>.   
+        </p>
+        <br/>
+
+        <div class="clear"></div>
+    </div>
+    <div class="tema">
+    <h2></h2>
+                <a href="/institucional/temas/manter/true/ID_TAG/8" class="a4">Política</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/803" class="a1">eleições</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/2" class="a1"> Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/31" class="a0">Belém</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/792" class="a0">Pesquisa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/789" class="a0">Pesquisas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/801" class="a0">Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/799" class="a0">Ananindeua</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/781" class="a0">Brasil</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/785" class="a0">Política Internacional</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/798" class="a1">PT</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/807" class="a0">Greve</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/879" class="a0">Resultado</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/788" class="a1">UFPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/784" class="a0">Blog</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/786" class="a1">Europa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/603" class="a1">Universidades</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/796" class="a0">Candidatos</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/810" class="a0">Mensalão</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/828" class="a1">Recife</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/780" class="a0">Politica Brasil</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/797" class="a0">Partidos</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/787" class="a0">EUA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/889" class="a0">Debate</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/184" class="a0">Pará</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/666" class="a1">Alianças</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/802" class="a0">Código Florestal</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/821" class="a1">Protesto feminino</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/888" class="a0">Radicais</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/857" class="a1">Edmilson</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/106" class="a1">Férias</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/834" class="a0">Aliança Política</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/884" class="a1">Universidade</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/804" class="a1">Educação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/859" class="a0">Evento</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/875" class="a0">Inelegíveis</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/812" class="a1">Jordy</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/897" class="a1">UEPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/833" class="a1">Lula</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/849" class="a1">Investigação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/819" class="a1">Reitor</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/836" class="a0">São Paulo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/852" class="a1">Projeto</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/886" class="a1">Governo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/855" class="a0">Encontro Internacional</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/825" class="a1">PSOL</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/893" class="a0">Horário Eleitoral</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/829" class="a0">Porto Alegre</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/845" class="a1">Opinião Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/814" class="a1">Emprego</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/832" class="a1">Rio de Janeiro</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/848" class="a1">Comemoração</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/864" class="a1">ONGs</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/881" class="a1">Ministro da saúde</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/817" class="a1">Real</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/835" class="a1">Ceará</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/851" class="a1">Ana Júlia Carepa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/867" class="a1">Disputa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/885" class="a1">Maneschy</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/838" class="a1">Fortaleza</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/854" class="a1">Medicina</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/870" class="a1">Fragmentação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/805" class="a1">Vestibular</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/824" class="a1">Paraná</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/841" class="a1">Helder</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/873" class="a1">Haddad</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/892" class="a1">Telefonia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/844" class="a1">Ficha Limpa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/860" class="a1">ONU</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/876" class="a1">Rio + 20</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/895" class="a1">São Domingos do Capim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/795" class="a1">Capanema</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/813" class="a1">Crítica</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/831" class="a1">Chico</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/847" class="a1">Bispo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/863" class="a1">Econimia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/898" class="a1">Marituba</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/816" class="a1">Economia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/850" class="a1">Perillo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/866" class="a1">Castanhal</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/820" class="a1">Rio Grande do Sul</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/837" class="a1">Acusação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/853" class="a1">Marabá</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/869" class="a1">Dudu</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/887" class="a1">Corrupção</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/823" class="a1">Familismo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/840" class="a1">ALEPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/856" class="a1">Escola Bosque</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/872" class="a1">Hackers</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/890" class="a1">Poliítica</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/791" class="a1">PSDB</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/809" class="a1">Egito</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/827" class="a1">PSTU</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/843" class="a1">Candidatura</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/894" class="a1">Pequisa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/94" class="a1">entrevista</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/794" class="a1">Salinas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/830" class="a1">Ficha Suja</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/846" class="a1">Igreja</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/862" class="a1">Suestentabilidade</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/878" class="a1">OAB</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/593" class="a1">Informática</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/815" class="a1">Homens</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/865" class="a1">Ambiente</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/882" class="a1">Religião</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/762" class="a1">Campanhas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/800" class="a1">Copa 2014</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/868" class="a1">Portal da Amazônia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/822" class="a1">Serra</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/839" class="a1">Brasília</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/871" class="a1">Sites</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/790" class="a1">Marketing Político</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/842" class="a1">Renúncia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/858" class="a1">Crise</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/874" class="a1">Maluf</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/793" class="a1">PMDB</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/811" class="a1">CPI</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/861" class="a1">Denúncia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/877" class="a1">Aquecimento Global</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/896" class="a1">GOIANÉSIA</a>
+    </div>    <script>
+    $(function(){
+        $("#PERIODO").change(function(){
+            $("#FRM_ARQUIVO").submit();
+        });
+    });
+</script>
+<div class="arquivo">
+    <h2></h2>
+    <form action="/institucional/periodo/manter/true" method="post" id="FRM_ARQUIVO" name="FRM_ARQUIVO">
+        <select name="PERIODO" id="PERIODO"> 
+            <option>Selecione o periodo</option>
+                            <optgroup label="2016">
+                                            <option value="10#2016">outubro</option>
+                                            <option value="9#2016">setembro</option>
+                                            <option value="5#2016">maio</option>
+                                            <option value="4#2016">abril</option>
+                                            <option value="3#2016">março</option>
+                                            <option value="2#2016">fevereiro</option>
+                                    </optgroup>
+                            <optgroup label="2015">
+                                            <option value="12#2015">dezembro</option>
+                                            <option value="11#2015">novembro</option>
+                                            <option value="10#2015">outubro</option>
+                                            <option value="9#2015">setembro</option>
+                                            <option value="8#2015">agosto</option>
+                                            <option value="7#2015">julho</option>
+                                            <option value="5#2015">maio</option>
+                                            <option value="4#2015">abril</option>
+                                            <option value="3#2015">março</option>
+                                            <option value="2#2015">fevereiro</option>
+                                            <option value="1#2015">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2014">
+                                            <option value="12#2014">dezembro</option>
+                                            <option value="10#2014">outubro</option>
+                                            <option value="9#2014">setembro</option>
+                                            <option value="8#2014">agosto</option>
+                                            <option value="6#2014">junho</option>
+                                            <option value="5#2014">maio</option>
+                                            <option value="4#2014">abril</option>
+                                            <option value="3#2014">março</option>
+                                            <option value="2#2014">fevereiro</option>
+                                            <option value="1#2014">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2013">
+                                            <option value="12#2013">dezembro</option>
+                                            <option value="11#2013">novembro</option>
+                                            <option value="10#2013">outubro</option>
+                                            <option value="9#2013">setembro</option>
+                                            <option value="8#2013">agosto</option>
+                                            <option value="7#2013">julho</option>
+                                            <option value="6#2013">junho</option>
+                                            <option value="5#2013">maio</option>
+                                            <option value="4#2013">abril</option>
+                                            <option value="3#2013">março</option>
+                                            <option value="2#2013">fevereiro</option>
+                                            <option value="1#2013">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2012">
+                                            <option value="12#2012">dezembro</option>
+                                            <option value="11#2012">novembro</option>
+                                            <option value="10#2012">outubro</option>
+                                            <option value="9#2012">setembro</option>
+                                            <option value="8#2012">agosto</option>
+                                            <option value="7#2012">julho</option>
+                                            <option value="6#2012">junho</option>
+                                            <option value="5#2012">maio</option>
+                                            <option value="4#2012">abril</option>
+                                            <option value="3#2012">março</option>
+                                            <option value="2#2012">fevereiro</option>
+                                            <option value="1#2012">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2011">
+                                            <option value="12#2011">dezembro</option>
+                                            <option value="11#2011">novembro</option>
+                                            <option value="10#2011">outubro</option>
+                                    </optgroup>
+                    </select>
+    </form>
+</div>
+                <div class="mais_lido">
+    <h2></h2>
+            <div>
+            <span class="n_1"></span>
+            <a href="/institucional/leitura/ID/2636">BELÉM 2016:  EDMILSON LIDERA </a>
+        </div>
+                    <div>
+            <span class="n_2"></span>
+            <a href="/institucional/leitura/ID/852">PM-RJ em estado de greve:  políticos em campanha podem contaminar movimento.</a>
+        </div>
+                    <div>
+            <span class="n_3"></span>
+            <a href="/institucional/leitura/ID/2113">Jefferson Lima no canal 14: alma de cidadão</a>
+        </div>
+                    <div>
+            <span class="n_4"></span>
+            <a href="/institucional/leitura/ID/2021">Belém: Nova pesquisa de intenção de votos do 2º turno</a>
+        </div>
+                    <div>
+            <span class="n_5"></span>
+            <a href="/institucional/leitura/ID/1890">Ananindeua 2012: veja corrida eleitoral</a>
+        </div>
+            
+</div>    
+        
+    
+    <div class="visitantes">
+        <!--        <h2></h2>
+                Start of StatCounter Code for Default Guide 
+                <script type="text/javascript">
+                    var sc_project=7962314; 
+                    var sc_invisible=0; 
+                    var sc_security="9e953207"; 
+                </script>
+                <script type="text/javascript"
+                src="http://www.statcounter.com/counter/counter.js"></script>
+                <noscript><div class="statcounter"><a title="tumblr stats"
+                                                      href="http://statcounter.com/tumblr/" target="_blank"><img
+                            class="statcounter"
+                            src="http://c.statcounter.com/7962314/0/9e953207/0/"
+                            alt="tumblr stats"></a></div></noscript>
+                 End of StatCounter Code for Default Guide 
+                <a
+                    href="http://statcounter.com/p7962314/?guest=1">Statitica</a>-->
+
+    </div>
+</div>
+
+    <div class="paginacao">
+    </div>
+
+                </div>
+                <div class="clear"></div>
+            </div>
+            <div id="RODAPE">
+<!--    <img src="/imagem/site/rodape.jpg"/>-->
+    <div>
+        <p>
+        Este Blog é um espaço de informação sintética sobre fatos políticos Nacional e estadual e sobre a vida da comunidade da UFPA. 
+        Quem quiser acompanhar ensaios, artigos, debates políticos e acadêmicos deve
+        acessar <a href="/institucional/artigos/">aqui</a>.
+        </p>
+    </div>
+    <div>
+        <ul>
+            <li><a href="/index/">Home</a></li>
+            <li><a href="/institucional/biografia/">Biografia</a></li>
+            <li><a href="/institucional/artigos">Artigos</a></li>
+            <li><a href="/institucional/fale">Fale com o Edir</a></li>
+            <li><a href="/institucional/anuncie">Anuncie Aqui</a></li>
+        </ul>
+    </div>
+    <a target="blank" href="http://libradesign.com.br">&nbsp;</a>
+</div>        </div>
+    </body>
+</html>

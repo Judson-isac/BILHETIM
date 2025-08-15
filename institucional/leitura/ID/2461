@@ -1,0 +1,584 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns:fb="http://ogp.me/ns/fb#">
+    <head>
+        <meta property="og:title" content="Bilhetim - 2014: as possibilidades do candidato Helder Barbalho."/>
+<meta property="og:type" content="blog"/>
+<meta property="og:url" content="http://www.bilhetim.com.br/institucional/leitura/ID/2461"/>
+<meta property="og:image" content="http://www.bilhetim.com.br/upload/arq_arquivo/646-150.jpg"/>
+<meta property="og:site_name" content=""/>
+<meta property="fb:admins" content="felipecslima"/>
+<meta property="og:description" content=""/>
+<title>Bilhetim - 2014: as possibilidades do candidato Helder Barbalho.</title>
+
+        <meta name="language" content="pt-br" />
+        <meta http-equiv="imagetoolbar" content="no"/>
+        <meta http-equiv="Pragma" content="no-cache"/>
+        <link rel="shortcut icon" href="/imagem/icone/favicon.gif" type="image/gif" />
+        <link rel="alternate" type="application/rss+xml" title="Site &raquo; Feed" href="/feed/" />
+        <link href="/library/shadowbox-3.0.3/shadowbox.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="/css/site.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="/library/validationEngine2.1/css/validationEngine.jquery.css" media="screen" rel="stylesheet" type="text/css" /><script type="text/javascript" src="/library/jquery-1.5.2.min.js"></script>
+<script type="text/javascript" src="/js/bootstrap_site.js"></script>
+<script type="text/javascript" src="/library/validationEngine2.1/jquery.validationEngine.js"></script>
+<script type="text/javascript" src="/library/validationEngine2.1/languages/jquery.validationEngine-pt.js"></script>
+<script type="text/javascript" src="/library/meio.mask.js"></script>
+<script type="text/javascript" src="/library/shadowbox-3.0.3/shadowbox.js"></script>        <script>
+            $(function(){
+                $(function(){
+                    $("#BUSCA form a").click(function(){
+                        $("#BUSCA form").submit();
+                    });
+                });
+               
+                if ("indexindex"=="institucionalleitura") {
+                    $('.slide_home').cycle({
+                        fx:     'fade',
+                        timeout: 9000,
+                        pager:  '#NAV',
+                        pagerAnchorBuilder: function(idx, slide) { 
+                            return '#NAV li:eq(' + idx + ') a'; 
+                        } 
+                    });
+                }
+
+               
+            });
+            (function(d, s, id) {
+                var js, fjs = d.getElementsByTagName(s)[0];
+                if (d.getElementById(id)) return;
+                js = d.createElement(s); js.id = id;
+                js.src = "//connect.facebook.net/pt_BR/all.js#xfbml=1";
+                fjs.parentNode.insertBefore(js, fjs);
+            }
+            (document, 'script', 'facebook-jssdk'));
+        </script>
+    </head>
+    <body>
+        <div id="fb-root"></div>
+        <div id="CORPO">
+            <div id="TOPO">
+                <a href="/"><img src="/imagem/site/topo_marca.gif"></a>
+            </div>
+            <div id="MENU">
+    <ul>
+        <li class="home ">
+            <a href="/index/">&nbsp;</a>
+        </li>
+        <li class="biografia ">
+            <a href="/institucional/biografia/">&nbsp;</a>
+        </li>
+        <li class="artigo ">
+            <a href="/institucional/artigos/">&nbsp;</a>
+        </li>
+        <li class="fale ">
+            <a href="/institucional/fale/">&nbsp;</a>
+        </li>
+<!--        <li class="anuncie ">
+            <a href="/institucional/anuncie/">&nbsp;</a>
+        </li>-->
+    </ul>
+    <div class="clear"></div>
+</div>
+<div id="BUSCA">
+    <form action="/institucional/busca/manter/true" method="POST" id="FRM" name="FRM">
+        <input type="text" name="BUSCA" id="BUSCA" class="validate[required]" autocomplete="off" placeholder="Faça sua pesquisa aqui"/>
+        <a href="javascript:void(0)"></a>
+    </form>
+</div>            <div id="CONTEUDO">
+                <div id="CONTEUDO_CENTRAL">
+                                                            <div class="meio">
+    <div class="left">
+        <div class="post">
+            <div class="agrupado">
+                <div class="post_texto">
+                    <h1>
+                        2014: as possibilidades do candidato Helder Barbalho.                    </h1>
+                    <h3> </h3>
+                    <h2>
+                        <img src="/imagem/site/post_home_data.gif"/>
+                        em 
+                                                por Edir Veiga 
+                        <b>26 de abril, 2014 - 07h26</b>
+                    </h2>
+                    <div class="texto">
+                        <p class="jImgFormat">
+                            <div>
+	<img src="/upload/arq_arquivo/646-400.jpg" width="400" /></div>
+<p>
+	O PMDB, ap&oacute;s ficar 20 anos longe da cabe&ccedil;a do governo do estado do Par&aacute;, aposta todas as fichas em retomar o comando pol&iacute;tico e administrativo do estado. O objetivo desta breve an&aacute;lise &eacute; tentar apresentar um conjunto de argumentos que possam estabelecer par&acirc;metros para projetarmos as possibilidades do PMDB nestas elei&ccedil;&otilde;es.</p>
+<p>
+	O jovem pol&iacute;tico Helder Barbalho &eacute; o encarregado de entrar na arena eleitoral com a finalidade de enfrentar e derrotar o longevo projeto tucano que h&aacute; 16 comanda o estado e que busca um quinto mandato, com o governador Jatene procurando ser o primeiro governador da era democr&aacute;tica-popular a ficar por tr&ecirc;s governos ou 12 anos, &agrave; frente do executivo estadual.</p>
+<p>
+	As possibilidades competitivas de Helder Barbalho se assentam em quatro eixos: O peso pol&iacute;tico do ex-governador J&aacute;der Barbalho; Os&nbsp;&nbsp; resultados de seus 8 anos de governo na segunda maior cidade do Par&aacute;, Ananindeua; A m&aacute;quina midi&aacute;tica representada pela holding RBA; Uma grande coaliz&atilde;o eleitoral tendo &agrave; frente PMDB/ PT.</p>
+<p>
+	Sem d&uacute;vida nenhuma, j&aacute; &eacute; percept&iacute;vel a rela&ccedil;&atilde;o entre o eleitorado e a marca administrativa e carism&aacute;tica do ex-governador J&aacute;der nas inten&ccedil;&otilde;es de voto destinadas ao candidato Helder Barbalho. Nos testes eleitorais que fiz no ano passado, quando apresentava-se ao entrevistado listas estimuladas, com&nbsp; altern&acirc;ncias entre o nome de J&aacute;der e &nbsp;Helder, o percentual de inten&ccedil;&atilde;o de voto estadual era semelhante. Ou seja, Helder j&aacute; sair&aacute; na corrida eleitoral com pelo menos &nbsp;15% de inten&ccedil;&atilde;o de voto, repassados pelo ex-governador J&aacute;der.</p>
+<p>
+	A passagem de Helder pelo governo de Ananindeua, deram-lhe curr&iacute;culo para apresentar de forma inquestion&aacute;vel o requisito da experi&ecirc;ncia administrativa como executivo municipal. Helder ao final de seu governo, apresentou dados n&atilde;o questionados publicamente pela oposi&ccedil;&atilde;o em Ananindeua a respeito de seus dois mandatos.</p>
+<p>
+	Tais resultados de governo englobam a&ccedil;&otilde;es em sa&uacute;de, educa&ccedil;&atilde;o, esgoto sanit&aacute;rio, habita&ccedil;&atilde;o popular. Veja aqui o balan&ccedil;o do governo Helder, apresentado quando do final de seu governo:</p>
+<p>
+	<a href="http://www.diarioonline.com.br/noticias/para/noticia-181811-.html">http://www.diarioonline.com.br/noticias/para/noticia-181811-.html</a></p>
+<p>
+	Sem d&uacute;vida nenhuma, o grupo RBA de comunica&ccedil;&atilde;o veio construindo a imagem do ex prefeito de Ananindeua nos &uacute;ltimos 14 anos e hoje, apesar de Helder nunca ter disputado cargos majorit&aacute;rios de &acirc;mbito estadual, j&aacute; &eacute; bem conhecido em todo o territ&oacute;rio paraense, principalmente, neste momento, onde apresenta um programa numa r&aacute;dio de grande audi&ecirc;ncia em todo o Par&aacute;.&nbsp; A RBA atua afirmando o nome Helder e desconstruindo a imagem das candidaturas advers&aacute;rias.</p>
+<p>
+	A coaliz&atilde;o constru&iacute;da, com v&aacute;rias siglas, tendo &agrave; frente o Partido dos Trabalhadores, representa uma musculatura respeit&aacute;vel, tendo em conta que este partido tem implanta&ccedil;&atilde;o s&oacute;lida em quase todos os munic&iacute;pios paraenses possuindo um cartel de quase trinta prefeitos, que somados com a base local do PMDB, representam uma vari&aacute;vel que pode ter um grande significado na estrutura&ccedil;&atilde;o municipal e regional da candidatura pemedebista.</p>
+<p>
+	Ningu&eacute;m pode &nbsp;negar que existe uma base de apoio log&iacute;stico, partid&aacute;rio, parlamentar e de m&aacute;quinas municipais, que colocam Helder Barbalho como favorito, neste momento, para ser um dos desafiantes em segundo turno das elei&ccedil;&otilde;es governamentais paraense. Ademais, Helder ainda conta com o longo e cansativo per&iacute;odo de governo tucano no Par&aacute; e com uma percep&ccedil;&atilde;o popular acerca do desempenho do atual governador que varia de&nbsp; &nbsp;Regular para Ruim, do que Boa.</p>
+<p>
+	Por&eacute;m, Helder n&atilde;o tem apenas aspectos positivos nesta sua corrida rumo ao pal&aacute;cio dos despachos. Helder tamb&eacute;m convive &nbsp;com &nbsp;4 vari&aacute;veis centrais que podem comprometer sua caminhada rumo ao governo do Par&aacute;: &nbsp;A grande rejei&ccedil;&atilde;o eleitoral na regi&atilde;o metropolitana, para cargos de mando, do ex-governador J&aacute;der Barbalho; A percep&ccedil;&atilde;o popular negativa de seu desempenho &agrave; frente do governo de&nbsp; Ananindeua; &nbsp;A previs&iacute;vel aus&ecirc;ncia da milit&acirc;ncia petista no entorno de sua candidatura; A poss&iacute;vel caminhada descendente da candidatura Dilma, nestas elei&ccedil;&otilde;es.</p>
+<p>
+	Todas as &nbsp;pesquisas&nbsp; realizadas at&eacute; o ano passado, revelavam &nbsp;que J&aacute;der Barbalho, de sa&iacute;da, n&atilde;o tem menos de 20% de rejei&ccedil;&atilde;o perante o eleitorado da regi&atilde;o metropolitana. Este percentual tende a duplicar quando os advers&aacute;rios reavivam a mem&oacute;ria popular sobre as acusa&ccedil;&otilde;es que pesam sobre o ex-governador J&aacute;der. &Eacute; s&oacute; lembrarmos da &uacute;ltima elei&ccedil;&atilde;o de 2012 em Bel&eacute;m, quando o candidato do PMDB, Jos&eacute; Priante ocupava o segundo lugar nas pesquisas e, no momento em que o candidato Arnaldo Jordy, ferido com os ataques que lhes foram desferidos pelo grupo RBA naquele pleito, relembrou a liga&ccedil;&atilde;o familiar entre J&aacute;der e Priante. O candidato pemedebista, despencou, em duas semanas, para o quinto lugar nas prefer&ecirc;ncias populares.&nbsp; Portanto, para o bem ou para o mal, J&aacute;der estar&aacute; presente em todas as fases desta campanha, potencializando ou n&atilde;o, os destinos eleitorais de seu filho Helder Barbalho. Lembremos, que a massa de eleitores fi&eacute;is de J&aacute;der, j&aacute; est&aacute; quase toda desaparecida, devido &agrave; &nbsp;mudan&ccedil;a geracional.</p>
+<p>
+	Quando Helder saiu do governo de Ananindeua em 2012, existia um paradoxo. Helder apresentava publicamente resultados de governo convincente. Pelo menos ningu&eacute;m da oposi&ccedil;&atilde;o contestou. Mas a percep&ccedil;&atilde;o da popula&ccedil;&atilde;o de Ananindeua, sobre o governo Helder, caminhava em sentido contr&aacute;rio, ou seja, a popula&ccedil;&atilde;o concedia a Helder um percentual elevado e dominante de avalia&ccedil;&atilde;o negativa sobre o seu governo. Este &eacute; o problema tamb&eacute;m enfrentado hoje pelo atual governador do Par&aacute;.&nbsp; E n&atilde;o tenhamos d&uacute;vida.&nbsp; A gest&atilde;o Helder em Ananindeua estar&aacute; em debate nestas elei&ccedil;&otilde;es, seus opositores trar&atilde;o este tema para o palanque eletr&ocirc;nico. Como a popula&ccedil;&atilde;o sempre, em elei&ccedil;&otilde;es para executivo, leva em conta a qualidade passada de um chefe de executivo, Helder poder&aacute; enfrentar grandes revezes nas inten&ccedil;&otilde;es de votos. Assim funciona a democracia.</p>
+<p>
+	Em todas as &ldquo;rodadas bem informadas&rdquo;, da intelectualidade progressista e de esquerda, venho fazendo pesquisas qualitativas. E em todas as avalia&ccedil;&otilde;es, a grande maioria aposta de que a milit&acirc;ncia petista das tend&ecirc;ncias n&atilde;o ir&atilde;o para as ruas vestindo a camisa de Helder Barbalho. A raz&atilde;o &eacute; simples: O PT chamou J&aacute;der de ladr&atilde;o durante mais de 20 anos de sua exist&ecirc;ncia. E at&eacute; agora, a dire&ccedil;&atilde;o petista ainda n&atilde;o explicou o porqu&ecirc;, de ter mudado t&atilde;o radicalmente sua avalia&ccedil;&atilde;o em torno do nome de J&aacute;der e de sua heran&ccedil;a pol&iacute;tica. E todos perguntam: Quem caminhar&aacute; com Helder nas periferias de Bel&eacute;m? E pelo interior do estado? Normalmente, o PT adora receber apoio eleitoral, mas n&atilde;o gosta de fazer campanha para candidato majorit&aacute;rio de outro partido.</p>
+<p>
+	Outra vari&aacute;vel, de ordem pol&iacute;tica, que poder&aacute; estar influenciando diretamente a campanha eleitoral do candidato Helder Barbalho rumo ao governo do Par&aacute;, ser&atilde;o as possibilidades eleitorais da candidata Dilma Roussef. Apesar de Dilma vir liderando a corrida presidencial, muitos sinais de alerta v&ecirc;m emergindo nesta conjuntura pr&eacute;-eleitoral.</p>
+<p>
+	Em todas as pesquisas, dois ter&ccedil;os dos eleitores de Dilma querem mudan&ccedil;as nos rumos de governo. Como os candidatos A&eacute;cio Neves e Eduardo Campos ainda s&atilde;o desconhecidos do eleitorado brasileiro, afinal, estes nunca disputaram uma elei&ccedil;&atilde;o presidencial, este mesmo eleitorado que &eacute; cr&iacute;tico ao governo Dilma, ainda n&atilde;o vislumbra outra alternativa real de governo. Mas esta percep&ccedil;&atilde;o tende a mudar, quando iniciar o hor&aacute;rio eleitoral gratuito na televis&atilde;o.</p>
+<p>
+	O governo Dilma est&aacute; com tr&ecirc;s marcas altamente negativas que podem comprometer sua elei&ccedil;&atilde;o nos pr&oacute;ximos meses: &nbsp;O esc&acirc;ndalo de Pasadena-Petrobr&aacute;s; Os indicadores econ&ocirc;micos que apontam para a infla&ccedil;&atilde;o e para a piora das contas p&uacute;blicas e da balan&ccedil;a comercial com a estagna&ccedil;&atilde;o do crescimento do Produto Interno Bruto-PIB; E a marca negativa que hoje representa para o governo Dilma, a copa do mundo, com seus custos bilion&aacute;rios e os esc&acirc;ndalos de superfaturamento nas obras em curso.</p>
+<p>
+	Todos este fatores tendem a colocar a candidata Dilma em descenso nas prefer&ecirc;ncias, nos &uacute;ltimos dias da&nbsp; campanha eleitoral e, com ela devem descer, ladeira abaixo, quem estiver com estrat&eacute;gias eleitorais, ancorada na candidata petista. Tudo isso sem falar que o PT caminha para o quarto mandato consecutivo. O natural cansa&ccedil;o democr&aacute;tico, produzido pelo continu&iacute;smo, normalmente, exige, na percep&ccedil;&atilde;o popular, altern&acirc;ncia de governo.</p>
+<p>
+	Poderemos, tamb&eacute;m, assistir a revolu&ccedil;&atilde;o do voto, que se iniciou nas ruas, com os protestos de 2013, que pode levar para a cova as candidaturas de quem estiver no exerc&iacute;cio de mandato, seja ele presidente ou governador. O povo exige o funcionamento de servi&ccedil;os p&uacute;blicos nos estados e munic&iacute;pios brasileiros e a transpar&ecirc;ncia das atividades pol&iacute;ticas.</p>
+<p>
+	Ser&aacute; desta equa&ccedil;&atilde;o entre pontos positivos e negativos, &eacute; que emergir&atilde;o as possibilidades eleitorais do candidato Helder Barbalho.&nbsp; Mas sem d&uacute;vida, a grande coaliz&atilde;o partid&aacute;ria que sustentar&aacute; a candidatura Helder e o elevado tempo na TV, o tornam altamente competitivo. Caso as elei&ccedil;&otilde;es fossem hoje, Helder estaria, seguramente no segundo turno.</p>
+<p>
+	Tenho dito.</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	<object height="0" id="f80aa9fa-4929-889b-ca7a-998089a3ae92" type="application/gas-events-bb" width="0"></object></p>
+                        </p>
+                    </div>
+
+
+                    
+                        <div class="galeria">
+                                                            <a rel="shadowbox[galeria2461]" href="/upload/arq_arquivo/646-400.jpg">
+                                    <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/646-60.jpg" width="64" height="60" style="margin-left:-2px;margin-top:0px"/></div> 
+                                </a>
+                                                    </div>
+                                        <div class="clear"></div>
+
+                    <div class="outros">
+                        <img src="/imagem/site/post_bg_outros.gif">
+                        <div class="post_outros">
+                                                    </div>
+                    </div>
+                    <div class="comentario">
+    <p>(10) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2461">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2461"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2461" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2461" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/institucional/leitura/ID/2461"/>
+        <input type="hidden" name="ID_PAGINA" value="2461"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>Andrei (26 de abril, 2014 - 08h30)</h2>
+            </div>
+            <p>
+                Penso que eh ate natural a projecao do Helder Barbalho neste momento... gracas as manobras que a familia e o PMDB fazem sistematicamente a dois anos enfantizando que ele sera candidato ao governo. Por outro lado, o governador Jatene somente a pouco assumiu ser mesmo candidato a reeleicao, sempre enfatizando antes que seu compromisso era para com o estado e nao se seria ou nao candidato. E ai a questao... se mesmo com a desconstrucao midiatica do grupo de comunicacao partidario da oposicao e o atraso de atual governador em antecipar a corrida eleitoral, ele continua forte e com todas as projecoes para um eventual segundo turno... imagino que o Jatene quando colocar a maquina na rua e sair em campanha, sera invencivel... levando facil ainda no primeiro turno.            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Pedro Diono (26 de abril, 2014 - 09h26)</h2>
+            </div>
+            <p>
+                Boa analise e bem escrito!
+            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Ruy Moraes (26 de abril, 2014 - 10h49)</h2>
+            </div>
+            <p>
+                Excelente análise. Parabéns!            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>De grande valor informativo e eleitoral. (26 de abril, 2014 - 11h26)</h2>
+            </div>
+            <p>
+                Parabéns! Grande Mestre pelo trabalho elaborado em prol do conhecimento da população conhecerem os altos e baixos dos candidatos a governo do Estado.            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Aílton Teixeira (26 de abril, 2014 - 16h04)</h2>
+            </div>
+            <p>
+                Excelente. No meu ponto de vista ganha  a eleição será disputadíssima... TO meu trabalho me faz viajar para muitos municípios do interior do estado e posso observar uma larga vantagem vantagem do Helder sobre o Jatene nas regiões sul, sudeste, transamazônica e oeste do Pará. vou ver como fica agora com a entrada do DUDU na disputa.            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Otávio Pinheiro (27 de abril, 2014 - 04h31)</h2>
+            </div>
+            <p>
+                Ótima análise. Imparcial. faço apenas um alerta  sobre realizar uma revisão do texto, pois encontrei vários erros de gramática.            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Marcio Montoril (27 de abril, 2014 - 18h13)</h2>
+            </div>
+            <p>
+                As análises estão perfeitas, principalmente no que tange o apoio do PT em caminhadas junto ao Helder. Claro que isso é praticamente impossível mesmo a Dilma estando aliada ao PMDB. Até setembro o Pioneiro pretende sanear Ananindeua tres vezes mais do que o Helder em 8 anos. Com certeza isso servirá de trunfo a favor o tucano. Eu entendo que tudo pode mudar em consequencia da queda da Dilma nas pesquisas. Depois da copa do miundo vc vai ter que fazer análises toda semana. Vamos aguardar e continuar acompanhando.            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Paulo de Carvalho (30 de abril, 2014 - 05h40)</h2>
+            </div>
+            <p>
+                li tb sobre a candidatura jatene, muito boas análises. quanto à questão dos índices de dilma, talvez valesse a pena reanalisar o quadro com uma possível (por que não?) candidatura lula.            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Marta Prestes (30 de abril, 2014 - 16h01)</h2>
+            </div>
+            <p>
+                Tens razão quando fala nas fraquezas do candidato do PMDB. Como sou petista não vou empunhar esta bandeira. Já existem informações que a sua candidatura estacionou.             </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>manoel (01 de maio, 2014 - 06h53)</h2>
+            </div>
+            <p>
+                O jader deve ter uma rejeiçao isso pode influenciar o jogo politico, mas acredito que o helder ganha facilmente nas regioes sul e oeste paraense com facilidade.            </p>
+        </div>
+    </div>
+
+                </div>
+                <div class="share_post">
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=2014:+as+possibilidades+do+candidato+Helder+Barbalho.&lang=&url=http%3A%2F%2Fmigre.me%2FiX6JE'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=2014%3A+as+possibilidades+do+candidato+Helder+Barbalho.&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2FiX6JE&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                <div class="clear"></div>
+            </div>
+
+        </div>
+    </div>
+    <div class="right">
+    <div class="count_redes">
+        <div class="twitter">
+            <div>
+                <a  href="https://twitter.com/share" class="twitter-share-button" data-url="http://www.bilhetim.com.br" data-via="felipecslima">Tweet</a>
+                <script>!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0];if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src="//platform.twitter.com/widgets.js";fjs.parentNode.insertBefore(js,fjs);}}(document,"script","twitter-wjs");</script>
+
+            </div>
+            <img src="/imagem/site/lateral_direita_twitter_topo.jpg"><br/>
+        </div>
+        <div class="facebook">
+            <div>
+                <div style="border: medium none;height: 25px;margin-left: -2px;margin-top: 38px;overflow: hidden;width: 83px;" class="fb-like" data-href="http://www.bilhetim.com.br/" data-send="false" data-layout="button_count" data-width="83" data-show-faces="false"></div>
+            </div>
+            <img src="/imagem/site/lateral_direita_facebook_topo.jpg">
+        </div>
+    </div>
+<!--    <img src="/imagem/site/label_video.gif" alt="" /><br/><br/>
+    <iframe width="314" height="236" src="http://www.youtube.com/embed/dYwLBaqWdhs" frameborder="0" allowfullscreen></iframe>-->
+    <div class="bilhetim">
+        <h2></h2>
+        <img src="/imagem/site/caricatura.gif"/>
+        <p>
+            Este Blog é um espaço de informação sintética sobre fatos políticos Nacional e estadual e sobre a vida da comunidade da UFPA. 
+            Quem quiser acompanhar ensaios, artigos, debates políticos e acadêmicos deve
+            acessar <a href="/institucional/artigos/">aqui</a>.   
+        </p>
+        <br/>
+
+        <div class="clear"></div>
+    </div>
+    <div class="tema">
+    <h2></h2>
+                <a href="/institucional/temas/manter/true/ID_TAG/8" class="a4">Política</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/803" class="a1">eleições</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/2" class="a1"> Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/31" class="a1">Belém</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/792" class="a0">Pesquisa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/789" class="a1">Pesquisas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/801" class="a1">Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/799" class="a0">Ananindeua</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/781" class="a0">Brasil</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/785" class="a0">Política Internacional</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/798" class="a0">PT</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/807" class="a0">Greve</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/879" class="a0">Resultado</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/788" class="a1">UFPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/784" class="a0">Blog</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/786" class="a1">Europa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/603" class="a1">Universidades</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/796" class="a0">Candidatos</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/810" class="a0">Mensalão</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/828" class="a0">Recife</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/780" class="a1">Politica Brasil</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/797" class="a0">Partidos</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/787" class="a0">EUA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/889" class="a0">Debate</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/184" class="a1">Pará</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/666" class="a0">Alianças</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/802" class="a0">Código Florestal</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/821" class="a1">Protesto feminino</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/888" class="a0">Radicais</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/857" class="a1">Edmilson</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/106" class="a1">Férias</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/834" class="a1">Aliança Política</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/884" class="a0">Universidade</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/804" class="a1">Educação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/859" class="a1">Evento</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/875" class="a0">Inelegíveis</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/812" class="a1">Jordy</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/897" class="a0">UEPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/833" class="a0">Lula</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/849" class="a1">Investigação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/819" class="a0">Reitor</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/836" class="a0">São Paulo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/852" class="a1">Projeto</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/886" class="a0">Governo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/855" class="a1">Encontro Internacional</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/825" class="a0">PSOL</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/893" class="a1">Horário Eleitoral</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/829" class="a0">Porto Alegre</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/845" class="a0">Opinião Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/814" class="a1">Emprego</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/832" class="a1">Rio de Janeiro</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/848" class="a1">Comemoração</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/864" class="a1">ONGs</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/881" class="a1">Ministro da saúde</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/817" class="a1">Real</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/835" class="a1">Ceará</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/851" class="a1">Ana Júlia Carepa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/867" class="a1">Disputa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/885" class="a1">Maneschy</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/838" class="a1">Fortaleza</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/854" class="a1">Medicina</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/870" class="a1">Fragmentação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/805" class="a1">Vestibular</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/824" class="a1">Paraná</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/841" class="a1">Helder</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/873" class="a1">Haddad</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/892" class="a1">Telefonia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/844" class="a1">Ficha Limpa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/860" class="a1">ONU</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/876" class="a1">Rio + 20</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/895" class="a1">São Domingos do Capim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/795" class="a1">Capanema</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/813" class="a1">Crítica</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/831" class="a1">Chico</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/847" class="a1">Bispo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/863" class="a1">Econimia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/898" class="a1">Marituba</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/816" class="a1">Economia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/850" class="a1">Perillo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/866" class="a1">Castanhal</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/820" class="a1">Rio Grande do Sul</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/837" class="a1">Acusação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/853" class="a1">Marabá</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/869" class="a1">Dudu</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/887" class="a1">Corrupção</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/823" class="a1">Familismo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/840" class="a1">ALEPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/856" class="a1">Escola Bosque</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/872" class="a1">Hackers</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/890" class="a1">Poliítica</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/791" class="a1">PSDB</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/809" class="a1">Egito</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/827" class="a1">PSTU</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/843" class="a1">Candidatura</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/894" class="a1">Pequisa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/94" class="a1">entrevista</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/794" class="a1">Salinas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/830" class="a1">Ficha Suja</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/846" class="a1">Igreja</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/862" class="a1">Suestentabilidade</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/878" class="a1">OAB</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/593" class="a1">Informática</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/815" class="a1">Homens</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/865" class="a1">Ambiente</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/882" class="a1">Religião</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/762" class="a1">Campanhas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/800" class="a1">Copa 2014</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/868" class="a1">Portal da Amazônia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/822" class="a1">Serra</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/839" class="a1">Brasília</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/871" class="a1">Sites</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/790" class="a1">Marketing Político</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/842" class="a1">Renúncia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/858" class="a1">Crise</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/874" class="a1">Maluf</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/793" class="a1">PMDB</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/811" class="a1">CPI</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/861" class="a1">Denúncia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/877" class="a1">Aquecimento Global</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/896" class="a1">GOIANÉSIA</a>
+    </div>    <script>
+    $(function(){
+        $("#PERIODO").change(function(){
+            $("#FRM_ARQUIVO").submit();
+        });
+    });
+</script>
+<div class="arquivo">
+    <h2></h2>
+    <form action="/institucional/periodo/manter/true" method="post" id="FRM_ARQUIVO" name="FRM_ARQUIVO">
+        <select name="PERIODO" id="PERIODO"> 
+            <option>Selecione o periodo</option>
+                            <optgroup label="2016">
+                                            <option value="10#2016">outubro</option>
+                                            <option value="9#2016">setembro</option>
+                                            <option value="5#2016">maio</option>
+                                            <option value="4#2016">abril</option>
+                                            <option value="3#2016">março</option>
+                                            <option value="2#2016">fevereiro</option>
+                                    </optgroup>
+                            <optgroup label="2015">
+                                            <option value="12#2015">dezembro</option>
+                                            <option value="11#2015">novembro</option>
+                                            <option value="10#2015">outubro</option>
+                                            <option value="9#2015">setembro</option>
+                                            <option value="8#2015">agosto</option>
+                                            <option value="7#2015">julho</option>
+                                            <option value="5#2015">maio</option>
+                                            <option value="4#2015">abril</option>
+                                            <option value="3#2015">março</option>
+                                            <option value="2#2015">fevereiro</option>
+                                            <option value="1#2015">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2014">
+                                            <option value="12#2014">dezembro</option>
+                                            <option value="10#2014">outubro</option>
+                                            <option value="9#2014">setembro</option>
+                                            <option value="8#2014">agosto</option>
+                                            <option value="6#2014">junho</option>
+                                            <option value="5#2014">maio</option>
+                                            <option value="4#2014">abril</option>
+                                            <option value="3#2014">março</option>
+                                            <option value="2#2014">fevereiro</option>
+                                            <option value="1#2014">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2013">
+                                            <option value="12#2013">dezembro</option>
+                                            <option value="11#2013">novembro</option>
+                                            <option value="10#2013">outubro</option>
+                                            <option value="9#2013">setembro</option>
+                                            <option value="8#2013">agosto</option>
+                                            <option value="7#2013">julho</option>
+                                            <option value="6#2013">junho</option>
+                                            <option value="5#2013">maio</option>
+                                            <option value="4#2013">abril</option>
+                                            <option value="3#2013">março</option>
+                                            <option value="2#2013">fevereiro</option>
+                                            <option value="1#2013">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2012">
+                                            <option value="12#2012">dezembro</option>
+                                            <option value="11#2012">novembro</option>
+                                            <option value="10#2012">outubro</option>
+                                            <option value="9#2012">setembro</option>
+                                            <option value="8#2012">agosto</option>
+                                            <option value="7#2012">julho</option>
+                                            <option value="6#2012">junho</option>
+                                            <option value="5#2012">maio</option>
+                                            <option value="4#2012">abril</option>
+                                            <option value="3#2012">março</option>
+                                            <option value="2#2012">fevereiro</option>
+                                            <option value="1#2012">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2011">
+                                            <option value="12#2011">dezembro</option>
+                                            <option value="11#2011">novembro</option>
+                                            <option value="10#2011">outubro</option>
+                                    </optgroup>
+                    </select>
+    </form>
+</div>
+                <div class="mais_lido">
+    <h2></h2>
+            <div>
+            <span class="n_1"></span>
+            <a href="/institucional/leitura/ID/2636">BELÉM 2016:  EDMILSON LIDERA </a>
+        </div>
+                    <div>
+            <span class="n_2"></span>
+            <a href="/institucional/leitura/ID/852">PM-RJ em estado de greve:  políticos em campanha podem contaminar movimento.</a>
+        </div>
+                    <div>
+            <span class="n_3"></span>
+            <a href="/institucional/leitura/ID/2113">Jefferson Lima no canal 14: alma de cidadão</a>
+        </div>
+                    <div>
+            <span class="n_4"></span>
+            <a href="/institucional/leitura/ID/2021">Belém: Nova pesquisa de intenção de votos do 2º turno</a>
+        </div>
+                    <div>
+            <span class="n_5"></span>
+            <a href="/institucional/leitura/ID/1890">Ananindeua 2012: veja corrida eleitoral</a>
+        </div>
+            
+</div>    
+        
+    
+    <div class="visitantes">
+        <!--        <h2></h2>
+                Start of StatCounter Code for Default Guide 
+                <script type="text/javascript">
+                    var sc_project=7962314; 
+                    var sc_invisible=0; 
+                    var sc_security="9e953207"; 
+                </script>
+                <script type="text/javascript"
+                src="http://www.statcounter.com/counter/counter.js"></script>
+                <noscript><div class="statcounter"><a title="tumblr stats"
+                                                      href="http://statcounter.com/tumblr/" target="_blank"><img
+                            class="statcounter"
+                            src="http://c.statcounter.com/7962314/0/9e953207/0/"
+                            alt="tumblr stats"></a></div></noscript>
+                 End of StatCounter Code for Default Guide 
+                <a
+                    href="http://statcounter.com/p7962314/?guest=1">Statitica</a>-->
+
+    </div>
+</div>
+
+    <div class="paginacao">
+    </div>
+
+                </div>
+                <div class="clear"></div>
+            </div>
+            <div id="RODAPE">
+<!--    <img src="/imagem/site/rodape.jpg"/>-->
+    <div>
+        <p>
+        Este Blog é um espaço de informação sintética sobre fatos políticos Nacional e estadual e sobre a vida da comunidade da UFPA. 
+        Quem quiser acompanhar ensaios, artigos, debates políticos e acadêmicos deve
+        acessar <a href="/institucional/artigos/">aqui</a>.
+        </p>
+    </div>
+    <div>
+        <ul>
+            <li><a href="/index/">Home</a></li>
+            <li><a href="/institucional/biografia/">Biografia</a></li>
+            <li><a href="/institucional/artigos">Artigos</a></li>
+            <li><a href="/institucional/fale">Fale com o Edir</a></li>
+            <li><a href="/institucional/anuncie">Anuncie Aqui</a></li>
+        </ul>
+    </div>
+    <a target="blank" href="http://libradesign.com.br">&nbsp;</a>
+</div>        </div>
+    </body>
+</html>

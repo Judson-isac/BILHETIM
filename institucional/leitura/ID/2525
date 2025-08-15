@@ -1,0 +1,469 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns:fb="http://ogp.me/ns/fb#">
+    <head>
+        <meta property="og:title" content="Bilhetim - Hélder  tem 52,9% dos votos válidos"/>
+<meta property="og:type" content="blog"/>
+<meta property="og:url" content="http://www.bilhetim.com.br/institucional/leitura/ID/2525"/>
+<meta property="og:image" content="http://www.bilhetim.com.br/imagem/site/imagem/site/miniatura.gif"/>
+<meta property="og:site_name" content=""/>
+<meta property="fb:admins" content="felipecslima"/>
+<meta property="og:description" content="Jatene está com 47.1%"/>
+<title>Bilhetim - Hélder  tem 52,9% dos votos válidos</title>
+
+        <meta name="language" content="pt-br" />
+        <meta http-equiv="imagetoolbar" content="no"/>
+        <meta http-equiv="Pragma" content="no-cache"/>
+        <link rel="shortcut icon" href="/imagem/icone/favicon.gif" type="image/gif" />
+        <link rel="alternate" type="application/rss+xml" title="Site &raquo; Feed" href="/feed/" />
+        <link href="/library/shadowbox-3.0.3/shadowbox.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="/css/site.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="/library/validationEngine2.1/css/validationEngine.jquery.css" media="screen" rel="stylesheet" type="text/css" /><script type="text/javascript" src="/library/jquery-1.5.2.min.js"></script>
+<script type="text/javascript" src="/js/bootstrap_site.js"></script>
+<script type="text/javascript" src="/library/validationEngine2.1/jquery.validationEngine.js"></script>
+<script type="text/javascript" src="/library/validationEngine2.1/languages/jquery.validationEngine-pt.js"></script>
+<script type="text/javascript" src="/library/meio.mask.js"></script>
+<script type="text/javascript" src="/library/shadowbox-3.0.3/shadowbox.js"></script>        <script>
+            $(function(){
+                $(function(){
+                    $("#BUSCA form a").click(function(){
+                        $("#BUSCA form").submit();
+                    });
+                });
+               
+                if ("indexindex"=="institucionalleitura") {
+                    $('.slide_home').cycle({
+                        fx:     'fade',
+                        timeout: 9000,
+                        pager:  '#NAV',
+                        pagerAnchorBuilder: function(idx, slide) { 
+                            return '#NAV li:eq(' + idx + ') a'; 
+                        } 
+                    });
+                }
+
+               
+            });
+            (function(d, s, id) {
+                var js, fjs = d.getElementsByTagName(s)[0];
+                if (d.getElementById(id)) return;
+                js = d.createElement(s); js.id = id;
+                js.src = "//connect.facebook.net/pt_BR/all.js#xfbml=1";
+                fjs.parentNode.insertBefore(js, fjs);
+            }
+            (document, 'script', 'facebook-jssdk'));
+        </script>
+    </head>
+    <body>
+        <div id="fb-root"></div>
+        <div id="CORPO">
+            <div id="TOPO">
+                <a href="/"><img src="/imagem/site/topo_marca.gif"></a>
+            </div>
+            <div id="MENU">
+    <ul>
+        <li class="home ">
+            <a href="/index/">&nbsp;</a>
+        </li>
+        <li class="biografia ">
+            <a href="/institucional/biografia/">&nbsp;</a>
+        </li>
+        <li class="artigo ">
+            <a href="/institucional/artigos/">&nbsp;</a>
+        </li>
+        <li class="fale ">
+            <a href="/institucional/fale/">&nbsp;</a>
+        </li>
+<!--        <li class="anuncie ">
+            <a href="/institucional/anuncie/">&nbsp;</a>
+        </li>-->
+    </ul>
+    <div class="clear"></div>
+</div>
+<div id="BUSCA">
+    <form action="/institucional/busca/manter/true" method="POST" id="FRM" name="FRM">
+        <input type="text" name="BUSCA" id="BUSCA" class="validate[required]" autocomplete="off" placeholder="Faça sua pesquisa aqui"/>
+        <a href="javascript:void(0)"></a>
+    </form>
+</div>            <div id="CONTEUDO">
+                <div id="CONTEUDO_CENTRAL">
+                                                            <div class="meio">
+    <div class="left">
+        <div class="post">
+            <div class="agrupado">
+                <div class="post_texto">
+                    <h1>
+                        Hélder  tem 52,9% dos votos válidos                    </h1>
+                    <h3> Jatene está com 47.1%</h3>
+                    <h2>
+                        <img src="/imagem/site/post_home_data.gif"/>
+                        em 
+                                                por Edir Veiga 
+                        <b>14 de outubro, 2014 - 06h11</b>
+                    </h2>
+                    <div class="texto">
+                        <p class="jImgFormat">
+                            <p>
+	<img alt="" src="data:image/png;base64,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" /></p>
+<p style="color: rgb(0, 0, 0); font-family: 'Times New Roman'; font-size: medium;">
+	OBJETIVO: Levantar com eleitores da &aacute;rea em estudo opini&otilde;es relacionados a assunto pol&iacute;tico.</p>
+<p style="color: rgb(0, 0, 0); font-family: 'Times New Roman'; font-size: medium;">
+	LOCAL: Santar&eacute;m/PA; Monte Alegre/PA; Breves/PA; Portel/PA; Afu&aacute;/PA; Muan&aacute;/PA; Bel&eacute;m/PA; Ananindeua/PA; Abaetetuba/PA; Camet&aacute;/PA; Bragan&ccedil;a/PA; Capanema/PA; Moju/PA; Igarap&eacute;-Miri/PA; Tom&eacute;-A&ccedil;u/PA; Acar&aacute;/PA; Viseu/PA; Marab&aacute;/PA; Parauapebas/PA; Tucuru&iacute;/PA; Paragominas/PA; Reden&ccedil;&atilde;o/PA; Itaituba/PA; Altamira/PA,</p>
+<p style="color: rgb(0, 0, 0); font-family: 'Times New Roman'; font-size: medium;">
+	PER&Iacute;ODO DE CAMPO: 09/10/2014 a 13/10/2014.</p>
+<p style="color: rgb(0, 0, 0); font-family: 'Times New Roman'; font-size: medium;">
+	Registro no TSE &ndash; BR 01092/2014&ndash; Presid&ecirc;ncia</p>
+<p style="color: rgb(0, 0, 0); font-family: 'Times New Roman'; font-size: medium;">
+	Registro no TRE/PA: PA &ndash; 00046/2014 &ndash; Governador.</p>
+<p style="color: rgb(0, 0, 0); font-family: 'Times New Roman'; font-size: medium;">
+	AMOSTRA: A amostra &eacute; representativa dos eleitores da &aacute;rea pesquisada e foi selecionada proporcionalmente ao n&uacute;mero de eleitores por local de vota&ccedil;&atilde;o, agrupados por Munic&iacute;pios por mesorregi&atilde;o do Estado do Par&aacute;.</p>
+<p style="color: rgb(0, 0, 0); font-family: 'Times New Roman'; font-size: medium;">
+	N&Uacute;MERO DE ENTREVISTAS: Foram realizadas 1200 entrevistas.</p>
+<p style="color: rgb(0, 0, 0); font-family: 'Times New Roman'; font-size: medium;">
+	INTERVALO DE CONFIAN&Ccedil;A/MARGEM DE ERRO: O intervalo de confian&ccedil;a estimado &eacute; de 95% e a margem de erro m&aacute;xima estimada &eacute; de 3 pontos Percentuais para mais ou para menos sobre os resultados encontrados no total da amostra.</p>
+                        </p>
+                    </div>
+
+
+                                        <div class="clear"></div>
+
+                    <div class="outros">
+                        <img src="/imagem/site/post_bg_outros.gif">
+                        <div class="post_outros">
+                                                    </div>
+                    </div>
+                    <div class="comentario">
+    <p>(0) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2525">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2525"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2525" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2525" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/institucional/leitura/ID/2525"/>
+        <input type="hidden" name="ID_PAGINA" value="2525"/>
+      
+    </form>
+    </div>
+
+                </div>
+                <div class="share_post">
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=Hélder++tem+52,9%+dos+votos+válidos&lang=&url=http%3A%2F%2Fmigre.me%2FmhfK9'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=H%C3%A9lder++tem+52%2C9%25+dos+votos+v%C3%A1lidos&amp;p[summary]=Jatene+est%C3%A1+com+47.1%25&amp;p[url]=http%3A%2F%2Fmigre.me%2FmhfK9&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                <div class="clear"></div>
+            </div>
+
+        </div>
+    </div>
+    <div class="right">
+    <div class="count_redes">
+        <div class="twitter">
+            <div>
+                <a  href="https://twitter.com/share" class="twitter-share-button" data-url="http://www.bilhetim.com.br" data-via="felipecslima">Tweet</a>
+                <script>!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0];if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src="//platform.twitter.com/widgets.js";fjs.parentNode.insertBefore(js,fjs);}}(document,"script","twitter-wjs");</script>
+
+            </div>
+            <img src="/imagem/site/lateral_direita_twitter_topo.jpg"><br/>
+        </div>
+        <div class="facebook">
+            <div>
+                <div style="border: medium none;height: 25px;margin-left: -2px;margin-top: 38px;overflow: hidden;width: 83px;" class="fb-like" data-href="http://www.bilhetim.com.br/" data-send="false" data-layout="button_count" data-width="83" data-show-faces="false"></div>
+            </div>
+            <img src="/imagem/site/lateral_direita_facebook_topo.jpg">
+        </div>
+    </div>
+<!--    <img src="/imagem/site/label_video.gif" alt="" /><br/><br/>
+    <iframe width="314" height="236" src="http://www.youtube.com/embed/dYwLBaqWdhs" frameborder="0" allowfullscreen></iframe>-->
+    <div class="bilhetim">
+        <h2></h2>
+        <img src="/imagem/site/caricatura.gif"/>
+        <p>
+            Este Blog é um espaço de informação sintética sobre fatos políticos Nacional e estadual e sobre a vida da comunidade da UFPA. 
+            Quem quiser acompanhar ensaios, artigos, debates políticos e acadêmicos deve
+            acessar <a href="/institucional/artigos/">aqui</a>.   
+        </p>
+        <br/>
+
+        <div class="clear"></div>
+    </div>
+    <div class="tema">
+    <h2></h2>
+                <a href="/institucional/temas/manter/true/ID_TAG/8" class="a4">Política</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/803" class="a1">eleições</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/2" class="a1"> Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/31" class="a1">Belém</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/792" class="a1">Pesquisa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/789" class="a1">Pesquisas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/801" class="a0">Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/799" class="a1">Ananindeua</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/781" class="a1">Brasil</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/785" class="a1">Política Internacional</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/798" class="a0">PT</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/807" class="a0">Greve</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/879" class="a1">Resultado</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/788" class="a1">UFPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/784" class="a1">Blog</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/786" class="a0">Europa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/603" class="a1">Universidades</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/796" class="a1">Candidatos</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/810" class="a1">Mensalão</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/828" class="a1">Recife</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/780" class="a0">Politica Brasil</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/797" class="a1">Partidos</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/787" class="a0">EUA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/889" class="a0">Debate</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/184" class="a0">Pará</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/666" class="a1">Alianças</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/802" class="a0">Código Florestal</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/821" class="a1">Protesto feminino</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/888" class="a1">Radicais</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/857" class="a1">Edmilson</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/106" class="a1">Férias</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/834" class="a0">Aliança Política</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/884" class="a1">Universidade</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/804" class="a0">Educação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/859" class="a0">Evento</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/875" class="a1">Inelegíveis</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/812" class="a0">Jordy</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/897" class="a0">UEPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/833" class="a1">Lula</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/849" class="a1">Investigação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/819" class="a0">Reitor</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/836" class="a0">São Paulo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/852" class="a1">Projeto</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/886" class="a1">Governo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/855" class="a0">Encontro Internacional</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/825" class="a0">PSOL</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/893" class="a0">Horário Eleitoral</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/829" class="a0">Porto Alegre</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/845" class="a1">Opinião Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/814" class="a1">Emprego</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/832" class="a1">Rio de Janeiro</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/848" class="a1">Comemoração</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/864" class="a1">ONGs</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/881" class="a1">Ministro da saúde</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/817" class="a1">Real</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/835" class="a1">Ceará</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/851" class="a1">Ana Júlia Carepa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/867" class="a1">Disputa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/885" class="a1">Maneschy</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/838" class="a1">Fortaleza</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/854" class="a1">Medicina</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/870" class="a1">Fragmentação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/805" class="a1">Vestibular</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/824" class="a1">Paraná</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/841" class="a1">Helder</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/873" class="a1">Haddad</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/892" class="a1">Telefonia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/844" class="a1">Ficha Limpa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/860" class="a1">ONU</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/876" class="a1">Rio + 20</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/895" class="a1">São Domingos do Capim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/795" class="a1">Capanema</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/813" class="a1">Crítica</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/831" class="a1">Chico</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/847" class="a1">Bispo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/863" class="a1">Econimia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/898" class="a1">Marituba</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/816" class="a1">Economia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/850" class="a1">Perillo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/866" class="a1">Castanhal</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/820" class="a1">Rio Grande do Sul</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/837" class="a1">Acusação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/853" class="a1">Marabá</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/869" class="a1">Dudu</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/887" class="a1">Corrupção</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/823" class="a1">Familismo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/840" class="a1">ALEPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/856" class="a1">Escola Bosque</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/872" class="a1">Hackers</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/890" class="a1">Poliítica</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/791" class="a1">PSDB</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/809" class="a1">Egito</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/827" class="a1">PSTU</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/843" class="a1">Candidatura</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/894" class="a1">Pequisa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/94" class="a1">entrevista</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/794" class="a1">Salinas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/830" class="a1">Ficha Suja</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/846" class="a1">Igreja</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/862" class="a1">Suestentabilidade</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/878" class="a1">OAB</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/593" class="a1">Informática</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/815" class="a1">Homens</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/865" class="a1">Ambiente</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/882" class="a1">Religião</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/762" class="a1">Campanhas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/800" class="a1">Copa 2014</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/868" class="a1">Portal da Amazônia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/822" class="a1">Serra</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/839" class="a1">Brasília</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/871" class="a1">Sites</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/790" class="a1">Marketing Político</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/842" class="a1">Renúncia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/858" class="a1">Crise</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/874" class="a1">Maluf</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/793" class="a1">PMDB</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/811" class="a1">CPI</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/861" class="a1">Denúncia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/877" class="a1">Aquecimento Global</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/896" class="a1">GOIANÉSIA</a>
+    </div>    <script>
+    $(function(){
+        $("#PERIODO").change(function(){
+            $("#FRM_ARQUIVO").submit();
+        });
+    });
+</script>
+<div class="arquivo">
+    <h2></h2>
+    <form action="/institucional/periodo/manter/true" method="post" id="FRM_ARQUIVO" name="FRM_ARQUIVO">
+        <select name="PERIODO" id="PERIODO"> 
+            <option>Selecione o periodo</option>
+                            <optgroup label="2016">
+                                            <option value="10#2016">outubro</option>
+                                            <option value="9#2016">setembro</option>
+                                            <option value="5#2016">maio</option>
+                                            <option value="4#2016">abril</option>
+                                            <option value="3#2016">março</option>
+                                            <option value="2#2016">fevereiro</option>
+                                    </optgroup>
+                            <optgroup label="2015">
+                                            <option value="12#2015">dezembro</option>
+                                            <option value="11#2015">novembro</option>
+                                            <option value="10#2015">outubro</option>
+                                            <option value="9#2015">setembro</option>
+                                            <option value="8#2015">agosto</option>
+                                            <option value="7#2015">julho</option>
+                                            <option value="5#2015">maio</option>
+                                            <option value="4#2015">abril</option>
+                                            <option value="3#2015">março</option>
+                                            <option value="2#2015">fevereiro</option>
+                                            <option value="1#2015">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2014">
+                                            <option value="12#2014">dezembro</option>
+                                            <option value="10#2014">outubro</option>
+                                            <option value="9#2014">setembro</option>
+                                            <option value="8#2014">agosto</option>
+                                            <option value="6#2014">junho</option>
+                                            <option value="5#2014">maio</option>
+                                            <option value="4#2014">abril</option>
+                                            <option value="3#2014">março</option>
+                                            <option value="2#2014">fevereiro</option>
+                                            <option value="1#2014">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2013">
+                                            <option value="12#2013">dezembro</option>
+                                            <option value="11#2013">novembro</option>
+                                            <option value="10#2013">outubro</option>
+                                            <option value="9#2013">setembro</option>
+                                            <option value="8#2013">agosto</option>
+                                            <option value="7#2013">julho</option>
+                                            <option value="6#2013">junho</option>
+                                            <option value="5#2013">maio</option>
+                                            <option value="4#2013">abril</option>
+                                            <option value="3#2013">março</option>
+                                            <option value="2#2013">fevereiro</option>
+                                            <option value="1#2013">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2012">
+                                            <option value="12#2012">dezembro</option>
+                                            <option value="11#2012">novembro</option>
+                                            <option value="10#2012">outubro</option>
+                                            <option value="9#2012">setembro</option>
+                                            <option value="8#2012">agosto</option>
+                                            <option value="7#2012">julho</option>
+                                            <option value="6#2012">junho</option>
+                                            <option value="5#2012">maio</option>
+                                            <option value="4#2012">abril</option>
+                                            <option value="3#2012">março</option>
+                                            <option value="2#2012">fevereiro</option>
+                                            <option value="1#2012">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2011">
+                                            <option value="12#2011">dezembro</option>
+                                            <option value="11#2011">novembro</option>
+                                            <option value="10#2011">outubro</option>
+                                    </optgroup>
+                    </select>
+    </form>
+</div>
+                <div class="mais_lido">
+    <h2></h2>
+            <div>
+            <span class="n_1"></span>
+            <a href="/institucional/leitura/ID/2636">BELÉM 2016:  EDMILSON LIDERA </a>
+        </div>
+                    <div>
+            <span class="n_2"></span>
+            <a href="/institucional/leitura/ID/852">PM-RJ em estado de greve:  políticos em campanha podem contaminar movimento.</a>
+        </div>
+                    <div>
+            <span class="n_3"></span>
+            <a href="/institucional/leitura/ID/2113">Jefferson Lima no canal 14: alma de cidadão</a>
+        </div>
+                    <div>
+            <span class="n_4"></span>
+            <a href="/institucional/leitura/ID/2021">Belém: Nova pesquisa de intenção de votos do 2º turno</a>
+        </div>
+                    <div>
+            <span class="n_5"></span>
+            <a href="/institucional/leitura/ID/1890">Ananindeua 2012: veja corrida eleitoral</a>
+        </div>
+            
+</div>    
+        
+    
+    <div class="visitantes">
+        <!--        <h2></h2>
+                Start of StatCounter Code for Default Guide 
+                <script type="text/javascript">
+                    var sc_project=7962314; 
+                    var sc_invisible=0; 
+                    var sc_security="9e953207"; 
+                </script>
+                <script type="text/javascript"
+                src="http://www.statcounter.com/counter/counter.js"></script>
+                <noscript><div class="statcounter"><a title="tumblr stats"
+                                                      href="http://statcounter.com/tumblr/" target="_blank"><img
+                            class="statcounter"
+                            src="http://c.statcounter.com/7962314/0/9e953207/0/"
+                            alt="tumblr stats"></a></div></noscript>
+                 End of StatCounter Code for Default Guide 
+                <a
+                    href="http://statcounter.com/p7962314/?guest=1">Statitica</a>-->
+
+    </div>
+</div>
+
+    <div class="paginacao">
+    </div>
+
+                </div>
+                <div class="clear"></div>
+            </div>
+            <div id="RODAPE">
+<!--    <img src="/imagem/site/rodape.jpg"/>-->
+    <div>
+        <p>
+        Este Blog é um espaço de informação sintética sobre fatos políticos Nacional e estadual e sobre a vida da comunidade da UFPA. 
+        Quem quiser acompanhar ensaios, artigos, debates políticos e acadêmicos deve
+        acessar <a href="/institucional/artigos/">aqui</a>.
+        </p>
+    </div>
+    <div>
+        <ul>
+            <li><a href="/index/">Home</a></li>
+            <li><a href="/institucional/biografia/">Biografia</a></li>
+            <li><a href="/institucional/artigos">Artigos</a></li>
+            <li><a href="/institucional/fale">Fale com o Edir</a></li>
+            <li><a href="/institucional/anuncie">Anuncie Aqui</a></li>
+        </ul>
+    </div>
+    <a target="blank" href="http://libradesign.com.br">&nbsp;</a>
+</div>        </div>
+    </body>
+</html>

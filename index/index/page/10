@@ -1,0 +1,1720 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns:fb="http://ogp.me/ns/fb#">
+    <head>
+        <meta property="og:title" content="Bilhetim - Blog do Edir Veiga"/>
+<meta property="og:type" content="blog"/>
+<meta property="og:url" content="http://www.bilhetim.com.br/index/index/page/10"/>
+<meta property="og:image" content="http://www.bilhetim.com.br/imagem/site/imagem/site/miniatura.gif"/>
+<meta property="og:site_name" content=""/>
+<meta property="fb:admins" content="felipecslima"/>
+<meta property="og:description" content="Este Blog é um espaço de informação sintética sobre fatos políticos Nacional e estadual e sobre a vida da comunidade da UFPA. Quem quiser acompanhar
+        ensaios, artigos, debates políticos e acadêmicos deve acessar o site:http://www.bilhetim.com.br"/>
+<title>Bilhetim - Blog do Edir Veiga</title>
+
+        <meta name="language" content="pt-br" />
+        <meta http-equiv="imagetoolbar" content="no"/>
+        <meta http-equiv="Pragma" content="no-cache"/>
+        <link rel="shortcut icon" href="/imagem/icone/favicon.gif" type="image/gif" />
+        <link rel="alternate" type="application/rss+xml" title="Site &raquo; Feed" href="/feed/" />
+        <link href="/library/shadowbox-3.0.3/shadowbox.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="/css/site.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="/library/validationEngine2.1/css/validationEngine.jquery.css" media="screen" rel="stylesheet" type="text/css" /><script type="text/javascript" src="/library/jquery-1.5.2.min.js"></script>
+<script type="text/javascript" src="/library/jquery.cycle.min.js"></script>
+<script type="text/javascript" src="/js/bootstrap_site.js"></script>
+<script type="text/javascript" src="/library/validationEngine2.1/jquery.validationEngine.js"></script>
+<script type="text/javascript" src="/library/validationEngine2.1/languages/jquery.validationEngine-pt.js"></script>
+<script type="text/javascript" src="/library/meio.mask.js"></script>
+<script type="text/javascript" src="/library/shadowbox-3.0.3/shadowbox.js"></script>        <script>
+            $(function(){
+                $(function(){
+                    $("#BUSCA form a").click(function(){
+                        $("#BUSCA form").submit();
+                    });
+                });
+               
+                if ("indexindex"=="indexindex") {
+                    $('.slide_home').cycle({
+                        fx:     'fade',
+                        timeout: 9000,
+                        pager:  '#NAV',
+                        pagerAnchorBuilder: function(idx, slide) { 
+                            return '#NAV li:eq(' + idx + ') a'; 
+                        } 
+                    });
+                }
+
+               
+            });
+            (function(d, s, id) {
+                var js, fjs = d.getElementsByTagName(s)[0];
+                if (d.getElementById(id)) return;
+                js = d.createElement(s); js.id = id;
+                js.src = "//connect.facebook.net/pt_BR/all.js#xfbml=1";
+                fjs.parentNode.insertBefore(js, fjs);
+            }
+            (document, 'script', 'facebook-jssdk'));
+        </script>
+    </head>
+    <body>
+        <div id="fb-root"></div>
+        <div id="CORPO">
+            <div id="TOPO">
+                <a href="/"><img src="/imagem/site/topo_marca.gif"></a>
+            </div>
+            <div id="MENU">
+    <ul>
+        <li class="home ativo">
+            <a href="/index/">&nbsp;</a>
+        </li>
+        <li class="biografia ">
+            <a href="/institucional/biografia/">&nbsp;</a>
+        </li>
+        <li class="artigo ">
+            <a href="/institucional/artigos/">&nbsp;</a>
+        </li>
+        <li class="fale ">
+            <a href="/institucional/fale/">&nbsp;</a>
+        </li>
+<!--        <li class="anuncie ">
+            <a href="/institucional/anuncie/">&nbsp;</a>
+        </li>-->
+    </ul>
+    <div class="clear"></div>
+</div>
+<div id="BUSCA">
+    <form action="/institucional/busca/manter/true" method="POST" id="FRM" name="FRM">
+        <input type="text" name="BUSCA" id="BUSCA" class="validate[required]" autocomplete="off" placeholder="Faça sua pesquisa aqui"/>
+        <a href="javascript:void(0)"></a>
+    </form>
+</div>            <div id="CONTEUDO">
+                <div id="CONTEUDO_CENTRAL">
+                                                                                            <script type="text/javascript">
+    $(function() {
+        
+    });
+</script>
+
+<div class="slide_home">
+ 
+            <div class="destaque_home">
+            <div class="left">
+                <div class="img" style="width:613px;height:293px;overflow: hidden;"><img src="/upload/arq_arquivo/774.jpg" width="613" height="406.74352941176" style="margin-left:0px;margin-top:-56.871764705882px"/></div>            </div>
+            <div class="right">
+                <h1>
+                    BELÉM 2016: EDMILSON 50.24%   ZENALDO  49.76%                </h1>
+                <p>
+                    10% DE INDECISOS DECIDIRÃO ELEIÇÕES NO DIA 30/10.                </p>
+                <div class="continue">
+                                                            <div>0</div>
+                    <p><strong>Por Edir Veiga</strong> 22 de outubro, 2016 - 18h19</p>
+                    <a href="/institucional/leitura/ID/2642">Continue lendo</a>
+                </div>
+            </div>
+        </div>
+            <div class="destaque_home">
+            <div class="left">
+                <div class="img" style="width:613px;height:293px;overflow: hidden;"><img src="/upload/arq_arquivo/773.jpg" width="613" height="462.8355704698" style="margin-left:0px;margin-top:-84.917785234899px"/></div>            </div>
+            <div class="right">
+                <h1>
+                    BELÉM 2016: EDMILSON  LIDERA                </h1>
+                <p>
+                    11% DE INDECISOS PODEM TRAZER SURPRESAS.                </p>
+                <div class="continue">
+                                                            <div>0</div>
+                    <p><strong>Por Edir Veiga</strong> 01 de outubro, 2016 - 18h38</p>
+                    <a href="/institucional/leitura/ID/2640">Continue lendo</a>
+                </div>
+            </div>
+        </div>
+            <div class="destaque_home">
+            <div class="left">
+                <div class="img" style="width:613px;height:293px;overflow: hidden;"><img src="/upload/arq_arquivo/760.png" width="613" height="394.2531120332" style="margin-left:0px;margin-top:-50.626556016598px"/></div>            </div>
+            <div class="right">
+                <h1>
+                    MARITUBA 2016:  MÁRIO FILHO DISPARA                </h1>
+                <p>
+                    TENDÊNCIA OBJETIVA DE VITÓRIA CONSAGRADORA DO ATUAL PREFEITO                </p>
+                <div class="continue">
+                                                            <div>0</div>
+                    <p><strong>Por Edir Veiga</strong> 29 de setembro, 2016 - 00h00</p>
+                    <a href="/institucional/leitura/ID/2638">Continue lendo</a>
+                </div>
+            </div>
+        </div>
+    </div>
+<ul id="NAV">
+            <li><a> &nbsp;</a></li>
+            <li><a> &nbsp;</a></li>
+            <li><a> &nbsp;</a></li>
+    </ul>
+<div class="clear"></div>                                                                <div class="meio">
+    <div class="left">
+        <div class="post">
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2463"> 2014: A terceira via e as chances de Dudu.</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>03 de maio, 2014 - 18h02</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <div>
+	<img src="/upload/arq_arquivo/647-400.jpg" width="400" /></div>
+<p>
+	Neste final de semana&nbsp; fa&ccedil;o uma abordagem em torno &nbsp;da anunciada candidatura de Duciomar Costa ao governo do Par&aacute;. O lan&ccedil;amento partiu da dire&ccedil;&atilde;o nacional do Partido Trabalhista Brasileiro, legenda sob a qual Dudu &eacute; vice-presidente nacional e, agora, presidente estadual. Esta candidatura est&aacute; em processo de consolida&ccedil;&atilde;o, e sob a qual passo a fazer considera&ccedil;&otilde;es a exemplo das an&aacute;lises que j&aacute; proferi a respeito das candidaturas Jatene e Helder Barbalho. Como de praxe, &nbsp;para efeito metodol&oacute;gico, balancearei os aspectos positivos e negativos da candidatura Dudu e construirei cen&aacute;rios em torno de suas possibilidades eleitorais</p>
+<p>
+	Dudu, como Duciomar &eacute; conhecido do grande p&uacute;blico, tem uma hist&oacute;ria recheada de vit&oacute;rias eleitorais, a exemplo dos mandatos que j&aacute; exerceu como &nbsp;vereador, deputado estadual, senador e duas vezes prefeitos de Bel&eacute;m.&nbsp; Dos tr&ecirc;s candidatos considerados mais competitivos para as elei&ccedil;&otilde;es vindouras Dudu &eacute; o &uacute;nico que n&atilde;o adv&eacute;m de fam&iacute;lias letradas e de classes m&eacute;dias, e nem emerge&nbsp; &nbsp;de uma tradicional fam&iacute;lia que exerce atividade pol&iacute;tica. N&atilde;o, Dudu &eacute; um outsider na pol&iacute;tica paraense.</p>
+<p>
+	Na literatura de ci&ecirc;ncia pol&iacute;tica, outsider significa a emerg&ecirc;ncia de um novo ator na atividade pol&iacute;tica que n&atilde;o adv&eacute;m de uma escola partid&aacute;ria&nbsp; ou de uma fam&iacute;lia com s&oacute;lida tradi&ccedil;&atilde;o&nbsp; no ativismo eleitoral e partid&aacute;rio. Outsider &eacute; um estranho no ninho da classe pol&iacute;tica tradicional. Assim aconteceu com Dudu, que entra na pol&iacute;tica a partir de um bairro pobre da cidade de Bel&eacute;m, expande sua atua&ccedil;&atilde;o, elege-se deputado estadual e senador, tendo como ponto de partida, seu pr&oacute;prio trabalho individual nas comunidades. A chegada ao governo de Bel&eacute;m e sua reelei&ccedil;&atilde;o o consagrou como um ator de &nbsp;perfil semelhante&nbsp; aos pol&iacute;ticos &ldquo;populista&rdquo; da d&eacute;cada de 1940, 50 e 60 do s&eacute;culo XX,&nbsp; que&nbsp; tinham rela&ccedil;&atilde;o direta com o povo, e que eram maiores eleitoralmente do que partidos&nbsp; e outras organiza&ccedil;&otilde;es sociais.</p>
+<p>
+	A partir desta entrevista de Dudu no blog do Bog&eacute;a, veja aqui:</p>
+<p>
+	<a href="http://www.hiroshibogea.com.br/entrevista-com-duciomar-costa-ex-prefeito-de-belem-confirma-pre-candidatura-ao-governo/">http://www.hiroshibogea.com.br/entrevista-com-duciomar-costa-ex-prefeito-de-belem-confirma-pre-candidatura-ao-governo/</a></p>
+<p>
+	Passo a fazer considera&ccedil;&otilde;es sobre&nbsp; esta candidatura que se prop&otilde;e a romper a polariza&ccedil;&atilde;o estabelecida hoje entre PSDB e PMDB, buscando &nbsp;se transformar em uma terceira via com potencial competitivo.</p>
+<p>
+	Dudu apresenta-se como candidato ao governo do Par&aacute; embasado em dois pressupostos centrais: 1-sua hist&oacute;ria como um vencedor de elei&ccedil;&otilde;es&nbsp; e, 2-sua experi&ecirc;ncia no executivo expresso em obras estruturantes para a cidade de Bel&eacute;m.</p>
+<p>
+	&Eacute; incontest&aacute;vel o poder eleitoral de Dudu. Esta constata&ccedil;&atilde;o se verifica &nbsp;&nbsp;a partir de suas sucessivas vit&oacute;rias para a c&acirc;mara de Bel&eacute;m e para a assembleia legislativa do Par&aacute;, obtendo a&nbsp; maior vota&ccedil;&atilde;o para as duas casas legislativas, chegou ao senado federal e &agrave; prefeitura de Bel&eacute;m, sem o apoio de m&aacute;quinas partid&aacute;rias.</p>
+<p>
+	&Eacute; verdade que o governo Jatene e o PSDB&nbsp; participaram de sua coliga&ccedil;&atilde;o vitoriosa em 2004, mas ningu&eacute;m pode negar que esta condi&ccedil;&atilde;o foi obtida, a partir de sua&nbsp; campanha solo&nbsp; nas elei&ccedil;&otilde;es de 2000, onde conseguiu, vencendo as m&aacute;quinas partid&aacute;rias mais azeitadas, alcan&ccedil;ar o segundo turno com o &nbsp;ent&atilde;o prefeito Edmilson Rodrigues, com este vencendo aquele pleito por meio ponto percentual em segundo turno.</p>
+<p>
+	Nas elei&ccedil;&otilde;es&nbsp; de 2002 &nbsp;Dudu chegaria ao senado, com o apoio do governo Jatene, mas suas performances &nbsp;&nbsp;nas elei&ccedil;&otilde;es parlamentares &nbsp;anteriores, e na disputa de 2000 para a prefeitura de Bel&eacute;m, sem d&uacute;vida nenhuma, &nbsp;permitiram que Dudu &ldquo;varasse&rdquo; no cen&aacute;rio pol&iacute;tico estadual e virasse um&nbsp; senador da rep&uacute;blica e um chefe executivo na capital, por fora das elites pol&iacute;ticas tradicionais, representadas por PMDB, PSDB ou PT.</p>
+<p>
+	&nbsp;Dudu n&atilde;o &eacute; filho nem de m&aacute;quinas partid&aacute;rias e muito menos &eacute; produto da lideran&ccedil;a pol&iacute;tica &nbsp;de J&aacute;der Barbalho. S&oacute; para relembrar, todas as grandes lideran&ccedil;as estaduais do Par&aacute; dos &uacute;ltimos 30 anos&nbsp; tiveram a impuls&atilde;o ou a ajuda providencial do Barbalh&atilde;o, &nbsp;a exemplo de H&eacute;lio Gueiros, Almir Gabriel e Jatene, que s&atilde;o figuras centrais da pol&iacute;tica paraense na virada&nbsp; do s&eacute;culo XX para o XXI. Sem falar da ex-governadora petista, Ana J&uacute;lia, que contou com um empurr&atilde;o decisivo de J&aacute;der em 2006, junto ao Planalto para que a candidatura petista do deputado M&aacute;rio Cardoso fosse retirada em seu favor.</p>
+<p>
+	Em s&iacute;ntese, Dudu &eacute; um campe&atilde;o de votos e de vit&oacute;rias eleitorais, isso ningu&eacute;m pode negar, apresentando, portanto, um curr&iacute;culo pol&iacute;tico robusto e que deve transmitir respeito aos seus advers&aacute;rios, em qualquer elei&ccedil;&atilde;o que venha a disputar.</p>
+<p>
+	Ao lado de uma trajet&oacute;ria vitoriosa em disputas eleitorais, Dudu conta em seu favor com um conjunto de obras estruturantes para a cidade de Bel&eacute;m, que o transformaram em um realizador, a exemplo da drenagem e asfaltamento de mais de 60% das ruas, conjuntos habitacionais&nbsp; e avenidas de&nbsp; Bel&eacute;m, segundo o pr&oacute;prio Dudu, das 3.600 ruas e avenidas que est&atilde;o asfaltadas em Bel&eacute;m, o ex-prefeito teria drenado e asfaltado&nbsp; 2.600 destas, sendo portanto um recordista hist&oacute;rico e que legou uma bela heran&ccedil;a &nbsp;&agrave; cidade de Bel&eacute;m.</p>
+<p>
+	Outro conjunto de obras, seriam a constru&ccedil;&atilde;o de diversos bin&aacute;rios vi&aacute;rios na &aacute;rea urbana e as transforma&ccedil;&otilde;es de avenidas em espa&ccedil;o de lazer e de esportes para a popula&ccedil;&atilde;o, a exemplo das avenidas &nbsp;Duque de Caxias e da Marqu&ecirc;s de Herval. Mas, segundo o pr&oacute;prio prefeito em sua entrevista,&nbsp; o conjunto de feitos que devem lembrar no tempo&nbsp; a gest&atilde;o de Dudu, s&atilde;o as obras estruturantes&nbsp; da macrodrenagem da estrada nova e o portal da amaz&ocirc;nia.</p>
+<p>
+	&nbsp;A macrodrenagem deve abranger mais de 13 bairros e beneficiar perto de 500 mil pessoas, e o portal da Amaz&ocirc;nia, com quase dois mil metros inaugurados, e com recursos garantidos para que mais 4 mil metros sejam executados, percorrendo um trecho entre o quarto distrito naval at&eacute; a universidade federal do Par&aacute;.</p>
+<p>
+	&nbsp;Esta obra devolver&aacute; &agrave; popula&ccedil;&atilde;o de Bel&eacute;m, a orla fluvial da cidade, que h&aacute; muito havia sido ocupada por interesses privados. Sem falar, nas palavras do ex-prefeito, que as instala&ccedil;&otilde;es de comportas, j&aacute; adquiridas no exterior, eliminariam as enchentes que periodicamente&nbsp; acontecem em todos os bairros adjacentes &agrave; Estrada Nova, Condor e Jurunas.</p>
+<p>
+	Segundo, o pr&oacute;prio prefeito em sua entrevista acima mencionada, a sua marca como executivo competente&nbsp; se demonstrou, quando em apenas dois anos, retirou a cidade de Bel&eacute;m da situa&ccedil;&atilde;o de&nbsp; insolv&ecirc;ncia or&ccedil;ament&aacute;ria a partir de uma rela&ccedil;&atilde;o receita-despesa negativa.&nbsp; Esta situa&ccedil;&atilde;o&nbsp;&nbsp; incapacitava o governo de Bel&eacute;m &nbsp;para realizar grandes opera&ccedil;&otilde;es de cr&eacute;ditos com o governo da Uni&atilde;o e com institui&ccedil;&otilde;es financeiras estrangeiras. Dudu em dois anos, segundo suas palavras, &nbsp;reverteu as contas municipais &nbsp;de &nbsp;uma situa&ccedil;&atilde;o d&eacute;ficit para &nbsp;super&aacute;vit. Esta a&ccedil;&atilde;o de saneamento financeiro, permitiu que Bel&eacute;m saltasse de um or&ccedil;amento de 700 milh&otilde;es para 2 bilh&otilde;es de reais/ano, em apenas 4 anos de governo.</p>
+<p>
+	Mas n&atilde;o s&oacute; as not&iacute;cias e acontecimentos positivos retratam a hist&oacute;ria pol&iacute;tica do ex-prefeito Duciomar Costa. Existem fortes percep&ccedil;&otilde;es negativas &nbsp;que podem comprometer suas possibilidades competitivas nas elei&ccedil;&otilde;es estaduais de 2014. Acusa&ccedil;&otilde;es de malversa&ccedil;&atilde;o dos recursos p&uacute;blicos, povoaram sua passagem pelo governo de Bel&eacute;m, particularmente expressas nas a&ccedil;&otilde;es do Minist&eacute;rio P&uacute;blico Federal e Estadual e nas reverbera&ccedil;&otilde;es destas not&iacute;cias na grande imprensa, especialmente, a partir do grupo de comunica&ccedil;&atilde;o Rede Brasil Amaz&ocirc;nia-RBA.</p>
+<p>
+	Al&eacute;m das acusa&ccedil;&otilde;es de corrup&ccedil;&atilde;o, o ex-prefeito Dudu, enfrentou cr&iacute;ticas devastadoras, de que em 8 anos de mandato, n&atilde;o conseguiu mudar o quadro da assist&ecirc;ncia &agrave; sa&uacute;de de Bel&eacute;m, e nem investiu com prioridade em pol&iacute;ticas sociais, a exemplo pol&iacute;ticas de inclus&atilde;o social&nbsp; dirigidas &agrave; juventude, ao idoso e aos moradores de rua. Sem falar de aus&ecirc;ncias de pol&iacute;ticas estruturantes no campo da gera&ccedil;&atilde;o de emprego e renda e em pol&iacute;ticas de promo&ccedil;&atilde;o de sa&uacute;de eficaz, a exemplo da Estrat&eacute;gia Sa&uacute;de da Fam&iacute;lia, que ficou submetido &agrave; l&oacute;gica do clientelismo pol&iacute;tico, quando do recrutamentos dos agentes comunit&aacute;rios de sa&uacute;de. O caos no transporte p&uacute;blico &eacute; amplamente debitada na conta do ex-prefeito de Bel&eacute;m em tela.</p>
+<p>
+	Em sua entrevista no blog do Bog&eacute;a, linkado acima, Dudu deixa claro que as acusa&ccedil;&otilde;es de irregularidades envolvendo a iniciativa de comprar o Hospital S&iacute;rio Liban&ecirc;s, O uso de recurso do SUS para comprar carros da guarda municipal e os desvios de finalidade de recursos do or&ccedil;amento municipal para as obras&nbsp; do BRT, n&atilde;o se sustentam, porque n&atilde;o s&atilde;o ver&iacute;dicas. Na entrevista supracitada, o ex-prefeito faz a sua pr&oacute;pria defesa.</p>
+<p>
+	Seguramente, caso o prefeito pretenda se tornar um candidato competitivo em 2014, ter&aacute; de enfrentar estes processos com respostas contundentes que venham&nbsp; a desconstruir a imagem de gestor corrupto que lhe foi infringido a partir das den&uacute;ncias do MP.</p>
+<p>
+	Mas as pedras no caminho da candidatura Dudu n&atilde;o se resumem &agrave; quest&atilde;o das acusa&ccedil;&otilde;es do MP. Existem obst&aacute;culos de ordem pol&iacute;tica e partid&aacute;ria. Efetivamente, Dudu ainda n&atilde;o consolidou uma alian&ccedil;a partid&aacute;ria que cumpra dois objetivos centrais: 1-ter m&aacute;quinas partid&aacute;rias com capilaridade e poder de mobiliza&ccedil;&atilde;o em todos os munic&iacute;pios do Par&aacute;, e 2-garantir um espa&ccedil;o razo&aacute;vel na televis&atilde;o para poder ter uma razo&aacute;vel exposi&ccedil;&atilde;o p&uacute;blica, o suficiente, para ser notado como um candidato competitivo pelo eleitorado estadual.</p>
+<p>
+	Al&eacute;m destes obst&aacute;culos de ordem moral, pol&iacute;tico e partid&aacute;rio, Dudu n&atilde;o conta com o aporte de um grande grupo de comunica&ccedil;&atilde;o em favor de sua candidatura, o que o deixa em inferioridade midi&aacute;tica&nbsp; em rela&ccedil;&atilde;o &agrave;s candidaturas do PSDB e do PMDB. Portanto, os desafios postos para a consolida&ccedil;&atilde;o de uma terceira via no Par&aacute; s&atilde;o monumentais.</p>
+<p>
+	Mas uma certeza axiom&aacute;tica j&aacute; podemos afirmar, mesmo no contexto de um cen&aacute;rio&nbsp; sombrio, em rela&ccedil;&atilde;o &agrave;s possibilidades da candidatura Dudu, podemos concluir: 1-este ator seguramente &nbsp;garantir&aacute; o segundo turno nas elei&ccedil;&otilde;es paraenses, 2- Dudu, no m&iacute;nimo, decidir&aacute; quem ser&aacute; o novo governador do Par&aacute;, e 3- a partir das elei&ccedil;&otilde;es de 2014, Dudu estar&aacute; vivo, por pelo menos, mais 10 anos na pol&iacute;tica paraense.</p>
+<p>
+	Mas, Dudu costuma surpreender em mat&eacute;ria eleitoral. Caso emerja&nbsp; um cen&aacute;rio positivo para esta candidatura, que hoje ainda n&atilde;o est&aacute; percept&iacute;vel para este analista, ou seja, &nbsp;caso Dudu viesse a enfrentar e superar os debates envolvendo as den&uacute;ncias do MP, este candidato poderia emergir como um grande competidor nas elei&ccedil;&otilde;es de 2014 no Par&aacute;.</p>
+<p>
+	Neste cen&aacute;rio, acima proposto, Dudu poderia se tornar uma terceira via&nbsp; com possibilidades eleitorais efetivas, vindo a ocupar uma lacuna eleitoral&nbsp; que se expressa&nbsp; nos interst&iacute;cio das candidaturas do PSDB e do PMDB. De um lado, temos o PSDB que caminha para o quinto mandato, o terceiro&nbsp; de Jatene,&nbsp; ou 20 anos de mandonismo no Par&aacute;, gerando poss&iacute;vel&nbsp; cansa&ccedil;o no eleitorado paraense.&nbsp; De outro lado, o candidato do PMDB, poder&aacute; patinar na rejei&ccedil;&atilde;o hist&oacute;rica acumulada pelo sobrenome Barbalho na pol&iacute;tica paraense, especialmente na regi&atilde;o metropolitana.</p>
+<p>
+	Eu diria o seguinte, o cen&aacute;rio pol&iacute;tico para a disputa de 2014 no Par&aacute;, apesar de come&ccedil;ar a ficar claro, ainda acumula uma razo&aacute;vel propor&ccedil;&atilde;o de indefini&ccedil;&atilde;o para quem &eacute; analista de competi&ccedil;&atilde;o pol&iacute;tica.</p>
+<p>
+	Parece que as a&ccedil;&otilde;es invis&iacute;veis do PSDB e do PMDB, na arena parlamentar e jur&iacute;dica visam impedir a candidatura Dudu at&eacute; o dia 30 de junho de 2014. Estes partidos est&atilde;o usando as regras do jogo para abortar esta candidatura. A Comiss&atilde;o Parlamentar de Inqu&eacute;rito do BRT materializa com clareza este acordo informal envolvendo PSDB e PMDB, visando inviabilizar jur&iacute;dica e politicamente a candidatura Dudu. Este fato demonstra que Dudu n&atilde;o &eacute; um cachorro morto na pol&iacute;tica paraense.</p>
+<p>
+	Como nenhum processo ainda transitou em julgado, e como o objeto da CPI do BRT j&aacute; foi motivo de den&uacute;ncia por parte do MP, inclusive com senten&ccedil;a&nbsp; da justi&ccedil;a estadual absolvendo Dudu, &nbsp;&eacute; de se prever, com alto chance de acerto, que a candidatura Duciomar n&atilde;o ser&aacute; inviabilizada a partir de artif&iacute;cios parlamentares ou legais. Ou seja, quem melhor se relacionar com o &ldquo;homenzinho de Traquateua&rdquo; nesta campanha eleitoral, no contexto de n&atilde;o passagem deste ator ao segundo turno, poder&aacute; se transformar no novo governador do Par&aacute;.</p>
+<p>
+	<strong>&nbsp; Tenho dito.</strong></p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2463]" href="/upload/arq_arquivo/647-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/647-60.jpg" width="60" height="71" style="margin-left:0px;margin-top:-5.5px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(13) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2463">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2463"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2463" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2463" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2463"/>
+        <input type="hidden" name="ID_PAGINA" value="2463"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>Raimundo Peixoto da Silva (03 de maio, 2014 - 19h48)</h2>
+            </div>
+            <p>
+                Forte candidato: Dudu e Helder certamente nas eleições de 2014 no Estado do Pará, a concorrência será acirrada de quem vai mandar no estado.            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Davi Batalha (04 de maio, 2014 - 13h43)</h2>
+            </div>
+            <p>
+                Nobre cientista político, vejo que a medida em que a ciência avança, o obscurantismo e o preconceito se afastam e as luzes da razão clarificam nossa percepção. Até então a eleição estava polarizada entre Jatene e Helder, porém, com a entrada de Duciomar no páreo, o cenário se modifica radicalmente. Ganhando, indo para o segundo turno ou ficando em terceiro, Dudu será o fiel da balança na corrida governamental. Sua robustez eleitoral e a possibilidade real de ser eleito governador arregimentam um movimento político que aliança PMDB e PSDB no sentido de tentar inviabilizar Duciomar, a exemplo da CPI do BRT e de outra CPI a ser criada especialmente para atingir o ex-prefeito; tal aliança branca não somente demonstra o mêdo da força de Dudu, como também pode atingir o atual prefeito tucano Zenaldo - atual algoz do ex-alcaide - e jogar Duciomar no colo de Jáder Barbalho num cenário de 2o turno; na soma de erros do tucanato, adicione mais esse. Se comparar a gestão de Duciomar em Belém e de Helder em Ananindeua, o filho de Jader perde feio; Jatene pouco ou nada fez por Belém, assim como Zenaldo, e Pioneiro, apesar de saber fazer muito bem o jogo político, ainda está a pouco tempo em sua nova gestão, tal é o caso dos prefeitos tucanos e aliados destes da região metropolitana, o que pode corresponder mais a cobranças do que o faturamento de louros eleitorais, prejudicando a chapa do PSDB. Duciomar tem, como ensina Max Weber, o carisma ou o dom da graça, e é um homem simples e, como bem assinalou o professor, um outsider - portanto, a estratégia de metralhadora giratória de Helder aliado ao destempero tucano, que prefere atingir Duciomar a ter que se defender ou revidar de Jader e o PMDB, pode beneficiar Dudu, mais uma vez vitimizado pelas elites e, como Fênix, renascido das cinzas dos jornais que lhe queimam nos braços do povo, direto das urnas. E pode ser o 1o governador que vem do seio do povo paraense, pela 1a vez na história desse estado. É pagar pra ver!            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Junior Assayag (04 de maio, 2014 - 15h36)</h2>
+            </div>
+            <p>
+                Tem outras complicações na candidatura de Dudu que não foram citadas: 1 -até agora ele mostra-se sozinho no cenário político, sem um conjunto de partidos fortes que lhe de sustentação e sofre uma rejeição dentro de seu próprio partido, já que não é unanimidade por lá.  2 - Não podemos esquecer a derrota acachapante nas últimas eleições para prefeito de Belém, já que foi cabo eleitoral de Anivaldo que saiu de uma rejeição  quase zero para a mesma rejeição que Dudu tinha na época do pleito. Os programas de Tv da campanha só mostravam suas realizações e entendo que a população de Belém, na sua maioria, não aprovou seu trabalho, senão teria eleito Anivaldo.               </p>
+        </div>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>03</div>
+            <div>mai</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=2014:+A+terceira+via+e+as+chances+de+Dudu.&lang=&url=http%3A%2F%2Fmigre.me%2Fj32w0'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=2014%3A+A+terceira+via+e+as+chances+de+Dudu.&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2Fj32w0&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2461"> 2014: as possibilidades do candidato Helder Barbalho.</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>26 de abril, 2014 - 07h26</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <div>
+	<img src="/upload/arq_arquivo/646-400.jpg" width="400" /></div>
+<p>
+	O PMDB, ap&oacute;s ficar 20 anos longe da cabe&ccedil;a do governo do estado do Par&aacute;, aposta todas as fichas em retomar o comando pol&iacute;tico e administrativo do estado. O objetivo desta breve an&aacute;lise &eacute; tentar apresentar um conjunto de argumentos que possam estabelecer par&acirc;metros para projetarmos as possibilidades do PMDB nestas elei&ccedil;&otilde;es.</p>
+<p>
+	O jovem pol&iacute;tico Helder Barbalho &eacute; o encarregado de entrar na arena eleitoral com a finalidade de enfrentar e derrotar o longevo projeto tucano que h&aacute; 16 comanda o estado e que busca um quinto mandato, com o governador Jatene procurando ser o primeiro governador da era democr&aacute;tica-popular a ficar por tr&ecirc;s governos ou 12 anos, &agrave; frente do executivo estadual.</p>
+<p>
+	As possibilidades competitivas de Helder Barbalho se assentam em quatro eixos: O peso pol&iacute;tico do ex-governador J&aacute;der Barbalho; Os&nbsp;&nbsp; resultados de seus 8 anos de governo na segunda maior cidade do Par&aacute;, Ananindeua; A m&aacute;quina midi&aacute;tica representada pela holding RBA; Uma grande coaliz&atilde;o eleitoral tendo &agrave; frente PMDB/ PT.</p>
+<p>
+	Sem d&uacute;vida nenhuma, j&aacute; &eacute; percept&iacute;vel a rela&ccedil;&atilde;o entre o eleitorado e a marca administrativa e carism&aacute;tica do ex-governador J&aacute;der nas inten&ccedil;&otilde;es de voto destinadas ao candidato Helder Barbalho. Nos testes eleitorais que fiz no ano passado, quando apresentava-se ao entrevistado listas estimuladas, com&nbsp; altern&acirc;ncias entre o nome de J&aacute;der e &nbsp;Helder, o percentual de inten&ccedil;&atilde;o de voto estadual era semelhante. Ou seja, Helder j&aacute; sair&aacute; na corrida eleitoral com pelo menos &nbsp;15% de inten&ccedil;&atilde;o de voto, repassados pelo ex-governador J&aacute;der.</p>
+<p>
+	A passagem de Helder pelo governo de Ananindeua, deram-lhe curr&iacute;culo para apresentar de forma inquestion&aacute;vel o requisito da experi&ecirc;ncia administrativa como executivo municipal. Helder ao final de seu governo, apresentou dados n&atilde;o questionados publicamente pela oposi&ccedil;&atilde;o em Ananindeua a respeito de seus dois mandatos.</p>
+<p>
+	Tais resultados de governo englobam a&ccedil;&otilde;es em sa&uacute;de, educa&ccedil;&atilde;o, esgoto sanit&aacute;rio, habita&ccedil;&atilde;o popular. Veja aqui o balan&ccedil;o do governo Helder, apresentado quando do final de seu governo:</p>
+<p>
+	<a href="http://www.diarioonline.com.br/noticias/para/noticia-181811-.html">http://www.diarioonline.com.br/noticias/para/noticia-181811-.html</a></p>
+<p>
+	Sem d&uacute;vida nenhuma, o grupo RBA de comunica&ccedil;&atilde;o veio construindo a imagem do ex prefeito de Ananindeua nos &uacute;ltimos 14 anos e hoje, apesar de Helder nunca ter disputado cargos majorit&aacute;rios de &acirc;mbito estadual, j&aacute; &eacute; bem conhecido em todo o territ&oacute;rio paraense, principalmente, neste momento, onde apresenta um programa numa r&aacute;dio de grande audi&ecirc;ncia em todo o Par&aacute;.&nbsp; A RBA atua afirmando o nome Helder e desconstruindo a imagem das candidaturas advers&aacute;rias.</p>
+<p>
+	A coaliz&atilde;o constru&iacute;da, com v&aacute;rias siglas, tendo &agrave; frente o Partido dos Trabalhadores, representa uma musculatura respeit&aacute;vel, tendo em conta que este partido tem implanta&ccedil;&atilde;o s&oacute;lida em quase todos os munic&iacute;pios paraenses possuindo um cartel de quase trinta prefeitos, que somados com a base local do PMDB, representam uma vari&aacute;vel que pode ter um grande significado na estrutura&ccedil;&atilde;o municipal e regional da candidatura pemedebista.</p>
+<p>
+	Ningu&eacute;m pode &nbsp;negar que existe uma base de apoio log&iacute;stico, partid&aacute;rio, parlamentar e de m&aacute;quinas municipais, que colocam Helder Barbalho como favorito, neste momento, para ser um dos desafiantes em segundo turno das elei&ccedil;&otilde;es governamentais paraense. Ademais, Helder ainda conta com o longo e cansativo per&iacute;odo de governo tucano no Par&aacute; e com uma percep&ccedil;&atilde;o popular acerca do desempenho do atual governador que varia de&nbsp; &nbsp;Regular para Ruim, do que Boa.</p>
+<p>
+	Por&eacute;m, Helder n&atilde;o tem apenas aspectos positivos nesta sua corrida rumo ao pal&aacute;cio dos despachos. Helder tamb&eacute;m convive &nbsp;com &nbsp;4 vari&aacute;veis centrais que podem comprometer sua caminhada rumo ao governo do Par&aacute;: &nbsp;A grande rejei&ccedil;&atilde;o eleitoral na regi&atilde;o metropolitana, para cargos de mando, do ex-governador J&aacute;der Barbalho; A percep&ccedil;&atilde;o popular negativa de seu desempenho &agrave; frente do governo de&nbsp; Ananindeua; &nbsp;A previs&iacute;vel aus&ecirc;ncia da milit&acirc;ncia petista no entorno de sua candidatura; A poss&iacute;vel caminhada descendente da candidatura Dilma, nestas elei&ccedil;&otilde;es.</p>
+<p>
+	Todas as &nbsp;pesquisas&nbsp; realizadas at&eacute; o ano passado, revelavam &nbsp;que J&aacute;der Barbalho, de sa&iacute;da, n&atilde;o tem menos de 20% de rejei&ccedil;&atilde;o perante o eleitorado da regi&atilde;o metropolitana. Este percentual tende a duplicar quando os advers&aacute;rios reavivam a mem&oacute;ria popular sobre as acusa&ccedil;&otilde;es que pesam sobre o ex-governador J&aacute;der. &Eacute; s&oacute; lembrarmos da &uacute;ltima elei&ccedil;&atilde;o de 2012 em Bel&eacute;m, quando o candidato do PMDB, Jos&eacute; Priante ocupava o segundo lugar nas pesquisas e, no momento em que o candidato Arnaldo Jordy, ferido com os ataques que lhes foram desferidos pelo grupo RBA naquele pleito, relembrou a liga&ccedil;&atilde;o familiar entre J&aacute;der e Priante. O candidato pemedebista, despencou, em duas semanas, para o quinto lugar nas prefer&ecirc;ncias populares.&nbsp; Portanto, para o bem ou para o mal, J&aacute;der estar&aacute; presente em todas as fases desta campanha, potencializando ou n&atilde;o, os destinos eleitorais de seu filho Helder Barbalho. Lembremos, que a massa de eleitores fi&eacute;is de J&aacute;der, j&aacute; est&aacute; quase toda desaparecida, devido &agrave; &nbsp;mudan&ccedil;a geracional.</p>
+<p>
+	Quando Helder saiu do governo de Ananindeua em 2012, existia um paradoxo. Helder apresentava publicamente resultados de governo convincente. Pelo menos ningu&eacute;m da oposi&ccedil;&atilde;o contestou. Mas a percep&ccedil;&atilde;o da popula&ccedil;&atilde;o de Ananindeua, sobre o governo Helder, caminhava em sentido contr&aacute;rio, ou seja, a popula&ccedil;&atilde;o concedia a Helder um percentual elevado e dominante de avalia&ccedil;&atilde;o negativa sobre o seu governo. Este &eacute; o problema tamb&eacute;m enfrentado hoje pelo atual governador do Par&aacute;.&nbsp; E n&atilde;o tenhamos d&uacute;vida.&nbsp; A gest&atilde;o Helder em Ananindeua estar&aacute; em debate nestas elei&ccedil;&otilde;es, seus opositores trar&atilde;o este tema para o palanque eletr&ocirc;nico. Como a popula&ccedil;&atilde;o sempre, em elei&ccedil;&otilde;es para executivo, leva em conta a qualidade passada de um chefe de executivo, Helder poder&aacute; enfrentar grandes revezes nas inten&ccedil;&otilde;es de votos. Assim funciona a democracia.</p>
+<p>
+	Em todas as &ldquo;rodadas bem informadas&rdquo;, da intelectualidade progressista e de esquerda, venho fazendo pesquisas qualitativas. E em todas as avalia&ccedil;&otilde;es, a grande maioria aposta de que a milit&acirc;ncia petista das tend&ecirc;ncias n&atilde;o ir&atilde;o para as ruas vestindo a camisa de Helder Barbalho. A raz&atilde;o &eacute; simples: O PT chamou J&aacute;der de ladr&atilde;o durante mais de 20 anos de sua exist&ecirc;ncia. E at&eacute; agora, a dire&ccedil;&atilde;o petista ainda n&atilde;o explicou o porqu&ecirc;, de ter mudado t&atilde;o radicalmente sua avalia&ccedil;&atilde;o em torno do nome de J&aacute;der e de sua heran&ccedil;a pol&iacute;tica. E todos perguntam: Quem caminhar&aacute; com Helder nas periferias de Bel&eacute;m? E pelo interior do estado? Normalmente, o PT adora receber apoio eleitoral, mas n&atilde;o gosta de fazer campanha para candidato majorit&aacute;rio de outro partido.</p>
+<p>
+	Outra vari&aacute;vel, de ordem pol&iacute;tica, que poder&aacute; estar influenciando diretamente a campanha eleitoral do candidato Helder Barbalho rumo ao governo do Par&aacute;, ser&atilde;o as possibilidades eleitorais da candidata Dilma Roussef. Apesar de Dilma vir liderando a corrida presidencial, muitos sinais de alerta v&ecirc;m emergindo nesta conjuntura pr&eacute;-eleitoral.</p>
+<p>
+	Em todas as pesquisas, dois ter&ccedil;os dos eleitores de Dilma querem mudan&ccedil;as nos rumos de governo. Como os candidatos A&eacute;cio Neves e Eduardo Campos ainda s&atilde;o desconhecidos do eleitorado brasileiro, afinal, estes nunca disputaram uma elei&ccedil;&atilde;o presidencial, este mesmo eleitorado que &eacute; cr&iacute;tico ao governo Dilma, ainda n&atilde;o vislumbra outra alternativa real de governo. Mas esta percep&ccedil;&atilde;o tende a mudar, quando iniciar o hor&aacute;rio eleitoral gratuito na televis&atilde;o.</p>
+<p>
+	O governo Dilma est&aacute; com tr&ecirc;s marcas altamente negativas que podem comprometer sua elei&ccedil;&atilde;o nos pr&oacute;ximos meses: &nbsp;O esc&acirc;ndalo de Pasadena-Petrobr&aacute;s; Os indicadores econ&ocirc;micos que apontam para a infla&ccedil;&atilde;o e para a piora das contas p&uacute;blicas e da balan&ccedil;a comercial com a estagna&ccedil;&atilde;o do crescimento do Produto Interno Bruto-PIB; E a marca negativa que hoje representa para o governo Dilma, a copa do mundo, com seus custos bilion&aacute;rios e os esc&acirc;ndalos de superfaturamento nas obras em curso.</p>
+<p>
+	Todos este fatores tendem a colocar a candidata Dilma em descenso nas prefer&ecirc;ncias, nos &uacute;ltimos dias da&nbsp; campanha eleitoral e, com ela devem descer, ladeira abaixo, quem estiver com estrat&eacute;gias eleitorais, ancorada na candidata petista. Tudo isso sem falar que o PT caminha para o quarto mandato consecutivo. O natural cansa&ccedil;o democr&aacute;tico, produzido pelo continu&iacute;smo, normalmente, exige, na percep&ccedil;&atilde;o popular, altern&acirc;ncia de governo.</p>
+<p>
+	Poderemos, tamb&eacute;m, assistir a revolu&ccedil;&atilde;o do voto, que se iniciou nas ruas, com os protestos de 2013, que pode levar para a cova as candidaturas de quem estiver no exerc&iacute;cio de mandato, seja ele presidente ou governador. O povo exige o funcionamento de servi&ccedil;os p&uacute;blicos nos estados e munic&iacute;pios brasileiros e a transpar&ecirc;ncia das atividades pol&iacute;ticas.</p>
+<p>
+	Ser&aacute; desta equa&ccedil;&atilde;o entre pontos positivos e negativos, &eacute; que emergir&atilde;o as possibilidades eleitorais do candidato Helder Barbalho.&nbsp; Mas sem d&uacute;vida, a grande coaliz&atilde;o partid&aacute;ria que sustentar&aacute; a candidatura Helder e o elevado tempo na TV, o tornam altamente competitivo. Caso as elei&ccedil;&otilde;es fossem hoje, Helder estaria, seguramente no segundo turno.</p>
+<p>
+	Tenho dito.</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	<object height="0" id="f80aa9fa-4929-889b-ca7a-998089a3ae92" type="application/gas-events-bb" width="0"></object></p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2461]" href="/upload/arq_arquivo/646-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/646-60.jpg" width="64" height="60" style="margin-left:-2px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(10) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2461">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2461"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2461" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2461" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2461"/>
+        <input type="hidden" name="ID_PAGINA" value="2461"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>Andrei (26 de abril, 2014 - 08h30)</h2>
+            </div>
+            <p>
+                Penso que eh ate natural a projecao do Helder Barbalho neste momento... gracas as manobras que a familia e o PMDB fazem sistematicamente a dois anos enfantizando que ele sera candidato ao governo. Por outro lado, o governador Jatene somente a pouco assumiu ser mesmo candidato a reeleicao, sempre enfatizando antes que seu compromisso era para com o estado e nao se seria ou nao candidato. E ai a questao... se mesmo com a desconstrucao midiatica do grupo de comunicacao partidario da oposicao e o atraso de atual governador em antecipar a corrida eleitoral, ele continua forte e com todas as projecoes para um eventual segundo turno... imagino que o Jatene quando colocar a maquina na rua e sair em campanha, sera invencivel... levando facil ainda no primeiro turno.            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Pedro Diono (26 de abril, 2014 - 09h26)</h2>
+            </div>
+            <p>
+                Boa analise e bem escrito!
+            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Ruy Moraes (26 de abril, 2014 - 10h49)</h2>
+            </div>
+            <p>
+                Excelente análise. Parabéns!            </p>
+        </div>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>26</div>
+            <div>abr</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=2014:+as+possibilidades+do+candidato+Helder+Barbalho.&lang=&url=http%3A%2F%2Fmigre.me%2FiX6JE'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=2014%3A+as+possibilidades+do+candidato+Helder+Barbalho.&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2FiX6JE&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2460"> 2014: as possibilidades eleitorais do PSDB no Pará</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>19 de abril, 2014 - 16h01</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <div>
+	<img src="/upload/arq_arquivo/645-400.jpg" width="400" /></div>
+<p>
+	A partir desta semana come&ccedil;arei a apresentar&nbsp; breves an&aacute;lises em torno das possibilidades eleitorais dos principais candidatos ao governo do Par&aacute;: Jatene, Helder e Dudu. De in&iacute;cio, quero alertar de que n&atilde;o pretendo me&nbsp; ater aos aspectos morais desabonadores que regem&nbsp; os discursos apaixonados de apoiadores e opositores de cada candidato. Quem oferece den&uacute;nciia por atos de peculato &eacute; o Minist&eacute;rio P&uacute;blico e quem julga &eacute; o poder judici&aacute;rio. Parece-me que nenhum dos tr&ecirc;s candidatos tem processo transitado em julgado, portanto, ningu&eacute;m ainda foi considerado culpado pela justi&ccedil;a.</p>
+<p>
+	&nbsp;</p>
+<p>
+	<strong>SIM&Atilde;O JATENE.</strong></p>
+<p>
+	Caso este professor da UFPA venha a ser candidato podemos concluir de que o PSDB tem um candidato competitivo ao governo do estado.&nbsp; &Eacute; competitivo porque conta com o direito &agrave; reelei&ccedil;&atilde;o sem deixar o cargo. &Eacute; competitivo porque conta com a m&aacute;quina de patronagem estadual, que &eacute; um importante diferencial perante seus opositores.</p>
+<p>
+	&nbsp;&Eacute; competitivo porque contar&aacute; com pelo menos cinco partidos com boa representa&ccedil;&atilde;o no congresso nacional: PSDB, DEM, PPS, PP e PSD, o que lhe render&aacute; um &oacute;timo tempo de TV. &Eacute; competitivo porque poder&aacute; contar com o apoio de pelo menos 50 prefeitos municipais. &Eacute; competitivo porque conta com as verbas de publicidade que poder&atilde;o amplificar os resultados de governo perante &agrave; sociedade.</p>
+<p>
+	Mas o governador Jatene, n&atilde;o conta apenas com a m&aacute;quina de patronagem&nbsp; e com apoio partid&aacute;rio e de prefeitos. Jatene tamb&eacute;m tem um razo&aacute;vel capital pol&iacute;tico em obras e servi&ccedil;os, que se bem &ldquo;aproveitados&rdquo; poder&atilde;o servir como mote para apresenta-lo como um razo&aacute;vel realizador num contexto de conviv&ecirc;ncia com a indiferen&ccedil;a do governo federal petista.</p>
+<p>
+	Ningu&eacute;m pode negar de que o governo Jatene tem obras que, bem divulgadas, poder&atilde;o convencer boa parte da opini&atilde;o p&uacute;blica e do eleitor&nbsp; mediano de que o atual governador &nbsp;fez o melhor que pode &agrave; frente do atual governo, tais como: Equipar e&nbsp; colocar para funcionar os cinco hospitais regionais. Extenso trabalho de asfalto das rodovias estaduais. Expans&atilde;o de m&aacute;quinas de hemodi&aacute;lise pelo estado. Implanta&ccedil;&atilde;o de novos leitos hospitalares. Constru&ccedil;&atilde;o de pelo menos mais dois novos hospitais de retaguarda. Implanta&ccedil;&atilde;o de um novo terminal de embarque e desembarque na capital. Constru&ccedil;&atilde;o de infraestrutura cultural em Santar&eacute;m e Marab&aacute;. Instala&ccedil;&atilde;o de pol&iacute;ticas de enfrentamento preventivo e coercitivo &agrave; criminalidade atrav&eacute;s da instala&ccedil;&atilde;o das Unidades Integradas &nbsp;Pr&oacute; Paz- &nbsp;UIPP. Amplia&ccedil;&atilde;o da receita estadual atrav&eacute;s da taxa mineral</p>
+<p>
+	Al&eacute;m destas obras executadas, ainda podemos encontrar uma resumida presta&ccedil;&atilde;o de contas do governo em: <a href="http://www.agenciapara.com.br/noticia.asp?id_ver=67013">http://www.agenciapara.com.br/noticia.asp?id_ver=67013</a>. Ou seja, dizer que Jatene n&atilde;o fez nada, n&atilde;o representa a verdade dos fatos, e por certo, com a propaganda na TV, a popula&ccedil;&atilde;o ficar&aacute; a par destas realiza&ccedil;&otilde;es, ou seja, este n&atilde;o &eacute; um flanco de ataque&nbsp; t&atilde;o fragilizado, como pensa a oposi&ccedil;&atilde;o.</p>
+<p>
+	Mas Sim&atilde;o Jatene, mesmo com todo este cartel de obras e servi&ccedil;os enfrenta enormes problemas que colocam em risco sua reelei&ccedil;&atilde;o, qual sejam: cansa&ccedil;o do eleitor com um poss&iacute;vel terceiro mandato de Jatene no Par&aacute;. O discurso da panelinha, se bem utilizado dever&aacute; &ldquo;pegar&rdquo;.</p>
+<p>
+	A conjuntura nacional de repulsa a quem governa, demonstrado pelas mobiliza&ccedil;&otilde;es espont&acirc;neas de junho de 2013. A fal&ecirc;ncia dos servi&ccedil;os p&uacute;blicos na esfera municipal e estadual, ou seja, quem for governo dever&aacute; entrar na linha de &ldquo;tiro&rdquo; do eleitorado em 2014. A rejei&ccedil;&atilde;o &agrave; forma tradicional de fazer pol&iacute;tica, sem transpar&ecirc;ncia p&uacute;blica e sem &nbsp;controle social e institucional.</p>
+<p>
+	Mas o governador do PSDB dever&aacute; enfrentar outras fontes&nbsp; de dificuldades representadas por vari&aacute;veis de ordem pol&iacute;tica, tais, como: ter perdido o apoio do partido mais implantado em n&iacute;vel municipal, que &eacute; o PMDB. Ter&nbsp; contra s&iacute; a m&aacute;quina midi&aacute;tica do poderoso grupo RBA de comunica&ccedil;&otilde;es. Estar o Partido dos Trabalhadores- PT alinhado na oposi&ccedil;&atilde;o ao governo Jatene e na coliga&ccedil;&atilde;o oposicionista junto com o PMDB.</p>
+<p>
+	Outro fato relevante que coloca em risco uma poss&iacute;vel reelei&ccedil;&atilde;o do governador Sim&atilde;o Jatene &eacute; a problem&aacute;tica envolvendo enorme rejei&ccedil;&atilde;o nas regi&otilde;es sul, sudeste e oeste do Par&aacute;, tendo em conta o ressentimento daquele eleitorado com a derrota no plebiscito que pretendia esquartejar o Par&aacute;, e que vem sendo bem estimulado, pelos partidos e pol&iacute;ticos que lhe s&atilde;o opositores.</p>
+<p>
+	E, para gerar grandes preocupa&ccedil;&otilde;es no ninho tucano paraense, as &uacute;ltimas pesquisas tem revelado um baixo &iacute;ndice de avalia&ccedil;&atilde;o positiva, perante &agrave; percep&ccedil;&atilde;o popular, que estaria&nbsp; abaixo de 30% de avalia&ccedil;&atilde;o BOA/&Oacute;TIMA. &nbsp;E para piorar o humor tucano, a entrada do ex-prefeito Duciomar Costa na corrida eleitoral, significa perda de voto, nas &ldquo;cidadelas&rdquo; tucanas representadas pela regi&atilde;o metropolitana e nordeste do Par&aacute;.</p>
+<p>
+	Vari&aacute;veis de ordem conjuntural psicol&oacute;gica como a fal&ecirc;ncia dos servi&ccedil;os p&uacute;blicos. O &ldquo;racha&rdquo;&nbsp;&nbsp; na base aliada do governo tucano, representada pela sa&iacute;da do PMDB do arco de alian&ccedil;a. A alian&ccedil;a PMDB/PT. A candidatura Dudu. A&nbsp; secess&atilde;o no sul, sudeste e oeste do Par&aacute;. E, a longa perman&ecirc;ncia dos tucanos no governo do Par&aacute;, colocam a tend&ecirc;ncia estrutural de derrota tucana nas elei&ccedil;&otilde;es de 2014 no Par&aacute;. Mas,&nbsp; &eacute; somente tend&ecirc;ncia.&nbsp; Os quadros tucanos poder&atilde;o, com &nbsp;estrat&eacute;gia pol&iacute;tica e midi&aacute;tica competente reverter este quadro que hoje lhes parece adverso.&acute;</p>
+<p>
+	Eu diria que&nbsp; Jatene deve sair em primeiro lugar no primeiro turno, e suas possibilidades de vit&oacute;ria aumentariam caso seu advers&aacute;rio fosse Helder e que o candidato tucano viesse a contar com a ades&atilde;o militante do candidato Dudu em seu apoio no segundo turno. Portanto, a sobreviv&ecirc;ncia de um eventual governo tucano a partir de 2015 no Par&aacute;, se potencializaria com a passagem de Helder ao segundo turno.</p>
+<p>
+	Mas para Jatene contar com um eventual apoio de Dudu em segundo turno, duas coisas teriam de acontecer: 1-Dudu n&atilde;o passar ao segundo turno, e 2- Jatene convencer Dudu a apoi&aacute;-lo num eventual segundo turno. Caso o planalto entre no jogo, dificilmente Dudu cambaria para o governo tucano. Claro, tudo vai depender do n&iacute;vel da campanha em primeiro turno. Dudu neste momento seria a noiva mais desejada da competi&ccedil;&atilde;o pol&iacute;tica do Par&aacute; em 2014.</p>
+<p>
+	Por incr&iacute;vel que pare&ccedil;a, Dudu poderia ser a solu&ccedil;&atilde;o dos problemas do PSDB em segundo turno, mas poderia ser o verdugo tucano, caso o ex-prefeito de Bel&eacute;m passe ao segundo turno, porque n&atilde;o se pode imaginar o apoio do PMDB ou PT ao tucanato em um eventual segundo turno no Par&aacute; em 2014. Quem fizer mais pol&iacute;tica no primeiro turno nas elei&ccedil;&otilde;es de 2014 poder&aacute; colher os frutos em segundo turno.</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2460]" href="/upload/arq_arquivo/645-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/645-60.jpg" width="79" height="60" style="margin-left:-9.5px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(15) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2460">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2460"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2460" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2460" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2460"/>
+        <input type="hidden" name="ID_PAGINA" value="2460"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>joao amaral (19 de abril, 2014 - 19h09)</h2>
+            </div>
+            <p>
+                Professor parabéns pela análise, principalmente por vc se ater especificamente as questões técnicas e da ciência politica.            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>João Veloso (19 de abril, 2014 - 21h15)</h2>
+            </div>
+            <p>
+                Jatene continua com indicativos para reeleição. Duciomar e Helder que devem se preocupar para tentar ir ao segundo turno contra a máquina do governo.            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Ailton Teixeira (20 de abril, 2014 - 05h01)</h2>
+            </div>
+            <p>
+                Professo Edir Veigas eu tenho o senhor como referencia nas analises política deste estado, só discordo de uma frase em sua analise: “tendo em conta o ressentimento daquele eleitorado com a derrota no plebiscito que pretendia esquartejar o Pará” esquartejar um estado esquartejado? O senhor sabe onde fica a maior universidade do sul e sudeste do Pará? Onde fica o maior hospital publico de nossa região? A melhor malha viária? Pois é professor, fica no estado do Tocantins, aqui para estudar nossos filhos vão para Araguaína, aqui para ter saúde publica de qualidade temos que buscar em Araguaína, aqui para viajar com conforto a gente tem que cruzar a fronteira, as estradas parecem de verdade quando chegamos em Araguatins ou Xambioá por que aqui o estado já está esquartejado de fato, só lamento os moradores da região do Tapajós que não tem um estado do Tocantins próximo  e que para conseguir algo tem que pegar o navio e ir até Manaus ou pegar a Santarém Cuiabá e ir até o mato Grosso. Por tanto o que queremos é que exista um estado de fato e não de mentiras e propagadas. Por isso quando for se dirigir aos moradores das regiões do Carajás e Tapajós não nos trate como vilões e sim como vitimas de um estado falido.            </p>
+        </div>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>19</div>
+            <div>abr</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=2014:+as+possibilidades+eleitorais+do+PSDB+no+Pará&lang=&url=http%3A%2F%2Fmigre.me%2FiQYhX'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=2014%3A+as+possibilidades+eleitorais+do+PSDB+no+Par%C3%A1&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2FiQYhX&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2459"> Metralhadora giratória: uma marca temerária</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>14 de abril, 2014 - 19h00</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <div>
+	<img src="/upload/arq_arquivo/644-400.jpg" width="400" /></div>
+<p>
+	Reproduzo em baixo postagem do blog &nbsp;Bacana, onde busca-se meter uma cunha entre o Pastor Josu&eacute; Bengtson e o candidato Duciomar Costa. Aproveito e analiso a l&oacute;gica de competi&ccedil;&atilde;o partid&aacute;ria baseada na metralhadora girat&oacute;ria de aliados da candidatura Helder do PMDB.</p>
+<p>
+	&nbsp;</p>
+<p>
+	A postagem do Bacana:</p>
+<p>
+	&nbsp;</p>
+<h1 style="margin-top:0cm;margin-right:0cm;margin-bottom:2.25pt;margin-left:
+0cm;line-height:24.75pt">
+	<i><span style="font-size:22.5pt;font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;
+color:black">Planejando, como de costume<o:p></o:p></span></i></h1>
+<p style="line-height:16.5pt">
+	<i><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;color:#414141">Dudu procurou Carmona para dizer que gostaria de falar com Helder.<o:p></o:p></span></i></p>
+<p style="line-height:16.5pt">
+	<i><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;color:#414141">Logico que ficou na cara que isso era uma tentativa de sentir o pulso de Josu&eacute;, j&aacute; que Carmona e Josu&eacute; s&atilde;o amigos de longa data.<o:p></o:p></span></i></p>
+<p style="line-height:16.5pt">
+	<i><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;color:#414141">Dudu poderia procurar Parsifal, tem o telefone dele, e Parsifal hoje &eacute; o coordenador pol&iacute;tico de Helder.<o:p></o:p></span></i></p>
+<p style="line-height:16.5pt">
+	<i><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;color:#414141">N&atilde;o procurou porque n&atilde;o tinha esse interesse de bater papo com Helder, mas de saber como Josu&eacute; estava se sentindo depois da bela sacanagem que fez com o deputado federal.<o:p></o:p></span></i></p>
+<p style="line-height:16.5pt">
+	<i><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;color:#414141">Duciomar j&aacute; havia pedido a presid&ecirc;ncia do PTB mas Bengton ficou de pensar.<o:p></o:p></span></i></p>
+<p style="line-height:16.5pt">
+	<i><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;color:#414141">Em uma entrevista ao Blog do Bacana Josu&eacute; foi absolutamente franco ao defender a candidatura de Duciomar ao Governo, mas&nbsp; tamb&eacute;m foi claro que o ex prefeito precisava fazer um leque de alian&ccedil;as partid&aacute;rias para sustentar essa candidatura.<o:p></o:p></span></i></p>
+<p style="line-height:16.5pt">
+	<i><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;color:#414141">Dudu, esperto que s&oacute; ele, leu na entrevista apenas o que quis, como sempre. E claro, foi pedir o partido para comandar o processo eleitoral. Absolutamente temer&aacute;rio diga-se. Josu&eacute; &eacute; um homem que comanda a igreja Quadrangular no estado, s&atilde;o de 150 a 200 mil votos, uma diferen&ccedil;a danada em qualquer elei&ccedil;&atilde;o.<o:p></o:p></span></i></p>
+<p style="line-height:16.5pt">
+	<i><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;color:#414141">E um homem que n&atilde;o precisa de nada de governo algum, vai para que lado quiser.<o:p></o:p></span></i></p>
+<p style="line-height:16.5pt">
+	<i><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;color:#414141">J&aacute; Dudu sempre agiu como um semideus, s&oacute;, sem grupo, atuando sempre por seus &uacute;nicos interesses.<o:p></o:p></span></i></p>
+<p style="line-height:16.5pt">
+	<i><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;color:#414141">Por enquanto tocou sua flauta furada e encontrou uma brecha, rid&iacute;cula que seja, para dar prosseguimento aos seus planos.<o:p></o:p></span></i></p>
+<p style="line-height:16.5pt">
+	<i><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;color:#414141">Mas o troco pode ser pior que a compra.</span></i></p>
+<p style="line-height:16.5pt">
+	&nbsp;</p>
+<p style="line-height:16.5pt">
+	<i style="line-height: 16.5pt;"><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;color:#414141">Minha an&aacute;lise ( Edir Veiga)</span></i></p>
+<p style="line-height:16.5pt">
+	&nbsp;</p>
+<p style="line-height:16.5pt">
+	O blog do bacana publicou a mat&eacute;ria acima. N&atilde;o entendi o grau de elabora&ccedil;&atilde;o intelectual que permeou esta engenharia pol&iacute;tica. Talvez o objetivo fosse meter uma cunha entre o Pastor Josu&eacute; Bengtson e o candidato Duciomar Costa. At&eacute; agora n&atilde;o entendi o c&aacute;lculo pol&iacute;tico que est&aacute; orientando tal estrat&eacute;gia.</p>
+<p>
+	&Aacute;s regras que orientam as disputas para o executivo brasileiro s&atilde;o claras: em col&eacute;gios eleitorais com mais de 200 mil eleitores, necessariamente tem de ter segundo turno, caso nenhum dos candidatos venham a obter a maioria absoluta em primeiro turno, ou seja, 50% mais dos votos v&aacute;lidos.</p>
+<p>
+	Parece claro que Helder, at&eacute; o momento vinha disputando palmo a palmo com o governador Jatene as prefer&ecirc;ncias do eleitorado, pelo menos assim relatam as pesquisas at&eacute; agora reveladas. Ou seja, se as elei&ccedil;&otilde;es fossem hoje passariam ao segundo turno, Jatene e Helder. Mas todos acreditavam que num contexto de dois competidores, estas elei&ccedil;&otilde;es poderiam terminar em primeiro turno.</p>
+<p>
+	De uma semana pra c&aacute; entrou mais um ator com peso eleitoral em campo, o ex prefeito Duciomar Costa. Esta terceira candidatura nos permitiu chegar a duas premissas de imediato: 1- haver&aacute; segundo turno, e 2- Jatene estar&aacute; no segundo turno.</p>
+<p>
+	Ora se haver&aacute; segundo turno e Jatene estar&aacute; no segundo turno, ent&atilde;o Helder e Dudu travar&atilde;o uma dura disputa pol&iacute;tica entre s&iacute;.&nbsp; Mas esta batalha teria de ser em alto n&iacute;vel para que um pudesse contar com outro, em um eventual segundo turno contra Jatene e &ldquo;sua&rdquo; &nbsp;m&aacute;quina estadual.</p>
+<p>
+	A estrat&eacute;gia que come&ccedil;a a ser expressa a partir de aliados da candidatura Helder, materializa uma t&aacute;tica suicida. Porque caso esta t&aacute;tica se aprofunde nos pr&oacute;ximos meses, inclusive com a&ccedil;&otilde;es invis&iacute;veis na justi&ccedil;a, visando sangrar a candidatura do ex-prefeito, na pr&aacute;tica o PMDB estaria jogando Dudu nos bra&ccedil;os de Jatene, num prov&aacute;vel segundo turno. O que tenderia a potencializar mais uma vit&oacute;ria do candidato do PSDB.</p>
+<p>
+	&Eacute; l&oacute;gico que Helder e Dudu devem tra&ccedil;ar uma luta pol&iacute;tica para conquistar o passaporte ao segundo turno. Mas eu disse, luta pol&iacute;tica. S&eacute;ria e com respeito m&uacute;tuo. At&eacute; porque o eleitorado de Dudu n&atilde;o &eacute; posicionado idelogicamente e nem &eacute; oposicionista e nem situacionista. O eleitor de Dudu, na capital, jamais iria no rumo de Helder, e sim em dire&ccedil;&atilde;o &agrave; m&aacute;quina estadual. Dudu tira voto de Jatene na regi&atilde;o metropolitana &nbsp;e n&atilde;o de Helder.</p>
+<p>
+	Parece que a candidatura Helder pode vir a se caracterizar como uma metralhadora girat&oacute;ria, que atira em todo mundo. Resta a saber se a massa cr&iacute;tica do eleitorado achar&aacute; este m&eacute;todo de fazer pol&iacute;tica v&aacute;lido. Caso fosse no tempo de Barata, eu diria: este modelo seria v&aacute;lido. Mas, e hoje? este eleitorado ainda aprova este m&eacute;todo de luta pol&iacute;tica? Bom esta resposta ser&atilde;o os assessores de Helder que dar&atilde;o, e assumir&atilde;o todos os riscos posteriores.</p>
+<p>
+	De resto fica uma constata&ccedil;&atilde;o. Os candidatos proporcionais do PTB sendo puxado por um candidato forte, do pr&oacute;prio PTB, &nbsp;como parece ser a candidatura Dudu, potencializar&aacute; um desempenho para o legislativo muito mais forte e seguro, do que tivesse atrelado &agrave; uma outra candidatura majorit&aacute;ria ligada &agrave; outro partido. Ou seja, o PTB tende a estar unido em torno da candidatura do ex-prefeito, at&eacute; por raz&otilde;es de c&aacute;lculo eleitoral.</p>
+<p>
+	De resto, estou observando atentamente a t&aacute;tica baratista do PMDB em pleno s&eacute;culo XXI.&nbsp; Creio que o resultado pode &nbsp;vir a ser desastroso.</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p style="line-height:16.5pt">
+	<i><span style="font-family:&quot;Arial&quot;,&quot;sans-serif&quot;;color:#414141"><o:p></o:p></span></i></p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2459]" href="/upload/arq_arquivo/644-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/644-60.jpg" width="99" height="60" style="margin-left:-19.5px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(4) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2459">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2459"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2459" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2459" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2459"/>
+        <input type="hidden" name="ID_PAGINA" value="2459"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>Fernando soares (14 de abril, 2014 - 20h28)</h2>
+            </div>
+            <p>
+                Grande análise Edir! Mas como Elder e menino deve se comportar como tal! Abs            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Jurema Barra (15 de abril, 2014 - 09h21)</h2>
+            </div>
+            <p>
+                Penso que o BACANA parou no tempo do coronelismo, posto que, o eleitorado (esclarecido) não vota por orientação da Igreja (Pastores ou Dirigentes) pois os consideramos ORIENTADORES ESPIRITUAIS, em relação ao voto a história muda, uma vez que entre os membros da Igreja existem inúmeros graus intelectuais e de entendimentos da questão eleitoral. Portanto, uma congregação religiosa que possui um corpo de membros entre 150 / 200 mil eleitores, que os pastores ou o Josué Bengson vá canalizar este universo votante para candidatura A ou B. Afirmo isso como membro atuante da Igreja Quadrangular pois vivo isso no dia a dia da Igreja, e digo mais, esse folclore que diz que o pastor só entrega os santinhos e os membros votam, já foi superado, o BACANA precisa entender que não somos gado no curral, e que ele como analista do cenário político, precisa rever conceitos. Meu caro amigo Edir Veiga, converse com esse rapaz e aconselhe-o a prestar vestibular para o curso de ciências políticas, quem sabe esse rapaz possa aprender a analisar o cenário.                    </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Walmir ( do BETTINA) (18 de abril, 2014 - 11h28)</h2>
+            </div>
+            <p>
+                Prof. Edir, Qual a Previsão (Estátisca) pra esse ano como Governador ?
+E essa Aliança de Paulo Rocha , Ana Julia e Geraldo ,  qual o o Propósito ?um Abraçao
+Walmir
+            </p>
+        </div>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>14</div>
+            <div>abr</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=Metralhadora+giratória:+uma+marca+temerária&lang=&url=http%3A%2F%2Fmigre.me%2FiN197'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=Metralhadora+girat%C3%B3ria%3A+uma+marca+temer%C3%A1ria&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2FiN197&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2457"> Democracia e a Politização dos Quartéis.</a>
+                        </h1>
+                        <h3> Apoiar politização de quartéis é sinalizar para o fim da democracia.</h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>13 de abril, 2014 - 13h22</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <div>
+	<img src="/upload/arq_arquivo/643-400.jpg" width="400" /></div>
+<p>
+	Democracia. Lutei por ela. Gosto dela. E lutarei para conserv&aacute;-la.&nbsp; Democracia &eacute; assim mesmo. No&nbsp; in&iacute;cio somos enganados pelos belos discursos. Depois, exigimos&nbsp; resultados de governo, para eleger um representante. Em seguida queremos obras mais complexas. A universaliza&ccedil;&atilde;o de educa&ccedil;&atilde;o e sa&uacute;de, j&aacute; representam &nbsp;uma luta mais conscenciosa, &nbsp;de uma sociedade&nbsp; mais cidad&atilde;. Finalmente,&nbsp; com a conquista da equidade, ou seja,de &nbsp;uma sociedade de classe m&eacute;dia, &nbsp;&nbsp;exigimos, de forma coletiva governantes de alta estirpe social e ambiental, &nbsp;e que pense estrategicamente nossa cidade, e nosso Pa&iacute;s.</p>
+<p>
+	Ainda estamos h&aacute; pelo menos algumas fases desta meta. Su&eacute;cia, Noruega, Finl&acirc;ndia j&aacute; chegaram l&aacute;. Fran&ccedil;a, Alemanha e EUA, est&atilde;o h&aacute; um degrau. Na am&eacute;rica latina estamos, sob caminhos diversos avan&ccedil;ando. A &Aacute;frica subsaariana ainda n&atilde;o conseguiu chegar ao est&aacute;gio de um Estado unificado, vive nas guerras tribais, que assolaram a Europa h&aacute; 600 anos.</p>
+<p>
+	O quero dizer, que qualquer que seja o projeto de sociedade, de qualquer sistema ideol&oacute;gico, ele deve no m&iacute;nimo ter: prote&ccedil;&atilde;o do cidad&atilde;o contra o arb&iacute;trio do governante. Governante sob dire&ccedil;&atilde;o de uma carta constitucional democr&aacute;tica. Liberdade de pensamento. Imprensa , n&atilde;o monop&oacute;lica, &nbsp;livre. Prote&ccedil;&atilde;o da propriedade. Liberdade de organiza&ccedil;&atilde;o pol&iacute;tica. Elei&ccedil;&atilde;o direta do governo ou do parlamento. Enfim, um Estado Democr&aacute;tico de Direito.</p>
+<p>
+	Enfim, considero que o liberalismo pol&iacute;tico, foi a maior conquista civilizat&oacute;ria da humanidade. Ela permitiu que a troca de governo se desse pelo voto, substituindo a guerra civil, os golpes de Estado e as conspira&ccedil;&otilde;es intradin&aacute;stica, que sempre caracteriza&ccedil;&atilde;o a transi&ccedil;&atilde;o de governo no mundo antigo, medieval e at&eacute; o Estado Absoluto Moderno.</p>
+<p>
+	Portanto, defendo a Democracia como meio e como fim em si.&nbsp; Serei sempre um conservador quando se tratar de defender a constitui&ccedil;&atilde;o democr&aacute;tica. Sei que muitas vezes temos de realizar pequenas rupturas para superar um status kuo olig&aacute;rquico, mas nossa constitui&ccedil;&atilde;o prev&ecirc; estes momentos, garante o direito &agrave; desapropria&ccedil;&atilde;o com finalidades sociais e mais coisas do g&ecirc;nero.</p>
+<p>
+	Estou fazendo esta apologia &agrave; jovem democracia mundial, que tem no m&aacute;ximo 250 anos. No Brasil, bem, aqui temos apenas 29 anos no engatinhar democr&aacute;tico, se entendermos que a Ditadura Militar caiu em 1985. Como vivi na Ditadura, sei o &ldquo;seu gosto&rdquo; e &eacute; por isso &nbsp;que n&atilde;o quero prov&aacute;-la nunca mais. Se isto for poss&iacute;vel.</p>
+<p>
+	Semana que passou, assisti a luta das pra&ccedil;as da Pol&iacute;cia Militar lutando por sal&aacute;rios. Mais n&atilde;o foi uma luta, como normalmente se trava nos quart&eacute;is. Normalmente os chefes maiores daquela For&ccedil;a Armada&nbsp; s&atilde;o informados de que as tropas est&atilde;o insatisfeitas. Os comandantes produzem um lobby e chegam at&eacute; o presidente ou governador, que&nbsp; e desenham um retrato da insatisfa&ccedil;&atilde;o e contornam a quest&atilde;o. Normalmente o governo ouve e atentamente a solicita&ccedil;&atilde;o do bra&ccedil;o armado do Estado.</p>
+<p>
+	Este tipo de a&ccedil;&atilde;o ocorre, normalmente&nbsp; &ldquo;na surdina&rdquo;, porque existe toda uma compreens&atilde;o de que os quart&eacute;is n&atilde;o podem ser politizados, sob pena de que, aquele movimento, migre para a luta pelo poder pol&iacute;tico, seja rumo &agrave;s Ditaduras&nbsp; &agrave; direita ou &agrave; esquerda. Estes movimentos normalmente des&aacute;guam numa Ditadura.</p>
+<p>
+	Estes fatos me relembraram os epis&oacute;dios, sejam da revolu&ccedil;&atilde;o Russa, seja do governo Jo&atilde;o Goulart no Brasil. Na R&uacute;ssia, a mis&eacute;ria da primeira guerra mundial conduziu o partido comunista bolchevique a conquistar as pra&ccedil;as russas e comandar a primeira revolu&ccedil;&atilde;o socialista do planeta. O Estado de guerra durou 5 anos, e ao final, sobrou uma Ditadura em nome do comunismo, por 70 anos.</p>
+<p>
+	No Brasil, a enorme crise econ&ocirc;mica, social e pol&iacute;tica da d&eacute;cada de 1960, levou os partidos pol&iacute;ticos para a luta sem limites. A paralisia congressual terminou nas ruas. A direita udenista, ap&oacute;s apelos desesperados aos quart&eacute;is, exigindo uma interven&ccedil;&atilde;o militar, veio a obter &ecirc;xito. Este pedido foi atendido, as for&ccedil;as armadas deram um golpe de Estado e ficaram no poder por 21 anos.</p>
+<p>
+	Neste artigo, quero destacar o papel que a quebra da hierarquia nos quart&eacute;is teve na queda do presidente Jo&atilde;o Goulart. Porque esta quebra de hierarquia, comandada pelo pr&oacute;prio presidente da rep&uacute;blica, veio a desmoralizar a ala legalista do comando das for&ccedil;as armadas e que defendiam solu&ccedil;&otilde;es para a crise dentro da lei.</p>
+<p>
+	Foram tr&ecirc;s epis&oacute;dio bem descritos por historiadores e cientistas pol&iacute;ticos que fulminaram com o apoio legalista a Goulart dentro dos quart&eacute;is.&nbsp; O primeiro deles ocorreu com a anistia das pra&ccedil;as que haviam invadido o congresso e feito c&aacute;rcere privado ao presidente da C&acirc;mara dos Deputados.&nbsp; Estes miliares lutavam contra a lei que os proibia de votar. &nbsp;Esta era uma lei de iniciativa do comando das for&ccedil;as armadas. Bem, o presidente, contra a opini&atilde;o dos altos comandantes do ex&eacute;rcito, marinha e aeron&aacute;utica, veio a desmoralizar a hierarquia militar com a anistia dos sublevados.</p>
+<p>
+	Um segundo epis&oacute;dio&nbsp; ocorreu quando houve um confronto entre for&ccedil;as do ex&eacute;rcito e do Comando Geral dos Trabalhadores-CGT. Neste confronto os soldados do ex&eacute;rcito reprimiram uma passeata. Jo&atilde;o Goulart, desmoralizou toda a corpora&ccedil;&atilde;o, quando exonerou o comandante do segundo ex&eacute;rcito, Peri Bevil&aacute;qua. A cada epis&oacute;dio, os comandantes legalistas iam perdendo for&ccedil;a para os comandantes que defendiam uma solu&ccedil;&atilde;o de for&ccedil;a para as&nbsp; mobiliza&ccedil;&otilde;es de massas que exigiam reformas estruturantes no Brasil.</p>
+<p>
+	O ponto alto deste confronto ocorreu quando Jango, exonerou o comandante geral do corpo de fuzileiros navais, e para o seu lugar nomeou um comandante nacionalistas, afinado com as posi&ccedil;&otilde;es do governo federal. Todos os comandantes estaduais dos fuzileiros navais, ao todo 26, soltaram uma nota, em franco desrespeito ao presidente Goulart, condenando aquela troca. Neste epis&oacute;dio, ficou claro, que as for&ccedil;as armadas&nbsp; j&aacute; n&atilde;o respeitavam o presidente como comandante supremo das for&ccedil;as armadas.</p>
+<p>
+	Enfim, para o bem ou para o mal, politizar tropas &eacute;&nbsp; acenar para o&nbsp; assassinato da democracia. &Eacute; por isso que a nossa constitui&ccedil;&atilde;o pro&iacute;be as for&ccedil;as armadas de se sindicalizarem ou fazerem pol&iacute;tica quando na ativa. Claro, o Estado Nacional deve garantir condi&ccedil;&otilde;es salariais e vida digna a estas tropas. Porque todos sabem que se o bra&ccedil;o armado se politizar, o passo seguinte, ser&aacute; o desejo pela conquista do poder pol&iacute;tico.</p>
+<p>
+	Voltando ao epis&oacute;dio da mobiliza&ccedil;&atilde;o da PM aqui no Par&aacute;, na semana passado, &eacute; digno de destaque a ousadia desta a&ccedil;&atilde;o pol&iacute;tica. Estes manifestantes sequestraram uma rodovia federal, a &uacute;nica que d&aacute; acesso a nossa capital. E quem, poderia liberar a pista naquele epis&oacute;dio? Havia&nbsp; a&nbsp; certeza de que aquela manifesta&ccedil;&atilde;o armada, terminaria em trag&eacute;dia, caso o &ldquo;choque&rdquo; fosse liberar aquela rodovia.</p>
+<p>
+	Mais, quero &nbsp;destacar tamb&eacute;m, &nbsp;a presen&ccedil;a de pol&iacute;ticos, da direita &agrave; esquerda dando total apoio &agrave;quele tipo de manifesta&ccedil;&atilde;o armada. Creio que este tipo de movimento deve ter media&ccedil;&atilde;o pol&iacute;tica sim, para evitar o confronto, mas creio tamb&eacute;m que o pr&oacute;ximo passo seria produzir uma dura legisla&ccedil;&atilde;o contra a captura de vias p&uacute;blicas por manifestantes, sejam civis ou militares. Quanto ao PM&rsquo;s revoltados, independente da justeza de suas reivindica&ccedil;&otilde;es, deveriam ser duramente enquadrados para que n&atilde;o repitam este tipo de a&ccedil;&atilde;o.</p>
+<p>
+	Tenho dito.</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2457]" href="/upload/arq_arquivo/643-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/643-60.jpg" width="90" height="60" style="margin-left:-15px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(5) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2457">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2457"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2457" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2457" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2457"/>
+        <input type="hidden" name="ID_PAGINA" value="2457"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>I (13 de abril, 2014 - 16h13)</h2>
+            </div>
+            <p>
+                Suas colocações são muito pertinentes e tenho a mesma visão. 
+É importante ressaltar quem são e o que fazem as Polícias Militares. Descrevo abaixo  alguns pontos sobre a missão das PM's e adianto que sou um defensor da forma militar desta força de atuação na segurança pública. 
+a) A Constituição Federal de 1988 estabeleceu ma categoria denominada "Militares Estaduais" em seu artigo 42 da CF, sendo os atores a Polícia Militar e o Corpo de Bombeiros Militares. Assim, o constituinte deu aos militares o poder de preservar a ordem pública e zelar pela incolumidade física e patrimonial das pessoas que vivem no Estado; 
+b) No artigo 144 da CF/88 ele atribui a função de órgão de segurança pública; 
+c) Constitucionalmente, as PM's são força auxiliar e reserva do Exército Brasileiro, e nesse ponto verifica-se a estratégia militar acertada das Forças Armadas. Verifique que o contingente das PM's e BM's gira em torno de 700.000 (setecentos mil) militares no Brasil. Somado ao efetivo das Forças Armadas, o Brasil tem cerca de Um Milhão de Militares na ativa, devidamente treinados e em exercício real nas cidades brasileiras.  A qualquer momento o Exército pode incorporar as Polícias Militares e  ter um militar para cada duzentos habitantes. 
+Então, está na hora da alta política brasileira (o CN, Presidencia da Repúlica e os Governadores dos Estados) começar a respeitar os militares estaduais, dando condições dignas de vida e trabalho e, sobretudo, manter a HIERARQUIA E A DISCIPLINA nos quartéis, fazendo valer e apoiando a autoridade dos Oficiais das PM's em movimentos como o descrito em seu texto. Caso contrário, se o poder legislativo, OAB, MP e outras formas de organização da sociedade civil continuarem a se posicionar por anistias e desrespeitar os comandantes (Oficialidade), poderemos chegar a um cenário (in)esperado.            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Marcio Montoril (14 de abril, 2014 - 17h00)</h2>
+            </div>
+            <p>
+                Eu queria que você fosse no conjunto Uirapuru, Icui, e ver as condições de moradia que um soldado da PM. Horrível, simplesmente  ridículo. Cubículos de casas, financiadas pela COHAB. Como vemos, com um salário de tão baixa envergadura, como se poderia morar melhor. Pimenta meu amigo, só doi no rabo da gente, nos outros é apenas um refresco. 
+Quero deixar claro, que não estou discordando totalmente de tuas colocações quanto a questão da politização das tropas,  entendo eu, que os filhos desses ´policiais sertão politicamente muito mais avançados e isso implicará em um cuidado maior do governante manter a coorporação em condições de vida dígna para que não ocorra esse tipo de episódio.            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Walmir ( do BETTINA) (18 de abril, 2014 - 11h31)</h2>
+            </div>
+            <p>
+                Coseguirá o MEC alguma reinvidicção Pta. Dilma , que está  enrrolada  com com  caso PETROBRAS ?            </p>
+        </div>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>13</div>
+            <div>abr</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=Democracia+e+a+Politização+dos+Quartéis.&lang=&url=http%3A%2F%2Fmigre.me%2FiM1N4'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=Democracia+e+a+Politiza%C3%A7%C3%A3o+dos+Quart%C3%A9is.&amp;p[summary]=Apoiar+politiza%C3%A7%C3%A3o+de+quart%C3%A9is+%C3%A9+sinalizar+para+o+fim+da+democracia.&amp;p[url]=http%3A%2F%2Fmigre.me%2FiM1N4&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2456">   2014; E O PTB Nacional lança Dudu ao governo.</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>05 de abril, 2014 - 06h12</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <div>
+	<img src="/upload/arq_arquivo/642-400.jpg" width="400" /></div>
+<p>
+	&nbsp;Nesta quinta feira passada (03)&nbsp; a dire&ccedil;&atilde;o nacional do PTB, atrav&eacute;s de seu site oficial apresentou o nome do ex-prefeito de Bel&eacute;m entre 2005 e 20012 como eventual candidato ao governo do Par&aacute; nas elei&ccedil;&otilde;es pr&oacute;ximas.&nbsp; Estranhamente, neste s&aacute;bado, nenhum grande jornal da terra comentou este fato, que por s&iacute; s&oacute;, &eacute; relevante, uma vez que um nome com densidade eleitoral na capital se apresenta para a disputa.</p>
+<p>
+	Esta candidatura deve trazer preocupa&ccedil;&otilde;es, tanto para a candidatura Jatene como para a candidatura Helder. O candidato do PSDB deve estar pressentindo que sua cidadela, a regi&atilde;o metropolitana, ser&aacute; terrivelmente afetada por esta candidatura. J&aacute; o candidato do PMDB dever&aacute; ter certeza de que os estrategista de Dudu dever&atilde;o comparar, metro a metro, os resultados entre Dudu e Helder &agrave; frente das prefeituras de Bel&eacute;m e Ananindeua, quando estes dois pol&iacute;ticos governaram estas cidades por 8 anos.</p>
+<p>
+	Jatene tem o apoio da m&aacute;quina estadual, mas tem contra s&iacute;&nbsp; a avalia&ccedil;&atilde;o de gest&atilde;o com percep&ccedil;&atilde;o popular muito baixo de avalia&ccedil;&atilde;o positiva (Bom/&oacute;tima) . Helder tem a seu favor a alian&ccedil;a com o PT, mas tem contra s&iacute; a marca negativa incorporada &agrave; imagem de seu pai, o senador J&aacute;der. Duciomar tem a seu favor o enorme patrim&ocirc;nio de drenagem e pavimenta&ccedil;&atilde;o asf&aacute;ltica de 2/3 das vias p&uacute;blicas de Bel&eacute;m e contra s&iacute;, muitas den&uacute;ncias de malversa&ccedil;&atilde;o de recursos p&uacute;blicos.</p>
+<p>
+	Creio que o voto de esquerda migrar&aacute; para a candidata do PSOL Arac&eacute;lia Lemos, que n&atilde;o deve ultrapassar os 5% da vota&ccedil;&atilde;o estadual. O certo mesmo &eacute; que o p&uacute;blico ativo em pol&iacute;tica n&atilde;o ultrapassa a 1%, que s&atilde;o as dire&ccedil;&otilde;es partid&aacute;rias e o seu entorno, incluindo os movimentos sociais aut&ecirc;nticos.</p>
+<p>
+	Quem decide as elei&ccedil;&otilde;es &eacute;&nbsp; o eleitor mediano que chega aos 95% do eleitorado. Este eleitor, aqui no Brasil, especialmente no Par&aacute;, &eacute; despolitizado, desideologizado e n&atilde;o gosta nem de partido, muito menos de pol&iacute;tico. Este cidad&atilde;o decisivo s&oacute; come&ccedil;a prestar&nbsp; aten&ccedil;&atilde;o nas elei&ccedil;&otilde;es ap&oacute;s o in&iacute;cio do hor&aacute;rio eleitoral gratuito, h&aacute; 45 dias do pleito.</p>
+<p>
+	Todos os candidatos, sejam eles de direita ou de esquerda. Sejam eles&nbsp; honestos ou desonestos, recebem o mesmo carimbo do eleitor mediano: ladr&atilde;o. Esta &eacute; a imagem que os partidos e governantes conseguiram se auto imprimir a partir de den&uacute;ncias, esc&acirc;ndalos e debates polesc&iacute;dio. Tudo amplificado pelas grandes m&iacute;dias, redes virtuais e blogs.</p>
+<p>
+	Em s&iacute;ntese: o eleitor mediano parte do pressuposto de que todos&nbsp; os pol&iacute;ticos s&atilde;o ladr&otilde;es, e como tal, ser&aacute; a avalia&ccedil;&atilde;o pragm&aacute;tica que decidir&aacute; seu voto. A primeira pergunta deste eleitor &eacute;: o governo de plant&atilde;o fez mais do que prometeu? Caso contr&aacute;rio, seu voto se dirige para a oposi&ccedil;&atilde;o.</p>
+<p>
+	A segunda pergunta deste eleitor &eacute;:&nbsp; dentre os candidatos oposicionistas, qual &eacute; o que&nbsp;&nbsp; tem a capacidade de melhor responder aos problemas que afetam a minha vida cotidiana? O candidato de oposi&ccedil;&atilde;o que melhor convencer este eleitor mediano, ter&aacute; maior chance de ser sufragado nas urnas.</p>
+<p>
+	As pesquisas demonstram claramente: candidato a reelei&ccedil;&atilde;o que tem menos de 50% de avalia&ccedil;&atilde;o positiva (Bom/&Oacute;timo) tem grandes chances de ser derrotado. Candidato de oposi&ccedil;&atilde;o que tem boa notoriedade e tem hist&oacute;rico de ser realizador tem grande chance de ser percebido pelo eleitor mediano como a alternativa menos ruim, e receber seu voto.</p>
+<p>
+	O voto do eleitor mediano, &eacute; sempre um voto deprimido, ele vota pragmaticamente, mas tem quase certeza de que as chances de ver aquelas promessas cumpridas, s&atilde;o m&iacute;nimas. E assim caminha a democracia, num estado onde a metade da popula&ccedil;&atilde;o ganha at&eacute; um sal&aacute;rio m&iacute;nimo. O reino das necessidades domina no momento da tomada de decis&atilde;o do voto. Ou seja, o voto &eacute; sempre uma aposta, e como toda a aposta, a chance de acertar &eacute; sempre baixa.</p>
+<p>
+	A candidatura de Dudu lan&ccedil;a duas tend&ecirc;ncias probabil&iacute;stica com altas chances de ocorrer: fica declarado de que haver&aacute; segundo turno no Par&aacute;. Fica certo de que se Jatene for o candidato dom PSDB, estar&aacute; no segundo turno, e de que, Helder e Dudu, dever&atilde;o &nbsp;travar uma disputa dura, mas respeitosa, porque um precisar&aacute; do outro num eventual segundo turno. Afinal, ningu&eacute;m acredita de que o planalto n&atilde;o juntar&aacute; suas bases estaduais num eventual confronto final&iacute;stico com o PSDB.</p>
+<p>
+	&nbsp;</p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2456]" href="/upload/arq_arquivo/642-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/642-60.jpg" width="81" height="60" style="margin-left:-10.5px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(15) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2456">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2456"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2456" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2456" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2456"/>
+        <input type="hidden" name="ID_PAGINA" value="2456"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>Antonio José Teixeira Soares (05 de abril, 2014 - 06h36)</h2>
+            </div>
+            <p>
+                Excelente análise, dr. Veiga. O ex-prefeito Duciomar, apesar dos desgastes ocorridos em sua administração em Belém, é um mestre na arte de iludir eleitores do tipo que o senhor descreve como maioria absoluta no Pará. Mas terá ele poder de fogo para levar esse assistencialismo barato ao interior do Pará, onde se concentra a maioria do eleitorado? E qual seria ainda o reflexo da postura do governador Janete contra a criação dos estados de Carajás e Tapajós? No sul e sudeste e no oeste ainda há ressentimentos? Gostaria que o sr. analisasse essa perspectiva. Grande abraço.            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>MIGUEL ÂNGELO MARTINS MOCBEL (05 de abril, 2014 - 15h11)</h2>
+            </div>
+            <p>
+                Isso é bom para a democracia, será mais uma opção nesse cenário tão escasso de nomes e com poucas alternativas que possa agradar os eleitores descontentes, inconformados e desiludidos com os políticos do Pará e do Brasil.
+estamos muito mal servidos de nomes de honra e honestidade, quem se encaixa nesse perfil, não tem grupo forte para se lançar nesta complicada campanha eleitoral
+            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>marcel (05 de abril, 2014 - 18h02)</h2>
+            </div>
+            <p>
+                Precisamos de governantes com coragem para tocar projetos que melhoram a estrutura das cidades, incentivando a geração de renda, investindo em saneamento básico, turismo e cultura. A minha rua rua foi drenada e asfaltada no governo duciomar o que valorizou meu imóvel em 40%, assim como a minha rua muitas outras teve este beneficio. Orla de Belém, Macrodrenagem de vários canais, BRT, asfalto nos conjuntos. Hoje andar de carro nas ruas de Belém, temos que ficar desviando dos buracos.                </p>
+        </div>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>05</div>
+            <div>abr</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=++2014;+E+O+PTB+Nacional+lança+Dudu+ao+governo.&lang=&url=http%3A%2F%2Fmigre.me%2FiF2Rm'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=++2014%3B+E+O+PTB+Nacional+lan%C3%A7a+Dudu+ao+governo.&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2FiF2Rm&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2455"> 2014: a queda de Dilma e alerta no PT.</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>29 de março, 2014 - 18h16</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <div>
+	<img src="/upload/arq_arquivo/641-400.jpg" width="400" /></div>
+<p>
+	A recente pesquisa do CNI/IBOPE indica que a avalia&ccedil;&atilde;o positiva da presidente Dilma chegou ao seu percentual mais baixo desde as manifesta&ccedil;&otilde;es de junho de 2013. Hoje Dilma, tem de acordo com esta mais nova pesquisa 36% de&nbsp; avalia&ccedil;&atilde;o &Oacute;TIMO e BOM. O percentual do eleitorado que reprova a forma de governar da presidente chega a 50%. Portanto dividido.</p>
+<p>
+	Estes dados devem estar deixando a c&uacute;pula do PT e do governo em estado de choque. Todo o mundo cient&iacute;fico sabe que governo que chega &agrave; elei&ccedil;&otilde;es com menos de 50% de BOM e &Oacute;TIMO, tende a ser derrotado.</p>
+<p>
+	Parece que os indicadores preocupantes da economia, a crise na Petrobr&aacute;s &nbsp;e o esc&acirc;ndalo da refinaria superfaturada de Pasadena est&atilde;o influenciando decisivamente nesta&nbsp; recente percep&ccedil;&atilde;o popular. A CPI de Pasadena caso prospere pode ser a pedra angular de comprometimento da reelei&ccedil;&atilde;o da presidente Dilma.</p>
+<p>
+	Caso o superfaturamento de Pasadena seja comprovado, este ser&aacute; o maior esc&acirc;ndalo de corrup&ccedil;&atilde;o do mundo. Esta ser&aacute; uma poderosa marca negativa que poder&aacute;, de forma fatal, se incrustar na presidente Dilma, haja vista que teria sido a mesma quem autorizou estas negocia&ccedil;&otilde;es.</p>
+<p>
+	O PT j&aacute; anunciou sua t&aacute;tica de a&ccedil;&atilde;o na CPI, ir&aacute; estender as investiga&ccedil;&otilde;es at&eacute; os tempos dos tucanos. Esta &eacute; uma a&ccedil;&atilde;o que visa colocar os principais opositores ao governo &nbsp;na defensiva e for&ccedil;ar um acordo de bastidores. Quanto mais perdurar este tema nos holofotes mais ser&aacute; corro&iacute;da a imagem da presidente&nbsp; Dilma. A quest&atilde;o &eacute;: o eleitor associar&aacute; este novo esc&acirc;ndalo ao PT?</p>
+<p>
+	Est&aacute; se configurando a din&acirc;mica do processo sucess&oacute;rio nacional. Parece que PT e PSDB tender&atilde;o a morrer abra&ccedil;ado durante toda esta luta sem tr&eacute;guas. Logicamente que a oposi&ccedil;&atilde;o jamais perderia a chance de fustigar o governo e a presidente Dilma. E o PT quer demonstrar que &ldquo;numa noite escura todos os gatos s&atilde;o pardos&rdquo;.</p>
+<p>
+	A quest&atilde;o &eacute;: saber&aacute; Eduardo Campos intervir neste debate com uma posi&ccedil;&atilde;o cristalina e que demarque claramente seu territ&oacute;rio com os dois principais polarizadores da pol&iacute;tica nacional? Caso Campos firme um campo claramente oposicionista e republicano, e venha a demonstrar que PT e PSDB t&ecirc;m raz&atilde;o um sobre o outro, neste debate sobre corrup&ccedil;&atilde;o, ent&atilde;o, a terceira via poder&aacute; se viabilizar em 2014 no Brasil.</p>
+<p>
+	Veja as informa&ccedil;&otilde;es sobre a &uacute;ltima pesquisa IBOPE/CNI, aqui:<a href="http://www.estadao.com.br/noticias/nacional,avaliacao-positiva-do-governo-dilma-cai-para-36-indica-cniibope,1145797,0.htm">http://www.estadao.com.br/noticias/nacional,avaliacao-positiva-do-governo-dilma-cai-para-36-indica-cniibope,1145797,0.htm</a></p>
+<p>
+	&nbsp;</p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2455]" href="/upload/arq_arquivo/641-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/641-60.jpg" width="93" height="60" style="margin-left:-16.5px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(3) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2455">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2455"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2455" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2455" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2455"/>
+        <input type="hidden" name="ID_PAGINA" value="2455"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>manoel alves (30 de março, 2014 - 00h40)</h2>
+            </div>
+            <p>
+                Meu nobre colega tenho dito em pequenas rodas que  há um saturação da polarização entre PT e PSDB.
+            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>RIBAMAR GONÇALVES PINHEIRO (30 de março, 2014 - 09h58)</h2>
+            </div>
+            <p>
+                ENGRANÇADO NÃO VEJO ESTE MESMO BLOGUEIRO FALANDO SOBRE O JULGAMENTO DO MENSALÃO DO PSDB TER VOLTADO PARA A 1º INSTANCIA, ANTES EU ERA LEITOR ASSIDUO DESTE BLOG, MAS VI QUE NAO TEM IMPARCIALIDADE NENHUMA, QUANDO É DO PT, DISCORRE SEMPRE COM DERROTA, EU QUERIA PEDIR FAÇA UM ARTIGO SOBRE ESTE JULGAMENTO... OS DOIS PESOS USADOS, OU NESTE BLOG O QUE DA EM CHICO NAO DA EM FRANCISCO.             </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Edir Veiga (05 de abril, 2014 - 06h26)</h2>
+            </div>
+            <p>
+                Ribamar, apesar de vc tentar colocar sua patrulha sobre mim, devo te dar as seguintes informações: já fiz, por duas vezes, análises sobre o mensalão, leia  neste blog. Já me manisfestei criticando em meu face o fato do STF ter usado dois pesos e duas medidas no caso do mensalão tucano de MG. Este blog reflete minhas opiniões. Não me submeto aos seus critérios apaixonados para emitir minhas opiniões. Sou doutor em ciência política e preso por este título, certo?            </p>
+        </div>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>29</div>
+            <div>mar</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=2014:+a+queda+de+Dilma+e+alerta+no+PT.&lang=&url=http%3A%2F%2Fmigre.me%2FiEBv0'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=2014%3A+a+queda+de+Dilma+e+alerta+no+PT.&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2FiEBv0&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2453"> O leviatã: Caixa pode quebrar lotéricas no Pará</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>23 de março, 2014 - 14h52</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <div>
+	<img src="/upload/arq_arquivo/640-400.jpg" width="400" /></div>
+<p>
+	Raimundo Faro em seu livro cl&aacute;ssico &ldquo; Os Donos do Poder&rdquo;&nbsp; busca explica&ccedil;&atilde;o para a trajet&oacute;ria contempor&acirc;nea no Brasil, do ponto de vista econ&ocirc;mico, social e pol&iacute;tico. A sua conclus&atilde;o &eacute; contundente: o Estado brasileiro, instalado aqui a partir de 1500 &eacute; o clone do Estado patrimonialista portugu&ecirc;s transposto mecanicamente.</p>
+<p>
+	Este Estado tem&nbsp; como caracter&iacute;stica seu car&aacute;ter parasit&aacute;rio em rela&ccedil;&atilde;o aos agentes ativos do mercado, ou seja, os empreendedores. O resultado &eacute; que o Brasil jamais conseguiu desenvolver at&eacute; a d&eacute;cada de 30 do s&eacute;culo passado, uma classe de&nbsp; empreendedores com capacidade de acumula&ccedil;&atilde;o de capital que fosse o suficiente para financiar, privadamente,&nbsp; a instala&ccedil;&atilde;o de ind&uacute;stria de base em nosso pa&iacute;s.</p>
+<p>
+	Logicamente que a partir de 1930, esta realidade mudou, o Estado veio a ser o agente que financiou a implanta&ccedil;&atilde;o do capitalismo industrial no Brasil e, nosso sistema econ&ocirc;mico j&aacute; nasceu sob um trip&eacute;: capital estatal, capital privado nacional e capital multinacional. Assim, quem financiou o parque industrial nacional foi o Estado a partir de 1930, atrav&eacute;s de recursos emprestados no exterior, materializando a famosa e antiga d&iacute;vida externa.</p>
+<p>
+	Este Estado patrimonialista, herdado da coroa portuguesa, foi aos poucos sendo desmontado em nosso pa&iacute;s. Hoje temos um Estado&nbsp; bastante racionalizado no plano federal e estadual e ainda desorganizado na esfera municipal. E &eacute; no plano local onde a sociedade civil mais materializa seu neo-patrimonialismo. Hoje &eacute; a sociedade que vem patrimonializando o Estado, ou seja, expropriando os recursos p&uacute;blicos. Logicamente, que ainda persistem ilhas de patrimonialismo de agentes p&uacute;blicos e privados em outras esferas de governo, a exemplo do recente esc&acirc;ndalo da Petrobr&aacute;s e do metr&ocirc; paulista.</p>
+<p>
+	Mas parece &nbsp;que no Estado patrimonialista ainda persistem &nbsp;segmentos da administra&ccedil;&atilde;o indireta. Entendamos o Estado Patrimonialista, como aquela institui&ccedil;&atilde;o que&nbsp; explora os agentes do mercado, sugando-lhe todas as energias, como se fosse um vampiro,&nbsp; deixando vulner&aacute;veis e heter&ocirc;nomos em rela&ccedil;&atilde;o ao agente p&uacute;blico.</p>
+<p>
+	Estou falando mais especificamente da rela&ccedil;&atilde;o entre a Caixa econ&ocirc;mica Federal e o segmento das Casas Lot&eacute;ricas. Est&aacute; em curso uma licita&ccedil;&atilde;o para abrir novas casas lot&eacute;ricas na regi&atilde;o metropolitana. J&aacute; est&aacute; publicada neste momento as licita&ccedil;&otilde;es para abertura de 20 novas Casas Lot&eacute;ricas em Bel&eacute;m e 19 em Ananindeua.</p>
+<p>
+	A Caixa comunicou ao Sindicato dos Lot&eacute;ricos que est&aacute; expandindo&nbsp; estes servi&ccedil;os para atender eficazmente&nbsp; seu mais novo cliente, a Prefeitura de Bel&eacute;m com seus&nbsp; 28 mil funcion&aacute;rios. E de quebra,&nbsp; a Caixa ampliaria seus servi&ccedil;os aos demais cidad&atilde;os.&nbsp; Acontece que esta pol&iacute;tica &eacute; casu&iacute;stica, particularista e falaciosa, uma vez que a Caixa n&atilde;o est&aacute; expandindo os servi&ccedil;os das Lot&eacute;ricas para bairros onde este servi&ccedil;o &eacute; inexistente ou insuficiente.</p>
+<p>
+	N&atilde;o, a Caixa est&aacute; abrindo licita&ccedil;&otilde;es para bairros e quarteir&otilde;es onde j&aacute; existe uma boa distribui&ccedil;&atilde;o deste servi&ccedil;o. Ou seja, na sua pol&iacute;tica mercantilista para atender a Prefeitura de Bel&eacute;m, a Caixa pode inviabilizar financeiramente a maioria do segmento lot&eacute;rico em Bel&eacute;m e Ananindeua.</p>
+<p>
+	A Caixa age como um verdadeiro leviat&atilde; faorista com o segmento lot&eacute;rico. Ela ganha por cada boleto quitado nas Lot&eacute;ricas R$ 1,90 (hum e noventa) e s&oacute; repassa ao titular da&nbsp; lot&eacute;rica R$ 0,37 (trinta e sete centavos). Nenhuma loteria, quando se instala pode instalar mais de duas m&aacute;quinas, da&iacute; a origem das enormes filas nas lot&eacute;ricas.</p>
+<p>
+	Pois bem, parece que a Caixa tamb&eacute;m prejudica mais dois segmentos: o segmento banc&aacute;rio, que ainda n&atilde;o percebeu que a tend&ecirc;ncia &eacute; estagnar novos concursos para as ag&ecirc;ncias da Caixa, pois o segmento lot&eacute;rico faz grande parte do trabalho rotineiro, a ganhos enormes para a Caixa e com isso, o segmento banc&aacute;rio da caixa deve ir aos poucos diminuindo no tempo.</p>
+<p>
+	Outro segmento que est&aacute; sofrendo uma competi&ccedil;&atilde;o desleal e predat&oacute;ria, e parece n&atilde;o perceber, s&atilde;o os demais bancos, pois a Caixa ao explorar o ramo lot&eacute;rico, tende a&nbsp; ganhar mercado, auferir enormes lucros com a subsequente diminui&ccedil;&atilde;o do faturamento de outros agentes financeiros &agrave;s custas do dumping social, ao contribuir indiretamente para os baix&iacute;ssimos sal&aacute;rios dos funcion&aacute;rios das lot&eacute;ricas.</p>
+<p>
+	Parece claro, que a Caixa se comporta como um mastodonte estatal a sugar um segmento de mercado que &eacute; respons&aacute;vel por muitos empregos em nosso estado e na regi&atilde;o metropolitana, em particular. Esta pol&iacute;tica extorsiva da Caixa se reflete no sal&aacute;rios m&iacute;nimo dos funcion&aacute;rios das lot&eacute;ricas.&nbsp; Assim a Caixa fatura mais, &agrave;s custas dos empregos dos banc&aacute;rios, da competi&ccedil;&atilde;o predat&oacute;ria no mercado financeiro, dos baixos sal&aacute;rios dos funcion&aacute;rios das lot&eacute;ricas e, neste momento pode levar a bancarrota grande parte do segmento lot&eacute;rico da capital e de Ananindeua.</p>
+<p>
+	Parece que a Caixa est&aacute; materializando o monstro patrimonialista Estatal narrado por Faoro, ela suga os agentes do mercado deixando-os an&ecirc;micos e, podem&nbsp; quebrar. E assim, a Caixa&nbsp; decide por uma pol&iacute;tica de expans&atilde;o de lot&eacute;ricas, sem planejamento republicano visando o cidad&atilde;o. N&atilde;o, a Caixa est&aacute; criando mais 39 Casas Lot&eacute;ricas, em &aacute;reas onde estes servi&ccedil;os j&aacute; existem, em detrimento de bairros carentes deste servi&ccedil;o: tudo na dire&ccedil;&atilde;o e na busca de 28&nbsp; mil funcion&aacute;rios da prefeitura de Bel&eacute;m.</p>
+<p>
+	&nbsp;</p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2453]" href="/upload/arq_arquivo/640-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/640-60.jpg" width="60" height="68" style="margin-left:0px;margin-top:-4px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(1) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2453">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2453"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2453" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2453" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2453"/>
+        <input type="hidden" name="ID_PAGINA" value="2453"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>Priscilla Miranda (23 de março, 2014 - 16h40)</h2>
+            </div>
+            <p>
+                O mesmo funciona com o BB e os Correios!
+Essa terceirização prejudica tanto o processo de negociação salarial desses bancos, visto que não é interessante aos banqueiros oferecer um bom reajuste para finalizar a greve, visto que Boa parte dos serviços não param durante a greve, e atrapalha a valorização dos próprios funcionários das lotéricas/ Correios, que não ganham a mais pelos serviços extras que lhe são atribuídos, "mais valia" e se grevarem são demitidos...
+e por fim, e não menos importante, os prejuízos nos casos de assalto são de inteira responsabilidade das empresas que prestam o serviço! As movimentações bancárias aumentam muito o fluxo de caixa desses estabelecimentos, que não dispõe de todos os aparatos de segurança ofertados por uma agência bancária! Isso diminui a segurança dos prestadores e dos clientes!            </p>
+        </div>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>23</div>
+            <div>mar</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=O+leviatã:+Caixa+pode+quebrar+lotéricas+no+Pará&lang=&url=http%3A%2F%2Fmigre.me%2FizIqj'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=O+leviat%C3%A3%3A+Caixa+pode+quebrar+lot%C3%A9ricas+no+Par%C3%A1&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2FizIqj&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2452"> 2014:  SECTARISMO,  AGENDA NEGATIVA E TERCEIRA VIA</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>23 de março, 2014 - 07h00</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <div>
+	<img src="/upload/arq_arquivo/639-400.jpg" width="400" /></div>
+<p>
+	Domingo &eacute; um bom dia para percebermos o grau de polariza&ccedil;&atilde;o pol&iacute;tica que est&aacute; em curso no Par&aacute;, no contexto da sucess&atilde;o estadual que se aproxima. N&atilde;o precisa ser pitonisa para saber que estas ser&atilde;o as elei&ccedil;&otilde;es mais sectarizadas da hist&oacute;ria pol&iacute;tica recente&nbsp; em nosso estado.</p>
+<p>
+	Os ataques envolvendo&nbsp; a malversa&ccedil;&atilde;o dos recursos p&uacute;blicos, ataques diretos de corrup&ccedil;&atilde;o e insinua&ccedil;&otilde;es de caminhos patrimonialistas no uso da m&aacute;quina p&uacute;blica est&atilde;o presentes, nas p&aacute;ginas centrais e nos editoriais dos dois maiores grupos de comunica&ccedil;&atilde;o de nosso estado, e que sintetizam os interesses das duas macro coliga&ccedil;&otilde;es beligerantes: PSDB e PMDB.</p>
+<p>
+	A pol&iacute;tica paraense tem um percurso bipolar e sect&aacute;rio&nbsp; desde a inaugura&ccedil;&atilde;o da Rep&uacute;blica em nosso pa&iacute;s em 1889. Na Rep&uacute;blica Velha, eram Lauristas e Lemistas. Depois da Revolu&ccedil;&atilde;o de 1930, eram Barata e Paulo Maranh&atilde;o. Em seguida, Jarbas versus Alacid, durante a Ditadura. Parece que agora, retorna-se a velha batalha ultra sect&aacute;ria, sempre no entorno do espectro centrista da pol&iacute;tica, envolvendo&nbsp; PSDB e PMDB. &nbsp;A esquerda jamais polarizou a disputa pol&iacute;tica no Par&aacute;, comandando o executivo estadual, por mais de uma elei&ccedil;&atilde;o, a exemplo do governo Ana J&uacute;lia.</p>
+<p>
+	Este modelo de disputa &eacute; antigo e ultrapassado. Estes atores, hoje centrais da pol&iacute;tica paraense, talvez possam imaginar que a sociedade brasileira do s&eacute;culo XXI ainda seja a mesma da metade&nbsp; do s&eacute;culo passado. A elei&ccedil;&otilde;es de 1996 deveria ter dado uma li&ccedil;&atilde;o em toda a classe pol&iacute;tica paraense, mas este aprendizado n&atilde;o aconteceu.</p>
+<p>
+	A maioria dos blogs se caracterizam, ou por serem mais jornal&iacute;sticos do que anal&iacute;tico, ou por j&aacute; estarem posicionados no entorno das duas macro coliga&ccedil;&otilde;es. Estas conformam os campo de disputa, at&eacute; agora bi polarizado: situa&ccedil;&atilde;o versus oposi&ccedil;&atilde;o. Parece que a m&iacute;dia impressa e a virtual ainda est&atilde;o desvinculados de uma popula&ccedil;&atilde;o, majoritariamente cr&iacute;tica, que se instala dentro dos grandes centros urbanos, e que exorcizam o modelo de disputa pol&iacute;tica centrada&nbsp; em ataques despolitizados e fundados em acusa&ccedil;&atilde;o m&uacute;tua.</p>
+<p>
+	Nossas elites pol&iacute;ticas ainda fazem pol&iacute;tica&nbsp; do curto prazo e n&atilde;o encaixam abordagens pertinentes nas pesquisas quantitativas e qualitativas que mandam realizar de tempos em tempos, talvez de quatro em quatro anos. E normalmente, estes question&aacute;rios, constru&iacute;dos a partir de interesses imediatos, servem apenas como&nbsp; b&uacute;ssola nas elei&ccedil;&otilde;es. Assim, nossos atores pol&iacute;ticos n&atilde;o percebem que a popula&ccedil;&atilde;o exige uma nova forma de fazer&nbsp; pol&iacute;tica.</p>
+<p>
+	Eu posso estar errado, mas se nossa cidade estiver mudada, mesmo, &nbsp;este tipo de disputa pol&iacute;tica ser&aacute; amplamente rejeitada, principalmente se emergir uma terceira via eleitoral, com for&ccedil;a de uma coliga&ccedil;&atilde;o partid&aacute;ria, que venha a se diferenciar do modelo de disputa pol&iacute;tica e eleitoral que est&aacute; sendo proposta por PMDB e PSDB.</p>
+<p>
+	Sem d&uacute;vida nenhuma, uma elei&ccedil;&atilde;o, no contexto de reelei&ccedil;&atilde;o de um governador ser&aacute; sempre plebiscit&aacute;ria, e como tal, o mandat&aacute;rio de plant&atilde;o estar&aacute; na &ldquo;berlinda&rdquo;. Ent&atilde;o a disputa sempre ocorrer&aacute;, a quest&atilde;o &eacute;, como se faz esta disputa com uma a&ccedil;&atilde;o pol&iacute;tica qualificada? Este modelo de disputa baseada na acusa&ccedil;&atilde;o m&uacute;tua de corrup&ccedil;&atilde;o, s&oacute; faz diminuir a estatura da a&ccedil;&atilde;o pol&iacute;tica, dos partidos dos pol&iacute;ticos e da democracia.</p>
+<p>
+	Por que&nbsp; situa&ccedil;&atilde;o e oposi&ccedil;&atilde;o n&atilde;o travam esta disputa no campo da avalia&ccedil;&atilde;o das pol&iacute;ticas p&uacute;blicas, dos erros e acertos do governo de plant&atilde;o. L&oacute;gico, o governo maximizando seus acertos e a oposi&ccedil;&atilde;o maximizando os erros ou omiss&atilde;o do governo incumbente? Este tipo de disputa elevaria o status da a&ccedil;&atilde;o pol&iacute;tica, e como tal, de toda a classe pol&iacute;tica.</p>
+<p>
+	Posso estar redondamente enganado em minhas proje&ccedil;&otilde;es mas, &nbsp;&nbsp;se este modelo de disputa pol&iacute;tica instalado at&eacute; o presente momento se agudizar, como creio que de fato acontecer&aacute;, tucanos e sobrancelhudos morrer&atilde;o abra&ccedil;ados no contexto de uma terceira via propositiva e que venha&nbsp; ocupar um enorme v&aacute;cuo deixado pela situa&ccedil;&atilde;o e oposi&ccedil;&atilde;o a partir de um modelo de competi&ccedil;&atilde;o pol&iacute;tica fundada na&nbsp; destrui&ccedil;&atilde;o moral m&uacute;tua.</p>
+<p>
+	Toda a popula&ccedil;&atilde;o eleitoral j&aacute; sabe que n&atilde;o existe santo em pol&iacute;tica. Na vida real, nenhum grande partido brasileiro est&aacute; isento de manchas deixadas pela corrup&ccedil;&atilde;o. Ent&atilde;o eu perguntaria, por que os maiores atores pol&iacute;ticos das elei&ccedil;&otilde;es no Par&aacute; insistem na desqualifica&ccedil;&atilde;o moral m&uacute;tua? A popula&ccedil;&atilde;o tender&aacute;, na presen&ccedil;a de uma terceira via com viabilidade eleitoral, a abandonar aqueles que travam a pol&iacute;tica da baixaria.</p>
+<p>
+	Tenho dito.</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2452]" href="/upload/arq_arquivo/639-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/639-60.jpg" width="60" height="64" style="margin-left:0px;margin-top:-2px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(5) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2452">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2452"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2452" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2452" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2452"/>
+        <input type="hidden" name="ID_PAGINA" value="2452"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>Mazone (23 de março, 2014 - 11h29)</h2>
+            </div>
+            <p>
+                Nós temos opção para terceira via?e quem poderia nos ajudar a fazer o Pará brilhar o tanto quanto merece.            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>j. branches (23 de março, 2014 - 16h05)</h2>
+            </div>
+            <p>
+                Se,as vias que ai estao,ja nao agradam gregos e nem troianos...entao seria a hora das mulheres mostrarem seu valor...habilitem-se!            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>MARICELIA LOPES (23 de março, 2014 - 19h48)</h2>
+            </div>
+            <p>
+                Caro Edir Veiga, é exatamente essa terceira via que vai fazer a diferença!!!!!!Concórdia do Pará também tem essa árdua beligerância entre PSDB e PT, e somente uma terceira via, para contornar esses jogos de interesses que só tendem a retardar o desenvolvimento do município!!!!! Um forte abraço!!!!Maricelia Lopes            </p>
+        </div>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>23</div>
+            <div>mar</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=2014:++SECTARISMO,++AGENDA+NEGATIVA+E+TERCEIRA+VIA&lang=&url=http%3A%2F%2Fmigre.me%2FizIIG'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=2014%3A++SECTARISMO%2C++AGENDA+NEGATIVA+E+TERCEIRA+VIA&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2FizIIG&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2451"> BRASIL: DE PARTIDOS, REPÚBLICA E CORRUPÇÃO</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>16 de março, 2014 - 06h46</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <div>
+	<img src="/upload/arq_arquivo/638-400.jpg" width="400" /></div>
+<p>
+	&nbsp;</p>
+<p>
+	Definitivamente podemos afirmar que ainda n&atilde;o temos partidos &nbsp;autenticamente republicanos no Brasil.&nbsp; Esta afirma&ccedil;&atilde;o adv&eacute;m da frouxid&atilde;o com que&nbsp; estas organiza&ccedil;&otilde;es pol&iacute;ticas&nbsp; recrutam seus membros. Na verdade, seriam os partidos, como selecionadores e formadores de futuras elites pol&iacute;ticas que deveriam, n&atilde;o s&oacute; recrutar novos membros, mas buscar socializ&aacute;-los dentro dos preceitos de que o Estado&nbsp; &eacute; &nbsp;res p&uacute;blica ou coisa p&uacute;blica, atrav&eacute;s da forma&ccedil;&atilde;o continuada e do exerc&iacute;cio de um r&iacute;gido estatuto contra a corrup&ccedil;&atilde;o e o peculato.</p>
+<p>
+	Nossa desventura antirrepublicana, segundo &ldquo;MURILO DE CARVALHO&rdquo;, come&ccedil;a por volta de 1837 quando, efetivamente, nascem os partidos conservador&nbsp; e liberal no Brasil. Estes partidos agrupavam dois grupos pol&iacute;ticos olig&aacute;rquicos e a diverg&ecirc;ncia central era se o Estado seria centralizado ou descentralizado politicamente.</p>
+<p>
+	Estes partidos imperiais mantinham rela&ccedil;&otilde;es tipicamente clientel&iacute;stica com os governos e, em vez de pensarem o Brasil e suas prov&iacute;ncias, pensavam em como conseguir&nbsp; recursos p&uacute;blicos para atender demandas privadas de suas bases pelo interior do Pa&iacute;s. Em s&iacute;ntese, estes partidos incorporaram membros dos cl&atilde;s parentais da sociedade para interagirem com os Estados.</p>
+<p>
+	Neste momento, segundo &ldquo;CARVALHO FRANCO, &nbsp;a popula&ccedil;&atilde;o brasileira estava em plena g&ecirc;nese. A miscigena&ccedil;&atilde;o produzia uma classe de brancos-pardos, pobres e livres que viviam na&nbsp; depend&ecirc;ncia, como colonos, agregados, &ldquo;protegidos&rdquo; e a servi&ccedil;o do grande latif&uacute;ndio. A produ&ccedil;&atilde;o da riqueza era executada pelos escravos.</p>
+<p>
+	Os colonos agregados interagiam com os latifundi&aacute;rios atrav&eacute;s da ro&ccedil;a, do fiado e da obedi&ecirc;ncia cega. O sistema pol&iacute;tico parlamentarista era materializado pelo imperador, que escolhia o Primeiro Ministro, &nbsp;depois, &nbsp;o parlamento acatava e &ldquo;providenciava&rdquo;&nbsp; elei&ccedil;&otilde;es de carta marcada e operacionada pelo voto de cabresto.</p>
+<p>
+	No Brasil da Primeira Rep&uacute;blica &nbsp;t&iacute;nhamos, efetivamente, &nbsp;os partidos &uacute;nicos de cada Prov&iacute;ncia. A comiss&atilde;o de Verifica&ccedil;&atilde;o de Poderes, s&oacute; permitia que se elegesse deputado que escrevesse na cartilha do governador e do presidente. Os Presidentes da Rep&uacute;blica Velha elegeram todos os seus sucessores. N&atilde;o havia competi&ccedil;&atilde;o fundada na participa&ccedil;&atilde;o popular. A competi&ccedil;&atilde;o era intra-olig&aacute;rquica. S&oacute; votavam 1%&nbsp; da popula&ccedil;&atilde;o.</p>
+<p>
+	Os primeiros anos da Revolu&ccedil;&atilde;o de 1930 foram de paralisia pol&iacute;tica, devida &agrave; intestina luta dos grupos pol&iacute;ticos pelo controle do governo. A popula&ccedil;&atilde;o estava fora deste jogo pol&iacute;tico. Mesmo a Revolu&ccedil;&atilde;o Constitucionalista de 1932 e a Constituinte de 1933, n&atilde;o deixaram de ser um jogo entre os grupos olig&aacute;rquicos.</p>
+<p>
+	Entre 1937, surge o Estado Novo, como s&iacute;ntese da ideia de que o Brasil n&atilde;o poderia superar o controle olig&aacute;rquico estadual do voto atrav&eacute;s daquela democracia liberal de fachada. Assim tivemos entre 1937 e 1945 a Ditadura do Estado Novo, que&nbsp; iniciou a constru&ccedil;&atilde;o do Brasil Moderno, atrav&eacute;s da pol&iacute;tica de industrializa&ccedil;&atilde;o substitutiva de importa&ccedil;&atilde;o, deu a resposta &agrave; crise do crash da Bolsa de Nova York, e &agrave; implos&atilde;o da economia brasileira baseada na agricultura de exporta&ccedil;&atilde;o. Um latifundi&aacute;rio, chamado Get&uacute;lio Vargas inaugura o ciclo industrializador do Brasil, que s&oacute; se finalizaria por volta de 1988.</p>
+<p>
+	Em 1946 &eacute; inaugurada a Primeira Rep&uacute;blica com participa&ccedil;&atilde;o popular no Brasil. Neste momento temos 16% da popula&ccedil;&atilde;o votando. Legalizam-se partidos com leg&iacute;timas aspira&ccedil;&otilde;es populares como o PCB de Prestes, o PSP de Ademar de Barros e o PTB, com influ&ecirc;ncia de Vargas, mas assentado nos sindicatos urbanos.</p>
+<p>
+	Esta rep&uacute;blica &nbsp;emergiu condenada porque nasceu durante a guerra fria entre Estados Unidos e Uni&atilde;o Sovi&eacute;tica. Neste momento o povo urbano e rural chegaram &agrave;s ruas exigindo direitos sociais. Mas neste momento, passeatas, greves e ocupa&ccedil;&otilde;es eram visto pelos EUA como sin&ocirc;nimo de comunismo e socialismo. Assim esta rep&uacute;blica com 18 anos de exist&ecirc;ncia foi sepultada em 1964. Neste momento 22% da popula&ccedil;&atilde;o votavam.</p>
+<p>
+	A popula&ccedil;&atilde;o at&eacute; este momento, ainda mantinha rela&ccedil;&atilde;o tipicamente clientel&iacute;stica com a classe pol&iacute;tica. Os partidos pol&iacute;ticos, nascidos a partir do Estado, PSD e PTB, associados &agrave; UDN, que foi constru&iacute;da a partir dos grandes comerciantes urbanos, nada tinham de compromisso republicano. Os recursos p&uacute;blicos pouco chegavam &agrave;s periferias das grandes cidades e aos interiores de nosso pa&iacute;s. No norte e nordeste, a troca pragm&aacute;tica do voto, e o controle do voto pelo cabresto, ainda foram uma realidade at&eacute; os anos de 1970. Tanto a Ditadura Vargas como a Ditadura Militar jamais importunaram o latif&uacute;ndio.</p>
+<p>
+	Com a redemocratiza&ccedil;&atilde;o em 1985 e a nova constitui&ccedil;&atilde;o de 1988 inaugurou-se a Segunda Rep&uacute;blica com participa&ccedil;&atilde;o popular do Brasil.&nbsp; Com as amplas liberdades pol&iacute;ticas vieram &agrave; tona, as not&iacute;cias sobre a promiscuidade entre Empreendedores, Pol&iacute;ticos e a alta tecnocracia do Estado brasileiro. Hoje, apesar de nosso Estado Nacional estar mais publicizado e controlado, mesmo assim, ainda temos alto &iacute;ndice de desvio de recursos p&uacute;blicos, em dire&ccedil;&atilde;o aos caixas 2 e em dire&ccedil;&atilde;o aos bolsos particulares.</p>
+<p>
+	Segundo estimativa mais otimista, nunca o Estado republicano perde menos de 40 bilh&otilde;es de reais/ano para a praga da corrup&ccedil;&atilde;o e o peculato. Periodicamente assistimos esc&acirc;ndalos envolvendo desvio de recursos p&uacute;blicos. Por&eacute;m, os partidos deixam ao Minist&eacute;rio P&uacute;blico, &agrave; Pol&iacute;cia Federal, &agrave; ABIN e &agrave; imprensa a tarefa de lutar contra este mal p&uacute;blico.</p>
+<p>
+	Em s&iacute;ntese, os partidos pol&iacute;ticos n&atilde;o tomam nenhuma atitude de curto ou de longo prazo contra candidatos e pol&iacute;ticos corruptos. Os partidos deveriam fazer r&iacute;gido controle de pessoas que se candidatassem a cargos p&uacute;blicos, fossem eles eletivos ou comissionados. Os partidos deveriam combater vigorosamente os pol&iacute;ticos com mandato que estivessem envolvidos em falcatruas.</p>
+<p>
+	Mas nosso partidos&nbsp; s&atilde;o organiza&ccedil;&otilde;es de pessoa jur&iacute;dica privada e seus mecanismos de controle interno s&atilde;o desenhados pela pr&oacute;pria c&uacute;pula partid&aacute;ria, no momento de sua funda&ccedil;&atilde;o. Assim, normalmente, quem tem acesso aos recursos de poder s&atilde;o os chefes partid&aacute;rios, e s&atilde;o eles que normalmente comandam os acordos &nbsp;antirrepublicanos dentro do legislativo, do executivo e da alta tecnocracia na esfera nacional, estadual e municipal.</p>
+<p>
+	Nossos partidos, atavicamente, continuam &nbsp;a ser ferramentas de interesses, mais privados do que p&uacute;blicos. A complac&ecirc;ncia com a corrup&ccedil;&atilde;o &eacute; um fato, pois come&ccedil;a de cima para baixo. Dentro destes partidos todos sabem de tudo.&nbsp; O militante sabe do rabo sujo do chefe ou l&iacute;der que lhes servem de exemplo. Assim nossos partidos assumem quase o perfil de grupos mafiosos.</p>
+<p>
+	Somado &agrave; g&ecirc;nese patrimonialista de nossos partidos pol&iacute;ticos, ainda temos o sistema pol&iacute;tico que induz &agrave; corrup&ccedil;&atilde;o atrav&eacute;s do desenho do sistema eleitoral e partid&aacute;rio. O voto proporcional em lista aberta, a permissividade para a cria&ccedil;&atilde;o de novos partidos, o fundo partid&aacute;rio, o hor&aacute;rio na TV e o financiamento &nbsp;privado de campanha, &nbsp;comp&otilde;em um sistema que induz o pragmatismo e a corrup&ccedil;&atilde;o.</p>
+<p>
+	A equa&ccedil;&atilde;o &eacute; simples. Quem tem mais recursos financeiros tem mais chance de se eleger. Os empres&aacute;rios financiam candidatos ao executivo e ao legislativo com maior chance de vit&oacute;ria. Como empres&aacute;rio n&atilde;o vive de filantropia, o eleito est&aacute; obrigado a devolver estes recursos em forma de obras, conv&ecirc;nios e emendas parlamentares. As licita&ccedil;&otilde;es fraudulentas s&atilde;o uma necessidade extrema para que o pol&iacute;tico pague seu d&eacute;bito com os financiadores.</p>
+<p>
+	Dentro deste sistema de toma l&aacute;, d&aacute; c&aacute;, &eacute; necess&aacute;rio uma complexa rede de corrup&ccedil;&atilde;o que envolve&nbsp; pol&iacute;ticos, funcion&aacute;rios p&uacute;blicos, secret&aacute;rios de&nbsp; governo, Ministros e empres&aacute;rios. O resultado &nbsp;&eacute; que bilh&otilde;es de reais s&atilde;o perdido dentro deste complexa e tortuosa engenharia de um crime que &eacute; induzido pelo pr&oacute;prio desenho institucional do sistema pol&iacute;tico brasileiro.</p>
+<p>
+	Pol&iacute;ticos s&eacute;rios, partidos que nascem com boas inten&ccedil;&otilde;es ficam num dilema permanente: ou entram no sistema ou n&atilde;o ter&atilde;o chances de disputar, em igualdade de condi&ccedil;&otilde;es, os poderes executivos e legislativos. Por certo deve ter honrosas exce&ccedil;&otilde;es, mas a regra &eacute; que todos s&atilde;o engolidos pelo modelo institucional brasileiro.</p>
+<p>
+	Deve-se ressaltar que onde existe corrup&ccedil;&atilde;o h&aacute; corruptores e corrompidos. Em sociedades desiguais e pobres, s&atilde;o o l&oacute;cus ideais para que propostas indecentes, como aquelas corruptas, tenham grande oportunidade de florescer. A compra do voto, descarado ou disfar&ccedil;ada, s&oacute; &eacute; poss&iacute;vel quando &nbsp;parte da popula&ccedil;&atilde;o est&aacute; fragilizada economicamente. A &eacute;tica e a moral s&oacute; podem florescer se existirem &nbsp;bases econ&ocirc;micas e sociais para servirem de alicerce.</p>
+<p>
+	Portanto, SOMENTE UMA REFORMA POL&Iacute;TICA QUE CONTEMPLE: MAIOR RIGIDEZ &Agrave; CRIA&Ccedil;&Atilde;O DE NOVOS PARTIDOS. FIM DAS COLIGA&Ccedil;&Otilde;ES EM ELEI&Ccedil;&Otilde;ES PROPORCIONAIS. FINANCIAMENTO P&Uacute;BLICO DE CAMPANHA. SISTEMA &nbsp;ELEITORAL PROPORCIONAL DE LISTA FECHADA. CONTROLE EXTERNO DO FUNCIONAMENTO PARTID&Aacute;RIO PARA GARANTIR A PARTICIPA&Ccedil;&Atilde;O DOS FILIADOS ATRAV&Eacute;S DE PR&Eacute;VIAS NAS ESCOLHAS DE CANDIDATURAS MAJORIT&Aacute;RIAS E PROPORCIONAIS, poderiam aumentar a racionalidade de nosso sistema eleitoral e partid&aacute;rio,&nbsp; e contribuir para que a rep&uacute;blica vire um fazer cotidiano e seja incorporada &agrave; cultura pol&iacute;tica nacional.</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2451]" href="/upload/arq_arquivo/638-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/638-60.jpg" width="119" height="60" style="margin-left:-29.5px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(1) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2451">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2451"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2451" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2451" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2451"/>
+        <input type="hidden" name="ID_PAGINA" value="2451"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>RAIMUNDO OLIVEIRA (17 de março, 2014 - 19h58)</h2>
+            </div>
+            <p>
+                CARO PROFESSOR, ESTE TEXTO É MUITO OPORTUNO. PUBLIQUEI-O EM MEU BLOG.
+www.professrraimundooliveira.blogspot.com            </p>
+        </div>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>16</div>
+            <div>mar</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=BRASIL:+DE+PARTIDOS,+REPÚBLICA+E+CORRUPÇÃO&lang=&url=http%3A%2F%2Fmigre.me%2Fimk1k'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=BRASIL%3A+DE+PARTIDOS%2C+REP%C3%9ABLICA+E+CORRUP%C3%87%C3%83O&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2Fimk1k&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                    </div>
+        <div class="paginacao">
+            <div class="Paginacao">
+            <!--         link Página Anterior -->
+                    <a class="left" href="/index/index/page/9"></a>
+                &nbsp;&nbsp;
+
+        <!--         Paginas Numeradas -->
+                                    <a href="/index/index/page/6" class="Num">6</a>
+                                                <a href="/index/index/page/7" class="Num">7</a>
+                                                <a href="/index/index/page/8" class="Num">8</a>
+                                                <a href="/index/index/page/9" class="Num">9</a>
+                                                <a href="/index/index/page/10" class="NumMarcado">10</a>
+                                                <a href="/index/index/page/11" class="Num">11</a>
+                                                <a href="/index/index/page/12" class="Num">12</a>
+                                                <a href="/index/index/page/13" class="Num">13</a>
+                                                <a href="/index/index/page/14" class="Num">14</a>
+                                                <a href="/index/index/page/15" class="Num">15</a>
+                            &nbsp;&nbsp;
+
+        <!--         Próximas Página -->
+
+        <a class="right" href="/index/index/page/11"></a>
+
+
+    </div>        </div>
+    </div>
+    <div class="right">
+    <div class="count_redes">
+        <div class="twitter">
+            <div>
+                <a  href="https://twitter.com/share" class="twitter-share-button" data-url="http://www.bilhetim.com.br" data-via="felipecslima">Tweet</a>
+                <script>!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0];if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src="//platform.twitter.com/widgets.js";fjs.parentNode.insertBefore(js,fjs);}}(document,"script","twitter-wjs");</script>
+
+            </div>
+            <img src="/imagem/site/lateral_direita_twitter_topo.jpg"><br/>
+        </div>
+        <div class="facebook">
+            <div>
+                <div style="border: medium none;height: 25px;margin-left: -2px;margin-top: 38px;overflow: hidden;width: 83px;" class="fb-like" data-href="http://www.bilhetim.com.br/" data-send="false" data-layout="button_count" data-width="83" data-show-faces="false"></div>
+            </div>
+            <img src="/imagem/site/lateral_direita_facebook_topo.jpg">
+        </div>
+    </div>
+<!--    <img src="/imagem/site/label_video.gif" alt="" /><br/><br/>
+    <iframe width="314" height="236" src="http://www.youtube.com/embed/dYwLBaqWdhs" frameborder="0" allowfullscreen></iframe>-->
+    <div class="bilhetim">
+        <h2></h2>
+        <img src="/imagem/site/caricatura.gif"/>
+        <p>
+            Este Blog é um espaço de informação sintética sobre fatos políticos Nacional e estadual e sobre a vida da comunidade da UFPA. 
+            Quem quiser acompanhar ensaios, artigos, debates políticos e acadêmicos deve
+            acessar <a href="/institucional/artigos/">aqui</a>.   
+        </p>
+        <br/>
+
+        <div class="clear"></div>
+    </div>
+    <div class="tema">
+    <h2></h2>
+                <a href="/institucional/temas/manter/true/ID_TAG/8" class="a4">Política</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/803" class="a1">eleições</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/2" class="a0"> Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/31" class="a0">Belém</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/792" class="a1">Pesquisa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/789" class="a0">Pesquisas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/801" class="a1">Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/799" class="a1">Ananindeua</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/781" class="a1">Brasil</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/785" class="a0">Política Internacional</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/807" class="a1">Greve</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/798" class="a0">PT</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/784" class="a1">Blog</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/879" class="a1">Resultado</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/788" class="a1">UFPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/786" class="a0">Europa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/603" class="a1">Universidades</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/796" class="a0">Candidatos</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/810" class="a1">Mensalão</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/828" class="a0">Recife</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/780" class="a0">Politica Brasil</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/797" class="a1">Partidos</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/787" class="a1">EUA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/889" class="a1">Debate</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/184" class="a1">Pará</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/833" class="a1">Lula</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/849" class="a0">Investigação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/819" class="a0">Reitor</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/836" class="a0">São Paulo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/852" class="a1">Projeto</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/886" class="a0">Governo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/855" class="a1">Encontro Internacional</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/825" class="a1">PSOL</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/893" class="a1">Horário Eleitoral</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/829" class="a1">Porto Alegre</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/845" class="a0">Opinião Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/666" class="a1">Alianças</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/802" class="a1">Código Florestal</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/821" class="a0">Protesto feminino</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/888" class="a0">Radicais</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/857" class="a1">Edmilson</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/106" class="a0">Férias</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/834" class="a1">Aliança Política</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/884" class="a0">Universidade</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/804" class="a1">Educação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/859" class="a1">Evento</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/875" class="a0">Inelegíveis</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/812" class="a0">Jordy</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/897" class="a0">UEPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/762" class="a1">Campanhas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/815" class="a1">Homens</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/865" class="a1">Ambiente</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/882" class="a1">Religião</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/800" class="a1">Copa 2014</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/868" class="a1">Portal da Amazônia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/822" class="a1">Serra</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/839" class="a1">Brasília</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/871" class="a1">Sites</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/790" class="a1">Marketing Político</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/842" class="a1">Renúncia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/858" class="a1">Crise</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/874" class="a1">Maluf</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/793" class="a1">PMDB</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/811" class="a1">CPI</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/861" class="a1">Denúncia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/877" class="a1">Aquecimento Global</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/896" class="a1">GOIANÉSIA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/814" class="a1">Emprego</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/832" class="a1">Rio de Janeiro</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/848" class="a1">Comemoração</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/864" class="a1">ONGs</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/881" class="a1">Ministro da saúde</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/817" class="a1">Real</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/835" class="a1">Ceará</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/851" class="a1">Ana Júlia Carepa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/867" class="a1">Disputa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/885" class="a1">Maneschy</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/838" class="a1">Fortaleza</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/854" class="a1">Medicina</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/870" class="a1">Fragmentação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/805" class="a1">Vestibular</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/824" class="a1">Paraná</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/841" class="a1">Helder</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/873" class="a1">Haddad</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/892" class="a1">Telefonia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/844" class="a1">Ficha Limpa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/860" class="a1">ONU</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/876" class="a1">Rio + 20</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/895" class="a1">São Domingos do Capim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/795" class="a1">Capanema</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/813" class="a1">Crítica</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/831" class="a1">Chico</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/847" class="a1">Bispo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/863" class="a1">Econimia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/898" class="a1">Marituba</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/816" class="a1">Economia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/850" class="a1">Perillo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/866" class="a1">Castanhal</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/820" class="a1">Rio Grande do Sul</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/837" class="a1">Acusação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/853" class="a1">Marabá</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/869" class="a1">Dudu</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/887" class="a1">Corrupção</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/823" class="a1">Familismo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/840" class="a1">ALEPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/856" class="a1">Escola Bosque</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/872" class="a1">Hackers</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/890" class="a1">Poliítica</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/94" class="a1">entrevista</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/791" class="a1">PSDB</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/809" class="a1">Egito</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/827" class="a1">PSTU</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/843" class="a1">Candidatura</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/894" class="a1">Pequisa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/593" class="a1">Informática</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/794" class="a1">Salinas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/830" class="a1">Ficha Suja</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/846" class="a1">Igreja</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/862" class="a1">Suestentabilidade</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/878" class="a1">OAB</a>
+    </div>    <script>
+    $(function(){
+        $("#PERIODO").change(function(){
+            $("#FRM_ARQUIVO").submit();
+        });
+    });
+</script>
+<div class="arquivo">
+    <h2></h2>
+    <form action="/institucional/periodo/manter/true" method="post" id="FRM_ARQUIVO" name="FRM_ARQUIVO">
+        <select name="PERIODO" id="PERIODO"> 
+            <option>Selecione o periodo</option>
+                            <optgroup label="2016">
+                                            <option value="10#2016">outubro</option>
+                                            <option value="9#2016">setembro</option>
+                                            <option value="5#2016">maio</option>
+                                            <option value="4#2016">abril</option>
+                                            <option value="3#2016">março</option>
+                                            <option value="2#2016">fevereiro</option>
+                                    </optgroup>
+                            <optgroup label="2015">
+                                            <option value="12#2015">dezembro</option>
+                                            <option value="11#2015">novembro</option>
+                                            <option value="10#2015">outubro</option>
+                                            <option value="9#2015">setembro</option>
+                                            <option value="8#2015">agosto</option>
+                                            <option value="7#2015">julho</option>
+                                            <option value="5#2015">maio</option>
+                                            <option value="4#2015">abril</option>
+                                            <option value="3#2015">março</option>
+                                            <option value="2#2015">fevereiro</option>
+                                            <option value="1#2015">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2014">
+                                            <option value="12#2014">dezembro</option>
+                                            <option value="10#2014">outubro</option>
+                                            <option value="9#2014">setembro</option>
+                                            <option value="8#2014">agosto</option>
+                                            <option value="6#2014">junho</option>
+                                            <option value="5#2014">maio</option>
+                                            <option value="4#2014">abril</option>
+                                            <option value="3#2014">março</option>
+                                            <option value="2#2014">fevereiro</option>
+                                            <option value="1#2014">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2013">
+                                            <option value="12#2013">dezembro</option>
+                                            <option value="11#2013">novembro</option>
+                                            <option value="10#2013">outubro</option>
+                                            <option value="9#2013">setembro</option>
+                                            <option value="8#2013">agosto</option>
+                                            <option value="7#2013">julho</option>
+                                            <option value="6#2013">junho</option>
+                                            <option value="5#2013">maio</option>
+                                            <option value="4#2013">abril</option>
+                                            <option value="3#2013">março</option>
+                                            <option value="2#2013">fevereiro</option>
+                                            <option value="1#2013">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2012">
+                                            <option value="12#2012">dezembro</option>
+                                            <option value="11#2012">novembro</option>
+                                            <option value="10#2012">outubro</option>
+                                            <option value="9#2012">setembro</option>
+                                            <option value="8#2012">agosto</option>
+                                            <option value="7#2012">julho</option>
+                                            <option value="6#2012">junho</option>
+                                            <option value="5#2012">maio</option>
+                                            <option value="4#2012">abril</option>
+                                            <option value="3#2012">março</option>
+                                            <option value="2#2012">fevereiro</option>
+                                            <option value="1#2012">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2011">
+                                            <option value="12#2011">dezembro</option>
+                                            <option value="11#2011">novembro</option>
+                                            <option value="10#2011">outubro</option>
+                                    </optgroup>
+                    </select>
+    </form>
+</div>
+                <div class="mais_lido">
+    <h2></h2>
+            <div>
+            <span class="n_1"></span>
+            <a href="/institucional/leitura/ID/2636">BELÉM 2016:  EDMILSON LIDERA </a>
+        </div>
+                    <div>
+            <span class="n_2"></span>
+            <a href="/institucional/leitura/ID/852">PM-RJ em estado de greve:  políticos em campanha podem contaminar movimento.</a>
+        </div>
+                    <div>
+            <span class="n_3"></span>
+            <a href="/institucional/leitura/ID/2113">Jefferson Lima no canal 14: alma de cidadão</a>
+        </div>
+                    <div>
+            <span class="n_4"></span>
+            <a href="/institucional/leitura/ID/2021">Belém: Nova pesquisa de intenção de votos do 2º turno</a>
+        </div>
+                    <div>
+            <span class="n_5"></span>
+            <a href="/institucional/leitura/ID/1890">Ananindeua 2012: veja corrida eleitoral</a>
+        </div>
+            
+</div>    
+        
+    
+    <div class="visitantes">
+        <!--        <h2></h2>
+                Start of StatCounter Code for Default Guide 
+                <script type="text/javascript">
+                    var sc_project=7962314; 
+                    var sc_invisible=0; 
+                    var sc_security="9e953207"; 
+                </script>
+                <script type="text/javascript"
+                src="http://www.statcounter.com/counter/counter.js"></script>
+                <noscript><div class="statcounter"><a title="tumblr stats"
+                                                      href="http://statcounter.com/tumblr/" target="_blank"><img
+                            class="statcounter"
+                            src="http://c.statcounter.com/7962314/0/9e953207/0/"
+                            alt="tumblr stats"></a></div></noscript>
+                 End of StatCounter Code for Default Guide 
+                <a
+                    href="http://statcounter.com/p7962314/?guest=1">Statitica</a>-->
+
+    </div>
+</div>
+
+
+                </div>
+                <div class="clear"></div>
+            </div>
+            <div id="RODAPE">
+<!--    <img src="/imagem/site/rodape.jpg"/>-->
+    <div>
+        <p>
+        Este Blog é um espaço de informação sintética sobre fatos políticos Nacional e estadual e sobre a vida da comunidade da UFPA. 
+        Quem quiser acompanhar ensaios, artigos, debates políticos e acadêmicos deve
+        acessar <a href="/institucional/artigos/">aqui</a>.
+        </p>
+    </div>
+    <div>
+        <ul>
+            <li><a href="/index/">Home</a></li>
+            <li><a href="/institucional/biografia/">Biografia</a></li>
+            <li><a href="/institucional/artigos">Artigos</a></li>
+            <li><a href="/institucional/fale">Fale com o Edir</a></li>
+            <li><a href="/institucional/anuncie">Anuncie Aqui</a></li>
+        </ul>
+    </div>
+    <a target="blank" href="http://libradesign.com.br">&nbsp;</a>
+</div>        </div>
+    </body>
+</html>

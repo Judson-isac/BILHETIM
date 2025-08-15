@@ -1,0 +1,622 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns:fb="http://ogp.me/ns/fb#">
+    <head>
+        <meta property="og:title" content="Bilhetim - 2014: A terceira via e as chances de Dudu."/>
+<meta property="og:type" content="blog"/>
+<meta property="og:url" content="http://www.bilhetim.com.br/institucional/leitura/ID/2463"/>
+<meta property="og:image" content="http://www.bilhetim.com.br/upload/arq_arquivo/647-150.jpg"/>
+<meta property="og:site_name" content=""/>
+<meta property="fb:admins" content="felipecslima"/>
+<meta property="og:description" content=""/>
+<title>Bilhetim - 2014: A terceira via e as chances de Dudu.</title>
+
+        <meta name="language" content="pt-br" />
+        <meta http-equiv="imagetoolbar" content="no"/>
+        <meta http-equiv="Pragma" content="no-cache"/>
+        <link rel="shortcut icon" href="/imagem/icone/favicon.gif" type="image/gif" />
+        <link rel="alternate" type="application/rss+xml" title="Site &raquo; Feed" href="/feed/" />
+        <link href="/library/shadowbox-3.0.3/shadowbox.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="/css/site.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="/library/validationEngine2.1/css/validationEngine.jquery.css" media="screen" rel="stylesheet" type="text/css" /><script type="text/javascript" src="/library/jquery-1.5.2.min.js"></script>
+<script type="text/javascript" src="/js/bootstrap_site.js"></script>
+<script type="text/javascript" src="/library/validationEngine2.1/jquery.validationEngine.js"></script>
+<script type="text/javascript" src="/library/validationEngine2.1/languages/jquery.validationEngine-pt.js"></script>
+<script type="text/javascript" src="/library/meio.mask.js"></script>
+<script type="text/javascript" src="/library/shadowbox-3.0.3/shadowbox.js"></script>        <script>
+            $(function(){
+                $(function(){
+                    $("#BUSCA form a").click(function(){
+                        $("#BUSCA form").submit();
+                    });
+                });
+               
+                if ("indexindex"=="institucionalleitura") {
+                    $('.slide_home').cycle({
+                        fx:     'fade',
+                        timeout: 9000,
+                        pager:  '#NAV',
+                        pagerAnchorBuilder: function(idx, slide) { 
+                            return '#NAV li:eq(' + idx + ') a'; 
+                        } 
+                    });
+                }
+
+               
+            });
+            (function(d, s, id) {
+                var js, fjs = d.getElementsByTagName(s)[0];
+                if (d.getElementById(id)) return;
+                js = d.createElement(s); js.id = id;
+                js.src = "//connect.facebook.net/pt_BR/all.js#xfbml=1";
+                fjs.parentNode.insertBefore(js, fjs);
+            }
+            (document, 'script', 'facebook-jssdk'));
+        </script>
+    </head>
+    <body>
+        <div id="fb-root"></div>
+        <div id="CORPO">
+            <div id="TOPO">
+                <a href="/"><img src="/imagem/site/topo_marca.gif"></a>
+            </div>
+            <div id="MENU">
+    <ul>
+        <li class="home ">
+            <a href="/index/">&nbsp;</a>
+        </li>
+        <li class="biografia ">
+            <a href="/institucional/biografia/">&nbsp;</a>
+        </li>
+        <li class="artigo ">
+            <a href="/institucional/artigos/">&nbsp;</a>
+        </li>
+        <li class="fale ">
+            <a href="/institucional/fale/">&nbsp;</a>
+        </li>
+<!--        <li class="anuncie ">
+            <a href="/institucional/anuncie/">&nbsp;</a>
+        </li>-->
+    </ul>
+    <div class="clear"></div>
+</div>
+<div id="BUSCA">
+    <form action="/institucional/busca/manter/true" method="POST" id="FRM" name="FRM">
+        <input type="text" name="BUSCA" id="BUSCA" class="validate[required]" autocomplete="off" placeholder="Faça sua pesquisa aqui"/>
+        <a href="javascript:void(0)"></a>
+    </form>
+</div>            <div id="CONTEUDO">
+                <div id="CONTEUDO_CENTRAL">
+                                                            <div class="meio">
+    <div class="left">
+        <div class="post">
+            <div class="agrupado">
+                <div class="post_texto">
+                    <h1>
+                        2014: A terceira via e as chances de Dudu.                    </h1>
+                    <h3> </h3>
+                    <h2>
+                        <img src="/imagem/site/post_home_data.gif"/>
+                        em 
+                                                por Edir Veiga 
+                        <b>03 de maio, 2014 - 18h02</b>
+                    </h2>
+                    <div class="texto">
+                        <p class="jImgFormat">
+                            <div>
+	<img src="/upload/arq_arquivo/647-400.jpg" width="400" /></div>
+<p>
+	Neste final de semana&nbsp; fa&ccedil;o uma abordagem em torno &nbsp;da anunciada candidatura de Duciomar Costa ao governo do Par&aacute;. O lan&ccedil;amento partiu da dire&ccedil;&atilde;o nacional do Partido Trabalhista Brasileiro, legenda sob a qual Dudu &eacute; vice-presidente nacional e, agora, presidente estadual. Esta candidatura est&aacute; em processo de consolida&ccedil;&atilde;o, e sob a qual passo a fazer considera&ccedil;&otilde;es a exemplo das an&aacute;lises que j&aacute; proferi a respeito das candidaturas Jatene e Helder Barbalho. Como de praxe, &nbsp;para efeito metodol&oacute;gico, balancearei os aspectos positivos e negativos da candidatura Dudu e construirei cen&aacute;rios em torno de suas possibilidades eleitorais</p>
+<p>
+	Dudu, como Duciomar &eacute; conhecido do grande p&uacute;blico, tem uma hist&oacute;ria recheada de vit&oacute;rias eleitorais, a exemplo dos mandatos que j&aacute; exerceu como &nbsp;vereador, deputado estadual, senador e duas vezes prefeitos de Bel&eacute;m.&nbsp; Dos tr&ecirc;s candidatos considerados mais competitivos para as elei&ccedil;&otilde;es vindouras Dudu &eacute; o &uacute;nico que n&atilde;o adv&eacute;m de fam&iacute;lias letradas e de classes m&eacute;dias, e nem emerge&nbsp; &nbsp;de uma tradicional fam&iacute;lia que exerce atividade pol&iacute;tica. N&atilde;o, Dudu &eacute; um outsider na pol&iacute;tica paraense.</p>
+<p>
+	Na literatura de ci&ecirc;ncia pol&iacute;tica, outsider significa a emerg&ecirc;ncia de um novo ator na atividade pol&iacute;tica que n&atilde;o adv&eacute;m de uma escola partid&aacute;ria&nbsp; ou de uma fam&iacute;lia com s&oacute;lida tradi&ccedil;&atilde;o&nbsp; no ativismo eleitoral e partid&aacute;rio. Outsider &eacute; um estranho no ninho da classe pol&iacute;tica tradicional. Assim aconteceu com Dudu, que entra na pol&iacute;tica a partir de um bairro pobre da cidade de Bel&eacute;m, expande sua atua&ccedil;&atilde;o, elege-se deputado estadual e senador, tendo como ponto de partida, seu pr&oacute;prio trabalho individual nas comunidades. A chegada ao governo de Bel&eacute;m e sua reelei&ccedil;&atilde;o o consagrou como um ator de &nbsp;perfil semelhante&nbsp; aos pol&iacute;ticos &ldquo;populista&rdquo; da d&eacute;cada de 1940, 50 e 60 do s&eacute;culo XX,&nbsp; que&nbsp; tinham rela&ccedil;&atilde;o direta com o povo, e que eram maiores eleitoralmente do que partidos&nbsp; e outras organiza&ccedil;&otilde;es sociais.</p>
+<p>
+	A partir desta entrevista de Dudu no blog do Bog&eacute;a, veja aqui:</p>
+<p>
+	<a href="http://www.hiroshibogea.com.br/entrevista-com-duciomar-costa-ex-prefeito-de-belem-confirma-pre-candidatura-ao-governo/">http://www.hiroshibogea.com.br/entrevista-com-duciomar-costa-ex-prefeito-de-belem-confirma-pre-candidatura-ao-governo/</a></p>
+<p>
+	Passo a fazer considera&ccedil;&otilde;es sobre&nbsp; esta candidatura que se prop&otilde;e a romper a polariza&ccedil;&atilde;o estabelecida hoje entre PSDB e PMDB, buscando &nbsp;se transformar em uma terceira via com potencial competitivo.</p>
+<p>
+	Dudu apresenta-se como candidato ao governo do Par&aacute; embasado em dois pressupostos centrais: 1-sua hist&oacute;ria como um vencedor de elei&ccedil;&otilde;es&nbsp; e, 2-sua experi&ecirc;ncia no executivo expresso em obras estruturantes para a cidade de Bel&eacute;m.</p>
+<p>
+	&Eacute; incontest&aacute;vel o poder eleitoral de Dudu. Esta constata&ccedil;&atilde;o se verifica &nbsp;&nbsp;a partir de suas sucessivas vit&oacute;rias para a c&acirc;mara de Bel&eacute;m e para a assembleia legislativa do Par&aacute;, obtendo a&nbsp; maior vota&ccedil;&atilde;o para as duas casas legislativas, chegou ao senado federal e &agrave; prefeitura de Bel&eacute;m, sem o apoio de m&aacute;quinas partid&aacute;rias.</p>
+<p>
+	&Eacute; verdade que o governo Jatene e o PSDB&nbsp; participaram de sua coliga&ccedil;&atilde;o vitoriosa em 2004, mas ningu&eacute;m pode negar que esta condi&ccedil;&atilde;o foi obtida, a partir de sua&nbsp; campanha solo&nbsp; nas elei&ccedil;&otilde;es de 2000, onde conseguiu, vencendo as m&aacute;quinas partid&aacute;rias mais azeitadas, alcan&ccedil;ar o segundo turno com o &nbsp;ent&atilde;o prefeito Edmilson Rodrigues, com este vencendo aquele pleito por meio ponto percentual em segundo turno.</p>
+<p>
+	Nas elei&ccedil;&otilde;es&nbsp; de 2002 &nbsp;Dudu chegaria ao senado, com o apoio do governo Jatene, mas suas performances &nbsp;&nbsp;nas elei&ccedil;&otilde;es parlamentares &nbsp;anteriores, e na disputa de 2000 para a prefeitura de Bel&eacute;m, sem d&uacute;vida nenhuma, &nbsp;permitiram que Dudu &ldquo;varasse&rdquo; no cen&aacute;rio pol&iacute;tico estadual e virasse um&nbsp; senador da rep&uacute;blica e um chefe executivo na capital, por fora das elites pol&iacute;ticas tradicionais, representadas por PMDB, PSDB ou PT.</p>
+<p>
+	&nbsp;Dudu n&atilde;o &eacute; filho nem de m&aacute;quinas partid&aacute;rias e muito menos &eacute; produto da lideran&ccedil;a pol&iacute;tica &nbsp;de J&aacute;der Barbalho. S&oacute; para relembrar, todas as grandes lideran&ccedil;as estaduais do Par&aacute; dos &uacute;ltimos 30 anos&nbsp; tiveram a impuls&atilde;o ou a ajuda providencial do Barbalh&atilde;o, &nbsp;a exemplo de H&eacute;lio Gueiros, Almir Gabriel e Jatene, que s&atilde;o figuras centrais da pol&iacute;tica paraense na virada&nbsp; do s&eacute;culo XX para o XXI. Sem falar da ex-governadora petista, Ana J&uacute;lia, que contou com um empurr&atilde;o decisivo de J&aacute;der em 2006, junto ao Planalto para que a candidatura petista do deputado M&aacute;rio Cardoso fosse retirada em seu favor.</p>
+<p>
+	Em s&iacute;ntese, Dudu &eacute; um campe&atilde;o de votos e de vit&oacute;rias eleitorais, isso ningu&eacute;m pode negar, apresentando, portanto, um curr&iacute;culo pol&iacute;tico robusto e que deve transmitir respeito aos seus advers&aacute;rios, em qualquer elei&ccedil;&atilde;o que venha a disputar.</p>
+<p>
+	Ao lado de uma trajet&oacute;ria vitoriosa em disputas eleitorais, Dudu conta em seu favor com um conjunto de obras estruturantes para a cidade de Bel&eacute;m, que o transformaram em um realizador, a exemplo da drenagem e asfaltamento de mais de 60% das ruas, conjuntos habitacionais&nbsp; e avenidas de&nbsp; Bel&eacute;m, segundo o pr&oacute;prio Dudu, das 3.600 ruas e avenidas que est&atilde;o asfaltadas em Bel&eacute;m, o ex-prefeito teria drenado e asfaltado&nbsp; 2.600 destas, sendo portanto um recordista hist&oacute;rico e que legou uma bela heran&ccedil;a &nbsp;&agrave; cidade de Bel&eacute;m.</p>
+<p>
+	Outro conjunto de obras, seriam a constru&ccedil;&atilde;o de diversos bin&aacute;rios vi&aacute;rios na &aacute;rea urbana e as transforma&ccedil;&otilde;es de avenidas em espa&ccedil;o de lazer e de esportes para a popula&ccedil;&atilde;o, a exemplo das avenidas &nbsp;Duque de Caxias e da Marqu&ecirc;s de Herval. Mas, segundo o pr&oacute;prio prefeito em sua entrevista,&nbsp; o conjunto de feitos que devem lembrar no tempo&nbsp; a gest&atilde;o de Dudu, s&atilde;o as obras estruturantes&nbsp; da macrodrenagem da estrada nova e o portal da amaz&ocirc;nia.</p>
+<p>
+	&nbsp;A macrodrenagem deve abranger mais de 13 bairros e beneficiar perto de 500 mil pessoas, e o portal da Amaz&ocirc;nia, com quase dois mil metros inaugurados, e com recursos garantidos para que mais 4 mil metros sejam executados, percorrendo um trecho entre o quarto distrito naval at&eacute; a universidade federal do Par&aacute;.</p>
+<p>
+	&nbsp;Esta obra devolver&aacute; &agrave; popula&ccedil;&atilde;o de Bel&eacute;m, a orla fluvial da cidade, que h&aacute; muito havia sido ocupada por interesses privados. Sem falar, nas palavras do ex-prefeito, que as instala&ccedil;&otilde;es de comportas, j&aacute; adquiridas no exterior, eliminariam as enchentes que periodicamente&nbsp; acontecem em todos os bairros adjacentes &agrave; Estrada Nova, Condor e Jurunas.</p>
+<p>
+	Segundo, o pr&oacute;prio prefeito em sua entrevista acima mencionada, a sua marca como executivo competente&nbsp; se demonstrou, quando em apenas dois anos, retirou a cidade de Bel&eacute;m da situa&ccedil;&atilde;o de&nbsp; insolv&ecirc;ncia or&ccedil;ament&aacute;ria a partir de uma rela&ccedil;&atilde;o receita-despesa negativa.&nbsp; Esta situa&ccedil;&atilde;o&nbsp;&nbsp; incapacitava o governo de Bel&eacute;m &nbsp;para realizar grandes opera&ccedil;&otilde;es de cr&eacute;ditos com o governo da Uni&atilde;o e com institui&ccedil;&otilde;es financeiras estrangeiras. Dudu em dois anos, segundo suas palavras, &nbsp;reverteu as contas municipais &nbsp;de &nbsp;uma situa&ccedil;&atilde;o d&eacute;ficit para &nbsp;super&aacute;vit. Esta a&ccedil;&atilde;o de saneamento financeiro, permitiu que Bel&eacute;m saltasse de um or&ccedil;amento de 700 milh&otilde;es para 2 bilh&otilde;es de reais/ano, em apenas 4 anos de governo.</p>
+<p>
+	Mas n&atilde;o s&oacute; as not&iacute;cias e acontecimentos positivos retratam a hist&oacute;ria pol&iacute;tica do ex-prefeito Duciomar Costa. Existem fortes percep&ccedil;&otilde;es negativas &nbsp;que podem comprometer suas possibilidades competitivas nas elei&ccedil;&otilde;es estaduais de 2014. Acusa&ccedil;&otilde;es de malversa&ccedil;&atilde;o dos recursos p&uacute;blicos, povoaram sua passagem pelo governo de Bel&eacute;m, particularmente expressas nas a&ccedil;&otilde;es do Minist&eacute;rio P&uacute;blico Federal e Estadual e nas reverbera&ccedil;&otilde;es destas not&iacute;cias na grande imprensa, especialmente, a partir do grupo de comunica&ccedil;&atilde;o Rede Brasil Amaz&ocirc;nia-RBA.</p>
+<p>
+	Al&eacute;m das acusa&ccedil;&otilde;es de corrup&ccedil;&atilde;o, o ex-prefeito Dudu, enfrentou cr&iacute;ticas devastadoras, de que em 8 anos de mandato, n&atilde;o conseguiu mudar o quadro da assist&ecirc;ncia &agrave; sa&uacute;de de Bel&eacute;m, e nem investiu com prioridade em pol&iacute;ticas sociais, a exemplo pol&iacute;ticas de inclus&atilde;o social&nbsp; dirigidas &agrave; juventude, ao idoso e aos moradores de rua. Sem falar de aus&ecirc;ncias de pol&iacute;ticas estruturantes no campo da gera&ccedil;&atilde;o de emprego e renda e em pol&iacute;ticas de promo&ccedil;&atilde;o de sa&uacute;de eficaz, a exemplo da Estrat&eacute;gia Sa&uacute;de da Fam&iacute;lia, que ficou submetido &agrave; l&oacute;gica do clientelismo pol&iacute;tico, quando do recrutamentos dos agentes comunit&aacute;rios de sa&uacute;de. O caos no transporte p&uacute;blico &eacute; amplamente debitada na conta do ex-prefeito de Bel&eacute;m em tela.</p>
+<p>
+	Em sua entrevista no blog do Bog&eacute;a, linkado acima, Dudu deixa claro que as acusa&ccedil;&otilde;es de irregularidades envolvendo a iniciativa de comprar o Hospital S&iacute;rio Liban&ecirc;s, O uso de recurso do SUS para comprar carros da guarda municipal e os desvios de finalidade de recursos do or&ccedil;amento municipal para as obras&nbsp; do BRT, n&atilde;o se sustentam, porque n&atilde;o s&atilde;o ver&iacute;dicas. Na entrevista supracitada, o ex-prefeito faz a sua pr&oacute;pria defesa.</p>
+<p>
+	Seguramente, caso o prefeito pretenda se tornar um candidato competitivo em 2014, ter&aacute; de enfrentar estes processos com respostas contundentes que venham&nbsp; a desconstruir a imagem de gestor corrupto que lhe foi infringido a partir das den&uacute;ncias do MP.</p>
+<p>
+	Mas as pedras no caminho da candidatura Dudu n&atilde;o se resumem &agrave; quest&atilde;o das acusa&ccedil;&otilde;es do MP. Existem obst&aacute;culos de ordem pol&iacute;tica e partid&aacute;ria. Efetivamente, Dudu ainda n&atilde;o consolidou uma alian&ccedil;a partid&aacute;ria que cumpra dois objetivos centrais: 1-ter m&aacute;quinas partid&aacute;rias com capilaridade e poder de mobiliza&ccedil;&atilde;o em todos os munic&iacute;pios do Par&aacute;, e 2-garantir um espa&ccedil;o razo&aacute;vel na televis&atilde;o para poder ter uma razo&aacute;vel exposi&ccedil;&atilde;o p&uacute;blica, o suficiente, para ser notado como um candidato competitivo pelo eleitorado estadual.</p>
+<p>
+	Al&eacute;m destes obst&aacute;culos de ordem moral, pol&iacute;tico e partid&aacute;rio, Dudu n&atilde;o conta com o aporte de um grande grupo de comunica&ccedil;&atilde;o em favor de sua candidatura, o que o deixa em inferioridade midi&aacute;tica&nbsp; em rela&ccedil;&atilde;o &agrave;s candidaturas do PSDB e do PMDB. Portanto, os desafios postos para a consolida&ccedil;&atilde;o de uma terceira via no Par&aacute; s&atilde;o monumentais.</p>
+<p>
+	Mas uma certeza axiom&aacute;tica j&aacute; podemos afirmar, mesmo no contexto de um cen&aacute;rio&nbsp; sombrio, em rela&ccedil;&atilde;o &agrave;s possibilidades da candidatura Dudu, podemos concluir: 1-este ator seguramente &nbsp;garantir&aacute; o segundo turno nas elei&ccedil;&otilde;es paraenses, 2- Dudu, no m&iacute;nimo, decidir&aacute; quem ser&aacute; o novo governador do Par&aacute;, e 3- a partir das elei&ccedil;&otilde;es de 2014, Dudu estar&aacute; vivo, por pelo menos, mais 10 anos na pol&iacute;tica paraense.</p>
+<p>
+	Mas, Dudu costuma surpreender em mat&eacute;ria eleitoral. Caso emerja&nbsp; um cen&aacute;rio positivo para esta candidatura, que hoje ainda n&atilde;o est&aacute; percept&iacute;vel para este analista, ou seja, &nbsp;caso Dudu viesse a enfrentar e superar os debates envolvendo as den&uacute;ncias do MP, este candidato poderia emergir como um grande competidor nas elei&ccedil;&otilde;es de 2014 no Par&aacute;.</p>
+<p>
+	Neste cen&aacute;rio, acima proposto, Dudu poderia se tornar uma terceira via&nbsp; com possibilidades eleitorais efetivas, vindo a ocupar uma lacuna eleitoral&nbsp; que se expressa&nbsp; nos interst&iacute;cio das candidaturas do PSDB e do PMDB. De um lado, temos o PSDB que caminha para o quinto mandato, o terceiro&nbsp; de Jatene,&nbsp; ou 20 anos de mandonismo no Par&aacute;, gerando poss&iacute;vel&nbsp; cansa&ccedil;o no eleitorado paraense.&nbsp; De outro lado, o candidato do PMDB, poder&aacute; patinar na rejei&ccedil;&atilde;o hist&oacute;rica acumulada pelo sobrenome Barbalho na pol&iacute;tica paraense, especialmente na regi&atilde;o metropolitana.</p>
+<p>
+	Eu diria o seguinte, o cen&aacute;rio pol&iacute;tico para a disputa de 2014 no Par&aacute;, apesar de come&ccedil;ar a ficar claro, ainda acumula uma razo&aacute;vel propor&ccedil;&atilde;o de indefini&ccedil;&atilde;o para quem &eacute; analista de competi&ccedil;&atilde;o pol&iacute;tica.</p>
+<p>
+	Parece que as a&ccedil;&otilde;es invis&iacute;veis do PSDB e do PMDB, na arena parlamentar e jur&iacute;dica visam impedir a candidatura Dudu at&eacute; o dia 30 de junho de 2014. Estes partidos est&atilde;o usando as regras do jogo para abortar esta candidatura. A Comiss&atilde;o Parlamentar de Inqu&eacute;rito do BRT materializa com clareza este acordo informal envolvendo PSDB e PMDB, visando inviabilizar jur&iacute;dica e politicamente a candidatura Dudu. Este fato demonstra que Dudu n&atilde;o &eacute; um cachorro morto na pol&iacute;tica paraense.</p>
+<p>
+	Como nenhum processo ainda transitou em julgado, e como o objeto da CPI do BRT j&aacute; foi motivo de den&uacute;ncia por parte do MP, inclusive com senten&ccedil;a&nbsp; da justi&ccedil;a estadual absolvendo Dudu, &nbsp;&eacute; de se prever, com alto chance de acerto, que a candidatura Duciomar n&atilde;o ser&aacute; inviabilizada a partir de artif&iacute;cios parlamentares ou legais. Ou seja, quem melhor se relacionar com o &ldquo;homenzinho de Traquateua&rdquo; nesta campanha eleitoral, no contexto de n&atilde;o passagem deste ator ao segundo turno, poder&aacute; se transformar no novo governador do Par&aacute;.</p>
+<p>
+	<strong>&nbsp; Tenho dito.</strong></p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+                        </p>
+                    </div>
+
+
+                    
+                        <div class="galeria">
+                                                            <a rel="shadowbox[galeria2463]" href="/upload/arq_arquivo/647-400.jpg">
+                                    <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/647-60.jpg" width="60" height="71" style="margin-left:0px;margin-top:-5.5px"/></div> 
+                                </a>
+                                                    </div>
+                                        <div class="clear"></div>
+
+                    <div class="outros">
+                        <img src="/imagem/site/post_bg_outros.gif">
+                        <div class="post_outros">
+                                                    </div>
+                    </div>
+                    <div class="comentario">
+    <p>(13) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2463">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2463"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2463" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2463" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/institucional/leitura/ID/2463"/>
+        <input type="hidden" name="ID_PAGINA" value="2463"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>Raimundo Peixoto da Silva (03 de maio, 2014 - 19h48)</h2>
+            </div>
+            <p>
+                Forte candidato: Dudu e Helder certamente nas eleições de 2014 no Estado do Pará, a concorrência será acirrada de quem vai mandar no estado.            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Davi Batalha (04 de maio, 2014 - 13h43)</h2>
+            </div>
+            <p>
+                Nobre cientista político, vejo que a medida em que a ciência avança, o obscurantismo e o preconceito se afastam e as luzes da razão clarificam nossa percepção. Até então a eleição estava polarizada entre Jatene e Helder, porém, com a entrada de Duciomar no páreo, o cenário se modifica radicalmente. Ganhando, indo para o segundo turno ou ficando em terceiro, Dudu será o fiel da balança na corrida governamental. Sua robustez eleitoral e a possibilidade real de ser eleito governador arregimentam um movimento político que aliança PMDB e PSDB no sentido de tentar inviabilizar Duciomar, a exemplo da CPI do BRT e de outra CPI a ser criada especialmente para atingir o ex-prefeito; tal aliança branca não somente demonstra o mêdo da força de Dudu, como também pode atingir o atual prefeito tucano Zenaldo - atual algoz do ex-alcaide - e jogar Duciomar no colo de Jáder Barbalho num cenário de 2o turno; na soma de erros do tucanato, adicione mais esse. Se comparar a gestão de Duciomar em Belém e de Helder em Ananindeua, o filho de Jader perde feio; Jatene pouco ou nada fez por Belém, assim como Zenaldo, e Pioneiro, apesar de saber fazer muito bem o jogo político, ainda está a pouco tempo em sua nova gestão, tal é o caso dos prefeitos tucanos e aliados destes da região metropolitana, o que pode corresponder mais a cobranças do que o faturamento de louros eleitorais, prejudicando a chapa do PSDB. Duciomar tem, como ensina Max Weber, o carisma ou o dom da graça, e é um homem simples e, como bem assinalou o professor, um outsider - portanto, a estratégia de metralhadora giratória de Helder aliado ao destempero tucano, que prefere atingir Duciomar a ter que se defender ou revidar de Jader e o PMDB, pode beneficiar Dudu, mais uma vez vitimizado pelas elites e, como Fênix, renascido das cinzas dos jornais que lhe queimam nos braços do povo, direto das urnas. E pode ser o 1o governador que vem do seio do povo paraense, pela 1a vez na história desse estado. É pagar pra ver!            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Junior Assayag (04 de maio, 2014 - 15h36)</h2>
+            </div>
+            <p>
+                Tem outras complicações na candidatura de Dudu que não foram citadas: 1 -até agora ele mostra-se sozinho no cenário político, sem um conjunto de partidos fortes que lhe de sustentação e sofre uma rejeição dentro de seu próprio partido, já que não é unanimidade por lá.  2 - Não podemos esquecer a derrota acachapante nas últimas eleições para prefeito de Belém, já que foi cabo eleitoral de Anivaldo que saiu de uma rejeição  quase zero para a mesma rejeição que Dudu tinha na época do pleito. Os programas de Tv da campanha só mostravam suas realizações e entendo que a população de Belém, na sua maioria, não aprovou seu trabalho, senão teria eleito Anivaldo.               </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Tertuliano Flores (04 de maio, 2014 - 15h37)</h2>
+            </div>
+            <p>
+                Oh céus! Um cidadão civilizado na blogsfera - háháhá, parece que a velha máxima de quem tem cloaca (!) tem medo se apresenta: fofocódromo parauara afirma que grão tucanato detém pesquisa que aponta Dudu em 2o lugar, à frente do filho do Anhanga. Só pode ser subsídio para o suicídio político peesedebista em coroar a CPI do BRT: desmemoriada, pssarada esqueceu que Zenaldo (que ainda não fez nalda (sic) mesmo) auditou e pagou a dívida de mais de 50 milhões que Duciomar já havia deixado em caixa pra pagar a Andrade, que continua a tocar a obra, hoje mutilada; na matemática tucana o alvo é Duciomar; mas acertando Zenaldo, só Jáder ganha. Destarte, Duciomar foi o melhor prefeito que Belém já teve, tem trânsito com o Senado e a Câmara, é vice presidente nacional e presidente estadual do PTB, é amigo pessoal de Lula e, até outro dia, o principal cabo eleitoral do barbudo, e agora de Dilma. Não tem rabo preso, condenação ou processo de corrupção. Talvez os movimentos que tentam inviabilizar sua candidatura, como um abaixo assinado de membros de órgãos de controle pedindo a celeridade para julgar Duciomar sem incomodar outros políticos locais que detém processos mais antigos, pode gerar o efeito massa de pão: quanto mais bate, mais cresce. Como disse ao Paulo Bemergui, Duciomar é um homem do povo, veio das massas empobrecidas pelas elites locais incompetentes e de rapina dos cofres públicos, sofreu durante 8 anos de mandato na PMB uma campanha difamatória pelo Diário e por O Liberal e não respondeu aos ataques, e ainda assim é um fenômeno de votos e uma liderança nata. Jatene, Jader e muitos outros estão conversando com ele, e ele pode sim ser uma terceira via real para governar o Pará.            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>professora Joana D'arc (04 de maio, 2014 - 15h49)</h2>
+            </div>
+            <p>
+                A leitura científica do cenário é um bálsamo para quem acompanha o desenrolar dos fatos políticos da disputa ao governo estadual. Olhando friamente, parece que o prof edir não está fazendo chapa branca pra ninguém. Já opinou sobre Jatene, Helder e agora Duciomar. Pessoalmente não gosto dele, apesar de não saber direito porque, talvez pela fama de ladrão, mas não tenho informações sobre seus processos. Apesar disso, minha empregada e muitas outras pessoas humildes que conheço dizem que ele foi um bom prefeito, que asfaltou toda cidade e fez aquela bela orla, o Portal da Amazônia. Nas rodas da classe média, dizem não votar em Duciomar; mas repetem o mantra para Helder e Jatene; esses devem votar branco ou nulo ou ter um voto de protesto, como em Araceli. Em relação ao eleitor médio, Duciomar é o mais popular, pois Jatene é técnico e frio e Helder pesadão, apesar da exposição midiática, o que não tem lhe rendido pontos na preferência eleitoral. Talvez o engalfinhamento entre Jader/Helder/RBA/Diário versus Jatene/governo/ORM/O Liberal desgaste ainda mais esses grupos que sempre governaram o estado desde a redemocratização e abram caminho para Duciomar que, mesmo perdendo a eleição, pode ser decisivo no segundo turno, isso se não deixar Helder para trás e disputar contra Jatene, o favorito. Em suma, Duciomar pode ser o governador, mas Jatene é o favorito e Helder tem chances, se Jatene continuar a jogar mal e agir como o anti-candidato e Duciomar for inviabilizado por manobras na justiça e no legislativo de Belém. em condições normais, os três são competitivos. e obrigada prof edir: sem suas análises frias e científicas, estaríamos reféns dos blogs chapa branca. Beijos Joana D'arc            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Pedro Diono (04 de maio, 2014 - 17h57)</h2>
+            </div>
+            <p>
+                Bem escrito e analisado!            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>jean carlos (04 de maio, 2014 - 18h40)</h2>
+            </div>
+            <p>
+                excelente !  parabéns. ..            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>jean carlos (04 de maio, 2014 - 18h44)</h2>
+            </div>
+            <p>
+                excelente !  parabéns. ..            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>jean carlos (04 de maio, 2014 - 18h45)</h2>
+            </div>
+            <p>
+                excelente !  parabéns. ..            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>José Carlos Lima (05 de maio, 2014 - 04h07)</h2>
+            </div>
+            <p>
+                Gostei da analise. Pareceu-me bastante estudada. Deves, porém, investigar melhor de onde surgiu Dudu. Acho que era bom olhar melhor as relações dele com Simão Jatene, com Anivaldo Vale, etc. Ele não é tão outside assim como dizes.             </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Délio (06 de maio, 2014 - 14h12)</h2>
+            </div>
+            <p>
+                Como sempre professor, uma boa analise da possível candidatura de Duciomar Costa, Realmente concordo com seu comentário de que havendo um segundo turno entre Jatene e Elder, o Dudu será o fiel da balança, mas espero que o povo não vá atrás dele e sim do que for melhor para o nosso estado.            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>ALAN NAVEGANTES (06 de maio, 2014 - 15h36)</h2>
+            </div>
+            <p>
+                eu acho que não tem nada para o JATENE, 2º turno vai dar duciomar e helder. o jetene não fez nada mesmo e quando baterem no helder  " TAL PAI, TAL FILHO " o povo vai lembrar de coisas não muito boas.            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Smithd973 (07 de maio, 2014 - 08h02)</h2>
+            </div>
+            <p>
+                Very efficiently written post. It will be valuable to anyone who usess it, as well as myself. Keep doing what you are doing  i will definitely read more posts. aadddfedceeckgak            </p>
+        </div>
+    </div>
+
+                </div>
+                <div class="share_post">
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=2014:+A+terceira+via+e+as+chances+de+Dudu.&lang=&url=http%3A%2F%2Fmigre.me%2Fj32w0'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=2014%3A+A+terceira+via+e+as+chances+de+Dudu.&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2Fj32w0&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                <div class="clear"></div>
+            </div>
+
+        </div>
+    </div>
+    <div class="right">
+    <div class="count_redes">
+        <div class="twitter">
+            <div>
+                <a  href="https://twitter.com/share" class="twitter-share-button" data-url="http://www.bilhetim.com.br" data-via="felipecslima">Tweet</a>
+                <script>!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0];if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src="//platform.twitter.com/widgets.js";fjs.parentNode.insertBefore(js,fjs);}}(document,"script","twitter-wjs");</script>
+
+            </div>
+            <img src="/imagem/site/lateral_direita_twitter_topo.jpg"><br/>
+        </div>
+        <div class="facebook">
+            <div>
+                <div style="border: medium none;height: 25px;margin-left: -2px;margin-top: 38px;overflow: hidden;width: 83px;" class="fb-like" data-href="http://www.bilhetim.com.br/" data-send="false" data-layout="button_count" data-width="83" data-show-faces="false"></div>
+            </div>
+            <img src="/imagem/site/lateral_direita_facebook_topo.jpg">
+        </div>
+    </div>
+<!--    <img src="/imagem/site/label_video.gif" alt="" /><br/><br/>
+    <iframe width="314" height="236" src="http://www.youtube.com/embed/dYwLBaqWdhs" frameborder="0" allowfullscreen></iframe>-->
+    <div class="bilhetim">
+        <h2></h2>
+        <img src="/imagem/site/caricatura.gif"/>
+        <p>
+            Este Blog é um espaço de informação sintética sobre fatos políticos Nacional e estadual e sobre a vida da comunidade da UFPA. 
+            Quem quiser acompanhar ensaios, artigos, debates políticos e acadêmicos deve
+            acessar <a href="/institucional/artigos/">aqui</a>.   
+        </p>
+        <br/>
+
+        <div class="clear"></div>
+    </div>
+    <div class="tema">
+    <h2></h2>
+                <a href="/institucional/temas/manter/true/ID_TAG/8" class="a4">Política</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/803" class="a1">eleições</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/2" class="a0"> Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/31" class="a0">Belém</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/792" class="a1">Pesquisa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/789" class="a0">Pesquisas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/801" class="a1">Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/799" class="a1">Ananindeua</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/781" class="a1">Brasil</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/785" class="a1">Política Internacional</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/807" class="a0">Greve</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/798" class="a0">PT</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/879" class="a1">Resultado</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/788" class="a0">UFPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/784" class="a1">Blog</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/786" class="a1">Europa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/603" class="a0">Universidades</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/796" class="a0">Candidatos</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/810" class="a1">Mensalão</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/828" class="a1">Recife</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/780" class="a0">Politica Brasil</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/787" class="a0">EUA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/889" class="a0">Debate</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/184" class="a1">Pará</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/797" class="a0">Partidos</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/855" class="a0">Encontro Internacional</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/825" class="a1">PSOL</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/893" class="a0">Horário Eleitoral</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/829" class="a0">Porto Alegre</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/845" class="a0">Opinião Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/666" class="a0">Alianças</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/802" class="a0">Código Florestal</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/821" class="a0">Protesto feminino</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/888" class="a1">Radicais</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/857" class="a1">Edmilson</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/106" class="a0">Férias</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/834" class="a1">Aliança Política</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/884" class="a0">Universidade</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/804" class="a1">Educação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/859" class="a0">Evento</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/875" class="a1">Inelegíveis</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/812" class="a0">Jordy</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/897" class="a1">UEPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/833" class="a1">Lula</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/849" class="a1">Investigação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/819" class="a0">Reitor</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/836" class="a0">São Paulo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/852" class="a1">Projeto</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/886" class="a0">Governo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/822" class="a1">Serra</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/839" class="a1">Brasília</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/871" class="a1">Sites</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/790" class="a1">Marketing Político</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/842" class="a1">Renúncia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/858" class="a1">Crise</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/874" class="a1">Maluf</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/793" class="a1">PMDB</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/811" class="a1">CPI</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/861" class="a1">Denúncia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/877" class="a1">Aquecimento Global</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/896" class="a1">GOIANÉSIA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/814" class="a1">Emprego</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/832" class="a1">Rio de Janeiro</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/848" class="a1">Comemoração</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/864" class="a1">ONGs</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/881" class="a1">Ministro da saúde</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/817" class="a1">Real</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/835" class="a1">Ceará</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/851" class="a1">Ana Júlia Carepa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/867" class="a1">Disputa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/885" class="a1">Maneschy</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/838" class="a1">Fortaleza</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/854" class="a1">Medicina</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/870" class="a1">Fragmentação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/805" class="a1">Vestibular</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/824" class="a1">Paraná</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/841" class="a1">Helder</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/873" class="a1">Haddad</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/892" class="a1">Telefonia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/844" class="a1">Ficha Limpa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/860" class="a1">ONU</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/876" class="a1">Rio + 20</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/895" class="a1">São Domingos do Capim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/795" class="a1">Capanema</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/813" class="a1">Crítica</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/831" class="a1">Chico</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/847" class="a1">Bispo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/863" class="a1">Econimia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/898" class="a1">Marituba</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/816" class="a1">Economia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/850" class="a1">Perillo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/866" class="a1">Castanhal</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/820" class="a1">Rio Grande do Sul</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/837" class="a1">Acusação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/853" class="a1">Marabá</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/869" class="a1">Dudu</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/887" class="a1">Corrupção</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/823" class="a1">Familismo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/840" class="a1">ALEPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/856" class="a1">Escola Bosque</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/872" class="a1">Hackers</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/890" class="a1">Poliítica</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/94" class="a1">entrevista</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/791" class="a1">PSDB</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/809" class="a1">Egito</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/827" class="a1">PSTU</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/843" class="a1">Candidatura</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/894" class="a1">Pequisa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/593" class="a1">Informática</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/794" class="a1">Salinas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/830" class="a1">Ficha Suja</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/846" class="a1">Igreja</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/862" class="a1">Suestentabilidade</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/878" class="a1">OAB</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/762" class="a1">Campanhas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/815" class="a1">Homens</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/865" class="a1">Ambiente</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/882" class="a1">Religião</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/800" class="a1">Copa 2014</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/868" class="a1">Portal da Amazônia</a>
+    </div>    <script>
+    $(function(){
+        $("#PERIODO").change(function(){
+            $("#FRM_ARQUIVO").submit();
+        });
+    });
+</script>
+<div class="arquivo">
+    <h2></h2>
+    <form action="/institucional/periodo/manter/true" method="post" id="FRM_ARQUIVO" name="FRM_ARQUIVO">
+        <select name="PERIODO" id="PERIODO"> 
+            <option>Selecione o periodo</option>
+                            <optgroup label="2016">
+                                            <option value="10#2016">outubro</option>
+                                            <option value="9#2016">setembro</option>
+                                            <option value="5#2016">maio</option>
+                                            <option value="4#2016">abril</option>
+                                            <option value="3#2016">março</option>
+                                            <option value="2#2016">fevereiro</option>
+                                    </optgroup>
+                            <optgroup label="2015">
+                                            <option value="12#2015">dezembro</option>
+                                            <option value="11#2015">novembro</option>
+                                            <option value="10#2015">outubro</option>
+                                            <option value="9#2015">setembro</option>
+                                            <option value="8#2015">agosto</option>
+                                            <option value="7#2015">julho</option>
+                                            <option value="5#2015">maio</option>
+                                            <option value="4#2015">abril</option>
+                                            <option value="3#2015">março</option>
+                                            <option value="2#2015">fevereiro</option>
+                                            <option value="1#2015">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2014">
+                                            <option value="12#2014">dezembro</option>
+                                            <option value="10#2014">outubro</option>
+                                            <option value="9#2014">setembro</option>
+                                            <option value="8#2014">agosto</option>
+                                            <option value="6#2014">junho</option>
+                                            <option value="5#2014">maio</option>
+                                            <option value="4#2014">abril</option>
+                                            <option value="3#2014">março</option>
+                                            <option value="2#2014">fevereiro</option>
+                                            <option value="1#2014">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2013">
+                                            <option value="12#2013">dezembro</option>
+                                            <option value="11#2013">novembro</option>
+                                            <option value="10#2013">outubro</option>
+                                            <option value="9#2013">setembro</option>
+                                            <option value="8#2013">agosto</option>
+                                            <option value="7#2013">julho</option>
+                                            <option value="6#2013">junho</option>
+                                            <option value="5#2013">maio</option>
+                                            <option value="4#2013">abril</option>
+                                            <option value="3#2013">março</option>
+                                            <option value="2#2013">fevereiro</option>
+                                            <option value="1#2013">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2012">
+                                            <option value="12#2012">dezembro</option>
+                                            <option value="11#2012">novembro</option>
+                                            <option value="10#2012">outubro</option>
+                                            <option value="9#2012">setembro</option>
+                                            <option value="8#2012">agosto</option>
+                                            <option value="7#2012">julho</option>
+                                            <option value="6#2012">junho</option>
+                                            <option value="5#2012">maio</option>
+                                            <option value="4#2012">abril</option>
+                                            <option value="3#2012">março</option>
+                                            <option value="2#2012">fevereiro</option>
+                                            <option value="1#2012">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2011">
+                                            <option value="12#2011">dezembro</option>
+                                            <option value="11#2011">novembro</option>
+                                            <option value="10#2011">outubro</option>
+                                    </optgroup>
+                    </select>
+    </form>
+</div>
+                <div class="mais_lido">
+    <h2></h2>
+            <div>
+            <span class="n_1"></span>
+            <a href="/institucional/leitura/ID/2636">BELÉM 2016:  EDMILSON LIDERA </a>
+        </div>
+                    <div>
+            <span class="n_2"></span>
+            <a href="/institucional/leitura/ID/852">PM-RJ em estado de greve:  políticos em campanha podem contaminar movimento.</a>
+        </div>
+                    <div>
+            <span class="n_3"></span>
+            <a href="/institucional/leitura/ID/2113">Jefferson Lima no canal 14: alma de cidadão</a>
+        </div>
+                    <div>
+            <span class="n_4"></span>
+            <a href="/institucional/leitura/ID/2021">Belém: Nova pesquisa de intenção de votos do 2º turno</a>
+        </div>
+                    <div>
+            <span class="n_5"></span>
+            <a href="/institucional/leitura/ID/1890">Ananindeua 2012: veja corrida eleitoral</a>
+        </div>
+            
+</div>    
+        
+    
+    <div class="visitantes">
+        <!--        <h2></h2>
+                Start of StatCounter Code for Default Guide 
+                <script type="text/javascript">
+                    var sc_project=7962314; 
+                    var sc_invisible=0; 
+                    var sc_security="9e953207"; 
+                </script>
+                <script type="text/javascript"
+                src="http://www.statcounter.com/counter/counter.js"></script>
+                <noscript><div class="statcounter"><a title="tumblr stats"
+                                                      href="http://statcounter.com/tumblr/" target="_blank"><img
+                            class="statcounter"
+                            src="http://c.statcounter.com/7962314/0/9e953207/0/"
+                            alt="tumblr stats"></a></div></noscript>
+                 End of StatCounter Code for Default Guide 
+                <a
+                    href="http://statcounter.com/p7962314/?guest=1">Statitica</a>-->
+
+    </div>
+</div>
+
+    <div class="paginacao">
+    </div>
+
+                </div>
+                <div class="clear"></div>
+            </div>
+            <div id="RODAPE">
+<!--    <img src="/imagem/site/rodape.jpg"/>-->
+    <div>
+        <p>
+        Este Blog é um espaço de informação sintética sobre fatos políticos Nacional e estadual e sobre a vida da comunidade da UFPA. 
+        Quem quiser acompanhar ensaios, artigos, debates políticos e acadêmicos deve
+        acessar <a href="/institucional/artigos/">aqui</a>.
+        </p>
+    </div>
+    <div>
+        <ul>
+            <li><a href="/index/">Home</a></li>
+            <li><a href="/institucional/biografia/">Biografia</a></li>
+            <li><a href="/institucional/artigos">Artigos</a></li>
+            <li><a href="/institucional/fale">Fale com o Edir</a></li>
+            <li><a href="/institucional/anuncie">Anuncie Aqui</a></li>
+        </ul>
+    </div>
+    <a target="blank" href="http://libradesign.com.br">&nbsp;</a>
+</div>        </div>
+    </body>
+</html>

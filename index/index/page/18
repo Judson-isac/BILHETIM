@@ -1,0 +1,1203 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns:fb="http://ogp.me/ns/fb#">
+    <head>
+        <meta property="og:title" content="Bilhetim - Blog do Edir Veiga"/>
+<meta property="og:type" content="blog"/>
+<meta property="og:url" content="http://www.bilhetim.com.br/index/index/page/18"/>
+<meta property="og:image" content="http://www.bilhetim.com.br/imagem/site/imagem/site/miniatura.gif"/>
+<meta property="og:site_name" content=""/>
+<meta property="fb:admins" content="felipecslima"/>
+<meta property="og:description" content="Este Blog é um espaço de informação sintética sobre fatos políticos Nacional e estadual e sobre a vida da comunidade da UFPA. Quem quiser acompanhar
+        ensaios, artigos, debates políticos e acadêmicos deve acessar o site:http://www.bilhetim.com.br"/>
+<title>Bilhetim - Blog do Edir Veiga</title>
+
+        <meta name="language" content="pt-br" />
+        <meta http-equiv="imagetoolbar" content="no"/>
+        <meta http-equiv="Pragma" content="no-cache"/>
+        <link rel="shortcut icon" href="/imagem/icone/favicon.gif" type="image/gif" />
+        <link rel="alternate" type="application/rss+xml" title="Site &raquo; Feed" href="/feed/" />
+        <link href="/library/shadowbox-3.0.3/shadowbox.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="/css/site.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="/library/validationEngine2.1/css/validationEngine.jquery.css" media="screen" rel="stylesheet" type="text/css" /><script type="text/javascript" src="/library/jquery-1.5.2.min.js"></script>
+<script type="text/javascript" src="/library/jquery.cycle.min.js"></script>
+<script type="text/javascript" src="/js/bootstrap_site.js"></script>
+<script type="text/javascript" src="/library/validationEngine2.1/jquery.validationEngine.js"></script>
+<script type="text/javascript" src="/library/validationEngine2.1/languages/jquery.validationEngine-pt.js"></script>
+<script type="text/javascript" src="/library/meio.mask.js"></script>
+<script type="text/javascript" src="/library/shadowbox-3.0.3/shadowbox.js"></script>        <script>
+            $(function(){
+                $(function(){
+                    $("#BUSCA form a").click(function(){
+                        $("#BUSCA form").submit();
+                    });
+                });
+               
+                if ("indexindex"=="indexindex") {
+                    $('.slide_home').cycle({
+                        fx:     'fade',
+                        timeout: 9000,
+                        pager:  '#NAV',
+                        pagerAnchorBuilder: function(idx, slide) { 
+                            return '#NAV li:eq(' + idx + ') a'; 
+                        } 
+                    });
+                }
+
+               
+            });
+            (function(d, s, id) {
+                var js, fjs = d.getElementsByTagName(s)[0];
+                if (d.getElementById(id)) return;
+                js = d.createElement(s); js.id = id;
+                js.src = "//connect.facebook.net/pt_BR/all.js#xfbml=1";
+                fjs.parentNode.insertBefore(js, fjs);
+            }
+            (document, 'script', 'facebook-jssdk'));
+        </script>
+    </head>
+    <body>
+        <div id="fb-root"></div>
+        <div id="CORPO">
+            <div id="TOPO">
+                <a href="/"><img src="/imagem/site/topo_marca.gif"></a>
+            </div>
+            <div id="MENU">
+    <ul>
+        <li class="home ativo">
+            <a href="/index/">&nbsp;</a>
+        </li>
+        <li class="biografia ">
+            <a href="/institucional/biografia/">&nbsp;</a>
+        </li>
+        <li class="artigo ">
+            <a href="/institucional/artigos/">&nbsp;</a>
+        </li>
+        <li class="fale ">
+            <a href="/institucional/fale/">&nbsp;</a>
+        </li>
+<!--        <li class="anuncie ">
+            <a href="/institucional/anuncie/">&nbsp;</a>
+        </li>-->
+    </ul>
+    <div class="clear"></div>
+</div>
+<div id="BUSCA">
+    <form action="/institucional/busca/manter/true" method="POST" id="FRM" name="FRM">
+        <input type="text" name="BUSCA" id="BUSCA" class="validate[required]" autocomplete="off" placeholder="Faça sua pesquisa aqui"/>
+        <a href="javascript:void(0)"></a>
+    </form>
+</div>            <div id="CONTEUDO">
+                <div id="CONTEUDO_CENTRAL">
+                                                                                            <script type="text/javascript">
+    $(function() {
+        
+    });
+</script>
+
+<div class="slide_home">
+ 
+            <div class="destaque_home">
+            <div class="left">
+                <div class="img" style="width:613px;height:293px;overflow: hidden;"><img src="/upload/arq_arquivo/774.jpg" width="613" height="406.74352941176" style="margin-left:0px;margin-top:-56.871764705882px"/></div>            </div>
+            <div class="right">
+                <h1>
+                    BELÉM 2016: EDMILSON 50.24%   ZENALDO  49.76%                </h1>
+                <p>
+                    10% DE INDECISOS DECIDIRÃO ELEIÇÕES NO DIA 30/10.                </p>
+                <div class="continue">
+                                                            <div>0</div>
+                    <p><strong>Por Edir Veiga</strong> 22 de outubro, 2016 - 18h19</p>
+                    <a href="/institucional/leitura/ID/2642">Continue lendo</a>
+                </div>
+            </div>
+        </div>
+            <div class="destaque_home">
+            <div class="left">
+                <div class="img" style="width:613px;height:293px;overflow: hidden;"><img src="/upload/arq_arquivo/773.jpg" width="613" height="462.8355704698" style="margin-left:0px;margin-top:-84.917785234899px"/></div>            </div>
+            <div class="right">
+                <h1>
+                    BELÉM 2016: EDMILSON  LIDERA                </h1>
+                <p>
+                    11% DE INDECISOS PODEM TRAZER SURPRESAS.                </p>
+                <div class="continue">
+                                                            <div>0</div>
+                    <p><strong>Por Edir Veiga</strong> 01 de outubro, 2016 - 18h38</p>
+                    <a href="/institucional/leitura/ID/2640">Continue lendo</a>
+                </div>
+            </div>
+        </div>
+            <div class="destaque_home">
+            <div class="left">
+                <div class="img" style="width:613px;height:293px;overflow: hidden;"><img src="/upload/arq_arquivo/760.png" width="613" height="394.2531120332" style="margin-left:0px;margin-top:-50.626556016598px"/></div>            </div>
+            <div class="right">
+                <h1>
+                    MARITUBA 2016:  MÁRIO FILHO DISPARA                </h1>
+                <p>
+                    TENDÊNCIA OBJETIVA DE VITÓRIA CONSAGRADORA DO ATUAL PREFEITO                </p>
+                <div class="continue">
+                                                            <div>0</div>
+                    <p><strong>Por Edir Veiga</strong> 29 de setembro, 2016 - 00h00</p>
+                    <a href="/institucional/leitura/ID/2638">Continue lendo</a>
+                </div>
+            </div>
+        </div>
+    </div>
+<ul id="NAV">
+            <li><a> &nbsp;</a></li>
+            <li><a> &nbsp;</a></li>
+            <li><a> &nbsp;</a></li>
+    </ul>
+<div class="clear"></div>                                                                <div class="meio">
+    <div class="left">
+        <div class="post">
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2274"> Blitz no horário de pico é o inferno total.</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>26 de julho, 2013 - 15h44</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <p>
+	Nesta semana, estava relaxado ap&oacute;s oito dias de descanso. &nbsp;De segunda a sexta enfrentei blitz na avenida independ&ecirc;ncia na hora de pico. No hor&aacute;rio do almo&ccedil;o e no final da tarde. Fui checado duas vezes por dia. Normalmente pela manh&atilde; estavam os &nbsp;agentres do Detran e &agrave; tarde noite a PM. Parece que meu stress &nbsp;foi reanimado com relativo sucesso por nossas autoridades de tr&acirc;nsito.</p>
+<p>
+	&nbsp;</p>
+<p>
+	Sugest&atilde;o: nos hor&aacute;rios do pico evitem fazer blitz nos grandes eixos de desafogo de tr&acirc;nsito da cidade. Seria sugerir algo absurdo?</p>
+<p>
+	&nbsp;</p>
+                            </p>
+                        </div>
+
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(2) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2274">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2274"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2274" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2274" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2274"/>
+        <input type="hidden" name="ID_PAGINA" value="2274"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>Moisés Ferreira Pinheiro (29 de julho, 2013 - 12h00)</h2>
+            </div>
+            <p>
+                Preclaro Edir, é óbvio que não! na realidade, parece-me que os nossos engenheiros de trânsito, que comandam 9ou deveriam) esses tipos de operações, como aqueles famigerados redutores de velocidade na BR 316, têm uma visão equivocada e tacanha da coisa, com todo o respeito inerente!!! Onde já se viu redutor de velocidade em autoestrada?            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>michel  (08 de agosto, 2013 - 05h46)</h2>
+            </div>
+            <p>
+                Apoio total as palavras acima. É muita burrice dos gestores de trânsito em colocar Blitz bem na hora em que o número de carros é maior isso é umabsurdo.  Só uma dica para a dita AMUB ou CTBEL , DETRAN e afins. Façam blitz na estrada do Maracacuera em Icoaraci , pois o trânsito está uma loucura , onde os condutores de motocicletas andam sem capacete, com 3 ou 4 pessoas na garupa além de motoristas que dirigem sem placa. E com absurdo de se ver até crianças dirigindo veículos. E parem de incomodar os condutores que estão no indo e vindo do centro pelo menos um pouquinho . Quero ver a AMUB ter coragem agora. Fica dica!            </p>
+        </div>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>26</div>
+            <div>jul</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=Blitz+no+horário+de+pico+é+o+inferno+total.&lang=&url=http%3A%2F%2Fmigre.me%2FfBueB'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=Blitz+no+hor%C3%A1rio+de+pico+%C3%A9+o+inferno+total.&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2FfBueB&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2273"> Marituba: todos os caminhos levam à Elivan Faustino</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>25 de julho, 2013 - 11h15</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <p>
+	Caso n&atilde;o ocorra nenhum fato inesperado Elivan Faustino ser&aacute; eleito prefeito de Marituba no dia 04 de agosto. &nbsp;Assim profetiza a pesquisa do Am&eacute;rico (Acertar). A re-cassa&ccedil;&atilde;o de M&aacute;rio Filho o deixa praticamente nocauteado.</p>
+                            </p>
+                        </div>
+
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(1) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2273">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2273"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2273" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2273" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2273"/>
+        <input type="hidden" name="ID_PAGINA" value="2273"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>Moisés Ferreira Pinheiro (29 de julho, 2013 - 12h02)</h2>
+            </div>
+            <p>
+                Se fosse a pesquisa do Bilhetim, aí seria nocaute técnico no 1º segundo do 1º round!!! Ah!Ah! Ah!            </p>
+        </div>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>25</div>
+            <div>jul</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=Marituba:+todos+os+caminhos+levam+à+Elivan+Faustino&lang=&url=http%3A%2F%2Fmigre.me%2FfB2H2'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=Marituba%3A+todos+os+caminhos+levam+%C3%A0+Elivan+Faustino&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2FfB2H2&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2270"> Pós Férias: retomo postagens e análises.</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>22 de julho, 2013 - 05h49</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <p>
+	Ap&oacute;s 8 dias de descanso, estou de volta &agrave;s postagens. Renovado, ap&oacute;s o retiro espiritual nas ilhas paradis&iacute;acas de camet&aacute;, retomo minhas an&aacute;lises em tempo real sobre a situa&ccedil;&atilde;o pol&iacute;tica, social e econ&ocirc;mica do pa&iacute;s e do Par&aacute;.</p>
+<p>
+	Dilma sai atingida, fortemente, pelo impacto das grandes &nbsp;jornadas de junho no Brasil. Perdeu 30 pontos percentuais. Talvez a tentativa em surfar na tsunami cidad&atilde; tenha produzido este tombo na presidenta. &nbsp;Marina Silva cresceu, talvez embalada pela onda anti governo e anti pol&iacute;tica. O movimento &quot;volta Lula&quot;, cresce dentro do PT.</p>
+<p>
+	Reencontro um clima de confronto entre governo e oposi&ccedil;&atilde;o no Par&aacute;. 2014 entrou na agenda dos partidos e candidatos. Parece que teremos dois grandes blocos de poder na disputa. O PMDB &nbsp;deve encabe&ccedil;ar a coliga&ccedil;&atilde;o eleitoral, pela oposi&ccedil;&atilde;o, contra o tucanato e seus aliados.</p>
+<p>
+	Jatene n&atilde;o sofreu abalos, em sua popularidade, durante &nbsp;as grandes mobiliza&ccedil;&otilde;es populares recentes. Continua com aceita&ccedil;&atilde;o acima dos 70%. Helder Barbalho e Jefferson Lima est&atilde;o bem posicionados nas inten&ccedil;&otilde;es de votos para 2014.</p>
+<p>
+	O PP j&aacute; &nbsp;est&aacute; sendo, amplamente, articulado para o apoio &agrave; reelei&ccedil;&atilde;o de Jatene. PTB e PDT est&atilde;o na agenda do governador. Caso Jatene feche um amplo leque de apoio, torna sua reele&ccedil;&atilde;o amplamente &nbsp;vi&aacute;vel.</p>
+<p>
+	Ningu&eacute;m sabe como o pov&atilde;o, que foi &agrave;s ruas, &nbsp;nas jornadas &nbsp;cidad&atilde;s de junho se comportar&aacute;, eleitoralmente, em 2014. Uma coisa parece certa: quem for marcado pela ficha suja, dever&aacute; ter grandes dificuldades nas urnas, nas disputas para o executivo. &Eacute; o esp&iacute;rito do tempo, &nbsp;renovando o mundo, no s&eacute;culoXXI. O povo quer servi&ccedil;os p&uacute;blicos eficazes e eficientes. Este foi o recado das ruas.</p>
+<p>
+	O s&eacute;culo XIX, foi o s&eacute;culo das liberdades civil e pol&iacute;tica, &nbsp;foi o per&iacute;odo das revolu&ccedil;&otilde;es liberais burguesas, no centro pol&iacute;tico e econ&ocirc;mico do mundo. O s&eacute;culo XX foi o s&eacute;culo da igualdade, impulsionado pelas revolu&ccedil;&otilde;es socialistas, na periferia do mundo. O s&eacute;culo XXI dever&aacute; ser o ciclo de revolu&ccedil;&otilde;es pac&iacute;ficas, &nbsp;desideologizadas, em busca da efetiva&ccedil;&atilde;o da cidadania plena e da imposi&ccedil;&atilde;o de moraliza&ccedil;&atilde;o na aplica&ccedil;&atilde;o dos recursos p&uacute;blicos nos munic&iacute;pios, onde o cidad&atilde;o vive.</p>
+<p>
+	&nbsp;</p>
+<p>
+	&Eacute; esperar para ver: viva a era de aqu&aacute;rios, que poder&aacute; se configurar em um longo per&iacute;odo &nbsp;de luta pela &nbsp;transpar&ecirc;ncia e pela &nbsp;justi&ccedil;a no mundo. Este &eacute; o novo esp&iacute;rito do tempo.</p>
+                            </p>
+                        </div>
+
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(1) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2270">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2270"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2270" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2270" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2270"/>
+        <input type="hidden" name="ID_PAGINA" value="2270"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>Moisés Ferreira Pinheiro (22 de julho, 2013 - 09h57)</h2>
+            </div>
+            <p>
+                Constatei com tamanha perplexidade a falta de controle do nosso ilustre Governador concernente à repórter do grupo RBA. O que teria deixado Jatene, outrora tão contido, perder o autodomínio? Não sabemos como estão as coisas nos porões da política em nosso Estado, mas, desconfio que as coisas não estão muito ao sabor do mandatário máximo do nosso amado Pará!!!            </p>
+        </div>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>22</div>
+            <div>jul</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=Pós+Férias:+retomo+postagens+e+análises.&lang=&url=http%3A%2F%2Fmigre.me%2FfA5Jv'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=P%C3%B3s+F%C3%A9rias%3A+retomo+postagens+e+an%C3%A1lises.&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2FfA5Jv&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2269"> CONFERENCIA DE CULTURA- ANANINDEUA-  MANIFESTO</a>
+                        </h1>
+                        <h3> Ananindeua fora do Sistema Nacional do Cultura?</h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>21 de julho, 2013 - 16h59</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <p>
+	N&oacute;s, artistas e produtores de cultura do Munic&iacute;pio de Ananindeua, estamos cientes de que Ananindeua&nbsp; por meio da Lei 2.518 de 01/07/2011 que instituiu o Sistema Municipal de Cultura, integra hoje, ao Sistema Nacional de Cultura.&nbsp; Estamos cientes tamb&eacute;m, da import&acirc;ncia em fazermos parte do SNC e dos benef&iacute;cios que esta ades&atilde;o pode trazer&nbsp; ao fortalecimento e expans&atilde;o da nossa identidade cultural. Uma grande parte de nossa categoria fez parte de todo esse processo, e&nbsp; por isso, come&ccedil;o a me preocupar com a forma como est&aacute; sendo conduzido os procedimentos.</p>
+<p>
+	Em seis meses de governo, o que se viu&nbsp; por parte da Secretaria de Cultura, um coment&aacute;rio que n&atilde;o &eacute; s&oacute; meu, mas de uma grande parte da categoria,&nbsp; foi que a Secretaria de Cultura se preocupou apenas na fomenta&ccedil;&atilde;o de eventos. Algumas &nbsp;quest&otilde;es como, LEI DE ICENTIVO A CULTURA &ldquo;Lei Sanova&rdquo; est&aacute; praticamente embaixo da mesa do diretor. Com certeza, 2013 se vai e n&atilde;o vamos ter nenhum edital&nbsp; para subsidiar&nbsp; o fomento de cultura em Ananindeua, penso eu, falta de compromisso com a produ&ccedil;&atilde;o cultural do Munic&iacute;pio.</p>
+<p>
+	A homologa&ccedil;&atilde;o do CONSELHO DE CULTURA, que apesar do grande esfor&ccedil;o do nosso grande amigo e artista de Ananindeua Marcio Montoril, que conseguiu nesses primeiros meses, retomar todo o processo que estava engavetado pelo governo anterior, parece que n&atilde;o est&aacute; havendo muito interesse da Secretaria em instituir o referido Conselho. Conversei com Marcio Montoril, e segundo ele, todos os procedimentos de sua responsabilidade j&aacute; foram feitos e encaminhados ao diretor de cultura. N&atilde;o sabemos por que n&atilde;o foi tomado providencias.</p>
+<p>
+	A TERCEIRA CONFERENCIA DE CULTURA,&nbsp; que &eacute; de vital import&acirc;ncia para o debate dos eixos que v&atilde;o nortear a cultura por dez anos, e que o prazo para a realiza&ccedil;&atilde;o termina no dia 12 de agosto, grande parte dos produtores de cultura n&atilde;o tem informa&ccedil;&atilde;o nenhuma sobre a sua realiza&ccedil;&atilde;o. Alguns amigos meus que v&atilde;o a Secretaria, obt&eacute;m informa&ccedil;&otilde;es muito vagas por parte do diretor de cultura, quanto ao secret&aacute;rio, pior ainda, &eacute; muito dif&iacute;cil o contato com ele. Segundo informa&ccedil;&otilde;es por meio de um assessor do Secret&aacute;rio, todas as providencias para a realiza&ccedil;&atilde;o da Conferencia, como, <strong>Regimento, Programa&ccedil;&atilde;o, arte de folder, cartazes, ficha</strong> de <strong>inscri&ccedil;&atilde;o,&nbsp; or&ccedil;amento,</strong> foram tomadas ainda no m&ecirc;s de &nbsp;maio, por parte dos assessores Marcio Montoril e Fernando,&nbsp; e encaminhadas ao diretor para os fins.</p>
+<p>
+	Quero dizer que sou produtor de cultura desse munic&iacute;pio e artista com mais de 20 anos de carreira, estou muito preocupado com esse desinteresse da Secretaria de Cultura com a classe de artistas. A n&atilde;o realiza&ccedil;&atilde;o da Conferencia nos deixa praticamente de fora do Sistema Nacional e ficaremos inviabilizados de buscar recursos federais.</p>
+<p>
+	N&atilde;o &eacute; s&oacute; isso que pesa contra a secretaria, mais tamb&eacute;m o tratamento diferenciado dado ao artista local. Digo isto, porque fui v&iacute;tima do desrespeito e descaso com artista da terra. Durante o FORRONINDEUA, nos dois &uacute;ltimos dias de apresenta&ccedil;&atilde;o de quadrilha, onde grupos folcl&oacute;ricos e bandas se apresentaram, foi uma vergonha o camarim-urinado cedido pela dire&ccedil;&atilde;o do evento para que os dan&ccedil;arinos trocassem de roupa. Avaliando o tratamento de log&iacute;stica eu daria uma nota 3. Muito ruim mesmo. Eu e meus amigos artistas n&atilde;o merec&iacute;amos passar por isso. Soubemos depois que o Marcio Montoril se desentendeu com o diretor de cultura por intervir em nosso favor e criticando a forma como fomos tratados. Aproveito a oportunidade para agradecer a esse nobre artista e amigo pela sensibilidade aos nossos problemas.</p>
+<p>
+	&nbsp;</p>
+                            </p>
+                        </div>
+
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(0) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2269">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2269"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2269" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2269" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2269"/>
+        <input type="hidden" name="ID_PAGINA" value="2269"/>
+      
+    </form>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>21</div>
+            <div>jul</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=CONFERENCIA+DE+CULTURA-+ANANINDEUA-++MANIFESTO&lang=&url=http%3A%2F%2Fwww.bilhetim.com.br%2Finstitucional%2Fleitura%2FID%2F2269'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=CONFERENCIA+DE+CULTURA-+ANANINDEUA-++MANIFESTO&amp;p[summary]=Ananindeua+fora+do+Sistema+Nacional+do+Cultura%3F&amp;p[url]=http%3A%2F%2Fwww.bilhetim.com.br%2Finstitucional%2Fleitura%2FID%2F2269&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2268"> Protestos: Dilma deveria ter  dividido responsabilidades</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>07 de julho, 2013 - 09h06</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <p>
+	Quem acompanhou os protestos recentes no Brasil percebeu &nbsp;&nbsp;que a maior parte das palavras de ordens, faixas e cartazes se concentraram na den&uacute;ncia do caos urbano: mobilidade urbana, sa&uacute;de, educa&ccedil;&atilde;o, seguran&ccedil;a, crise de representa&ccedil;&atilde;o &nbsp;e corrup&ccedil;&atilde;o.</p>
+<p>
+	Quem, apressadamente se apresentou como porta voz de&nbsp; todas as esferas de governo foi a presidente Dilma. Com este comportamento a presidente absorveu todo o impacto dos atos p&uacute;blicos, enquanto isso, governadores e prefeitos, como avestruz, meteram a cabe&ccedil;a na areia e fizeram de conta que nada daqueles atos se referiam &nbsp;a eles.</p>
+<p>
+	As &uacute;ltimas pesquisas de opini&atilde;o comprovam que a presidente acumulou um grande desgaste pol&iacute;tico nas &uacute;ltimas semanas que coincidem plenamente com a passagem das grandes mobiliza&ccedil;&otilde;es populares no Brasil.</p>
+<p>
+	Ora, &eacute; de se esperar que todos os governantes estaduais e municipais, devam tamb&eacute;m estar navegando nos mares turvos da impopularidade como consequ&ecirc;ncia do grito indignado do povo brasileiro contra a fal&ecirc;ncia dos servi&ccedil;os p&uacute;blicos. N&atilde;o sei o porqu&ecirc; dos institutos de pesquisas n&atilde;o estarem medindo a popularidades destes governantes, pelo menos dos governadores e dos prefeitos das grandes cidades.</p>
+<p>
+	Creio que o governo federal deve imediatamente socializar a responsabilidade pela fal&ecirc;ncia dos servi&ccedil;os p&uacute;blicos com todos os governantes,&nbsp; nas esferas estaduais e municipais do Estado brasileiro. Afinal, quem &eacute; que administra os servi&ccedil;os de transporte, sa&uacute;de, educa&ccedil;&atilde;o e seguran&ccedil;a?</p>
+<p>
+	Algumas das a&ccedil;&otilde;es estrat&eacute;gicas do governo federal j&aacute; foram sinalizadas como: pr&eacute;-sal para educa&ccedil;&atilde;o, plano de mobilidade urbana e reforma pol&iacute;tica. Creio que falta ao governo federal sinalizar com duas outras reformas institucionais: tribut&aacute;ria e do judici&aacute;rio, para torn&aacute;-lo mais &aacute;gil.</p>
+<p>
+	Creio que a melhor a&ccedil;&atilde;o que a presidente Dilma deveria &nbsp;ter tomado no momentos dos grandes atos, como forma de socializar responsabilidades pela fal&ecirc;ncia dos servi&ccedil;os p&uacute;blicos, deveria ter sido a convoca&ccedil;&atilde;o de uma macro reuni&atilde;o com os governadores, ministros, prefeitos das capitais e lideran&ccedil;as do governo e da oposi&ccedil;&atilde;o no congresso nacional com a finalidade de realizar um grande diagn&oacute;stico da situa&ccedil;&atilde;o e &nbsp;virem a assumir &nbsp;proposi&ccedil;&otilde;es coletivas para enfrentar aquela conjuntura de mobiliza&ccedil;&otilde;es.</p>
+<p>
+	Em s&iacute;ntese, a assessoria pol&iacute;tica da presidente cometeu um enorme pecado ao assumir apressadamente o &ocirc;nus da fal&ecirc;ncia dos servi&ccedil;os p&uacute;blicos no Brasil.</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+                            </p>
+                        </div>
+
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(1) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2268">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2268"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2268" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2268" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2268"/>
+        <input type="hidden" name="ID_PAGINA" value="2268"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>Sousa (07 de julho, 2013 - 13h56)</h2>
+            </div>
+            <p>
+                Edir as ruas arrefeceram e as elites (midiáticas, políticas e empresarias) trabalham para descaracterizar e inviabilizar a proposta de reforma política. Fizeram a Presidente recuar da proposta de convocação de uma Assembleia Constituinte limitada para aprovar as reformas e agora estão enterrando a proposta do plebiscito. Sem o financiamento público de campanha e a proibição de coligações partidárias nas eleições proporcionais (pelo menos isso); como construir partidos programáticos? Como superar a democracia populista alicerçada em interesses de corporações? Oxalá a Presidente Dilma não recue da proposta da reforma política, mesmo que sua implantação seja apenas em 2016.             </p>
+        </div>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>07</div>
+            <div>jul</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=Protestos:+Dilma+deveria+ter++dividido+responsabilidades&lang=&url=http%3A%2F%2Fmigre.me%2FfmdYD'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=Protestos%3A+Dilma+deveria+ter++dividido+responsabilidades&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2FfmdYD&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2267"> Plebiscito: jurista e o elitismo desvairado</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>04 de julho, 2013 - 12h41</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <p>
+	V&aacute;rios &nbsp;juristas ao se opuserem ao plebiscito argumentaram sem nenhum constrangimento: &nbsp;estes temas complexos s&atilde;o incompreens&iacute;veis para o povo, leia-se &quot;plebe&quot;, entender.</p>
+                            </p>
+                        </div>
+
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(0) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2267">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2267"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2267" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2267" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2267"/>
+        <input type="hidden" name="ID_PAGINA" value="2267"/>
+      
+    </form>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>04</div>
+            <div>jul</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=Plebiscito:+jurista+e+o+elitismo+desvairado&lang=&url=http%3A%2F%2Fmigre.me%2FfjzCA'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=Plebiscito%3A+jurista+e+o+elitismo+desvairado&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2FfjzCA&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2266"> Julho: postagens irregulares</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>02 de julho, 2013 - 17h09</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <p>
+	Neste m&ecirc;s, durante 15 dias estarei a servi&ccedil;os do PARFOR-UFPA e 15 dias, me dividindo entre a gradua&ccedil;&atilde;o e descansos de finais de semanas.</p>
+<p>
+	Portanto, as postagens ser&atilde;o assistem&aacute;ticas no m&ecirc;s de julho.</p>
+                            </p>
+                        </div>
+
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(0) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2266">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2266"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2266" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2266" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2266"/>
+        <input type="hidden" name="ID_PAGINA" value="2266"/>
+      
+    </form>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>02</div>
+            <div>jul</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=Julho:+postagens+irregulares&lang=&url=http%3A%2F%2Fmigre.me%2FfhN69'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=Julho%3A+postagens+irregulares&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2FfhN69&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2265"> Consulta Popular: Plebiscito ou Referendum?</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>28 de junho, 2013 - 11h00</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <p>
+	N&atilde;o podemos reduzir as manifesta&ccedil;&otilde;es populares &agrave; dimens&atilde;o social. Junto com a den&uacute;ncia da fal&ecirc;ncia dos servi&ccedil;os p&uacute;blicos, &nbsp;veio de forma absolutamente cristalina, a den&uacute;ncia do sistema pol&iacute;tico: os cartazes e as palavras de ordem do tipo- &ldquo;Os pol&iacute;ticos n&atilde;o me representam&rdquo;. Os ataques aos pal&aacute;cios legislativos e executivo, &nbsp;&nbsp;sintetizam&nbsp; a constata&ccedil;&atilde;o de que est&aacute; havendo uma clara distor&ccedil;&atilde;o entre representantes e representados no Brasil.</p>
+<p>
+	A presidente da rep&uacute;blica, demonstrando muita sobriedade deu respostas de pronto &agrave;s principais demandas das ruas direcionadas &agrave; mobilidade urbana, sa&uacute;de e educa&ccedil;&atilde;o. Para fazer frente &agrave; evid&ecirc;ncia de uma crise de representa&ccedil;&atilde;o pol&iacute;tica no Brasil, Dilma prop&ocirc;s um plebiscito para a realiza&ccedil;&atilde;o da reforma pol&iacute;tica.</p>
+<p>
+	A oposi&ccedil;&atilde;o, para demarcar campo pol&iacute;tico, sem compreender a gravidade destas manifesta&ccedil;&otilde;es pol&iacute;ticas, se coloca contra o plebiscito, e prop&otilde;e que o congresso fa&ccedil;a a reforma pol&iacute;tica e a submeta a um referendo popular.</p>
+<p>
+	Todos sabem, inclusive quem n&atilde;o &eacute; especialista em ci&ecirc;ncia pol&iacute;tica, que este congresso j&aacute; teve muito tempo para fazer a reforma pol&iacute;tica no Brasil e n&atilde;o conseguiu se mover devido ao conservadorismo do status quo, ou seja, a maioria dos deputados n&atilde;o ir&atilde;o querer mudar as regras pelas quais est&atilde;o eleitos. &Eacute; o TSE quem vem melhorando o sistema pol&iacute;tico brasileiro.</p>
+<p>
+	Pois bem, o debate &eacute; o seguinte: quem deve balizar a reforma a reforma pol&iacute;tica: o congresso ou o cidad&atilde;o eleitor? Se a resposta for o congresso, ent&atilde;o a op&ccedil;&atilde;o ser&aacute; o referendum, mas se a resposta for o povo, ent&atilde;o a resposta ser&aacute; o plebiscito.</p>
+<p>
+	Eu n&atilde;o tenho a menor d&uacute;vida neste debate: a convoca&ccedil;&atilde;o do plebiscito &eacute; a melhor escolha, pois o povo, nas urnas, dar&aacute; os par&acirc;metros dos debates para o congresso nacional, ent&atilde;o, construir e promulgar a reforma pol&iacute;tica no Brasil.</p>
+<p>
+	Creio que faltam &nbsp;poucas medidas para melhorar o sistema pol&iacute;tico brasileiro, tais como: sistema proporcional de lista fechada flex&iacute;vel. Financiamento p&uacute;blico de campanha. Adaptar o quociente eleitoral&nbsp; para evitar que os mais votados fiquem de fora em detrimento de candidato com poucos votos. Fim da tutela or&ccedil;ament&aacute;ria do executivo sobre os mandatos parlamentares.</p>
+<p>
+	Tenho dito.</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+                            </p>
+                        </div>
+
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(2) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2265">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2265"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2265" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2265" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2265"/>
+        <input type="hidden" name="ID_PAGINA" value="2265"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>Paulo (29 de junho, 2013 - 05h12)</h2>
+            </div>
+            <p>
+                Muito bom seu artigo            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>manoelalves42@gmail.com (02 de julho, 2013 - 14h51)</h2>
+            </div>
+            <p>
+                Meu caro Edir  o governo Petista Lula/Dilma n está preocupado com reforma politica, afinal ela tem algo em torno de 70% do Congresso. Fazer plebiscito agora? Tratasse de uma manobra,             </p>
+        </div>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>28</div>
+            <div>jun</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=Consulta+Popular:+Plebiscito+ou+Referendum?&lang=&url=http%3A%2F%2Fmigre.me%2FfffDv'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=Consulta+Popular%3A+Plebiscito+ou+Referendum%3F&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2FfffDv&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2264"> Os recados das Urnas e a oposição federal</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>27 de junho, 2013 - 05h56</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <p>
+	Parece que os oposicionistas ao governo Dilma ainda n&atilde;o compreenderam a dimens&atilde;o do que est&aacute; ocorrendo no Brasil ap&oacute;s as grandes mobiliza&ccedil;&otilde;es &nbsp;que v&ecirc;m ganhando as ruas do pa&iacute;s. Enquanto os atos acontecem, dirigentes nacionais do PSDB, DEM e PPS v&ecirc;m tentando se diferenciar das iniciativas do governo e tentando jogar esta crise para a responsabilidade da presidente da rep&uacute;blica.</p>
+<p>
+	Meus caros oposicionistas: este movimento n&atilde;o &eacute; contra o governo Dilma, nem contra o PSDB. Este movimento &eacute; contra toda a classe pol&iacute;tica: &eacute; contra o governo federal, estadual e municipal. &Eacute; contra&nbsp; todos os tipos de parlamentares: municipal, estadual e federal e contra todos os governos.</p>
+<p>
+	Este movimento, diferentemente do que muitos acham, n&atilde;o &eacute; despolitizado, ele rejeita, sim, &nbsp;toda a classe pol&iacute;tica. Afinal, &nbsp;todos os servi&ccedil;os p&uacute;blicos de base municipal e estadual, funcionam de forma precar&iacute;ssima, ou simplesmente n&atilde;o funcionam, como &eacute; o caso dos servi&ccedil;os de transportes.</p>
+<p>
+	Portanto, senhores oposicionistas, sentem com o governo federal, fechem um pacto nacional, aprovem uma agenda de emerg&ecirc;ncia para fazer frente aos gritos das e ruas, e deem poder ao povo para se pronunciar sobre a reforma pol&iacute;tica.</p>
+<p>
+	Reforma pol&iacute;tica? Sim. Quando vemos centenas de cartazes bradando de que os pol&iacute;ticos n&atilde;o os representam, significa dizer que a distor&ccedil;&atilde;o entre representante e representado chegou ao limite m&aacute;ximo no Brasil. Antecipem-se, para que esta crise pol&iacute;tica e social, n&atilde;o se transforme em crise de regime. &nbsp;A&iacute; a cr&iacute;tica n&atilde;o ser&aacute; mais aos pol&iacute;ticos e aos &oacute;rg&atilde;os representativos, mas a todo o modelo de Estado Democr&aacute;tico, em que vivemos.</p>
+<p>
+	Este territ&oacute;rio de protesto &eacute; caldo de cultura para emerg&ecirc;ncia de lideran&ccedil;as antidemocr&aacute;ticas, a exemplo no passado, de Get&uacute;lio Vargas no Brasil em 1937, Mussolini na It&aacute;lia em 1922 e Hitler na Alemanha em 1933.</p>
+<p>
+	Caros oposicionistas, saiam do palanque e se antecipem politicamente. Porque ningu&eacute;m sabe, no m&eacute;dio prazo, em que vai dar estes protestos.</p>
+                            </p>
+                        </div>
+
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(1) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2264">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2264"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2264" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2264" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2264"/>
+        <input type="hidden" name="ID_PAGINA" value="2264"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>excelente prof (03 de julho, 2013 - 07h37)</h2>
+            </div>
+            <p>
+                excelente            </p>
+        </div>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>27</div>
+            <div>jun</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=Os+recados+das+Urnas+e+a+oposição+federal&lang=&url=http%3A%2F%2Fmigre.me%2FfffU6'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=Os+recados+das+Urnas+e+a+oposi%C3%A7%C3%A3o+federal&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2FfffU6&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2263"> Os limites do Presidencialismo de transação</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>24 de junho, 2013 - 11h47</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <p>
+	<strong>&nbsp;&nbsp;</strong>Os protestos em curso no Brasil revelam&nbsp; que o povo brasileiro quer resposta imediata para quatro &nbsp;quest&otilde;es centrais: o caos da mobilidade urbana, &nbsp;a fal&ecirc;ncia dos servi&ccedil;os p&uacute;blicos b&aacute;sicos, a&nbsp; crise de representa&ccedil;&atilde;o pol&iacute;tica e um combate vigoroso &agrave; corrup&ccedil;&atilde;o.</p>
+<p>
+	A presidente Dilma apresentou uma plataforma de a&ccedil;&atilde;o que responde de forma imediata a estes quatro &nbsp;pontos e, prop&ocirc;s: um sistema nacional de mobilidade urbana, 100% dos recursos do Pr&eacute;-Sal para a educa&ccedil;&atilde;o, &nbsp;maior transpar&ecirc;ncia na aplica&ccedil;&atilde;o dos recursos p&uacute;blicos e reforma pol&iacute;tica imediata.</p>
+<p>
+	Para atingir estes objetivos, a presidente prop&otilde;e um amplo pacto nacional envolvendo o governo federal, os governos estaduais, o congresso e representantes do poder judici&aacute;rio. Sem d&uacute;vida, a presidente demonstra que ouviu os recados das ruas e quer dar respostas imediatas.</p>
+<p>
+	O que a presidente deixou claro em seu pronunciamento, &eacute; que: &ldquo; devemos aproveitar este momento para aprovar reformas importantes, mas que est&atilde;o paralisadas dentro do congresso nacional&rdquo;. Esta fala &nbsp;revela elementos centrais do presidencialismo de coaliz&atilde;o, mas que chamarei, doravante, de presidencialismo de transa&ccedil;&atilde;o.</p>
+<p>
+	A quest&atilde;o &eacute; a seguinte: o modelo pol&iacute;tico brasileiro surgido a partir da constitui&ccedil;&atilde;o de 1988, d&aacute; instrumento de governabilidade ao presidente, mas esta governabilidade est&aacute; limitada a t&iacute;midas mudan&ccedil;as no sistema s&oacute;cio-econ&ocirc;mico nacional.</p>
+<p>
+	Em outras palavras, o sistema pol&iacute;tico tem altos custos pol&iacute;ticos e or&ccedil;ament&aacute;rios e, baixo retorno em reformas de estrutura. A equa&ccedil;&atilde;o imobilizadora &eacute; simples: o presidente para alcan&ccedil;ar maioria &nbsp;constitucional, tranq&uuml;ila, precisa de pelo menos 380 deputadas e 60 senadores em sua base congressual. Para atingir esta meta o presidente precisa&nbsp; aglutinar pelo menos 18 partidos.&nbsp; Este mecanismo garante uma ilus&oacute;ria maioria qualificada, mas que impede a vota&ccedil;&atilde;o de reformas estruturais, devido a prolifera&ccedil;&atilde;o de interesses contradit&oacute;rios.</p>
+<p>
+	Ou seja, o governo pensa que tem maioria constitucional, mas quando chega na hora H, a pr&oacute;pria base do governo veta estas reformas, seja por interesse pol&iacute;tico imediato, seja pela preval&ecirc;ncia de interesses estaduais e regionais antag&ocirc;nicos, vetando &nbsp;estas reformas dentro do congresso nacional. O exemplo mais claro desta afirmativa, est&aacute; na proposta de investir 100% do pr&eacute;-sal em educa&ccedil;&atilde;o, mas que os estados do Rio, S&atilde;o Paulo e Esp&iacute;rito Santo, &nbsp;obrigaram a presidente a vetar esta proposta aprovada pelo congresso.</p>
+<p>
+	Estas constata&ccedil;&otilde;es objetivas sugerem que a equa&ccedil;&atilde;o pol&iacute;tica do governo deve ser alterada, devido &agrave; sua inefic&aacute;cia e inefici&ecirc;ncia. O governo deveria ent&atilde;o tomar as seguintes medidas para diminuir os custos da governabilidade e potencializar reformas estruturais na sociedade brasileira:</p>
+<p>
+	1-Abandonar as coaliz&otilde;es pragm&aacute;ticas e apostar em coaliz&otilde;es program&aacute;ticas. Se este governo &eacute; de esquerda, o limite da coaliz&atilde;o deve ir at&eacute; os partidos de centro. Caso o governo seja de centro , a coaliz&atilde;o deve ir at&eacute; um dos extremos ( ou at&eacute; a direita, ou at&eacute; a esquerda. Nunca tentar juntar direita, centro e esquerda, num mesmo governo, como est&aacute; ocorrendo no governo Dilma, pois a resultante &eacute; a incapacidade de promover reformas profundas, seja em sentido social num governo progressista, seja em sentido liberal, se o governo for mais a direita.</p>
+<p>
+	Ao&nbsp; optar por coaliz&otilde;es program&aacute;ticas, este governo s&oacute; dever&aacute; ter como metas, atingir a maioria absoluta, que &eacute; a condi&ccedil;&atilde;o m&iacute;nima para garantir&nbsp; uma governabilidade, sem garantir, apriori, reformas constitucionais. Com esta op&ccedil;&atilde;o o governo se veria obrigado a buscar trazer, algo em torno de oito a dez partidos para sua base mais org&acirc;nica, diminuindo os custos pol&iacute;ticos e or&ccedil;ament&aacute;rios para operacionalizar uma gest&atilde;o.</p>
+<p>
+	Caso o governo viesse a precisar produzir reformas constitucionais, ent&atilde;o,&nbsp; este, faria negocia&ccedil;&atilde;o com os partidos de oposi&ccedil;&atilde;o, pontualmente, at&eacute; atingir a maioria necess&aacute;ria para estas mudan&ccedil;as mais profundas. Claro, nestes momentos, o governo mobilizaria os movimentos sociais e a opini&atilde;o p&uacute;blica para que apoiassem abertamente estas reformas, se estas fossem &nbsp;em favor do povo brasileiro.</p>
+<p>
+	&nbsp;</p>
+<p>
+	Tenho dito.</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+                            </p>
+                        </div>
+
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(1) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2263">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2263"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2263" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2263" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2263"/>
+        <input type="hidden" name="ID_PAGINA" value="2263"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>paulo (01 de julho, 2013 - 07h21)</h2>
+            </div>
+            <p>
+                Professor Edir Veiga, parabéns pela analise! Minha duvida é se na atual conjuntura existe quórum no Congresso Nacional para para garantir governabilidade apenas com alianças programáticas? Os sociais democratas (partidos de esquerda) e os populistas (PMDB, PTB), conseguem governabilidade sem os conservadores (PSC, PR, PP e nanicos)?             </p>
+        </div>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>24</div>
+            <div>jun</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=Os+limites+do+Presidencialismo+de+transação&lang=&url=http%3A%2F%2Fmigre.me%2Fffgmn'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=Os+limites+do+Presidencialismo+de+transa%C3%A7%C3%A3o&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2Fffgmn&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                    </div>
+        <div class="paginacao">
+            <div class="Paginacao">
+            <!--         link Página Anterior -->
+                    <a class="left" href="/index/index/page/17"></a>
+                &nbsp;&nbsp;
+
+        <!--         Paginas Numeradas -->
+                                    <a href="/index/index/page/14" class="Num">14</a>
+                                                <a href="/index/index/page/15" class="Num">15</a>
+                                                <a href="/index/index/page/16" class="Num">16</a>
+                                                <a href="/index/index/page/17" class="Num">17</a>
+                                                <a href="/index/index/page/18" class="NumMarcado">18</a>
+                                                <a href="/index/index/page/19" class="Num">19</a>
+                                                <a href="/index/index/page/20" class="Num">20</a>
+                                                <a href="/index/index/page/21" class="Num">21</a>
+                                                <a href="/index/index/page/22" class="Num">22</a>
+                                                <a href="/index/index/page/23" class="Num">23</a>
+                            &nbsp;&nbsp;
+
+        <!--         Próximas Página -->
+
+        <a class="right" href="/index/index/page/19"></a>
+
+
+    </div>        </div>
+    </div>
+    <div class="right">
+    <div class="count_redes">
+        <div class="twitter">
+            <div>
+                <a  href="https://twitter.com/share" class="twitter-share-button" data-url="http://www.bilhetim.com.br" data-via="felipecslima">Tweet</a>
+                <script>!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0];if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src="//platform.twitter.com/widgets.js";fjs.parentNode.insertBefore(js,fjs);}}(document,"script","twitter-wjs");</script>
+
+            </div>
+            <img src="/imagem/site/lateral_direita_twitter_topo.jpg"><br/>
+        </div>
+        <div class="facebook">
+            <div>
+                <div style="border: medium none;height: 25px;margin-left: -2px;margin-top: 38px;overflow: hidden;width: 83px;" class="fb-like" data-href="http://www.bilhetim.com.br/" data-send="false" data-layout="button_count" data-width="83" data-show-faces="false"></div>
+            </div>
+            <img src="/imagem/site/lateral_direita_facebook_topo.jpg">
+        </div>
+    </div>
+<!--    <img src="/imagem/site/label_video.gif" alt="" /><br/><br/>
+    <iframe width="314" height="236" src="http://www.youtube.com/embed/dYwLBaqWdhs" frameborder="0" allowfullscreen></iframe>-->
+    <div class="bilhetim">
+        <h2></h2>
+        <img src="/imagem/site/caricatura.gif"/>
+        <p>
+            Este Blog é um espaço de informação sintética sobre fatos políticos Nacional e estadual e sobre a vida da comunidade da UFPA. 
+            Quem quiser acompanhar ensaios, artigos, debates políticos e acadêmicos deve
+            acessar <a href="/institucional/artigos/">aqui</a>.   
+        </p>
+        <br/>
+
+        <div class="clear"></div>
+    </div>
+    <div class="tema">
+    <h2></h2>
+                <a href="/institucional/temas/manter/true/ID_TAG/8" class="a4">Política</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/803" class="a1">eleições</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/2" class="a1"> Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/31" class="a0">Belém</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/792" class="a1">Pesquisa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/789" class="a1">Pesquisas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/801" class="a0">Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/799" class="a1">Ananindeua</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/781" class="a1">Brasil</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/785" class="a1">Política Internacional</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/807" class="a0">Greve</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/798" class="a0">PT</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/784" class="a0">Blog</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/879" class="a0">Resultado</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/788" class="a1">UFPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/786" class="a0">Europa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/603" class="a0">Universidades</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/796" class="a0">Candidatos</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/810" class="a1">Mensalão</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/828" class="a0">Recife</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/780" class="a1">Politica Brasil</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/797" class="a1">Partidos</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/787" class="a1">EUA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/889" class="a0">Debate</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/184" class="a0">Pará</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/833" class="a0">Lula</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/849" class="a1">Investigação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/819" class="a1">Reitor</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/836" class="a0">São Paulo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/852" class="a0">Projeto</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/886" class="a0">Governo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/855" class="a1">Encontro Internacional</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/825" class="a0">PSOL</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/893" class="a1">Horário Eleitoral</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/829" class="a1">Porto Alegre</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/845" class="a1">Opinião Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/666" class="a0">Alianças</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/802" class="a1">Código Florestal</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/821" class="a0">Protesto feminino</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/888" class="a1">Radicais</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/857" class="a0">Edmilson</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/106" class="a1">Férias</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/834" class="a1">Aliança Política</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/884" class="a0">Universidade</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/804" class="a0">Educação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/859" class="a1">Evento</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/875" class="a1">Inelegíveis</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/812" class="a0">Jordy</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/897" class="a1">UEPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/762" class="a1">Campanhas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/815" class="a1">Homens</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/865" class="a1">Ambiente</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/882" class="a1">Religião</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/800" class="a1">Copa 2014</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/868" class="a1">Portal da Amazônia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/822" class="a1">Serra</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/839" class="a1">Brasília</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/871" class="a1">Sites</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/790" class="a1">Marketing Político</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/842" class="a1">Renúncia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/858" class="a1">Crise</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/874" class="a1">Maluf</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/793" class="a1">PMDB</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/811" class="a1">CPI</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/861" class="a1">Denúncia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/877" class="a1">Aquecimento Global</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/896" class="a1">GOIANÉSIA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/814" class="a1">Emprego</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/832" class="a1">Rio de Janeiro</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/848" class="a1">Comemoração</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/864" class="a1">ONGs</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/881" class="a1">Ministro da saúde</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/817" class="a1">Real</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/835" class="a1">Ceará</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/851" class="a1">Ana Júlia Carepa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/867" class="a1">Disputa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/885" class="a1">Maneschy</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/838" class="a1">Fortaleza</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/854" class="a1">Medicina</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/870" class="a1">Fragmentação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/805" class="a1">Vestibular</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/824" class="a1">Paraná</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/841" class="a1">Helder</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/873" class="a1">Haddad</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/892" class="a1">Telefonia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/844" class="a1">Ficha Limpa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/860" class="a1">ONU</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/876" class="a1">Rio + 20</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/895" class="a1">São Domingos do Capim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/795" class="a1">Capanema</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/813" class="a1">Crítica</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/831" class="a1">Chico</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/847" class="a1">Bispo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/863" class="a1">Econimia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/898" class="a1">Marituba</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/816" class="a1">Economia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/850" class="a1">Perillo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/866" class="a1">Castanhal</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/820" class="a1">Rio Grande do Sul</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/837" class="a1">Acusação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/853" class="a1">Marabá</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/869" class="a1">Dudu</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/887" class="a1">Corrupção</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/823" class="a1">Familismo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/840" class="a1">ALEPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/856" class="a1">Escola Bosque</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/872" class="a1">Hackers</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/890" class="a1">Poliítica</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/94" class="a1">entrevista</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/791" class="a1">PSDB</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/809" class="a1">Egito</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/827" class="a1">PSTU</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/843" class="a1">Candidatura</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/894" class="a1">Pequisa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/593" class="a1">Informática</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/794" class="a1">Salinas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/830" class="a1">Ficha Suja</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/846" class="a1">Igreja</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/862" class="a1">Suestentabilidade</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/878" class="a1">OAB</a>
+    </div>    <script>
+    $(function(){
+        $("#PERIODO").change(function(){
+            $("#FRM_ARQUIVO").submit();
+        });
+    });
+</script>
+<div class="arquivo">
+    <h2></h2>
+    <form action="/institucional/periodo/manter/true" method="post" id="FRM_ARQUIVO" name="FRM_ARQUIVO">
+        <select name="PERIODO" id="PERIODO"> 
+            <option>Selecione o periodo</option>
+                            <optgroup label="2016">
+                                            <option value="10#2016">outubro</option>
+                                            <option value="9#2016">setembro</option>
+                                            <option value="5#2016">maio</option>
+                                            <option value="4#2016">abril</option>
+                                            <option value="3#2016">março</option>
+                                            <option value="2#2016">fevereiro</option>
+                                    </optgroup>
+                            <optgroup label="2015">
+                                            <option value="12#2015">dezembro</option>
+                                            <option value="11#2015">novembro</option>
+                                            <option value="10#2015">outubro</option>
+                                            <option value="9#2015">setembro</option>
+                                            <option value="8#2015">agosto</option>
+                                            <option value="7#2015">julho</option>
+                                            <option value="5#2015">maio</option>
+                                            <option value="4#2015">abril</option>
+                                            <option value="3#2015">março</option>
+                                            <option value="2#2015">fevereiro</option>
+                                            <option value="1#2015">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2014">
+                                            <option value="12#2014">dezembro</option>
+                                            <option value="10#2014">outubro</option>
+                                            <option value="9#2014">setembro</option>
+                                            <option value="8#2014">agosto</option>
+                                            <option value="6#2014">junho</option>
+                                            <option value="5#2014">maio</option>
+                                            <option value="4#2014">abril</option>
+                                            <option value="3#2014">março</option>
+                                            <option value="2#2014">fevereiro</option>
+                                            <option value="1#2014">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2013">
+                                            <option value="12#2013">dezembro</option>
+                                            <option value="11#2013">novembro</option>
+                                            <option value="10#2013">outubro</option>
+                                            <option value="9#2013">setembro</option>
+                                            <option value="8#2013">agosto</option>
+                                            <option value="7#2013">julho</option>
+                                            <option value="6#2013">junho</option>
+                                            <option value="5#2013">maio</option>
+                                            <option value="4#2013">abril</option>
+                                            <option value="3#2013">março</option>
+                                            <option value="2#2013">fevereiro</option>
+                                            <option value="1#2013">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2012">
+                                            <option value="12#2012">dezembro</option>
+                                            <option value="11#2012">novembro</option>
+                                            <option value="10#2012">outubro</option>
+                                            <option value="9#2012">setembro</option>
+                                            <option value="8#2012">agosto</option>
+                                            <option value="7#2012">julho</option>
+                                            <option value="6#2012">junho</option>
+                                            <option value="5#2012">maio</option>
+                                            <option value="4#2012">abril</option>
+                                            <option value="3#2012">março</option>
+                                            <option value="2#2012">fevereiro</option>
+                                            <option value="1#2012">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2011">
+                                            <option value="12#2011">dezembro</option>
+                                            <option value="11#2011">novembro</option>
+                                            <option value="10#2011">outubro</option>
+                                    </optgroup>
+                    </select>
+    </form>
+</div>
+                <div class="mais_lido">
+    <h2></h2>
+            <div>
+            <span class="n_1"></span>
+            <a href="/institucional/leitura/ID/2636">BELÉM 2016:  EDMILSON LIDERA </a>
+        </div>
+                    <div>
+            <span class="n_2"></span>
+            <a href="/institucional/leitura/ID/852">PM-RJ em estado de greve:  políticos em campanha podem contaminar movimento.</a>
+        </div>
+                    <div>
+            <span class="n_3"></span>
+            <a href="/institucional/leitura/ID/2113">Jefferson Lima no canal 14: alma de cidadão</a>
+        </div>
+                    <div>
+            <span class="n_4"></span>
+            <a href="/institucional/leitura/ID/2021">Belém: Nova pesquisa de intenção de votos do 2º turno</a>
+        </div>
+                    <div>
+            <span class="n_5"></span>
+            <a href="/institucional/leitura/ID/1890">Ananindeua 2012: veja corrida eleitoral</a>
+        </div>
+            
+</div>    
+        
+    
+    <div class="visitantes">
+        <!--        <h2></h2>
+                Start of StatCounter Code for Default Guide 
+                <script type="text/javascript">
+                    var sc_project=7962314; 
+                    var sc_invisible=0; 
+                    var sc_security="9e953207"; 
+                </script>
+                <script type="text/javascript"
+                src="http://www.statcounter.com/counter/counter.js"></script>
+                <noscript><div class="statcounter"><a title="tumblr stats"
+                                                      href="http://statcounter.com/tumblr/" target="_blank"><img
+                            class="statcounter"
+                            src="http://c.statcounter.com/7962314/0/9e953207/0/"
+                            alt="tumblr stats"></a></div></noscript>
+                 End of StatCounter Code for Default Guide 
+                <a
+                    href="http://statcounter.com/p7962314/?guest=1">Statitica</a>-->
+
+    </div>
+</div>
+
+
+                </div>
+                <div class="clear"></div>
+            </div>
+            <div id="RODAPE">
+<!--    <img src="/imagem/site/rodape.jpg"/>-->
+    <div>
+        <p>
+        Este Blog é um espaço de informação sintética sobre fatos políticos Nacional e estadual e sobre a vida da comunidade da UFPA. 
+        Quem quiser acompanhar ensaios, artigos, debates políticos e acadêmicos deve
+        acessar <a href="/institucional/artigos/">aqui</a>.
+        </p>
+    </div>
+    <div>
+        <ul>
+            <li><a href="/index/">Home</a></li>
+            <li><a href="/institucional/biografia/">Biografia</a></li>
+            <li><a href="/institucional/artigos">Artigos</a></li>
+            <li><a href="/institucional/fale">Fale com o Edir</a></li>
+            <li><a href="/institucional/anuncie">Anuncie Aqui</a></li>
+        </ul>
+    </div>
+    <a target="blank" href="http://libradesign.com.br">&nbsp;</a>
+</div>        </div>
+    </body>
+</html>

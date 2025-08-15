@@ -1,0 +1,5379 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns:fb="http://ogp.me/ns/fb#">
+    <head>
+        <meta property="og:title" content="Bilhetim - Blog do Edir Veiga"/>
+<meta property="og:type" content="blog"/>
+<meta property="og:url" content="http://www.bilhetim.com.br/index/index/page/8"/>
+<meta property="og:image" content="http://www.bilhetim.com.br/imagem/site/imagem/site/miniatura.gif"/>
+<meta property="og:site_name" content=""/>
+<meta property="fb:admins" content="felipecslima"/>
+<meta property="og:description" content="Este Blog é um espaço de informação sintética sobre fatos políticos Nacional e estadual e sobre a vida da comunidade da UFPA. Quem quiser acompanhar
+        ensaios, artigos, debates políticos e acadêmicos deve acessar o site:http://www.bilhetim.com.br"/>
+<title>Bilhetim - Blog do Edir Veiga</title>
+
+        <meta name="language" content="pt-br" />
+        <meta http-equiv="imagetoolbar" content="no"/>
+        <meta http-equiv="Pragma" content="no-cache"/>
+        <link rel="shortcut icon" href="/imagem/icone/favicon.gif" type="image/gif" />
+        <link rel="alternate" type="application/rss+xml" title="Site &raquo; Feed" href="/feed/" />
+        <link href="/library/shadowbox-3.0.3/shadowbox.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="/css/site.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="/library/validationEngine2.1/css/validationEngine.jquery.css" media="screen" rel="stylesheet" type="text/css" /><script type="text/javascript" src="/library/jquery-1.5.2.min.js"></script>
+<script type="text/javascript" src="/library/jquery.cycle.min.js"></script>
+<script type="text/javascript" src="/js/bootstrap_site.js"></script>
+<script type="text/javascript" src="/library/validationEngine2.1/jquery.validationEngine.js"></script>
+<script type="text/javascript" src="/library/validationEngine2.1/languages/jquery.validationEngine-pt.js"></script>
+<script type="text/javascript" src="/library/meio.mask.js"></script>
+<script type="text/javascript" src="/library/shadowbox-3.0.3/shadowbox.js"></script>        <script>
+            $(function(){
+                $(function(){
+                    $("#BUSCA form a").click(function(){
+                        $("#BUSCA form").submit();
+                    });
+                });
+               
+                if ("indexindex"=="indexindex") {
+                    $('.slide_home').cycle({
+                        fx:     'fade',
+                        timeout: 9000,
+                        pager:  '#NAV',
+                        pagerAnchorBuilder: function(idx, slide) { 
+                            return '#NAV li:eq(' + idx + ') a'; 
+                        } 
+                    });
+                }
+
+               
+            });
+            (function(d, s, id) {
+                var js, fjs = d.getElementsByTagName(s)[0];
+                if (d.getElementById(id)) return;
+                js = d.createElement(s); js.id = id;
+                js.src = "//connect.facebook.net/pt_BR/all.js#xfbml=1";
+                fjs.parentNode.insertBefore(js, fjs);
+            }
+            (document, 'script', 'facebook-jssdk'));
+        </script>
+    </head>
+    <body>
+        <div id="fb-root"></div>
+        <div id="CORPO">
+            <div id="TOPO">
+                <a href="/"><img src="/imagem/site/topo_marca.gif"></a>
+            </div>
+            <div id="MENU">
+    <ul>
+        <li class="home ativo">
+            <a href="/index/">&nbsp;</a>
+        </li>
+        <li class="biografia ">
+            <a href="/institucional/biografia/">&nbsp;</a>
+        </li>
+        <li class="artigo ">
+            <a href="/institucional/artigos/">&nbsp;</a>
+        </li>
+        <li class="fale ">
+            <a href="/institucional/fale/">&nbsp;</a>
+        </li>
+<!--        <li class="anuncie ">
+            <a href="/institucional/anuncie/">&nbsp;</a>
+        </li>-->
+    </ul>
+    <div class="clear"></div>
+</div>
+<div id="BUSCA">
+    <form action="/institucional/busca/manter/true" method="POST" id="FRM" name="FRM">
+        <input type="text" name="BUSCA" id="BUSCA" class="validate[required]" autocomplete="off" placeholder="Faça sua pesquisa aqui"/>
+        <a href="javascript:void(0)"></a>
+    </form>
+</div>            <div id="CONTEUDO">
+                <div id="CONTEUDO_CENTRAL">
+                                                                                            <script type="text/javascript">
+    $(function() {
+        
+    });
+</script>
+
+<div class="slide_home">
+ 
+            <div class="destaque_home">
+            <div class="left">
+                <div class="img" style="width:613px;height:293px;overflow: hidden;"><img src="/upload/arq_arquivo/774.jpg" width="613" height="406.74352941176" style="margin-left:0px;margin-top:-56.871764705882px"/></div>            </div>
+            <div class="right">
+                <h1>
+                    BELÉM 2016: EDMILSON 50.24%   ZENALDO  49.76%                </h1>
+                <p>
+                    10% DE INDECISOS DECIDIRÃO ELEIÇÕES NO DIA 30/10.                </p>
+                <div class="continue">
+                                                            <div>0</div>
+                    <p><strong>Por Edir Veiga</strong> 22 de outubro, 2016 - 18h19</p>
+                    <a href="/institucional/leitura/ID/2642">Continue lendo</a>
+                </div>
+            </div>
+        </div>
+            <div class="destaque_home">
+            <div class="left">
+                <div class="img" style="width:613px;height:293px;overflow: hidden;"><img src="/upload/arq_arquivo/773.jpg" width="613" height="462.8355704698" style="margin-left:0px;margin-top:-84.917785234899px"/></div>            </div>
+            <div class="right">
+                <h1>
+                    BELÉM 2016: EDMILSON  LIDERA                </h1>
+                <p>
+                    11% DE INDECISOS PODEM TRAZER SURPRESAS.                </p>
+                <div class="continue">
+                                                            <div>0</div>
+                    <p><strong>Por Edir Veiga</strong> 01 de outubro, 2016 - 18h38</p>
+                    <a href="/institucional/leitura/ID/2640">Continue lendo</a>
+                </div>
+            </div>
+        </div>
+            <div class="destaque_home">
+            <div class="left">
+                <div class="img" style="width:613px;height:293px;overflow: hidden;"><img src="/upload/arq_arquivo/760.png" width="613" height="394.2531120332" style="margin-left:0px;margin-top:-50.626556016598px"/></div>            </div>
+            <div class="right">
+                <h1>
+                    MARITUBA 2016:  MÁRIO FILHO DISPARA                </h1>
+                <p>
+                    TENDÊNCIA OBJETIVA DE VITÓRIA CONSAGRADORA DO ATUAL PREFEITO                </p>
+                <div class="continue">
+                                                            <div>0</div>
+                    <p><strong>Por Edir Veiga</strong> 29 de setembro, 2016 - 00h00</p>
+                    <a href="/institucional/leitura/ID/2638">Continue lendo</a>
+                </div>
+            </div>
+        </div>
+    </div>
+<ul id="NAV">
+            <li><a> &nbsp;</a></li>
+            <li><a> &nbsp;</a></li>
+            <li><a> &nbsp;</a></li>
+    </ul>
+<div class="clear"></div>                                                                <div class="meio">
+    <div class="left">
+        <div class="post">
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2504"> Pesquisa estadual 2014: Dilma, Helder e P.Rocha lideram</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>13 de setembro, 2014 - 08h08</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <p>
+	&nbsp;</p>
+<p>
+	<strong>Registro no TSE &ndash; BR 00618/2014&ndash; Presid&ecirc;ncia</strong></p>
+<p>
+	<strong>Registro no TRE/PA: PA &ndash; 00024/2014 &ndash; Governador, Deputados, Senador</strong></p>
+<p>
+	&nbsp;</p>
+<p>
+	<strong>LOCAL</strong>: Santar&eacute;m/PA; Oriximin&aacute;/PA; Monte Alegre/PA; Breves/PA; Soure/PA; Portel/PA; Afu&aacute;/PA; Muan&aacute;/PA; Ponta de Pedra/PA; Bel&eacute;m/PA; Ananindeua/PA; Castanhal/PA; Abaetetuba/PA; Camet&aacute;/PA; Bragan&ccedil;a/PA; Capanema/PA; Moju/PA; Igarap&eacute;-Miri/PA; Tom&eacute;-A&ccedil;u/PA; Acar&aacute;/PA; Viseu/PA; S&atilde;o Miguel do Guam&aacute;/PA; Vigia/PA; Augusto Corr&ecirc;a/PA; Salinop&oacute;lis/PA; Marab&aacute;/PA; Parauapebas/PA; Tucuru&iacute;/PA; Paragominas/PA; Reden&ccedil;&atilde;o/PA; Tail&acirc;ndia/PA; Novo Repartimento/PA; Jacund&aacute;/PA; Itaituba/PA; Altamira/PA; Uruara/PA; Tucuru&iacute;/PA; Itaituba/PA e Altamira/PA.</p>
+<p>
+	<strong>PER&Iacute;ODO DE CAMPO</strong>: 08 a 12 de setembro de 2014.</p>
+<p>
+	<strong>N&Uacute;MERO DE ENTREVISTAS</strong>: Foram realizadas 1200 entrevistas.</p>
+<p>
+	<strong>INTERVALO DE CONFIAN&Ccedil;A/MARGEM DE ERRO:</strong> O intervalo de confian&ccedil;a estimado &eacute; de 95% e a margem de erro m&aacute;xima estimada &eacute; de 3 pontos Percentuais para mais ou para menos sobre os resultados encontrados no total da amostra.</p>
+<p>
+	&nbsp;</p>
+<table border="1" cellpadding="0" cellspacing="0">
+	<tbody>
+		<tr>
+			<td colspan="3" style="width:432px;">
+				<p align="center">
+					<strong>1. Em quem voc&ecirc; votaria para governador? Espont&acirc;neo</strong></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p>
+					&nbsp;</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Frequ&ecirc;ncia</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Percentual</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Elton Braga</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					5</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					0,4%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Helder Barbalho</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					376</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					31,3%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Marco Ant&ocirc;nio</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					6</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					0,5%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Marco Carrera</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					12</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					1,0%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Sim&atilde;o Jatene</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					344</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					28,7%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Z&eacute; Carlos</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					4</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					0,3%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Branco/Nulo</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					60</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					5,0%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					N&atilde;o sabe / N&atilde;o opinou</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					393</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					32,8%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Total</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					1200</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					100,0%</p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+<p>
+	&nbsp;</p>
+<table border="1" cellpadding="0" cellspacing="0">
+	<tbody>
+		<tr>
+			<td colspan="3" style="width:432px;">
+				<p align="center">
+					<strong>2. Em quem voc&ecirc; votaria para governador? Estimulado</strong></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p>
+					&nbsp;</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Frequ&ecirc;ncia</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Percentual</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Elton Braga</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					11</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					0,9%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Helder Barbalho</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					496</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					41,3%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Marco Ant&ocirc;nio</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					5</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					0,4%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Marco Carrera</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					15</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					1,3%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Sim&atilde;o Jatene</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					414</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					34,5%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Z&eacute; Carlos</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					11</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					0,9%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Branco/Nulo</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					53</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					4,4%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					N&atilde;o sabe / N&atilde;o opinou</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					195</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					16,3%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Total</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					1200</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					100,0%</p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+<p>
+	&nbsp;</p>
+<table border="1" cellpadding="0" cellspacing="0">
+	<tbody>
+		<tr>
+			<td colspan="3" style="width:432px;">
+				<p align="center">
+					<strong>3. Qual desses candidatos voc&ecirc; N&Atilde;O votaria para governador.</strong></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p>
+					&nbsp;</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Frequ&ecirc;ncia</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Percentual</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Elton Braga</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					42</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					3,5</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Helder Barbalho</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					333</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					27,8</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Marco Ant&ocirc;nio</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					24</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					2,0</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Marco Carrera</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					29</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					2,4</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Sim&atilde;o Jatene</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					357</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					29,8</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Z&eacute; Carlos</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					43</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					3,6</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					N&atilde;o sabe / N&atilde;o opinou</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					372</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					31,0</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Total</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					1200</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					100,0</p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<table border="1" cellpadding="0" cellspacing="0">
+	<tbody>
+		<tr>
+			<td colspan="3" style="width:432px;">
+				<p align="center">
+					<strong>4. Em quem voc&ecirc; votaria para presidente? Espont&acirc;neo</strong></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p>
+					&nbsp;</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Frequ&ecirc;ncia</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Percentual</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					A&eacute;cio Neves</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					135</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					11,3%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Dilma</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					485</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					40,4%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Eduardo Jorge</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					2</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					0,2%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Eymael</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					2</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					0,2%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Levy Fidelix</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					1</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					0,1%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Luciana Genro</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					3</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					0,3%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Marina Silva</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					373</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					31,1%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Pastor Everaldo</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					11</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					0,9%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Z&eacute; Maria</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					3</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					0,3%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Branco/Nulo</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					16</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					1,3%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					N&atilde;o sabe / N&atilde;o opinou</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					169</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					14,1%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Total</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					1200</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					100,0%</p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+<p>
+	&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;</p>
+<table border="1" cellpadding="0" cellspacing="0">
+	<tbody>
+		<tr>
+			<td colspan="3" style="width:432px;">
+				<p align="center">
+					<strong>5. Em quem voc&ecirc; votaria para presidente? Estimulado</strong></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p>
+					&nbsp;</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Frequ&ecirc;ncia</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Percentual</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					A&eacute;cio Neves</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					142</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					11,8%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Dilma</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					512</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					42,7%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Eduardo Jorge</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					2</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					0,2%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Eymael</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					3</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					0,3%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Levy Fidelix</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					1</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					0,1%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Luciana Genro</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					4</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					0,3%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Marina Silva</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					397</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					33,1%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Mauro Iasi</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					1</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					0,1%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Pastor Everaldo</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					11</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					0,9%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Z&eacute; Maria</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					4</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					0,3%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Branco/Nulo</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					19</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					1,6%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					N&atilde;o sabe / N&atilde;o opinou</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					104</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					8,7%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Total</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					1200</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					100,0%</p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<table border="1" cellpadding="0" cellspacing="0">
+	<tbody>
+		<tr>
+			<td colspan="3" style="width:432px;">
+				<p align="center">
+					<strong>6. Em quem voc&ecirc; votaria para senador?</strong></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p>
+					&nbsp;</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Frequ&ecirc;ncia</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Percentual</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					&Acirc;ngela Azevedo</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					2</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					0,2%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Eliezer Barros</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					7</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					0,6%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Enf. Marcela Tolentino</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					11</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					0,9%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Duciomar Costa</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					52</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					4,3%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Helenilson Pontes</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					30</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					2,5%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Jefferson Lima</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					144</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					12,0%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					M&aacute;rio Couto</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					128</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					10,7%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Paulo Rocha</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					201</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					16,8%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Pedrinho Maia</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					6</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					0,5%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Professor Sim&atilde;o</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					7</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					0,6%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Renato Rolim</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					4</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					0,3%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Branco/Nulo</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					54</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					4,5%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					N&atilde;o sabe / N&atilde;o opinou</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					554</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					46,2%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Total</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					1200</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					100,0%</p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+<p>
+	&nbsp;</p>
+                            </p>
+                        </div>
+
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(0) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2504">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2504"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2504" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2504" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2504"/>
+        <input type="hidden" name="ID_PAGINA" value="2504"/>
+      
+    </form>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>13</div>
+            <div>set</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=Pesquisa+estadual+2014:+Dilma,+Helder+e+P.Rocha+lideram&lang=&url=http%3A%2F%2Fmigre.me%2FlBUAa'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=Pesquisa+estadual+2014%3A+Dilma%2C+Helder+e+P.Rocha+lideram&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2FlBUAa&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2501"> TV IVeiga: Comentários sobre a pesquisa estadual</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>06 de setembro, 2014 - 13h12</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <p style="text-align: justify;">
+	Hoje foi publicada a primeira pesquisa estadual do IVeiga Consultoria e Pesquisa, com registro no TRE/PA PA-00018/2014. No programa a seguir apresento os n&uacute;meros e uma breve an&aacute;lise do cen&aacute;rio eleitoral no Par&aacute;.</p>
+<p style="text-align: center;">
+	<br />
+	<iframe allowfullscreen="" frameborder="0" height="315" src="//www.youtube.com/embed/GVsxjbD8HLA?rel=0" width="560"></iframe></p>
+                            </p>
+                        </div>
+
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(6) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2501">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2501"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2501" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2501" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2501"/>
+        <input type="hidden" name="ID_PAGINA" value="2501"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>Augusto Cesar (06 de setembro, 2014 - 14h09)</h2>
+            </div>
+            <p>
+                Comentário sóbrio, objetivo e imparcial sobre os índices da pesquisa o que leva a credibilidade dos dados apurados. Meus parabéns.            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>MIGUELÂNGELO (07 de setembro, 2014 - 03h47)</h2>
+            </div>
+            <p>
+                boa análise, realística
+             </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Marcio (07 de setembro, 2014 - 06h14)</h2>
+            </div>
+            <p>
+                Como sempre muito preciso e confiável!             </p>
+        </div>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>06</div>
+            <div>set</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=TV+IVeiga:+Comentários+sobre+a+pesquisa+estadual&lang=&url=http%3A%2F%2Fmigre.me%2FluCEX'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=TV+IVeiga%3A+Coment%C3%A1rios+sobre+a+pesquisa+estadual&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2FluCEX&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2498"> TV IVeiga estréia com dois programas</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>05 de setembro, 2014 - 00h00</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <p style="text-align: justify;">
+	A partir de hoje inicio uma s&eacute;rie de programas em que pretendo tecer coment&aacute;rios e analises sobre pol&iacute;tica no Par&aacute; e no Brasil. Para estrear, apresento dois programas. No primeiro fa&ccedil;o uma an&aacute;lise do panorama eleitoral estadual e nacional, e no segundo programa falo da import&acirc;ncia das pesquisas eleitorais na defini&ccedil;&atilde;o de pleitos. Espero que voc&ecirc;s gostem.</p>
+<p style="text-align: justify;">
+	<strong>Progama 1: An&aacute;lise do panorama eleitoral local e nacional</strong></p>
+<p style="text-align: center;">
+	<iframe allowfullscreen="" frameborder="0" height="315" src="//www.youtube.com/embed/z2DG5pBjwYI?rel=0" width="560"></iframe></p>
+<p>
+	&nbsp;</p>
+<p>
+	<strong style="text-align: justify;">Progama 2: A import&acirc;ncia das pesquisas eleitorais</strong></p>
+<p style="text-align: center;">
+	<iframe allowfullscreen="" frameborder="0" height="315" src="//www.youtube.com/embed/HMGFHGnWAKY?rel=0" width="560"></iframe></p>
+                            </p>
+                        </div>
+
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(3) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2498">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2498"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2498" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2498" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2498"/>
+        <input type="hidden" name="ID_PAGINA" value="2498"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>Raniel (05 de setembro, 2014 - 07h20)</h2>
+            </div>
+            <p>
+                Professor, Obrigado. Acho Muito importante que uma parte da população, mesmo que pouca, tenha acesso a esse tipo de conhecimento e assim possa também semear-lo onde puder. Em uma Pólis o momento mais importante, sem dúvida, é o momento das discussões e decisões políticas, sei  que aos poucos precisamos amadurecer nosso conhecimento nessa área de grande importância.
+            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>walmir (BETTINA) (05 de setembro, 2014 - 16h33)</h2>
+            </div>
+            <p>
+                Gostei!   do primeiro vídeo,  pois  Prof. ,  como voce  falou , o PT está  desgastado   pelo tempo que  tá  no Poder. Eu tenho certeza que  a Marina  vai ganhar. Qquanto  aqui , tá  dificil o Sr. Jatene se reeleger .  As Promessas são as  mesmas de  todos  os  Político:   Saúde, Educação, e agora  a Segurança. Essas Promessas , repetitivas de de 1988. uma  abraço amigo Prof.            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Professor amei o esclarecimento e acredito muito em suas pesquisas (06 de setembro, 2014 - 06h44)</h2>
+            </div>
+            <p>
+                pedagoga            </p>
+        </div>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>05</div>
+            <div>set</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=TV+IVeiga+estréia+com+dois+programas&lang=&url=http%3A%2F%2Fmigre.me%2Flt2YQ'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=TV+IVeiga+estr%C3%A9ia+com+dois+programas&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2Flt2YQ&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2483"> Governo-Pará: empate até quando?</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>23 de agosto, 2014 - 14h15</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <div>
+	<img src="/upload/arq_arquivo/665-400.jpg" width="400" /></div>
+<p>
+	&nbsp; Detectei o empate entre Jatene e Helder em dezembro de 2013. Naquela altura Helder tinha&nbsp; cinco pontos na frente de Jatene. Como a margem de erro era de 5%, t&iacute;nhamos claramente um empate t&eacute;cnico com tend&ecirc;ncia para a oposi&ccedil;&atilde;o.</p>
+<p>
+	Todas as minhas sondagens, e foram tr&ecirc;s, indicavam a mesma tend&ecirc;ncia, mas a partir do m&ecirc;s de julho, notei que este empate se intensificava com uma clara melhoria do governador Jatene nas regi&otilde;es metropolitana e sul do Par&aacute;. A pesquisa do IBOPE divulgada h&aacute; uma semana pelo jornal O Liberal confirmou claramente esta tend&ecirc;ncia.</p>
+<p>
+	O eleitorado do Par&aacute;, tem aparecido claramente dividido entre a continuidade do governo Jatene ou&nbsp; a elei&ccedil;&atilde;o de um candidato opositor, no caso Helder Barbalho.&nbsp; Estes n&uacute;meros retratam, de um lado, os sucessivos erros cometidos pelo governador Jatene que externou publicamente sua vontade de n&atilde;o competir mais ao cargo de governador, e de outro, &nbsp;a enorme disciplina do PMDB que colocou Helder h&aacute; dois anos na &ldquo;estrada&rdquo; &agrave; caminhar pelo Par&aacute;.</p>
+<p>
+	Tanto Jatene como Helder carregam o desgaste de serem pol&iacute;ticos e como tal det&eacute;m baixa credibilidade em pelo menos um ter&ccedil;o do eleitorado.&nbsp; A rejei&ccedil;&atilde;o de ambos beira os 30%, e a imagem de corruptos n&atilde;o deixa nenhum destes dois candidatos inc&oacute;lumes. O povo acha que todo pol&iacute;tico &eacute; corrupto. &nbsp;&nbsp;Jatene ostenta um n&uacute;mero muito perigoso: que&nbsp; &eacute; o fato de contar com menos de 30% de avalia&ccedil;&atilde;o &oacute;timo/Bom.</p>
+<p>
+	Helder carrega o peso das acusa&ccedil;&otilde;es contra seu pai, o senador J&aacute;der Barbalho, e Jatene lida com o fato de que a percep&ccedil;&atilde;o&nbsp; negativa em torno da sa&uacute;de e da seguran&ccedil;a &eacute; uma realidade incontest&aacute;vel.</p>
+<p>
+	Helder conta com a poderosa m&atilde;o e voz apoiadora de Lula e Dilma e Jatene est&aacute; usando com muita maestria a presta&ccedil;&atilde;o de contas &nbsp;televisiva de seu governo embalada por obras de pavimenta&ccedil;&atilde;o asf&aacute;ltica nas regi&otilde;es metropolitanas, nordeste e sul do Par&aacute;.</p>
+<p>
+	Os n&uacute;meros das pesquisas formais e informais ainda n&atilde;o autorizam nenhum analista a dizer que j&aacute; existem claras tend&ecirc;ncias de quem seria o vencedor. Uma coisa parece clara: existe hoje uma tend&ecirc;ncia clara de segundo turno nas elei&ccedil;&otilde;es paraenses.&nbsp; A maioria dos candidatos&nbsp; nanicos operam&nbsp; no espectro da oposi&ccedil;&atilde;o ao governo Jatene, a exemplo de: PSOL, PV e PRBT, o que deve acender &nbsp;sinal amarelo nos arraiais tucano num eventual segundo turno.</p>
+<p>
+	Com o in&iacute;cio do hor&aacute;rio eleitoral gratuito nos meios de comunica&ccedil;&atilde;o, naturalmente o eleitorado come&ccedil;a a se voltar, lentamente para o processo eleitoral. Mais de 40% do eleitorado, nas pesquisas espont&acirc;neas revelam que ainda n&atilde;o est&atilde;o pensando em candidato ao governo do Par&aacute;. Portanto, ainda existe uma grande batalha a ser travada nas pr&oacute;ximas semanas.</p>
+<p>
+	Uma forte batalha espont&acirc;nea &nbsp;&eacute; percept&iacute;vel nas redes sociais, mas as candidaturas Helder e Jatene &nbsp;revelam que ainda n&atilde;o &nbsp;constru&iacute;ram uma clara estrat&eacute;gia no palanque virtual. Uma simples not&iacute;cia desabonadora pode atingir, em escala viral, muitos milhares de eleitores em poucas horas. N&atilde;o vejo, de forma organizada ataques e contra ataques, inteligentes, no palanque cibern&eacute;tico.</p>
+<p>
+	Creio que quem priorizar as ruas e secundarizar o palanque virtual poder&aacute; estar cometendo o maior erro estrat&eacute;gico nesta campanha eleitoral. O eleitor hoje se re&uacute;ne muito mais nas comunidades virtuais do que em salas de reuni&otilde;es habituais. Na minha opini&atilde;o, as carreatas de finais de semanas mais prejudicam do que ajudam os candidatos, afinal, inventar engarrafamento, ao eleitorado estressado, &nbsp;nos finais de semana, &eacute; o fim da picada.</p>
+<p>
+	At&eacute; o dia 19 de setembro publicarei uma pesquisa com o selo da comunidade acad&ecirc;mica para ajudar, de forma republicana, o povo do Par&aacute; a melhorar suas informa&ccedil;&otilde;es sobre o posicionamento dos candidatos ao governo e ao senado federal.&nbsp; Conto com o apoio de todos aqueles que querem ver uma pesquisa, de fato, imparcial.</p>
+<p>
+	.</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2483]" href="/upload/arq_arquivo/665-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/665-60.jpg" width="96" height="60" style="margin-left:-18px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(0) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2483">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2483"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2483" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2483" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2483"/>
+        <input type="hidden" name="ID_PAGINA" value="2483"/>
+      
+    </form>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>23</div>
+            <div>ago</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=Governo-Pará:+empate+até+quando?&lang=&url=http%3A%2F%2Fmigre.me%2Fl9M94'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=Governo-Par%C3%A1%3A+empate+at%C3%A9+quando%3F&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2Fl9M94&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2481"> 2014: IVEIGA vai fazer pesquisa  registrada</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>18 de agosto, 2014 - 05h48</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <div>
+	<img src="/upload/arq_arquivo/664-400.jpg" width="400" /></div>
+<p style="margin: 0px 0px 6px; color: rgb(20, 24, 35); font-family: Helvetica, Arial, 'lucida grande', tahoma, verdana, arial, sans-serif; font-size: 14px; line-height: 19.31999969482422px;">
+	Aos mecenas da informa&ccedil;&atilde;o pol&iacute;tica confi&aacute;vel no Par&aacute;: informo que estou aceitando contribui&ccedil;&otilde;es para a realiza&ccedil;&atilde;o de pesquisa registrada junto ao TSE/TRE sobre as elei&ccedil;&otilde;es federal e estadual. Partidos e pol&iacute;ticos que contribuirem receber&atilde;o c&oacute;pia completa da pesquisa.</p>
+<p style="margin: 6px 0px; color: rgb(20, 24, 35); font-family: Helvetica, Arial, 'lucida grande', tahoma, verdana, arial, sans-serif; font-size: 14px; line-height: 19.31999969482422px;">
+	Nesta a&ccedil;&atilde;o, al&eacute;m de minha equipe de especialistas de alto n&iacute;vel da UFPA, contarei com a colabora&ccedil;&atilde;o de meus alunos que coordenar&atilde;o e aplicar&atilde;o a pesquisa de campo a custos zero.</p>
+<p style="margin: 6px 0px 0px; display: inline; color: rgb(20, 24, 35); font-family: Helvetica, Arial, 'lucida grande', tahoma, verdana, arial, sans-serif; font-size: 14px; line-height: 19.31999969482422px;">
+	A pesquisa dever&aacute; ser divulgada, no dia 19 de setembro, sexta feira.</p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2481]" href="/upload/arq_arquivo/664-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/664-60.jpg" width="60" height="60" style="margin-left:0px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(0) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2481">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2481"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2481" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2481" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2481"/>
+        <input type="hidden" name="ID_PAGINA" value="2481"/>
+      
+    </form>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>18</div>
+            <div>ago</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=2014:+IVEIGA+vai+fazer+pesquisa++registrada&lang=&url=http%3A%2F%2Fwww.bilhetim.com.br%2Finstitucional%2Fleitura%2FID%2F2481'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=2014%3A+IVEIGA+vai+fazer+pesquisa++registrada&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fwww.bilhetim.com.br%2Finstitucional%2Fleitura%2FID%2F2481&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2480"> Pesquisa IBOPE: empate na disputa ao governo e senado</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>17 de agosto, 2014 - 06h29</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <div>
+	<img src="/upload/arq_arquivo/663-400.jpg" width="400" /></div>
+<p>
+	<strong>O Liberal/ORM: governo e senado em empate m&uacute;ltiplo</strong></p>
+<p>
+	Ontem, 17 de agosto&nbsp; foi publicada uma pesquisa estadual sob a responsabilidade de O Liberal/IBOPE.&nbsp; Esta sondagem confirma todas as pesquisas informais que v&ecirc;m sendo realizadas nos &uacute;ltimos meses. Ou seja. Uma disputa dur&iacute;ssima ao governo e um m&uacute;ltiplo empate nas elei&ccedil;&otilde;es ao senado federal.</p>
+<p>
+	Para a elei&ccedil;&atilde;o ao executivo estadual, Helder&nbsp; 38 e Jatene 37 sinalizam um eleitorado super dividido. Aqui o jogo deve continuar assim at&eacute; o dia do pleito.&nbsp; Nas elei&ccedil;&otilde;es ao senado: M&aacute;rio Couto 16, Paulo Rocha 16, Dudu 14, &nbsp;Jefferson Lima 13 e Helenilson 4%,&nbsp; sinalizam que estes ser&atilde;o os principais competidores nas elei&ccedil;&otilde;es senatoriais,</p>
+<p>
+	Nas elei&ccedil;&otilde;es ao senado cabe um registro: como a margem de erro &eacute; de 3% para mais e para menos, todos os quatro primeiros candidatos (Couto, Rocha, Dudu e Lima) est&atilde;o empatados. Eu tenho poucas d&uacute;vidas de que em Bel&eacute;m o candidato Jefferson Lima deve ter uma maioria substantiva, sendo seu principal advers&aacute;rio em Bel&eacute;m o candidato Dudu, pelo enorme ativo eleitoral que dever&aacute; ter nas periferias onde asfaltou e pavimentos ruas.</p>
+<p>
+	N&atilde;o creio em grande potencial de disputa em Bel&eacute;m de Couto, Rocha. O crescimento esperado de Helenilson dever&aacute; significar a&nbsp; diminui&ccedil;&atilde;o de potencial de crescimento de Couto. Creio que no momento da chegada estes quatro principais candidatos chegar&atilde;o muito pr&oacute;ximos uns dos outros. Portanto, apesar do favoritismo de Paulo rocha, devido &agrave; mega coliga&ccedil;&atilde;o que o apoia, a fraqueza de Rocha em Bel&eacute;m far&aacute; com que Dudu e Jefferson Lima possam estar em p&eacute; de igualdade&nbsp;&nbsp; com Couto e Paulo rocha.</p>
+<p>
+	&nbsp;</p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2480]" href="/upload/arq_arquivo/663-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/663-60.jpg" width="60" height="80" style="margin-left:0px;margin-top:-10px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(0) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2480">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2480"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2480" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2480" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2480"/>
+        <input type="hidden" name="ID_PAGINA" value="2480"/>
+      
+    </form>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>17</div>
+            <div>ago</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=Pesquisa+IBOPE:+empate+na+disputa+ao+governo+e+senado&lang=&url=http%3A%2F%2Fwww.bilhetim.com.br%2Finstitucional%2Fleitura%2FID%2F2480'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=Pesquisa+IBOPE%3A+empate+na+disputa+ao+governo+e+senado&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fwww.bilhetim.com.br%2Finstitucional%2Fleitura%2FID%2F2480&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2479"> O Liberal/ORM: governo e senado em empate múltiplo</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>17 de agosto, 2014 - 06h24</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <div>
+	<img src="/upload/arq_arquivo/662-400.jpg" width="400" /></div>
+<p>
+	Ontem, 17 de agosto&nbsp; foi publicada uma pesquisa estadual sob a responsabilidade de O Liberal/ORM.&nbsp; Esta pesquisa confirma todas as pesquisas informais que v&ecirc;m sendo realizadas nos &uacute;ltimos meses. Ou seja. Uma disputa dur&iacute;ssima ao senado e um m&uacute;ltiplo empate nas elei&ccedil;&otilde;es ao senado federal.</p>
+<p>
+	Para a elei&ccedil;&atilde;o ao executivo estadual, Helder&nbsp; 38 e Jatene 37 sinalizam um eleitorado super dividido. Aqui o jogo deve continuar assim at&eacute; o dia do pleito.&nbsp; Nas elei&ccedil;&otilde;es ao senado: M&aacute;rio Couto 16, Paulo Rocha 16, Dudu 14, &nbsp;Jefferson Lima 13 e Helenilson 4%,&nbsp; sinalizam que estes ser&atilde;o os principais competidores nas elei&ccedil;&otilde;es senatoriais,</p>
+<p>
+	Nas elei&ccedil;&otilde;es ao senado cabe um registro: como a margem de erro &eacute; de 3% para mais e para menos, todos os quatro primeiros candidatos (Couto, Rocha, Dudu e Lima) est&atilde;o empatados. Eu tenho poucas d&uacute;vidas de que em Bel&eacute;m o candidato Jefferson Lima deve ter uma maioria substantiva, sendo seu principal advers&aacute;rio em Bel&eacute;m o candidato Dudu, pelo enorme ativo eleitoral que dever&aacute; ter nas periferias onde asfaltou e pavimentos ruas.</p>
+<p>
+	N&atilde;o creio em grande potencial de disputa em Bel&eacute;m de Couto, Rocha e Helenilson. Creio que no momento da chegada estes quatro principais candidatos chegar&atilde;o muito pr&oacute;ximos uns dos outros. Portanto, apesar do favoritismo de Paulo rocha, devido &agrave; mega coliga&ccedil;&atilde;o que o apoia, a fraqueza de Rocha em Bel&eacute;m far&aacute; com que Dudu e Jefferson Lima possam estar em p&eacute; de igualdade&nbsp;&nbsp; com Couto e Paulo rocha.</p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2479]" href="/upload/arq_arquivo/662-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/662-60.jpg" width="60" height="80" style="margin-left:0px;margin-top:-10px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(0) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2479">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2479"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2479" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2479" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2479"/>
+        <input type="hidden" name="ID_PAGINA" value="2479"/>
+      
+    </form>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>17</div>
+            <div>ago</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=O+Liberal/ORM:+governo+e+senado+em+empate+múltiplo&lang=&url=http%3A%2F%2Fwww.bilhetim.com.br%2Finstitucional%2Fleitura%2FID%2F2479'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=O+Liberal%2FORM%3A+governo+e+senado+em+empate+m%C3%BAltiplo&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fwww.bilhetim.com.br%2Finstitucional%2Fleitura%2FID%2F2479&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2478"> Poder Legislativo: veja 2010 e projete 2014</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>15 de agosto, 2014 - 06h21</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <div>
+	<img src="/upload/arq_arquivo/661-400.jpg" width="400" /></div>
+<p align="center">
+	O quociente eleitoral se obt&eacute;m dividindo o n&uacute;mero de votos v&aacute;lidos pelo n&uacute;mero de cadeiras em disputa. Aqui voc&ecirc; sabe quanto vale, em votos, um assento parlamentar.</p>
+<p align="center">
+	O quociente partid&aacute;rio se obt&eacute;m dividindo o voto partid&aacute;rio ou da coliga&ccedil;&atilde;o pelo quociente eleitoral. Aqui voc&ecirc; sabe quantas cadeiras um partido ou coliga&ccedil;&atilde;o conquistar&aacute;.</p>
+<p align="center">
+	&nbsp;</p>
+<p align="center">
+	Sobras eleitorais: se obt&eacute;m aplicando a f&oacute;rmula D&#39;Hont das maiores sobras. Quem tem mais votos tem maiores sobras e tende a obter mais assentos que sobraram.</p>
+<p align="center">
+	&nbsp;</p>
+<p align="center">
+	Partido ou coliga&ccedil;&atilde;o que n&atilde;o atingir o quociente eleitoral n&atilde;o elege nenhum deputado.</p>
+<p align="center">
+	&nbsp;</p>
+<p align="center">
+	Para projetar o quociente eleitoral de 2014, acrescente aos votos v&aacute;lidos das elei&ccedil;&otilde;es de 2010, &nbsp;entre 3 e 5% porcento de novos eleitores, que corresponde ao crescimento do eleitorado entre duas elei&ccedil;&otilde;es no Par&aacute;.</p>
+<p align="center">
+	&nbsp;</p>
+<p align="center">
+	Normalmente dos 5 milh&otilde;es de eleitores aptos ao voto, t&atilde;o somente comparecem &agrave;s urnas 80%, e destes entre 5 e 6% votam em branco ou nulo. Em 2014 este percentual pode aumentar. Ou seja, projetem o votto v&aacute;lido em 75% do total do eleitorado apto ao voto.</p>
+<p align="center">
+	&nbsp;</p>
+<p align="center">
+	Crit&eacute;tios para voc&ecirc; projetar a chance de seu candidato &agrave; uma vaga parlamentar:</p>
+<p align="center">
+	&nbsp;</p>
+<p align="center">
+	1-Verifique se o partido do candidato saiu coligado ou isolado. Parttido que sai sozinho tende a eleger pelo menos um candidato. Caso venha ter pelo menos 60 candidatos com potencial &nbsp;de voto percapta de dois mil votos por candidato.</p>
+<p align="center">
+	2-Coliga&ccedil;&atilde;o partid&aacute;ria tende a eleger pelo menos dois deputados. Veja se nesta coliga&ccedil;&atilde;o existe candidato com mandato. Ex prefeito ou esposa de prefeito. Quando uma destas condi&ccedil;&otilde;es estiver presente, seu candidato ter&aacute; enorme dificuldade em &quot;varar&quot;. Ele pode vir a ser uma &quot;bucha de canh&atilde;o&quot;, ou seja apenas contribuir&aacute; com votos para eleger os mais competitivos.</p>
+<p align="center">
+	3-Com &nbsp;base no desempenho do partidos ou coliga&ccedil;&atilde;o em 2010. Projete seu potencial de conquista de assentos em 2014. Veja se este partido est&aacute; coligado ou n&atilde;o. Veja os favoritos e veja se seu candidato tem recursos organizativos e materiais para enfrentar os candidatos mais poderosos.</p>
+<p align="center">
+	&nbsp;</p>
+<p align="center">
+	<strong>Deputado Federal 2010</strong></p>
+<table align="center" border="1" cellpadding="0" cellspacing="0">
+	<tbody>
+		<tr>
+			<td style="width:192px;">
+				<p align="center">
+					<strong>N&Uacute;MERO DE VAGAS</strong></p>
+			</td>
+			<td style="width:192px;">
+				<p align="center">
+					<strong>VOTOS V&Aacute;LIDOS</strong></p>
+			</td>
+			<td style="width:192px;">
+				<p align="center">
+					<strong>QUOCIENTE ELEITORAL</strong></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:192px;">
+				<p align="center">
+					17</p>
+			</td>
+			<td style="width:192px;">
+				<p align="center">
+					3.422.655</p>
+			</td>
+			<td style="width:192px;">
+				<p align="center">
+					201.333</p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+<div style="clear:both;">
+	&nbsp;</div>
+<p>
+	&nbsp;</p>
+<table align="center" border="1" cellpadding="0" cellspacing="0">
+	<tbody>
+		<tr>
+			<td style="width:148px;">
+				<p align="center">
+					<strong>PARTIDO / COLIGA&Ccedil;&Atilde;O</strong></p>
+			</td>
+			<td style="width:115px;">
+				<p align="center">
+					<strong>QTD. VOTOS V&Aacute;LIDOS PARTIDO / COLIGA&Ccedil;&Atilde;O</strong></p>
+			</td>
+			<td style="width:115px;">
+				<p align="center">
+					<strong>QUOCIENTE PARTID&Aacute;RIO</strong></p>
+			</td>
+			<td style="width:115px;">
+				<p align="center">
+					<strong>QUANT. VAGAS M&Eacute;DIAS</strong></p>
+			</td>
+			<td style="width:115px;">
+				<p align="center">
+					<strong>TOTAL CADEIRAS OCUPADAS</strong></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:148px;">
+				<p align="center">
+					PP / PT / PTB / PSC / PR / PHS / PTC / PT DO B</p>
+			</td>
+			<td style="width:115px;">
+				<p align="center">
+					1.318.801</p>
+			</td>
+			<td style="width:115px;">
+				<p align="center">
+					6</p>
+			</td>
+			<td style="width:115px;">
+				<p align="center">
+					1</p>
+			</td>
+			<td style="width:115px;">
+				<p align="center">
+					<strong>7</strong></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:148px;">
+				<p align="center">
+					PPS / DEM / PSDC / PRTB / PMN / PRP / PSDB</p>
+			</td>
+			<td style="width:115px;">
+				<p align="center">
+					883.010</p>
+			</td>
+			<td style="width:115px;">
+				<p align="center">
+					4</p>
+			</td>
+			<td style="width:115px;">
+				<p align="center">
+					1</p>
+			</td>
+			<td style="width:115px;">
+				<p align="center">
+					<strong>5</strong></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:148px;">
+				<p align="center">
+					PMDB</p>
+			</td>
+			<td style="width:115px;">
+				<p align="center">
+					835.164</p>
+			</td>
+			<td style="width:115px;">
+				<p align="center">
+					4</p>
+			</td>
+			<td style="width:115px;">
+				<p align="center">
+					0</p>
+			</td>
+			<td style="width:115px;">
+				<p align="center">
+					<strong>4</strong></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:148px;">
+				<p align="center">
+					PRB / PDT / PSB / PV / PC DO B</p>
+			</td>
+			<td style="width:115px;">
+				<p align="center">
+					345.578</p>
+			</td>
+			<td style="width:115px;">
+				<p align="center">
+					1</p>
+			</td>
+			<td style="width:115px;">
+				<p align="center">
+					0</p>
+			</td>
+			<td style="width:115px;">
+				<p align="center">
+					<strong>1</strong></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:148px;">
+				<p align="center">
+					PSOL</p>
+			</td>
+			<td style="width:115px;">
+				<p align="center">
+					35.038</p>
+			</td>
+			<td style="width:115px;">
+				<p align="center">
+					0</p>
+			</td>
+			<td style="width:115px;">
+				<p align="center">
+					0</p>
+			</td>
+			<td style="width:115px;">
+				<p align="center">
+					<strong>0</strong></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:148px;">
+				<p align="center">
+					PSTU</p>
+			</td>
+			<td style="width:115px;">
+				<p align="center">
+					2.592</p>
+			</td>
+			<td style="width:115px;">
+				<p align="center">
+					0</p>
+			</td>
+			<td style="width:115px;">
+				<p align="center">
+					0</p>
+			</td>
+			<td style="width:115px;">
+				<p align="center">
+					<strong>0</strong></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:148px;">
+				<p align="center">
+					PTN</p>
+			</td>
+			<td style="width:115px;">
+				<p align="center">
+					2.472</p>
+			</td>
+			<td style="width:115px;">
+				<p align="center">
+					0</p>
+			</td>
+			<td style="width:115px;">
+				<p align="center">
+					0</p>
+			</td>
+			<td style="width:115px;">
+				<p align="center">
+					<strong>0</strong></p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+<div style="clear:both;">
+	&nbsp;</div>
+<p>
+	&nbsp;</p>
+<p>
+	<strong>QUADRO QUANT. DE VOTOS NA LEGENDA E NOMINAIS / QUANT. CANDIDATOS ELEITOS E N&Atilde;O ELEITOS POR PARTIDO</strong></p>
+<table align="center" border="1" cellpadding="0" cellspacing="0" style="width:502px;" width="502">
+	<tbody>
+		<tr>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					<strong>Partido</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:103px;height:20px;">
+				<p align="center">
+					<strong>Qtd. Votos Legenda</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:107px;height:20px;">
+				<p align="center">
+					<strong>Qtd. Votos Nominais</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:76px;height:20px;">
+				<p align="center">
+					<strong>Qtd. Candidatos</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:77px;height:20px;">
+				<p align="center">
+					<strong>Qtd. Eleitos</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:75px;height:20px;">
+				<p align="center">
+					<strong>Qtd. N&atilde;o Eleitos</strong></p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					<strong>PMDB</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:103px;height:20px;">
+				<p align="center">
+					43.754</p>
+			</td>
+			<td nowrap="nowrap" style="width:107px;height:20px;">
+				<p align="center">
+					791.410</p>
+			</td>
+			<td nowrap="nowrap" style="width:76px;height:20px;">
+				<p align="center">
+					12</p>
+			</td>
+			<td nowrap="nowrap" style="width:77px;height:20px;">
+				<p align="center">
+					4</p>
+			</td>
+			<td nowrap="nowrap" style="width:75px;height:20px;">
+				<p align="center">
+					8</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					<strong>PT</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:103px;height:20px;">
+				<p align="center">
+					78.129</p>
+			</td>
+			<td nowrap="nowrap" style="width:107px;height:20px;">
+				<p align="center">
+					651.965</p>
+			</td>
+			<td nowrap="nowrap" style="width:76px;height:20px;">
+				<p align="center">
+					11</p>
+			</td>
+			<td nowrap="nowrap" style="width:77px;height:20px;">
+				<p align="center">
+					4</p>
+			</td>
+			<td nowrap="nowrap" style="width:75px;height:20px;">
+				<p align="center">
+					7</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					<strong>PSDB</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:103px;height:20px;">
+				<p align="center">
+					71.929</p>
+			</td>
+			<td nowrap="nowrap" style="width:107px;height:20px;">
+				<p align="center">
+					437.305</p>
+			</td>
+			<td nowrap="nowrap" style="width:76px;height:20px;">
+				<p align="center">
+					12</p>
+			</td>
+			<td nowrap="nowrap" style="width:77px;height:20px;">
+				<p align="center">
+					3</p>
+			</td>
+			<td nowrap="nowrap" style="width:75px;height:20px;">
+				<p align="center">
+					9</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					<strong>PPS</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:103px;height:20px;">
+				<p align="center">
+					3.722</p>
+			</td>
+			<td nowrap="nowrap" style="width:107px;height:20px;">
+				<p align="center">
+					207.098</p>
+			</td>
+			<td nowrap="nowrap" style="width:76px;height:20px;">
+				<p align="center">
+					3</p>
+			</td>
+			<td nowrap="nowrap" style="width:77px;height:20px;">
+				<p align="center">
+					1</p>
+			</td>
+			<td nowrap="nowrap" style="width:75px;height:20px;">
+				<p align="center">
+					2</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					<strong>PTB</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:103px;height:20px;">
+				<p align="center">
+					7.609</p>
+			</td>
+			<td nowrap="nowrap" style="width:107px;height:20px;">
+				<p align="center">
+					165.901</p>
+			</td>
+			<td nowrap="nowrap" style="width:76px;height:20px;">
+				<p align="center">
+					10</p>
+			</td>
+			<td nowrap="nowrap" style="width:77px;height:20px;">
+				<p align="center">
+					1</p>
+			</td>
+			<td nowrap="nowrap" style="width:75px;height:20px;">
+				<p align="center">
+					9</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					<strong>PSC</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:103px;height:20px;">
+				<p align="center">
+					2.913</p>
+			</td>
+			<td nowrap="nowrap" style="width:107px;height:20px;">
+				<p align="center">
+					159.352</p>
+			</td>
+			<td nowrap="nowrap" style="width:76px;height:20px;">
+				<p align="center">
+					3</p>
+			</td>
+			<td nowrap="nowrap" style="width:77px;height:20px;">
+				<p align="center">
+					1</p>
+			</td>
+			<td nowrap="nowrap" style="width:75px;height:20px;">
+				<p align="center">
+					2</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					<strong>PR</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:103px;height:20px;">
+				<p align="center">
+					8.741</p>
+			</td>
+			<td nowrap="nowrap" style="width:107px;height:20px;">
+				<p align="center">
+					143.095</p>
+			</td>
+			<td nowrap="nowrap" style="width:76px;height:20px;">
+				<p align="center">
+					2</p>
+			</td>
+			<td nowrap="nowrap" style="width:77px;height:20px;">
+				<p align="center">
+					1</p>
+			</td>
+			<td nowrap="nowrap" style="width:75px;height:20px;">
+				<p align="center">
+					1</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					<strong>PDT</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:103px;height:20px;">
+				<p align="center">
+					10.699</p>
+			</td>
+			<td nowrap="nowrap" style="width:107px;height:20px;">
+				<p align="center">
+					136.969</p>
+			</td>
+			<td nowrap="nowrap" style="width:76px;height:20px;">
+				<p align="center">
+					16</p>
+			</td>
+			<td nowrap="nowrap" style="width:77px;height:20px;">
+				<p align="center">
+					1</p>
+			</td>
+			<td nowrap="nowrap" style="width:75px;height:20px;">
+				<p align="center">
+					15</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					<strong>DEM</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:103px;height:20px;">
+				<p align="center">
+					4.604</p>
+			</td>
+			<td nowrap="nowrap" style="width:107px;height:20px;">
+				<p align="center">
+					130.564</p>
+			</td>
+			<td nowrap="nowrap" style="width:76px;height:20px;">
+				<p align="center">
+					6</p>
+			</td>
+			<td nowrap="nowrap" style="width:77px;height:20px;">
+				<p align="center">
+					1</p>
+			</td>
+			<td nowrap="nowrap" style="width:75px;height:20px;">
+				<p align="center">
+					5</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					<strong>PP</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:103px;height:20px;">
+				<p align="center">
+					11.453</p>
+			</td>
+			<td nowrap="nowrap" style="width:107px;height:20px;">
+				<p align="center">
+					81.251</p>
+			</td>
+			<td nowrap="nowrap" style="width:76px;height:20px;">
+				<p align="center">
+					1</p>
+			</td>
+			<td nowrap="nowrap" style="width:77px;height:20px;">
+				<p align="center">
+					0</p>
+			</td>
+			<td nowrap="nowrap" style="width:75px;height:20px;">
+				<p align="center">
+					1</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					<strong>PRB</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:103px;height:20px;">
+				<p align="center">
+					2.930</p>
+			</td>
+			<td nowrap="nowrap" style="width:107px;height:20px;">
+				<p align="center">
+					67.425</p>
+			</td>
+			<td nowrap="nowrap" style="width:76px;height:20px;">
+				<p align="center">
+					7</p>
+			</td>
+			<td nowrap="nowrap" style="width:77px;height:20px;">
+				<p align="center">
+					0</p>
+			</td>
+			<td nowrap="nowrap" style="width:75px;height:20px;">
+				<p align="center">
+					7</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					<strong>PSB</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:103px;height:20px;">
+				<p align="center">
+					4.433</p>
+			</td>
+			<td nowrap="nowrap" style="width:107px;height:20px;">
+				<p align="center">
+					65.493</p>
+			</td>
+			<td nowrap="nowrap" style="width:76px;height:20px;">
+				<p align="center">
+					4</p>
+			</td>
+			<td nowrap="nowrap" style="width:77px;height:20px;">
+				<p align="center">
+					0</p>
+			</td>
+			<td nowrap="nowrap" style="width:75px;height:20px;">
+				<p align="center">
+					4</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					<strong>PV</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:103px;height:20px;">
+				<p align="center">
+					6.763</p>
+			</td>
+			<td nowrap="nowrap" style="width:107px;height:20px;">
+				<p align="center">
+					25.410</p>
+			</td>
+			<td nowrap="nowrap" style="width:76px;height:20px;">
+				<p align="center">
+					3</p>
+			</td>
+			<td nowrap="nowrap" style="width:77px;height:20px;">
+				<p align="center">
+					0</p>
+			</td>
+			<td nowrap="nowrap" style="width:75px;height:20px;">
+				<p align="center">
+					3</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					<strong>PSOL</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:103px;height:20px;">
+				<p align="center">
+					10.547</p>
+			</td>
+			<td nowrap="nowrap" style="width:107px;height:20px;">
+				<p align="center">
+					24.491</p>
+			</td>
+			<td nowrap="nowrap" style="width:76px;height:20px;">
+				<p align="center">
+					15</p>
+			</td>
+			<td nowrap="nowrap" style="width:77px;height:20px;">
+				<p align="center">
+					0</p>
+			</td>
+			<td nowrap="nowrap" style="width:75px;height:20px;">
+				<p align="center">
+					15</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					<strong>PC DO B</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:103px;height:20px;">
+				<p align="center">
+					2.495</p>
+			</td>
+			<td nowrap="nowrap" style="width:107px;height:20px;">
+				<p align="center">
+					22.961</p>
+			</td>
+			<td nowrap="nowrap" style="width:76px;height:20px;">
+				<p align="center">
+					2</p>
+			</td>
+			<td nowrap="nowrap" style="width:77px;height:20px;">
+				<p align="center">
+					0</p>
+			</td>
+			<td nowrap="nowrap" style="width:75px;height:20px;">
+				<p align="center">
+					2</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					<strong>PRP</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:103px;height:20px;">
+				<p align="center">
+					2.340</p>
+			</td>
+			<td nowrap="nowrap" style="width:107px;height:20px;">
+				<p align="center">
+					12.915</p>
+			</td>
+			<td nowrap="nowrap" style="width:76px;height:20px;">
+				<p align="center">
+					2</p>
+			</td>
+			<td nowrap="nowrap" style="width:77px;height:20px;">
+				<p align="center">
+					0</p>
+			</td>
+			<td nowrap="nowrap" style="width:75px;height:20px;">
+				<p align="center">
+					2</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					<strong>PSDC</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:103px;height:20px;">
+				<p align="center">
+					317</p>
+			</td>
+			<td nowrap="nowrap" style="width:107px;height:20px;">
+				<p align="center">
+					5.507</p>
+			</td>
+			<td nowrap="nowrap" style="width:76px;height:20px;">
+				<p align="center">
+					1</p>
+			</td>
+			<td nowrap="nowrap" style="width:77px;height:20px;">
+				<p align="center">
+					0</p>
+			</td>
+			<td nowrap="nowrap" style="width:75px;height:20px;">
+				<p align="center">
+					1</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					<strong>PT DO B</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:103px;height:20px;">
+				<p align="center">
+					441</p>
+			</td>
+			<td nowrap="nowrap" style="width:107px;height:20px;">
+				<p align="center">
+					5.028</p>
+			</td>
+			<td nowrap="nowrap" style="width:76px;height:20px;">
+				<p align="center">
+					1</p>
+			</td>
+			<td nowrap="nowrap" style="width:77px;height:20px;">
+				<p align="center">
+					0</p>
+			</td>
+			<td nowrap="nowrap" style="width:75px;height:20px;">
+				<p align="center">
+					1</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					<strong>PMN</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:103px;height:20px;">
+				<p align="center">
+					1.231</p>
+			</td>
+			<td nowrap="nowrap" style="width:107px;height:20px;">
+				<p align="center">
+					2.740</p>
+			</td>
+			<td nowrap="nowrap" style="width:76px;height:20px;">
+				<p align="center">
+					4</p>
+			</td>
+			<td nowrap="nowrap" style="width:77px;height:20px;">
+				<p align="center">
+					0</p>
+			</td>
+			<td nowrap="nowrap" style="width:75px;height:20px;">
+				<p align="center">
+					4</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					<strong>PRTB</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:103px;height:20px;">
+				<p align="center">
+					639</p>
+			</td>
+			<td nowrap="nowrap" style="width:107px;height:20px;">
+				<p align="center">
+					2.099</p>
+			</td>
+			<td nowrap="nowrap" style="width:76px;height:20px;">
+				<p align="center">
+					1</p>
+			</td>
+			<td nowrap="nowrap" style="width:77px;height:20px;">
+				<p align="center">
+					0</p>
+			</td>
+			<td nowrap="nowrap" style="width:75px;height:20px;">
+				<p align="center">
+					1</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					<strong>PTN</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:103px;height:20px;">
+				<p align="center">
+					405</p>
+			</td>
+			<td nowrap="nowrap" style="width:107px;height:20px;">
+				<p align="center">
+					2.067</p>
+			</td>
+			<td nowrap="nowrap" style="width:76px;height:20px;">
+				<p align="center">
+					1</p>
+			</td>
+			<td nowrap="nowrap" style="width:77px;height:20px;">
+				<p align="center">
+					0</p>
+			</td>
+			<td nowrap="nowrap" style="width:75px;height:20px;">
+				<p align="center">
+					1</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					<strong>PTC</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:103px;height:20px;">
+				<p align="center">
+					535</p>
+			</td>
+			<td nowrap="nowrap" style="width:107px;height:20px;">
+				<p align="center">
+					414</p>
+			</td>
+			<td nowrap="nowrap" style="width:76px;height:20px;">
+				<p align="center">
+					1</p>
+			</td>
+			<td nowrap="nowrap" style="width:77px;height:20px;">
+				<p align="center">
+					0</p>
+			</td>
+			<td nowrap="nowrap" style="width:75px;height:20px;">
+				<p align="center">
+					1</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					<strong>PHS</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:103px;height:20px;">
+				<p align="center">
+					1.974</p>
+			</td>
+			<td nowrap="nowrap" style="width:107px;height:20px;">
+				<p align="center">
+					0</p>
+			</td>
+			<td nowrap="nowrap" style="width:76px;height:20px;">
+				<p align="center">
+					0</p>
+			</td>
+			<td nowrap="nowrap" style="width:77px;height:20px;">
+				<p align="center">
+					0</p>
+			</td>
+			<td nowrap="nowrap" style="width:75px;height:20px;">
+				<p align="center">
+					0</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					<strong>PSTU</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:103px;height:20px;">
+				<p align="center">
+					2.592</p>
+			</td>
+			<td nowrap="nowrap" style="width:107px;height:20px;">
+				<p align="center">
+					0</p>
+			</td>
+			<td nowrap="nowrap" style="width:76px;height:20px;">
+				<p align="center">
+					0</p>
+			</td>
+			<td nowrap="nowrap" style="width:77px;height:20px;">
+				<p align="center">
+					0</p>
+			</td>
+			<td nowrap="nowrap" style="width:75px;height:20px;">
+				<p align="center">
+					0</p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+<div style="clear:both;">
+	&nbsp;</div>
+<p align="center">
+	&nbsp;</p>
+<p align="center">
+	<strong>QUADRO DOS VOTOS NOMINAIS DOS DEPUTADOS FEDERAIS ELEITOS EM 2010</strong></p>
+<table align="center" border="1" cellpadding="0" cellspacing="0" style="width:436px;" width="436">
+	<tbody>
+		<tr>
+			<td nowrap="nowrap" style="width:181px;height:20px;">
+				<p align="center">
+					<strong>Candidato</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:76px;height:20px;">
+				<p align="center">
+					<strong>Partido</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					<strong>Vota&ccedil;&atilde;o Nominal</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					<strong>Situa&ccedil;&atilde;o</strong></p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:181px;height:20px;">
+				<p>
+					<strong>WLADIMIR COSTA</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:76px;height:20px;">
+				<p align="center">
+					PMDB</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					236.514</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					ELEITO</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:181px;height:20px;">
+				<p>
+					<strong>ELCIONE BARBALHO</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:76px;height:20px;">
+				<p align="center">
+					PMDB</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					209.635</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					ELEITO</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:181px;height:20px;">
+				<p>
+					<strong>ARNALDO JORDY</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:76px;height:20px;">
+				<p align="center">
+					PPS</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					201.171</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					ELEITO</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:181px;height:20px;">
+				<p>
+					<strong>JOSE PRIANTE</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:76px;height:20px;">
+				<p align="center">
+					PMDB</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					172.068</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					ELEITO</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:181px;height:20px;">
+				<p>
+					<strong>BETO FARO</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:76px;height:20px;">
+				<p align="center">
+					PT</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					169.504</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					ELEITO</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:181px;height:20px;">
+				<p>
+					<strong>ZENALDO COUTINHO</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:76px;height:20px;">
+				<p align="center">
+					PSDB</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					154.265</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					ELEITO</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:181px;height:20px;">
+				<p>
+					<strong>ZEQUINHA MARINHO</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:76px;height:20px;">
+				<p align="center">
+					PSC</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					147.615</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					ELEITO</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:181px;height:20px;">
+				<p>
+					<strong>LUCIO VALE</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:76px;height:20px;">
+				<p align="center">
+					PR</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					142.116</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					ELEITO</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:181px;height:20px;">
+				<p>
+					<strong>NILSON PINTO</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:76px;height:20px;">
+				<p align="center">
+					PSDB</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					140.893</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					ELEITO</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:181px;height:20px;">
+				<p>
+					<strong>MIRIQUINHO BATISTA</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:76px;height:20px;">
+				<p align="center">
+					PT</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					126.055</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					ELEITO</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:181px;height:20px;">
+				<p>
+					<strong>CLAUDIO PUTY</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:76px;height:20px;">
+				<p align="center">
+					PT</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					120.881</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					ELEITO</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:181px;height:20px;">
+				<p>
+					<strong>LIRA MAIA</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:76px;height:20px;">
+				<p align="center">
+					DEM</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					119.548</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					ELEITO</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:181px;height:20px;">
+				<p>
+					<strong>ZE GERALDO</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:76px;height:20px;">
+				<p align="center">
+					PT</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					119.544</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					ELEITO</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:181px;height:20px;">
+				<p>
+					<strong>JOSUE BENGTSON</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:76px;height:20px;">
+				<p align="center">
+					PTB</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					112.212</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					M&Eacute;DIA</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:181px;height:20px;">
+				<p>
+					<strong>GIOVANNI QUEIROZ</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:76px;height:20px;">
+				<p align="center">
+					PDT</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					93.461</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					ELEITO</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:181px;height:20px;">
+				<p>
+					<strong>ASDRUBAL BENTES</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:76px;height:20px;">
+				<p align="center">
+					PMDB</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					87.681</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					ELEITO</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:181px;height:20px;">
+				<p>
+					<strong>WANDENKOLK GONCALVES</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:76px;height:20px;">
+				<p align="center">
+					PSDB</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					68.547</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					M&Eacute;DIA</p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+<div style="clear:both;">
+	&nbsp;</div>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p align="center">
+	<strong>Deputado Estadual 2010</strong></p>
+<table align="center" border="1" cellpadding="0" cellspacing="0">
+	<tbody>
+		<tr>
+			<td style="width:192px;">
+				<p align="center">
+					<strong>N&Uacute;MERO DE VAGAS</strong></p>
+			</td>
+			<td style="width:192px;">
+				<p align="center">
+					<strong>VOTOS V&Aacute;LIDOS</strong></p>
+			</td>
+			<td style="width:192px;">
+				<p align="center">
+					<strong>QUOCIENTE ELEITORAL</strong></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:192px;">
+				<p align="center">
+					41</p>
+			</td>
+			<td style="width:192px;">
+				<p align="center">
+					3.436.613</p>
+			</td>
+			<td style="width:192px;">
+				<p align="center">
+					83.820</p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+<div style="clear:both;">
+	&nbsp;</div>
+<p>
+	&nbsp;</p>
+<table align="center" border="1" cellpadding="0" cellspacing="0">
+	<tbody>
+		<tr>
+			<td style="width:192px;">
+				<p align="center">
+					<strong>PARTIDO / COLIGA&Ccedil;&Atilde;O</strong></p>
+			</td>
+			<td style="width:115px;">
+				<p align="center">
+					<strong>QTD. VOTOS V&Aacute;LIDOS PARTIDO / COLIGA&Ccedil;&Atilde;O</strong></p>
+			</td>
+			<td style="width:93px;">
+				<p align="center">
+					<strong>QUOCIENTE PARTID&Aacute;RIO</strong></p>
+			</td>
+			<td style="width:113px;">
+				<p align="center">
+					<strong>QUANT. VAGAS M&Eacute;DIAS</strong></p>
+			</td>
+			<td style="width:114px;">
+				<p align="center">
+					<strong>TOTAL CADEIRAS OCUPADAS</strong></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:192px;">
+				<p align="center">
+					PP / PT / PHS</p>
+			</td>
+			<td style="width:115px;">
+				<p align="center">
+					666.483</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center">
+					7</p>
+			</td>
+			<td style="width:113px;">
+				<p align="center">
+					2</p>
+			</td>
+			<td style="width:114px;">
+				<p align="center">
+					<strong>9</strong></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:192px;">
+				<p align="center">
+					PMDB</p>
+			</td>
+			<td style="width:115px;">
+				<p align="center">
+					591.410</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center">
+					7</p>
+			</td>
+			<td style="width:113px;">
+				<p align="center">
+					1</p>
+			</td>
+			<td style="width:114px;">
+				<p align="center">
+					<strong>8</strong></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:192px;">
+				<p align="center">
+					DEM / PSDB</p>
+			</td>
+			<td style="width:115px;">
+				<p align="center">
+					558.503</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center">
+					6</p>
+			</td>
+			<td style="width:113px;">
+				<p align="center">
+					1</p>
+			</td>
+			<td style="width:114px;">
+				<p align="center">
+					<strong>7</strong></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:192px;">
+				<p align="center">
+					PR</p>
+			</td>
+			<td style="width:115px;">
+				<p align="center">
+					290.098</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center">
+					3</p>
+			</td>
+			<td style="width:113px;">
+				<p align="center">
+					1</p>
+			</td>
+			<td style="width:114px;">
+				<p align="center">
+					<strong>4</strong></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:192px;">
+				<p align="center">
+					PTB</p>
+			</td>
+			<td style="width:115px;">
+				<p align="center">
+					248.141</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center">
+					2</p>
+			</td>
+			<td style="width:113px;">
+				<p align="center">
+					1</p>
+			</td>
+			<td style="width:114px;">
+				<p align="center">
+					<strong>3</strong></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:192px;">
+				<p align="center">
+					PPS / PSDC / PRTB / PMN / PRP</p>
+			</td>
+			<td style="width:115px;">
+				<p align="center">
+					201.506</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center">
+					2</p>
+			</td>
+			<td style="width:113px;">
+				<p align="center">
+					0</p>
+			</td>
+			<td style="width:114px;">
+				<p align="center">
+					<strong>2</strong></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:192px;">
+				<p align="center">
+					PSB</p>
+			</td>
+			<td style="width:115px;">
+				<p align="center">
+					187.518</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center">
+					2</p>
+			</td>
+			<td style="width:113px;">
+				<p align="center">
+					0</p>
+			</td>
+			<td style="width:114px;">
+				<p align="center">
+					<strong>2</strong></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:192px;">
+				<p align="center">
+					PDT</p>
+			</td>
+			<td style="width:115px;">
+				<p align="center">
+					153.817</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center">
+					1</p>
+			</td>
+			<td style="width:113px;">
+				<p align="center">
+					1</p>
+			</td>
+			<td style="width:114px;">
+				<p align="center">
+					<strong>2</strong></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:192px;">
+				<p align="center">
+					PSOL</p>
+			</td>
+			<td style="width:115px;">
+				<p align="center">
+					121.483</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center">
+					1</p>
+			</td>
+			<td style="width:113px;">
+				<p align="center">
+					0</p>
+			</td>
+			<td style="width:114px;">
+				<p align="center">
+					<strong>1</strong></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:192px;">
+				<p align="center">
+					PRB</p>
+			</td>
+			<td style="width:115px;">
+				<p align="center">
+					116.533</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center">
+					1</p>
+			</td>
+			<td style="width:113px;">
+				<p align="center">
+					0</p>
+			</td>
+			<td style="width:114px;">
+				<p align="center">
+					<strong>1</strong></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:192px;">
+				<p align="center">
+					PTN / PSC / PTC / PT DO B</p>
+			</td>
+			<td style="width:115px;">
+				<p align="center">
+					113.892</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center">
+					1</p>
+			</td>
+			<td style="width:113px;">
+				<p align="center">
+					0</p>
+			</td>
+			<td style="width:114px;">
+				<p align="center">
+					<strong>1</strong></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:192px;">
+				<p align="center">
+					PV</p>
+			</td>
+			<td style="width:115px;">
+				<p align="center">
+					108.297</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center">
+					1</p>
+			</td>
+			<td style="width:113px;">
+				<p align="center">
+					0</p>
+			</td>
+			<td style="width:114px;">
+				<p align="center">
+					<strong>1</strong></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:192px;">
+				<p align="center">
+					PC DO B</p>
+			</td>
+			<td style="width:115px;">
+				<p align="center">
+					73.373</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center">
+					0</p>
+			</td>
+			<td style="width:113px;">
+				<p align="center">
+					0</p>
+			</td>
+			<td style="width:114px;">
+				<p align="center">
+					<strong>0</strong></p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:192px;">
+				<p align="center">
+					PSTU</p>
+			</td>
+			<td style="width:115px;">
+				<p align="center">
+					5.559</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center">
+					0</p>
+			</td>
+			<td style="width:113px;">
+				<p align="center">
+					0</p>
+			</td>
+			<td style="width:114px;">
+				<p align="center">
+					<strong>0</strong></p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+<div style="clear:both;">
+	&nbsp;</div>
+<p>
+	&nbsp;</p>
+<p align="center">
+	<strong>QUADRO QUANT. DE VOTOS NA LEGENDA E NOMINAIS / QUANT. CANDIDATOS ELEITOS E N&Atilde;O ELEITOS POR PARTIDO</strong></p>
+<table align="center" border="1" cellpadding="0" cellspacing="0" style="width:483px;" width="483">
+	<tbody>
+		<tr>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					<strong>Partido</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:87px;height:20px;">
+				<p align="center">
+					<strong>Qtd. Votos Legenda</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:136px;height:20px;">
+				<p align="center">
+					<strong>Qtd. Votos</strong></p>
+				<p align="center">
+					<strong>Nominais</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:69px;height:20px;">
+				<p align="center">
+					<strong>Qtd. Candidatos</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					<strong>Qtd. Eleitos</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					<strong>Qtd. N&atilde;o Eleitos</strong></p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					<strong>PMDB</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:87px;height:20px;">
+				<p align="center">
+					48.131</p>
+			</td>
+			<td nowrap="nowrap" style="width:136px;height:20px;">
+				<p align="center">
+					543.279</p>
+			</td>
+			<td nowrap="nowrap" style="width:69px;height:20px;">
+				<p align="center">
+					40</p>
+			</td>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					8</p>
+			</td>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					32</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					<strong>PT</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:87px;height:20px;">
+				<p align="center">
+					69.311</p>
+			</td>
+			<td nowrap="nowrap" style="width:136px;height:20px;">
+				<p align="center">
+					471.788</p>
+			</td>
+			<td nowrap="nowrap" style="width:69px;height:20px;">
+				<p align="center">
+					35</p>
+			</td>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					8</p>
+			</td>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					27</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					<strong>PSDB</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:87px;height:20px;">
+				<p align="center">
+					49.886</p>
+			</td>
+			<td nowrap="nowrap" style="width:136px;height:20px;">
+				<p align="center">
+					358.409</p>
+			</td>
+			<td nowrap="nowrap" style="width:69px;height:20px;">
+				<p align="center">
+					14</p>
+			</td>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					6</p>
+			</td>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					8</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					<strong>PR</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:87px;height:20px;">
+				<p align="center">
+					16.330</p>
+			</td>
+			<td nowrap="nowrap" style="width:136px;height:20px;">
+				<p align="center">
+					273.768</p>
+			</td>
+			<td nowrap="nowrap" style="width:69px;height:20px;">
+				<p align="center">
+					38</p>
+			</td>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					4</p>
+			</td>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					34</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					<strong>PTB</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:87px;height:20px;">
+				<p align="center">
+					14.983</p>
+			</td>
+			<td nowrap="nowrap" style="width:136px;height:20px;">
+				<p align="center">
+					233.158</p>
+			</td>
+			<td nowrap="nowrap" style="width:69px;height:20px;">
+				<p align="center">
+					19</p>
+			</td>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					3</p>
+			</td>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					16</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					<strong>PSB</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:87px;height:20px;">
+				<p align="center">
+					7.551</p>
+			</td>
+			<td nowrap="nowrap" style="width:136px;height:20px;">
+				<p align="center">
+					179.967</p>
+			</td>
+			<td nowrap="nowrap" style="width:69px;height:20px;">
+				<p align="center">
+					34</p>
+			</td>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					2</p>
+			</td>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					32</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					<strong>DEM</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:87px;height:20px;">
+				<p align="center">
+					9.636</p>
+			</td>
+			<td nowrap="nowrap" style="width:136px;height:20px;">
+				<p align="center">
+					140.572</p>
+			</td>
+			<td nowrap="nowrap" style="width:69px;height:20px;">
+				<p align="center">
+					9</p>
+			</td>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					1</p>
+			</td>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					8</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					<strong>PDT</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:87px;height:20px;">
+				<p align="center">
+					27.433</p>
+			</td>
+			<td nowrap="nowrap" style="width:136px;height:20px;">
+				<p align="center">
+					126.384</p>
+			</td>
+			<td nowrap="nowrap" style="width:69px;height:20px;">
+				<p align="center">
+					27</p>
+			</td>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					2</p>
+			</td>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					25</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					<strong>PSOL</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:87px;height:20px;">
+				<p align="center">
+					6.946</p>
+			</td>
+			<td nowrap="nowrap" style="width:136px;height:20px;">
+				<p align="center">
+					114.537</p>
+			</td>
+			<td nowrap="nowrap" style="width:69px;height:20px;">
+				<p align="center">
+					12</p>
+			</td>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					1</p>
+			</td>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					11</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					<strong>PRB</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:87px;height:20px;">
+				<p align="center">
+					7.251</p>
+			</td>
+			<td nowrap="nowrap" style="width:136px;height:20px;">
+				<p align="center">
+					109.282</p>
+			</td>
+			<td nowrap="nowrap" style="width:69px;height:20px;">
+				<p align="center">
+					45</p>
+			</td>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					1</p>
+			</td>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					44</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					<strong>PV</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:87px;height:20px;">
+				<p align="center">
+					8.404</p>
+			</td>
+			<td nowrap="nowrap" style="width:136px;height:20px;">
+				<p align="center">
+					99.893</p>
+			</td>
+			<td nowrap="nowrap" style="width:69px;height:20px;">
+				<p align="center">
+					20</p>
+			</td>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					1</p>
+			</td>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					19</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					<strong>PP</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:87px;height:20px;">
+				<p align="center">
+					21.421</p>
+			</td>
+			<td nowrap="nowrap" style="width:136px;height:20px;">
+				<p align="center">
+					95.251</p>
+			</td>
+			<td nowrap="nowrap" style="width:69px;height:20px;">
+				<p align="center">
+					12</p>
+			</td>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					1</p>
+			</td>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					11</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					<strong>PPS</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:87px;height:20px;">
+				<p align="center">
+					9.317</p>
+			</td>
+			<td nowrap="nowrap" style="width:136px;height:20px;">
+				<p align="center">
+					92.307</p>
+			</td>
+			<td nowrap="nowrap" style="width:69px;height:20px;">
+				<p align="center">
+					28</p>
+			</td>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					1</p>
+			</td>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					27</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					<strong>PSC</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:87px;height:20px;">
+				<p align="center">
+					6.004</p>
+			</td>
+			<td nowrap="nowrap" style="width:136px;height:20px;">
+				<p align="center">
+					82.039</p>
+			</td>
+			<td nowrap="nowrap" style="width:69px;height:20px;">
+				<p align="center">
+					26</p>
+			</td>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					1</p>
+			</td>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					25</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					<strong>PC DO B</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:87px;height:20px;">
+				<p align="center">
+					3.607</p>
+			</td>
+			<td nowrap="nowrap" style="width:136px;height:20px;">
+				<p align="center">
+					69.766</p>
+			</td>
+			<td nowrap="nowrap" style="width:69px;height:20px;">
+				<p align="center">
+					58</p>
+			</td>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					0</p>
+			</td>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					58</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					<strong>PMN</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:87px;height:20px;">
+				<p align="center">
+					2.982</p>
+			</td>
+			<td nowrap="nowrap" style="width:136px;height:20px;">
+				<p align="center">
+					46.605</p>
+			</td>
+			<td nowrap="nowrap" style="width:69px;height:20px;">
+				<p align="center">
+					6</p>
+			</td>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					1</p>
+			</td>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					5</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					<strong>PRTB</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:87px;height:20px;">
+				<p align="center">
+					1.090</p>
+			</td>
+			<td nowrap="nowrap" style="width:136px;height:20px;">
+				<p align="center">
+					23.596</p>
+			</td>
+			<td nowrap="nowrap" style="width:69px;height:20px;">
+				<p align="center">
+					3</p>
+			</td>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					0</p>
+			</td>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					3</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					<strong>PRP</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:87px;height:20px;">
+				<p align="center">
+					5.630</p>
+			</td>
+			<td nowrap="nowrap" style="width:136px;height:20px;">
+				<p align="center">
+					13.817</p>
+			</td>
+			<td nowrap="nowrap" style="width:69px;height:20px;">
+				<p align="center">
+					4</p>
+			</td>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					0</p>
+			</td>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					4</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					<strong>PTC</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:87px;height:20px;">
+				<p align="center">
+					1.062</p>
+			</td>
+			<td nowrap="nowrap" style="width:136px;height:20px;">
+				<p align="center">
+					13.067</p>
+			</td>
+			<td nowrap="nowrap" style="width:69px;height:20px;">
+				<p align="center">
+					10</p>
+			</td>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					0</p>
+			</td>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					10</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					<strong>PT DO B</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:87px;height:20px;">
+				<p align="center">
+					643</p>
+			</td>
+			<td nowrap="nowrap" style="width:136px;height:20px;">
+				<p align="center">
+					9.167</p>
+			</td>
+			<td nowrap="nowrap" style="width:69px;height:20px;">
+				<p align="center">
+					6</p>
+			</td>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					0</p>
+			</td>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					6</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					<strong>PHS</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:87px;height:20px;">
+				<p align="center">
+					2.994</p>
+			</td>
+			<td nowrap="nowrap" style="width:136px;height:20px;">
+				<p align="center">
+					5.718</p>
+			</td>
+			<td nowrap="nowrap" style="width:69px;height:20px;">
+				<p align="center">
+					4</p>
+			</td>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					0</p>
+			</td>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					4</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					<strong>PSDC</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:87px;height:20px;">
+				<p align="center">
+					781</p>
+			</td>
+			<td nowrap="nowrap" style="width:136px;height:20px;">
+				<p align="center">
+					5.381</p>
+			</td>
+			<td nowrap="nowrap" style="width:69px;height:20px;">
+				<p align="center">
+					5</p>
+			</td>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					0</p>
+			</td>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					5</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					<strong>PSTU</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:87px;height:20px;">
+				<p align="center">
+					2.512</p>
+			</td>
+			<td nowrap="nowrap" style="width:136px;height:20px;">
+				<p align="center">
+					3.047</p>
+			</td>
+			<td nowrap="nowrap" style="width:69px;height:20px;">
+				<p align="center">
+					2</p>
+			</td>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					0</p>
+			</td>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					2</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					<strong>PTN</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:87px;height:20px;">
+				<p align="center">
+					685</p>
+			</td>
+			<td nowrap="nowrap" style="width:136px;height:20px;">
+				<p align="center">
+					1.225</p>
+			</td>
+			<td nowrap="nowrap" style="width:69px;height:20px;">
+				<p align="center">
+					3</p>
+			</td>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					0</p>
+			</td>
+			<td nowrap="nowrap" style="width:64px;height:20px;">
+				<p align="center">
+					3</p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+<div style="clear:both;">
+	&nbsp;</div>
+<p>
+	&nbsp;</p>
+<p align="center">
+	<strong>QUADRO DOS VOTOS NOMINAIS DOS DEPUTADOS ESTADUAIS ELEITOS EM 2010</strong></p>
+<table align="center" border="1" cellpadding="0" cellspacing="0" style="width:439px;" width="439">
+	<tbody>
+		<tr>
+			<td nowrap="nowrap" style="width:182px;height:20px;">
+				<p align="center">
+					<strong>Candidato</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:78px;height:20px;">
+				<p align="center">
+					<strong>Partido</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					<strong>Vota&ccedil;&atilde;o Nominal</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					<strong>Situa&ccedil;&atilde;o</strong></p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:182px;height:20px;">
+				<p>
+					<strong>EDMILSON RODRIGUES</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:78px;height:20px;">
+				<p align="center">
+					PSOL</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					85.412</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					ELEITO</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:182px;height:20px;">
+				<p>
+					<strong>MARCIO MIRANDA</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:78px;height:20px;">
+				<p align="center">
+					DEM</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					67.530</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					ELEITO</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:182px;height:20px;">
+				<p>
+					<strong>MANOEL PIONEIRO</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:78px;height:20px;">
+				<p align="center">
+					PSDB</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					54.047</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					ELEITO</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:182px;height:20px;">
+				<p>
+					<strong>SIMONE MORGADO</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:78px;height:20px;">
+				<p align="center">
+					PMDB</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					50.946</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					ELEITO</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:182px;height:20px;">
+				<p>
+					<strong>CHICO DA PESCA</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:78px;height:20px;">
+				<p align="center">
+					PT</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					49.702</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					ELEITO</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:182px;height:20px;">
+				<p>
+					<strong>SHYDNEY ROSA</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:78px;height:20px;">
+				<p align="center">
+					PSDB</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					48.931</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					ELEITO</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:182px;height:20px;">
+				<p>
+					<strong>BORDALO</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:78px;height:20px;">
+				<p align="center">
+					PT</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					45.075</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					ELEITO</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:182px;height:20px;">
+				<p>
+					<strong>ALEXANDRE VON</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:78px;height:20px;">
+				<p align="center">
+					PSDB</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					44.837</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					ELEITO</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:182px;height:20px;">
+				<p>
+					<strong>CILENE COUTO</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:78px;height:20px;">
+				<p align="center">
+					PSDB</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					43.924</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					ELEITO</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:182px;height:20px;">
+				<p>
+					<strong>MARTINHO CARMONA</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:78px;height:20px;">
+				<p align="center">
+					PMDB</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					43.457</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					ELEITO</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:182px;height:20px;">
+				<p>
+					<strong>JUNIOR FERRARI</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:78px;height:20px;">
+				<p align="center">
+					PTB</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					43.279</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					ELEITO</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:182px;height:20px;">
+				<p>
+					<strong>JUNIOR HAGE</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:78px;height:20px;">
+				<p align="center">
+					PR</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					41.835</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					ELEITO</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:182px;height:20px;">
+				<p>
+					<strong>TI&Atilde;O MIRANDA</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:78px;height:20px;">
+				<p align="center">
+					PTB</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					41.193</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					ELEITO</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:182px;height:20px;">
+				<p>
+					<strong>JOS&Eacute; MEGALE</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:78px;height:20px;">
+				<p align="center">
+					PSDB</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					40.090</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					ELEITO</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:182px;height:20px;">
+				<p>
+					<strong>CHIC&Atilde;O</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:78px;height:20px;">
+				<p align="center">
+					PMDB</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					39.856</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					ELEITO</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:182px;height:20px;">
+				<p>
+					<strong>VALDIR GANZER</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:78px;height:20px;">
+				<p align="center">
+					PT</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					37.463</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					ELEITO</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:182px;height:20px;">
+				<p>
+					<strong>LUIZ REBELO</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:78px;height:20px;">
+				<p align="center">
+					PP</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					36.652</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					ELEITO</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:182px;height:20px;">
+				<p>
+					<strong>ANA CUHA</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:78px;height:20px;">
+				<p align="center">
+					PSDB</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					35.336</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					M&Eacute;DIA</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:182px;height:20px;">
+				<p>
+					<strong>BERNADETE TEN CATEN</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:78px;height:20px;">
+				<p align="center">
+					PT</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					33.736</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					ELEITO</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:182px;height:20px;">
+				<p>
+					<strong>AIRTON FALEIRO</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:78px;height:20px;">
+				<p align="center">
+					PT</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					32.893</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					ELEITO</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:182px;height:20px;">
+				<p>
+					<strong>EDUARDO COSTA</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:78px;height:20px;">
+				<p align="center">
+					PTB</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					32.458</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					M&Eacute;DIA</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:182px;height:20px;">
+				<p>
+					<strong>LUZINEIDE</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:78px;height:20px;">
+				<p align="center">
+					PR</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					32.435</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					ELEITO</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:182px;height:20px;">
+				<p>
+					<strong>EDILSON MOURA</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:78px;height:20px;">
+				<p align="center">
+					PT</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					32.402</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					ELEITO</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:182px;height:20px;">
+				<p>
+					<strong>NILMA LIMA</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:78px;height:20px;">
+				<p align="center">
+					PMDB</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					30.359</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					ELEITO</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:182px;height:20px;">
+				<p>
+					<strong>PARSIFAL PONTES</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:78px;height:20px;">
+				<p align="center">
+					PMDB</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					29.863</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					ELEITO</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:182px;height:20px;">
+				<p>
+					<strong>FERNANDO COIMBRA</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:78px;height:20px;">
+				<p align="center">
+					PDT</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					29.036</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					ELEITO</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:182px;height:20px;">
+				<p>
+					<strong>ANTONIO ROCHA</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:78px;height:20px;">
+				<p align="center">
+					PMDB</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					28.977</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					ELEITO</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:182px;height:20px;">
+				<p>
+					<strong>JOSEFINA CARMO</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:78px;height:20px;">
+				<p align="center">
+					PMDB</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					28.544</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					ELEITO</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:182px;height:20px;">
+				<p>
+					<strong>ELIEL FAUSTINO</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:78px;height:20px;">
+				<p align="center">
+					PR</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					28.537</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					ELEITO</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:182px;height:20px;">
+				<p>
+					<strong>MACARR&Atilde;O</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:78px;height:20px;">
+				<p align="center">
+					PMDB</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					28.120</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					M&Eacute;DIA</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:182px;height:20px;">
+				<p>
+					<strong>PIO X</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:78px;height:20px;">
+				<p align="center">
+					PDT</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					26.269</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					M&Eacute;DIA</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:182px;height:20px;">
+				<p>
+					<strong>CASSIO ANDRADE</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:78px;height:20px;">
+				<p align="center">
+					PSB</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					25.414</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					ELEITO</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:182px;height:20px;">
+				<p>
+					<strong>BELO</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:78px;height:20px;">
+				<p align="center">
+					PSB</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					24.292</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					ELEITO</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:182px;height:20px;">
+				<p>
+					<strong>GABRIEL GUERREIRO</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:78px;height:20px;">
+				<p align="center">
+					PV</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					23.541</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					ELEITO</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:182px;height:20px;">
+				<p>
+					<strong>ALESSANDRO NOVELINO</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:78px;height:20px;">
+				<p align="center">
+					PMN</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					23.389</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					ELEITO</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:182px;height:20px;">
+				<p>
+					<strong>RAIMUNDO SANTOS</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:78px;height:20px;">
+				<p align="center">
+					PR</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					23.250</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					M&Eacute;DIA</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:182px;height:20px;">
+				<p>
+					<strong>Z&Eacute; MARIA</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:78px;height:20px;">
+				<p align="center">
+					PT</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					23.128</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					M&Eacute;DIA</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:182px;height:20px;">
+				<p>
+					<strong>MILTON ZIMMER</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:78px;height:20px;">
+				<p align="center">
+					PT</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					22.906</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					M&Eacute;DIA</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:182px;height:20px;">
+				<p>
+					<strong>JO&Atilde;O SALAME</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:78px;height:20px;">
+				<p align="center">
+					PPS</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					22.127</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					ELEITO</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:182px;height:20px;">
+				<p>
+					<strong>DIVINO DOS SANTOS</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:78px;height:20px;">
+				<p align="center">
+					PRB</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					22.118</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					ELEITO</p>
+			</td>
+		</tr>
+		<tr>
+			<td nowrap="nowrap" style="width:182px;height:20px;">
+				<p>
+					<strong>HILTON AGUIAR</strong></p>
+			</td>
+			<td nowrap="nowrap" style="width:78px;height:20px;">
+				<p align="center">
+					PSC</p>
+			</td>
+			<td nowrap="nowrap" style="width:113px;height:20px;">
+				<p align="center">
+					15.615</p>
+			</td>
+			<td nowrap="nowrap" style="width:66px;height:20px;">
+				<p align="center">
+					ELEITO</p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+<div style="clear:both;">
+	&nbsp;</div>
+<p>
+	&nbsp;</p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2478]" href="/upload/arq_arquivo/661-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/661-60.jpg" width="60" height="76" style="margin-left:0px;margin-top:-8px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(0) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2478">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2478"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2478" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2478" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2478"/>
+        <input type="hidden" name="ID_PAGINA" value="2478"/>
+      
+    </form>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>15</div>
+            <div>ago</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=Poder+Legislativo:+veja+2010+e+projete+2014&lang=&url=http%3A%2F%2Fmigre.me%2Fl27io'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=Poder+Legislativo%3A+veja+2010+e+projete+2014&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2Fl27io&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2477"> Senado  2014:  no Pará tudo  pode acontecer</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>05 de agosto, 2014 - 13h16</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <div>
+	<img src="/upload/arq_arquivo/660-400.jpg" width="400" /></div>
+<p>
+	Ningu&eacute;m pode a priori dizer que existe hoje uma tend&ecirc;ncia de prov&aacute;vel vencedor para o senado no Par&aacute;. Caso a disputa estivesse no seu leito normal n&oacute;s poder&iacute;amos afirmar uma tend&ecirc;ncia de que os principais contendores seriam o candidato&nbsp; da coliga&ccedil;&atilde;o&nbsp; liderada pelo PMDB, Paulo Rocha e&nbsp; um candidato&nbsp; apoiado pela coliga&ccedil;&atilde;o governista, liderada pelo PSDB.</p>
+<p>
+	Mas esta disputa senatorial tomou caminhos impens&aacute;veis h&aacute; um ano atr&aacute;s. O governador Jatene, &agrave; revelia do PSDB lan&ccedil;ou a candidatura do vice governador Helenilson Pontes deixando perplexo o candidato natural governista, o tucano senador M&aacute;rio Couto. Este fato acabou por despontecializar a recandidatura de M&aacute;rio Couto e criou graves entraves&nbsp; para a unidade tucana nesta disputa estadual.</p>
+<p>
+	O favoritismo da oposi&ccedil;&atilde;o para a elei&ccedil;&atilde;o senatorial parecia clara, afinal&nbsp; uma ampla coliga&ccedil;&atilde;o de partidos v&ecirc;m embalando esta candidatura. Por&eacute;m a decis&atilde;o do Tribunal Regional Eleitoral do Par&aacute;-TRE/Pa mudou todo&nbsp; este favoritismo percebido pelos analistas s&eacute;rios deste estado. O TRE impugnou o oposicionista Paulo Rocha ao senado.&nbsp; Este fato vem produzindo um imenso sangramento nesta candidatura nos grandes centros urbanos.</p>
+<p>
+	Acredito que esta quest&atilde;o venha a permear todo o per&iacute;odo da competi&ccedil;&atilde;o eleitoral, num pleito que amea&ccedil;a ser amplamente dominado por discursos moralistas.&nbsp; Creio que ao final de tudo Paulo Rocha, mesmo que venha reverter esta quest&atilde;o jur&iacute;dica perder&aacute; muitos votos a partir desta impugna&ccedil;&atilde;o, o que lhe poder&aacute; ser fatal nesta disputa. Mesmo antes da impugna&ccedil;&atilde;o Rocha vinha apresentando baixa inten&ccedil;&atilde;o de voto na regi&atilde;o metropolitana.</p>
+<p>
+	A posi&ccedil;&atilde;o de Jatene sobre a reelei&ccedil;&atilde;o de Couto e a impugna&ccedil;&atilde;o de Rocha, diminu&iacute;ram, em muito, as possibilidades eleitorais deste dois candidatos, que seriam os naturais candidatos mais competitivos nesta disputa vindoura.</p>
+<p>
+	Por outro lado, o TRE tamb&eacute;m acabou de impugnar o candidato ao senado Duciomar Costa, que al&eacute;m de ter sido, recentemente prefeito da capital por oito anos, ostenta um cartel que o consagrou como um campe&atilde;o de voto na hist&oacute;ria recente da pol&iacute;tica paraense. Dudu, mesmo que venha a reverter esta impugna&ccedil;&atilde;o, a exemplo de Rocha, estar&aacute; amplamente sangrando eleitoralmente perante a opini&atilde;o p&uacute;blica. A decis&atilde;o do TRE tamb&eacute;m est&aacute; despotencializando um eventual poder competitivo do candidato Dudu ao senado federal.</p>
+<p>
+	Quem sobra, nesta &nbsp;&nbsp;altura do campeonato, com grande poder competitivo? O radialista e apresentador de TV Jefferson Lima vem apresentando um belo desempenho nas inten&ccedil;&otilde;es de votos nos grandes centros urbano de todo o estado do Par&aacute;.&nbsp; Neste Momento Lima vem sofrendo um excelente recall como subproduto de seu belo desempenho nas elei&ccedil;&otilde;es municipais de 2012 em Bel&eacute;m, quando o mesmo candidatou-se &agrave; prefeitura municipal.</p>
+<p>
+	J&aacute; o candidato Helenilson Pontes ainda n&atilde;o apresenta um potencial de decolagem eleitoral, mesmo&nbsp; em sua regi&atilde;o de origem o baixo amazonas. Mas como a m&aacute;quina administrativa e pol&iacute;tica do governo estadual pesa, n&atilde;o &eacute; demasiado afirmar que Helenilso dever&aacute; crescer num patamar razo&aacute;vel at&eacute; o dia das elei&ccedil;&otilde;es. Mas o crescimento de Helenilson ser&aacute; fatal para as pretens&otilde;es de reelei&ccedil;&atilde;o do candidato M&aacute;rio Couto. Creio que se a candidatura Helenilson for mantida, este chegar&aacute; aos 20% at&eacute; o dia da elei&ccedil;&atilde;o.</p>
+<p>
+	Em s&iacute;ntese. O jogo para o senado est&aacute; em aberto. A disputa eleitoral ser&aacute; muito dividida pelo interior do Par&aacute; entre Paulo Rocha, M&aacute;rio Couto, Helenilson e eventualmente Duciomar Costa. Caso Jefferson Lima consiga &nbsp;uma vota&ccedil;&atilde;o pr&oacute;xima dos 12% pelo interior e obtiver uma grande vota&ccedil;&atilde;o na regi&atilde;o metropolitana, poder&aacute; chegar no dia da elei&ccedil;&atilde;o em p&eacute; de igualdade com os candidatos que hoje ostentam maior potencialde disputa &nbsp;em mat&eacute;ria de apoio partid&aacute;rio e estrutura administrativa e financeira.</p>
+<p>
+	Tenho dito.</p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2477]" href="/upload/arq_arquivo/660-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/660-60.jpg" width="108" height="60" style="margin-left:-24px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(0) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2477">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2477"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2477" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2477" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2477"/>
+        <input type="hidden" name="ID_PAGINA" value="2477"/>
+      
+    </form>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>05</div>
+            <div>ago</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=Senado++2014:++no+Pará+tudo++pode+acontecer&lang=&url=http%3A%2F%2Fmigre.me%2FkSi9J'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=Senado++2014%3A++no+Par%C3%A1+tudo++pode+acontecer&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2FkSi9J&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2476"> Pará 2014-  campanha udenista ou de programas?</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>03 de agosto, 2014 - 15h05</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <div>
+	<img src="/upload/arq_arquivo/659-400.jpg" width="400" /></div>
+<p>
+	A Uni&atilde;o Democr&aacute;tica Nacional fazia campanhas presidenciais e estaduais com um discurso fortemente moralista, pois esta t&aacute;tica de campanha eleitoral era percebida como a maneira mais eficaz de enfraquecer os &nbsp;partidos &ldquo;populistas&rdquo; PTB e PSD, ligados ao presidente Get&uacute;lio Vargas.</p>
+<p>
+	Na d&eacute;cada de 1950 o bloco varguista acumulava enorme ativo pol&iacute;tico perante a popula&ccedil;&atilde;o urbana, notadamente a classe oper&aacute;ria. A UDN s&oacute; poderia fazer frente aos advers&aacute;rios atrav&eacute;s de den&uacute;ncias bomb&aacute;sticas de corrup&ccedil;&atilde;o.&nbsp; A UDN era um partido assumidamente ultra liberal&nbsp; direitista e lutou, sem sucesso pela conquista da presid&ecirc;ncia durante toda a Rep&uacute;blica de 1946.</p>
+<p>
+	No Par&aacute;, o ativo acumulado pelo grupo do governador Magalh&atilde;es Barata projetava uma hegemonia duradoura na pol&iacute;tica paraense.&nbsp; Aqui em nosso estado, Barata militava no Partido Social Democr&aacute;tico-PSD e tinha contra s&iacute; um enorme leque de partido que lhes faziam oposi&ccedil;&atilde;o que juntava da UDN at&eacute; partidos e ativistas de esquerda.</p>
+<p>
+	Tanto em nosso pa&iacute;s como no Par&aacute; Vargas, Barata e seus partid&aacute;rios dominaram a&nbsp; cena pol&iacute;tica at&eacute; suas mortes, os direitistas da UDN chegaram subjugados ao governo em alian&ccedil;a com os generais de 1964. A UDN seria o embri&atilde;o do PDS-PFL , que hoje s&atilde;o os Democratas-DEM.</p>
+<p>
+	Em 2014 no Par&aacute;, o PMDB, ausente do comando do governo estado desde 1994 entra na disputa estadual&nbsp; com reais possibilidades de travar uma disputa equilibrada, &nbsp;e com chances objetivas de vit&oacute;ria. O PSDB, apesar de estar com a m&aacute;quina administrativa e pol&iacute;tica do governo est&aacute; fragilizado por dois motivos centrais:&nbsp; estar ocupando o poder desde 1994, com um intervalo entre 2007 e 2010, e caso ven&ccedil;a as elei&ccedil;&otilde;es de 2014, chegar&aacute; at&eacute; 2018 &nbsp;a 20 anos de governo no espa&ccedil;o de 24 anos, e isto agu&ccedil;a psicologicamente o eleitorado para a ideia gen&eacute;rica de mudan&ccedil;a e o segundo motivo da fragilidade tucana no Par&aacute; &eacute; o fato&nbsp; do governo Jatene, entre 2011-2014 n&atilde;o ter enfrentado com sucesso a agenda p&uacute;blica materializada nas reivindica&ccedil;&otilde;es por assist&ecirc;ncia &agrave; sa&uacute;de, seguran&ccedil;a e saneamento b&aacute;sico. Na capital, soma-se a &ldquo;grita&rdquo; por mobilidade urbana.</p>
+<p>
+	Em todas as sondagens eleitorais, p&uacute;blicas ou informais, parece clara que a avalia&ccedil;&atilde;o positiva do &nbsp;governo Jatene n&atilde;o ultrapassa os 30%, o que coloca claramente o sinal de alerta nos hostes tucanos. O principal candidato oposicionista, o pemedebista Helder Barbalho&nbsp; vem surfando nos desacertos que foram cometidos no ninho tucano nos &uacute;ltimos seis meses &nbsp;e no desejo gen&eacute;rico do eleitorado por mudan&ccedil;a.</p>
+<p>
+	Eu diria neste momento que o candidato oposicionista j&aacute; acumula vit&oacute;rias parciais nesta campanha iniciante materializada no fato de nunca ter disputado um cargo majorit&aacute;rio e estar, neste momento, disputando em p&eacute; de igualdade com um governador incumbente&nbsp; as inten&ccedil;&otilde;es de votos na popula&ccedil;&atilde;o paraense.</p>
+<p>
+	No entorno de Jatene e Helder, que devem protagonizar uma disputa equilibrada at&eacute; o dia da elei&ccedil;&atilde;o, os grupos e partidos se organizam.&nbsp; Os tucanos fragilizados pelos longos anos no poder pol&iacute;tico no Par&aacute; atacar&atilde;o no ponto mais fraco de Helder Barbalho, que s&atilde;o as den&uacute;ncias renovadas que o grupo governista e seus aliados na grande imprensa &nbsp;perpetram contra a passagem do senador J&aacute;der Barbalho pelo governo do Par&aacute;.</p>
+<p>
+	Parece que os tucanos, em sua busca para despotencializar o candidato oposicionista dever&atilde;o demonizar a candidatura Helder com uma campanha no velho modelo udenista, onde o apelo moralista e o combate a corrup&ccedil;&atilde;o dever&atilde;o dominar a estrat&eacute;gia tucano nos meios de comunica&ccedil;&atilde;o e nas redes sociais.&nbsp; Como o PMDB e seus aliados buscar&atilde;o escancarar den&uacute;ncias contra Jatene e seu governo, poderemos esperar uma campanha onde o confronto moralista e denuncista dever&atilde;o ocupar mais tempo do que os debates program&aacute;ticos.</p>
+<p>
+	N&atilde;o advogo uma campanha&nbsp; eleitoral livre de pol&ecirc;micas, den&uacute;ncias e debates acalorados. Acredito sim que a campanha eleitoral &eacute; o momento de mostrar propostas e diferen&ccedil;as entre os candidatos, inclusive no ponto de vista moral. Mas o exagero, seja no denuncismo, seja no apoliticismo s&atilde;o prejudiciais ao debate democr&aacute;tico. Mas eu acredito piamente que&nbsp; assistiremos nas elei&ccedil;&otilde;es de 2014&nbsp; uma campanha baseada no moralismo, no denuncismo e na despolitiza&ccedil;&atilde;o.&nbsp; Creio que o eleitorado ficar&aacute; decepcionado com o estilo de campanha que se aproxima para o governo do Par&aacute;.</p>
+<p>
+	Na luta pol&iacute;tica eleitoral sempre assistiremos a situa&ccedil;&atilde;o maximizando seus acertos e minimizando seus erros e a oposi&ccedil;&atilde;o maximizando os erros do governo e minimizando os acertos: assim funciona a democracia. Cabe aos partidos em disputa municiarem o eleitor com o m&aacute;ximo de informa&ccedil;&atilde;o poss&iacute;vel, sem d&uacute;vida nenhuma quem melhor convencer&nbsp; a maioria do eleitorado receber&aacute; a maioria dos votos.</p>
+<p>
+	Tenho dito.</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2476]" href="/upload/arq_arquivo/659-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/659-60.jpg" width="96" height="60" style="margin-left:-18px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(0) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2476">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2476"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2476" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2476" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2476"/>
+        <input type="hidden" name="ID_PAGINA" value="2476"/>
+      
+    </form>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>03</div>
+            <div>ago</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=Pará+2014-++campanha+udenista+ou+de+programas?&lang=&url=http%3A%2F%2Fmigre.me%2FkNUMJ'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=Par%C3%A1+2014-++campanha+udenista+ou+de+programas%3F&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2FkNUMJ&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                    </div>
+        <div class="paginacao">
+            <div class="Paginacao">
+            <!--         link Página Anterior -->
+                    <a class="left" href="/index/index/page/7"></a>
+                &nbsp;&nbsp;
+
+        <!--         Paginas Numeradas -->
+                                    <a href="/index/index/page/4" class="Num">4</a>
+                                                <a href="/index/index/page/5" class="Num">5</a>
+                                                <a href="/index/index/page/6" class="Num">6</a>
+                                                <a href="/index/index/page/7" class="Num">7</a>
+                                                <a href="/index/index/page/8" class="NumMarcado">8</a>
+                                                <a href="/index/index/page/9" class="Num">9</a>
+                                                <a href="/index/index/page/10" class="Num">10</a>
+                                                <a href="/index/index/page/11" class="Num">11</a>
+                                                <a href="/index/index/page/12" class="Num">12</a>
+                                                <a href="/index/index/page/13" class="Num">13</a>
+                            &nbsp;&nbsp;
+
+        <!--         Próximas Página -->
+
+        <a class="right" href="/index/index/page/9"></a>
+
+
+    </div>        </div>
+    </div>
+    <div class="right">
+    <div class="count_redes">
+        <div class="twitter">
+            <div>
+                <a  href="https://twitter.com/share" class="twitter-share-button" data-url="http://www.bilhetim.com.br" data-via="felipecslima">Tweet</a>
+                <script>!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0];if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src="//platform.twitter.com/widgets.js";fjs.parentNode.insertBefore(js,fjs);}}(document,"script","twitter-wjs");</script>
+
+            </div>
+            <img src="/imagem/site/lateral_direita_twitter_topo.jpg"><br/>
+        </div>
+        <div class="facebook">
+            <div>
+                <div style="border: medium none;height: 25px;margin-left: -2px;margin-top: 38px;overflow: hidden;width: 83px;" class="fb-like" data-href="http://www.bilhetim.com.br/" data-send="false" data-layout="button_count" data-width="83" data-show-faces="false"></div>
+            </div>
+            <img src="/imagem/site/lateral_direita_facebook_topo.jpg">
+        </div>
+    </div>
+<!--    <img src="/imagem/site/label_video.gif" alt="" /><br/><br/>
+    <iframe width="314" height="236" src="http://www.youtube.com/embed/dYwLBaqWdhs" frameborder="0" allowfullscreen></iframe>-->
+    <div class="bilhetim">
+        <h2></h2>
+        <img src="/imagem/site/caricatura.gif"/>
+        <p>
+            Este Blog é um espaço de informação sintética sobre fatos políticos Nacional e estadual e sobre a vida da comunidade da UFPA. 
+            Quem quiser acompanhar ensaios, artigos, debates políticos e acadêmicos deve
+            acessar <a href="/institucional/artigos/">aqui</a>.   
+        </p>
+        <br/>
+
+        <div class="clear"></div>
+    </div>
+    <div class="tema">
+    <h2></h2>
+                <a href="/institucional/temas/manter/true/ID_TAG/8" class="a4">Política</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/803" class="a0">eleições</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/2" class="a1"> Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/31" class="a0">Belém</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/792" class="a0">Pesquisa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/789" class="a0">Pesquisas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/801" class="a1">Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/799" class="a1">Ananindeua</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/781" class="a1">Brasil</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/785" class="a1">Política Internacional</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/807" class="a1">Greve</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/798" class="a1">PT</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/784" class="a0">Blog</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/879" class="a0">Resultado</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/788" class="a1">UFPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/786" class="a0">Europa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/603" class="a0">Universidades</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/796" class="a1">Candidatos</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/810" class="a1">Mensalão</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/828" class="a1">Recife</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/780" class="a0">Politica Brasil</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/797" class="a0">Partidos</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/787" class="a0">EUA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/889" class="a1">Debate</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/184" class="a1">Pará</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/833" class="a0">Lula</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/849" class="a0">Investigação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/819" class="a1">Reitor</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/836" class="a1">São Paulo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/852" class="a1">Projeto</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/886" class="a1">Governo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/855" class="a1">Encontro Internacional</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/825" class="a0">PSOL</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/893" class="a0">Horário Eleitoral</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/829" class="a1">Porto Alegre</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/845" class="a0">Opinião Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/666" class="a0">Alianças</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/802" class="a1">Código Florestal</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/821" class="a1">Protesto feminino</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/888" class="a0">Radicais</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/857" class="a0">Edmilson</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/106" class="a0">Férias</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/834" class="a0">Aliança Política</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/884" class="a1">Universidade</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/804" class="a1">Educação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/859" class="a0">Evento</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/875" class="a0">Inelegíveis</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/812" class="a1">Jordy</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/897" class="a0">UEPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/762" class="a1">Campanhas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/815" class="a1">Homens</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/865" class="a1">Ambiente</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/882" class="a1">Religião</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/800" class="a1">Copa 2014</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/868" class="a1">Portal da Amazônia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/822" class="a1">Serra</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/839" class="a1">Brasília</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/871" class="a1">Sites</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/790" class="a1">Marketing Político</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/842" class="a1">Renúncia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/858" class="a1">Crise</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/874" class="a1">Maluf</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/793" class="a1">PMDB</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/811" class="a1">CPI</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/861" class="a1">Denúncia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/877" class="a1">Aquecimento Global</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/896" class="a1">GOIANÉSIA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/814" class="a1">Emprego</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/832" class="a1">Rio de Janeiro</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/848" class="a1">Comemoração</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/864" class="a1">ONGs</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/881" class="a1">Ministro da saúde</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/817" class="a1">Real</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/835" class="a1">Ceará</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/851" class="a1">Ana Júlia Carepa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/867" class="a1">Disputa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/885" class="a1">Maneschy</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/838" class="a1">Fortaleza</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/854" class="a1">Medicina</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/870" class="a1">Fragmentação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/805" class="a1">Vestibular</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/824" class="a1">Paraná</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/841" class="a1">Helder</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/873" class="a1">Haddad</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/892" class="a1">Telefonia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/844" class="a1">Ficha Limpa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/860" class="a1">ONU</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/876" class="a1">Rio + 20</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/895" class="a1">São Domingos do Capim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/795" class="a1">Capanema</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/813" class="a1">Crítica</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/831" class="a1">Chico</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/847" class="a1">Bispo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/863" class="a1">Econimia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/898" class="a1">Marituba</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/816" class="a1">Economia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/850" class="a1">Perillo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/866" class="a1">Castanhal</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/820" class="a1">Rio Grande do Sul</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/837" class="a1">Acusação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/853" class="a1">Marabá</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/869" class="a1">Dudu</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/887" class="a1">Corrupção</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/823" class="a1">Familismo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/840" class="a1">ALEPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/856" class="a1">Escola Bosque</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/872" class="a1">Hackers</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/890" class="a1">Poliítica</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/94" class="a1">entrevista</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/791" class="a1">PSDB</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/809" class="a1">Egito</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/827" class="a1">PSTU</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/843" class="a1">Candidatura</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/894" class="a1">Pequisa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/593" class="a1">Informática</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/794" class="a1">Salinas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/830" class="a1">Ficha Suja</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/846" class="a1">Igreja</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/862" class="a1">Suestentabilidade</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/878" class="a1">OAB</a>
+    </div>    <script>
+    $(function(){
+        $("#PERIODO").change(function(){
+            $("#FRM_ARQUIVO").submit();
+        });
+    });
+</script>
+<div class="arquivo">
+    <h2></h2>
+    <form action="/institucional/periodo/manter/true" method="post" id="FRM_ARQUIVO" name="FRM_ARQUIVO">
+        <select name="PERIODO" id="PERIODO"> 
+            <option>Selecione o periodo</option>
+                            <optgroup label="2016">
+                                            <option value="10#2016">outubro</option>
+                                            <option value="9#2016">setembro</option>
+                                            <option value="5#2016">maio</option>
+                                            <option value="4#2016">abril</option>
+                                            <option value="3#2016">março</option>
+                                            <option value="2#2016">fevereiro</option>
+                                    </optgroup>
+                            <optgroup label="2015">
+                                            <option value="12#2015">dezembro</option>
+                                            <option value="11#2015">novembro</option>
+                                            <option value="10#2015">outubro</option>
+                                            <option value="9#2015">setembro</option>
+                                            <option value="8#2015">agosto</option>
+                                            <option value="7#2015">julho</option>
+                                            <option value="5#2015">maio</option>
+                                            <option value="4#2015">abril</option>
+                                            <option value="3#2015">março</option>
+                                            <option value="2#2015">fevereiro</option>
+                                            <option value="1#2015">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2014">
+                                            <option value="12#2014">dezembro</option>
+                                            <option value="10#2014">outubro</option>
+                                            <option value="9#2014">setembro</option>
+                                            <option value="8#2014">agosto</option>
+                                            <option value="6#2014">junho</option>
+                                            <option value="5#2014">maio</option>
+                                            <option value="4#2014">abril</option>
+                                            <option value="3#2014">março</option>
+                                            <option value="2#2014">fevereiro</option>
+                                            <option value="1#2014">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2013">
+                                            <option value="12#2013">dezembro</option>
+                                            <option value="11#2013">novembro</option>
+                                            <option value="10#2013">outubro</option>
+                                            <option value="9#2013">setembro</option>
+                                            <option value="8#2013">agosto</option>
+                                            <option value="7#2013">julho</option>
+                                            <option value="6#2013">junho</option>
+                                            <option value="5#2013">maio</option>
+                                            <option value="4#2013">abril</option>
+                                            <option value="3#2013">março</option>
+                                            <option value="2#2013">fevereiro</option>
+                                            <option value="1#2013">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2012">
+                                            <option value="12#2012">dezembro</option>
+                                            <option value="11#2012">novembro</option>
+                                            <option value="10#2012">outubro</option>
+                                            <option value="9#2012">setembro</option>
+                                            <option value="8#2012">agosto</option>
+                                            <option value="7#2012">julho</option>
+                                            <option value="6#2012">junho</option>
+                                            <option value="5#2012">maio</option>
+                                            <option value="4#2012">abril</option>
+                                            <option value="3#2012">março</option>
+                                            <option value="2#2012">fevereiro</option>
+                                            <option value="1#2012">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2011">
+                                            <option value="12#2011">dezembro</option>
+                                            <option value="11#2011">novembro</option>
+                                            <option value="10#2011">outubro</option>
+                                    </optgroup>
+                    </select>
+    </form>
+</div>
+                <div class="mais_lido">
+    <h2></h2>
+            <div>
+            <span class="n_1"></span>
+            <a href="/institucional/leitura/ID/2636">BELÉM 2016:  EDMILSON LIDERA </a>
+        </div>
+                    <div>
+            <span class="n_2"></span>
+            <a href="/institucional/leitura/ID/852">PM-RJ em estado de greve:  políticos em campanha podem contaminar movimento.</a>
+        </div>
+                    <div>
+            <span class="n_3"></span>
+            <a href="/institucional/leitura/ID/2113">Jefferson Lima no canal 14: alma de cidadão</a>
+        </div>
+                    <div>
+            <span class="n_4"></span>
+            <a href="/institucional/leitura/ID/2021">Belém: Nova pesquisa de intenção de votos do 2º turno</a>
+        </div>
+                    <div>
+            <span class="n_5"></span>
+            <a href="/institucional/leitura/ID/1890">Ananindeua 2012: veja corrida eleitoral</a>
+        </div>
+            
+</div>    
+        
+    
+    <div class="visitantes">
+        <!--        <h2></h2>
+                Start of StatCounter Code for Default Guide 
+                <script type="text/javascript">
+                    var sc_project=7962314; 
+                    var sc_invisible=0; 
+                    var sc_security="9e953207"; 
+                </script>
+                <script type="text/javascript"
+                src="http://www.statcounter.com/counter/counter.js"></script>
+                <noscript><div class="statcounter"><a title="tumblr stats"
+                                                      href="http://statcounter.com/tumblr/" target="_blank"><img
+                            class="statcounter"
+                            src="http://c.statcounter.com/7962314/0/9e953207/0/"
+                            alt="tumblr stats"></a></div></noscript>
+                 End of StatCounter Code for Default Guide 
+                <a
+                    href="http://statcounter.com/p7962314/?guest=1">Statitica</a>-->
+
+    </div>
+</div>
+
+
+                </div>
+                <div class="clear"></div>
+            </div>
+            <div id="RODAPE">
+<!--    <img src="/imagem/site/rodape.jpg"/>-->
+    <div>
+        <p>
+        Este Blog é um espaço de informação sintética sobre fatos políticos Nacional e estadual e sobre a vida da comunidade da UFPA. 
+        Quem quiser acompanhar ensaios, artigos, debates políticos e acadêmicos deve
+        acessar <a href="/institucional/artigos/">aqui</a>.
+        </p>
+    </div>
+    <div>
+        <ul>
+            <li><a href="/index/">Home</a></li>
+            <li><a href="/institucional/biografia/">Biografia</a></li>
+            <li><a href="/institucional/artigos">Artigos</a></li>
+            <li><a href="/institucional/fale">Fale com o Edir</a></li>
+            <li><a href="/institucional/anuncie">Anuncie Aqui</a></li>
+        </ul>
+    </div>
+    <a target="blank" href="http://libradesign.com.br">&nbsp;</a>
+</div>        </div>
+    </body>
+</html>

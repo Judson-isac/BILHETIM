@@ -1,0 +1,2071 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns:fb="http://ogp.me/ns/fb#">
+    <head>
+        <meta property="og:title" content="Bilhetim - Blog do Edir Veiga"/>
+<meta property="og:type" content="blog"/>
+<meta property="og:url" content="http://www.bilhetim.com.br/index/index/page/2"/>
+<meta property="og:image" content="http://www.bilhetim.com.br/imagem/site/imagem/site/miniatura.gif"/>
+<meta property="og:site_name" content=""/>
+<meta property="fb:admins" content="felipecslima"/>
+<meta property="og:description" content="Este Blog é um espaço de informação sintética sobre fatos políticos Nacional e estadual e sobre a vida da comunidade da UFPA. Quem quiser acompanhar
+        ensaios, artigos, debates políticos e acadêmicos deve acessar o site:http://www.bilhetim.com.br"/>
+<title>Bilhetim - Blog do Edir Veiga</title>
+
+        <meta name="language" content="pt-br" />
+        <meta http-equiv="imagetoolbar" content="no"/>
+        <meta http-equiv="Pragma" content="no-cache"/>
+        <link rel="shortcut icon" href="/imagem/icone/favicon.gif" type="image/gif" />
+        <link rel="alternate" type="application/rss+xml" title="Site &raquo; Feed" href="/feed/" />
+        <link href="/library/shadowbox-3.0.3/shadowbox.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="/css/site.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="/library/validationEngine2.1/css/validationEngine.jquery.css" media="screen" rel="stylesheet" type="text/css" /><script type="text/javascript" src="/library/jquery-1.5.2.min.js"></script>
+<script type="text/javascript" src="/library/jquery.cycle.min.js"></script>
+<script type="text/javascript" src="/js/bootstrap_site.js"></script>
+<script type="text/javascript" src="/library/validationEngine2.1/jquery.validationEngine.js"></script>
+<script type="text/javascript" src="/library/validationEngine2.1/languages/jquery.validationEngine-pt.js"></script>
+<script type="text/javascript" src="/library/meio.mask.js"></script>
+<script type="text/javascript" src="/library/shadowbox-3.0.3/shadowbox.js"></script>        <script>
+            $(function(){
+                $(function(){
+                    $("#BUSCA form a").click(function(){
+                        $("#BUSCA form").submit();
+                    });
+                });
+               
+                if ("indexindex"=="indexindex") {
+                    $('.slide_home').cycle({
+                        fx:     'fade',
+                        timeout: 9000,
+                        pager:  '#NAV',
+                        pagerAnchorBuilder: function(idx, slide) { 
+                            return '#NAV li:eq(' + idx + ') a'; 
+                        } 
+                    });
+                }
+
+               
+            });
+            (function(d, s, id) {
+                var js, fjs = d.getElementsByTagName(s)[0];
+                if (d.getElementById(id)) return;
+                js = d.createElement(s); js.id = id;
+                js.src = "//connect.facebook.net/pt_BR/all.js#xfbml=1";
+                fjs.parentNode.insertBefore(js, fjs);
+            }
+            (document, 'script', 'facebook-jssdk'));
+        </script>
+    </head>
+    <body>
+        <div id="fb-root"></div>
+        <div id="CORPO">
+            <div id="TOPO">
+                <a href="/"><img src="/imagem/site/topo_marca.gif"></a>
+            </div>
+            <div id="MENU">
+    <ul>
+        <li class="home ativo">
+            <a href="/index/">&nbsp;</a>
+        </li>
+        <li class="biografia ">
+            <a href="/institucional/biografia/">&nbsp;</a>
+        </li>
+        <li class="artigo ">
+            <a href="/institucional/artigos/">&nbsp;</a>
+        </li>
+        <li class="fale ">
+            <a href="/institucional/fale/">&nbsp;</a>
+        </li>
+<!--        <li class="anuncie ">
+            <a href="/institucional/anuncie/">&nbsp;</a>
+        </li>-->
+    </ul>
+    <div class="clear"></div>
+</div>
+<div id="BUSCA">
+    <form action="/institucional/busca/manter/true" method="POST" id="FRM" name="FRM">
+        <input type="text" name="BUSCA" id="BUSCA" class="validate[required]" autocomplete="off" placeholder="Faça sua pesquisa aqui"/>
+        <a href="javascript:void(0)"></a>
+    </form>
+</div>            <div id="CONTEUDO">
+                <div id="CONTEUDO_CENTRAL">
+                                                                                            <script type="text/javascript">
+    $(function() {
+        
+    });
+</script>
+
+<div class="slide_home">
+ 
+            <div class="destaque_home">
+            <div class="left">
+                <div class="img" style="width:613px;height:293px;overflow: hidden;"><img src="/upload/arq_arquivo/774.jpg" width="613" height="406.74352941176" style="margin-left:0px;margin-top:-56.871764705882px"/></div>            </div>
+            <div class="right">
+                <h1>
+                    BELÉM 2016: EDMILSON 50.24%   ZENALDO  49.76%                </h1>
+                <p>
+                    10% DE INDECISOS DECIDIRÃO ELEIÇÕES NO DIA 30/10.                </p>
+                <div class="continue">
+                                                            <div>0</div>
+                    <p><strong>Por Edir Veiga</strong> 22 de outubro, 2016 - 18h19</p>
+                    <a href="/institucional/leitura/ID/2642">Continue lendo</a>
+                </div>
+            </div>
+        </div>
+            <div class="destaque_home">
+            <div class="left">
+                <div class="img" style="width:613px;height:293px;overflow: hidden;"><img src="/upload/arq_arquivo/773.jpg" width="613" height="462.8355704698" style="margin-left:0px;margin-top:-84.917785234899px"/></div>            </div>
+            <div class="right">
+                <h1>
+                    BELÉM 2016: EDMILSON  LIDERA                </h1>
+                <p>
+                    11% DE INDECISOS PODEM TRAZER SURPRESAS.                </p>
+                <div class="continue">
+                                                            <div>0</div>
+                    <p><strong>Por Edir Veiga</strong> 01 de outubro, 2016 - 18h38</p>
+                    <a href="/institucional/leitura/ID/2640">Continue lendo</a>
+                </div>
+            </div>
+        </div>
+            <div class="destaque_home">
+            <div class="left">
+                <div class="img" style="width:613px;height:293px;overflow: hidden;"><img src="/upload/arq_arquivo/760.png" width="613" height="394.2531120332" style="margin-left:0px;margin-top:-50.626556016598px"/></div>            </div>
+            <div class="right">
+                <h1>
+                    MARITUBA 2016:  MÁRIO FILHO DISPARA                </h1>
+                <p>
+                    TENDÊNCIA OBJETIVA DE VITÓRIA CONSAGRADORA DO ATUAL PREFEITO                </p>
+                <div class="continue">
+                                                            <div>0</div>
+                    <p><strong>Por Edir Veiga</strong> 29 de setembro, 2016 - 00h00</p>
+                    <a href="/institucional/leitura/ID/2638">Continue lendo</a>
+                </div>
+            </div>
+        </div>
+    </div>
+<ul id="NAV">
+            <li><a> &nbsp;</a></li>
+            <li><a> &nbsp;</a></li>
+            <li><a> &nbsp;</a></li>
+    </ul>
+<div class="clear"></div>                                                                <div class="meio">
+    <div class="left">
+        <div class="post">
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2609"> GOLPE DE ESTADO E O FUTURO DO GOVERNO TEMER</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>02 de maio, 2016 - 11h34</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <div>
+	<img src="/upload/arq_arquivo/718-400.jpg" width="400" /></div>
+<p>
+	A admissibilidade pela c&acirc;mara dos deputados do processo de impeachment contra a presidente Dilma, marcou politicamente o fim de um governo que sequer iniciou o segundo mandato, devido ao tsunami pol&iacute;tico que atingiu o governo como consequ&ecirc;ncia dos esc&acirc;ndalos emanados da Opera&ccedil;&atilde;o Lava Jato e que envolveu diretamente dirigentes do PT e altos funcion&aacute;rios da tecnocracia da Petrobr&aacute;s.</p>
+<p>
+	A admissibilidade do impeachment e sua confirma&ccedil;&atilde;o pelo senado &eacute; iminente. Parto da no&ccedil;&atilde;o de que o afastamento da presidenta da rep&uacute;blica se configura como golpe de Estado, apesar da roupagem parlamentar e jur&iacute;dica. E minha conclus&atilde;o &eacute; objetiva: a presidenta est&aacute; sendo derrubada por um delito &nbsp;&nbsp;n&atilde;o comprovado, que tem sua fundamenta&ccedil;&atilde;o no crime de responsabilidade, que se baseou num pretenso ato ilegal contra o or&ccedil;amento, vulgarmente chamado de &quot;pedaladas fiscais&quot;.</p>
+<p>
+	A conclus&atilde;o &eacute; simples: a presidente ainda n&atilde;o teve suas contas de 2015 julgadas pela c&acirc;mara dos deputadas e, o Tribunal de Contas da Uni&atilde;o, &eacute; um &oacute;rg&atilde;o&nbsp; que n&atilde;o tem poder de justi&ccedil;a e nem de juiz, sendo t&atilde;o somente um &oacute;rg&atilde;o de assessoria do poder legislativo. Assim sendo, n&atilde;o existe materialidade para julgar a presidente por crime contra o or&ccedil;amento, pois as contas do mandato anterior n&atilde;o constituem materialidade para servir como provas neste processo relativo ao segundo mandato da presidente.</p>
+<p>
+	Por outro lado, se formos adentrar o conte&uacute;do daquilo que vem se &quot;chamando de &quot;pedaladas fiscais&quot;, n&atilde;o se aplicaria como crime contra a presidente, 1&ordm; porque no remanejamento de cr&eacute;ditos n&atilde;o criou novas despesas ao or&ccedil;amento, 2&ordm; porque este mecanismo de remanejamento de cr&eacute;ditos &eacute; comum em governos anteriores, inclusive em governos subnacionais,3&ordm; todos os recursos foram destinados a socorros de pens&atilde;o aliment&iacute;cia e inclusive ao Plano Safra.</p>
+<p>
+	N&atilde;o podemos admitir o FILHOTISMO no Brasil do s&eacute;culo XXI, que foi uma pr&aacute;tica pol&iacute;tica muito comum durante a Primeira Rep&uacute;blica que se traduzia na m&aacute;xima: &quot;Aos amigos os favores da lei aos inimigos os rigores da lei&quot;. No Brasil a pr&aacute;tica das &quot;pedaladas fiscais se consumou ao longo dos anos.</p>
+<p>
+	Portanto, como a presidenta Dilma est&aacute; sendo removida do governo sem base legal, concluo que est&aacute; ocorrendo um Golpe de Estado No Brasil&nbsp; &quot;plastificado&quot; com decis&otilde;es parlamentareas e judici&aacute;rias. O velho centro conservador, novamente remove um governo popular atrav&eacute;s do &quot;tapet&atilde;o&quot;, como ocorreu em 1964.</p>
+<p>
+	Definido minha posi&ccedil;&atilde;o sobre o Golpe de Estado em curso, passo a discutir os determinantes da impopularidade da presidenta da rep&uacute;blica, que ao meu ver, foi a causa propulsora para que a mesma tivesse a fratura de sua base parlamentar e de seu subsequente&nbsp; afastamento pol&iacute;tico, ora em curso.</p>
+<p>
+	Parafraseando Alexis de Tocquevilhe, eu diria que a iminente queda da chefa de governo brasileiro tem causas principais e causas secund&aacute;rias. Todas estas causas conjugadas foram muito importante para que viesse a ocorrer a paralisia decis&oacute;ria, ingovernabilidade e golpe de Estado, que neste momento se finaliza em nosso Pa&iacute;s.</p>
+<p>
+	A enorme impopularidade da presidente da rep&uacute;blica vem sendo determinada pela aguda crise econ&ocirc;mica que vem se abatendo sobre o nosso Pa&iacute;s. Desemprego, infla&ccedil;&atilde;o em alta, aumento da carestia e aumento das tarifas p&uacute;blicas s&atilde;o apenas&nbsp; a face vis&iacute;vel deste momento econ&ocirc;mico por que passa a sociedade brasileira.</p>
+<p>
+	Como fatores invis&iacute;veis desta situa&ccedil;&atilde;o ca&oacute;tica, temos a crise econ&ocirc;mica internacional que reduziu bruscamente os pre&ccedil;os de produtos export&aacute;veis a exemplo do petr&oacute;leo, da soja e do ferro, tendo repercuss&atilde;o direta&nbsp; nos custos do c&acirc;mbio &nbsp;e no aumento da infla&ccedil;&atilde;o atrav&eacute;s do aumento dos custos nos insumos industriais importados.</p>
+<p>
+	Como fatores causais inerentes ao pr&oacute;prio governo, podemos citar o enorme aumento dos gastos sociais&nbsp; sem o subsequente incremento de receitas durante o primeiro governo da presidenta Dilma, tendo por consequ&ecirc;ncia a perda da capacidade de realiza&ccedil;&atilde;o de poupan&ccedil;a interna&nbsp; tamb&eacute;m conhecida como superavit prim&aacute;rio. Este fator veio a gerar enorme desconfian&ccedil;a do mercado interno e externo em rela&ccedil;&atilde;o &agrave; capacidade do governo em honrar com os servi&ccedil;os da d&iacute;vida p&uacute;blica interna, gerando fuga de d&oacute;lares e desvaloriza&ccedil;&atilde;o do real.</p>
+<p>
+	Outro fator decisivo para que o governo viesse a perder grande parte de seu capital de avalia&ccedil;&atilde;o p&uacute;blica positiva, foi o chamado estelionato eleitoral perpetrado quando do in&iacute;cio do segundo governo da presidenta da rep&uacute;blica. Dilma foi reeleita reafirmando pol&iacute;ticas de austeridade econ&ocirc;mica, mas que preservariam todos os direitos trabalhistas.</p>
+<p>
+	A presidenta Dilma fez exatamente o contr&aacute;rio daquilo que foi prometido durante a campanha de sua reelei&ccedil;&atilde;o. Medidas de conten&ccedil;&atilde;o de gastos p&uacute;blicos, necess&aacute;rias, foram propostas pelo governo, de conte&uacute;dos liberais, ferindo de pronto direitos trabalhistas, determinando grande perda de credibilidade &nbsp;frente a velhos apoiadores de movimentos sociais e da classe m&eacute;dia oriunda do funcionalismo p&uacute;blico e&nbsp; estatal.</p>
+<p>
+	A m&iacute;dia teve enorme papel na destrui&ccedil;&atilde;o da credibilidade do governo Dilma. Os meios de comunica&ccedil;&atilde;o de massa, com destaque especial para o grupo Globo, convenceram a grande massa populacional de que as causas da crise econ&ocirc;mica em curso foi a corrup&ccedil;&atilde;o oriunda da Petrobr&aacute;s e que o causador desta crise tinha nome e sobrenome: Dilma Roussef.</p>
+<p>
+	Com o crescente desgaste da figura da presidenta da rep&uacute;blica e de seu governo, a crise econ&ocirc;mica induziu uma &nbsp;profunda crise pol&iacute;tica com a fratura na base de sustenta&ccedil;&atilde;o pol&iacute;tica e parlamentar do governo Dilma. Os partidos governistas come&ccedil;aram a se afastar de um governo que se atolava em crises sistem&aacute;ticas, gerando subsequentemente a paralisia decis&oacute;ria e ingovernabilidade.</p>
+<p>
+	Neste contexto entra em cena o vice presidente da rep&uacute;blica, Michel Temer. Em vez de a&ccedil;&atilde;o em defesa do governo Dilma, como se esperaria de um parceiro de chapa presidencial, este pol&iacute;tico entrou &quot;pesadamente&quot; no jogo pol&iacute;tico para remover o PMDB da base de apoio pol&iacute;tico e parlamentar da presidente e com esta a&ccedil;&atilde;o veio a viabilizar pol&iacute;ticamente o impeachment, pois como partido relevante veio a atrair a maioria dos partidos sat&eacute;lites que estavam na base parlamentar de apoio ao governo Dilma Roussef. Temer prometeu prebendas e manuten&ccedil;&atilde;o do status quo&nbsp; em caso&nbsp; da derrubada do governo da presidente em quest&atilde;o.</p>
+<p>
+	Configurado a fratura da base parlamentar da presidente, o governo perdeu a capacidade de aprovar medidas anti-crise no congresso, fundado em pressupostos liberais de controle inflacion&aacute;rio. A c&acirc;mara dos deputados deixou de votar pautas impopulares. A oposi&ccedil;&atilde;o (DEM-PPS-PSDB), comandada pelo deputado Eduardo Cunha, presidente da Casa, come&ccedil;ou a apresentar &nbsp;a chamada &quot;pauta bomba&quot; consubstanciada em projetos de aumentos de gastos p&uacute;blicos, assim como coordenou a&ccedil;&otilde;es que vieram a vetar todas as a&ccedil;&otilde;es de governo com vistas a conter os gastos p&uacute;blicos.</p>
+<p>
+	Com a crise pol&iacute;tica aguda alimentando a grave crise econ&ocirc;mica em curso. Os apoios pol&iacute;ticos, parlamentares e sociais do governo vieram a se esvair. O executivo federal atual ficou &agrave; deriva. E &eacute; neste contexto que a oposi&ccedil;&atilde;o renegando qualquer&nbsp; apego a regras que organizam a sucess&atilde;o de governo, protocolou o pedido do impeachment da presidenta incumbente. Come&ccedil;ou e est&aacute; concluindo um golpe de Estado altamente sofisticado, pois conta com o benepl&aacute;cido do poder judici&aacute;rio, do parlamento e da maioria da sociedade brasileira.</p>
+<p>
+	&Eacute; altamente prov&aacute;vel que o senado federal admita o processo do impeachment, afaste a presidente e a condene em no m&aacute;ximo 90 dias. Um novo governo j&aacute; vem se construindo no Pal&aacute;cio do Jaburu, que &eacute; a resid&ecirc;ncia oficial do vice &nbsp;presidente da rep&uacute;blica. &Eacute; um governo que vir&aacute; sustentado no Plano Temer que promete &nbsp;ataques radicais &nbsp;a direitos trabalhistas e sociais como os principais rem&eacute;dios para conter os gastos p&uacute;blicos. Pol&iacute;ticas de apoio &agrave; poupan&ccedil;a empresarial e de prote&ccedil;&atilde;o &agrave;s grandes fortunas devem florescer sob influ&ecirc;ncia direta da FIESP, contidos no programa &quot;ponte para o Futuro&quot; do PMDB.</p>
+<p>
+	Acredito que este governo ileg&iacute;timo que surge no Brasil vai tomar medidas &quot;amargas&quot; na economia que s&atilde;o incompat&iacute;veis com sua legitimidade social. A derrubada do governo Dilma tem como subproduto um PT e seus sat&eacute;lites de esquerda que caem de p&eacute;, fortalecido perante uma base social altamente progressista e que enxerga a sa&iacute;da da presidente Dilma como um golpe de Estado.</p>
+<p>
+	Por outro lado, as classes m&eacute;dias oriundas do mundo privado e do mundo p&uacute;blico esperam pol&iacute;ticas de governo que lhes devolvam antigos privil&eacute;gios do ponto de vista do consumo de bens dur&aacute;veis. Num contexto de pol&iacute;ticas econ&ocirc;micas de contra&ccedil;&atilde;o a tend&ecirc;ncia imediata &eacute; que o governo, no curso de 18 meses venha a perder esta maioria vol&aacute;til de apoio que det&eacute;m neste momento.</p>
+<p>
+	Os movimentos sociais, o funcionalismo p&uacute;blico n&atilde;o devem dar descanso ao novo governo tamp&atilde;o. Neste cen&aacute;rio, o futuro da coaliz&atilde;o conservadora que assume o planalto chegaria altamente debilitada na conjuntura pr&eacute;-eleitoral de 2017. &Eacute; este poss&iacute;vel cen&aacute;rio que embalam hoje o debate interno no PSDB, se participa ou n&atilde;o do eventual governo Temer. Qualquer erro em decis&otilde;es pol&iacute;ticas neste momento ter&atilde;o consequ&ecirc;ncias diretas na conjuntura de 2018.</p>
+<p>
+	Por outro lado, o governo Temer, emergindo no contexto de um amplo apoio parlamentar, poder&aacute; ter sucesso inicial no controle inflacion&aacute;rio e na organiza&ccedil;&atilde;o das contas p&uacute;blicas. Caso este cen&aacute;rio se confirme, Temer ter&aacute; um f&ocirc;lego no m&eacute;dio prazo para tentar reativar o crescimento econ&ocirc;mico e chegar como ator importante em 2018.</p>
+<p>
+	Do sucesso ou do insucesso inicial do governo Temer &eacute; que emergir&atilde;o cen&aacute;rios mais previs&iacute;veis para a pr&oacute;xima conjuntura do Brasil p&oacute;s Dilma. Lula, em qualquer cen&aacute;rio, caso n&atilde;o venha ser cassado, ser&aacute; ator muito importante nas elei&ccedil;&otilde;es de 2018. Caso o governo Temer&nbsp; &nbsp;n&atilde;o restitua privil&eacute;gios imediatos &agrave; classe m&eacute;dia, este grupo neo conservador tende a&nbsp; se deslocar do apoio de curto prazo ao &nbsp;&nbsp;centro pol&iacute;tico tradicional (PMDB,DEM e PDB) para a extrema direita.</p>
+<p>
+	O esvaziamento do centro pol&iacute;tico brasileiro, o fortalecimento da extrema direita e de um bloco de &nbsp;esquerda, pode ser uma&nbsp; tend&ecirc;ncia prov&aacute;vel no Brasil, no caso do fracasso do governo Temer. Nesta situa&ccedil;&atilde;o poderemos ter a venezueliza&ccedil;&atilde;o do Brasil nos pr&oacute;ximos anos com graves consequ&ecirc;ncias para a economia e para a estabilidade pol&iacute;tica e democr&aacute;tica em nosso Pa&iacute;s. Esta poder&aacute; ser a pior consequ&ecirc;ncia do golpe de Estado ora perpetrado no Brasil.</p>
+<p>
+	Tenho dito.</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2609]" href="/upload/arq_arquivo/718-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/718-60.jpg" width="80" height="60" style="margin-left:-10px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(0) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2609">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2609"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2609" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2609" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2609"/>
+        <input type="hidden" name="ID_PAGINA" value="2609"/>
+      
+    </form>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>02</div>
+            <div>mai</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=GOLPE+DE+ESTADO+E+O+FUTURO+DO+GOVERNO+TEMER&lang=&url=http%3A%2F%2Fwww.bilhetim.com.br%2Finstitucional%2Fleitura%2FID%2F2609'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=GOLPE+DE+ESTADO+E+O+FUTURO+DO+GOVERNO+TEMER&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fwww.bilhetim.com.br%2Finstitucional%2Fleitura%2FID%2F2609&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2602"> Edmilson lidera corrida à prefeitura de Belém</a>
+                        </h1>
+                        <h3> Zenaldo aparece empatado com o Reitor Maneschy</h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>23 de abril, 2016 - 05h00</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <div>
+	<img src="/upload/arq_arquivo/717-400.jpg" width="400" /></div>
+<table border="0" cellpadding="0" cellspacing="0" width="366">
+	<colgroup>
+		<col />
+		<col />
+		<col />
+	</colgroup>
+	<tbody>
+		<tr height="53">
+			<td colspan="3" height="53" style="height:53px;width:287px;">
+				EM OUTUBRO TEREMOS ELEI&Ccedil;&Otilde;ES PARA PREFEITURA DE BEL&Eacute;M. SE ESTAS ELEI&Ccedil;&Otilde;ES FOSSEM HOJE, EM QUEM VOC&Ecirc; VOTARIA PARA PREFEITO DE BEL&Eacute;M? (ESPONT&Acirc;NEA)</td>
+		</tr>
+		<tr height="22">
+			<td colspan="2" height="22" style="height:22px;width:287px;">
+				&nbsp;</td>
+			<td style="width:80px;">
+				Percent</td>
+		</tr>
+		<tr height="21">
+			<td height="302" rowspan="15" style="height:302px;width:8px;">
+				&nbsp;</td>
+			<td style="width:279px;">
+				EDMILSON</td>
+			<td style="width:80px;">
+				16,9%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:279px;">
+				EDER MAURO</td>
+			<td style="width:80px;">
+				5,6%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:279px;">
+				ZENALDO</td>
+			<td style="width:80px;">
+				3,9%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:279px;">
+				DUCIOMAR</td>
+			<td style="width:80px;">
+				0,8%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:279px;">
+				REITOR MANESCHY</td>
+			<td style="width:80px;">
+				0,4%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:279px;">
+				REGINA BARATA</td>
+			<td style="width:80px;">
+				0,4%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:279px;">
+				JEFFERSON LIMA</td>
+			<td style="width:80px;">
+				0,3%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:279px;">
+				PIO NETO</td>
+			<td style="width:80px;">
+				0,1%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:279px;">
+				JORDY</td>
+			<td style="width:80px;">
+				0,1%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:279px;">
+				PAULO ROCHA</td>
+			<td style="width:80px;">
+				0,1%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:279px;">
+				PRIANTE</td>
+			<td style="width:80px;">
+				0,1%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:279px;">
+				ZECA PIR&Atilde;O</td>
+			<td style="width:80px;">
+				0,1%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:279px;">
+				BRANCO/NULO</td>
+			<td style="width:80px;">
+				16,4%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:279px;">
+				N&Atilde;O SABE/N&Atilde;O RESPONDEU</td>
+			<td style="width:80px;">
+				54,9%</td>
+		</tr>
+		<tr height="21">
+			<td height="21" style="height:21px;width:279px;">
+				Total</td>
+			<td style="width:80px;">
+				100,1%</td>
+		</tr>
+	</tbody>
+</table>
+<p>
+	&nbsp;</p>
+<table border="0" cellpadding="0" cellspacing="0" width="366">
+	<colgroup>
+		<col />
+		<col />
+		<col />
+	</colgroup>
+	<tbody>
+		<tr height="57">
+			<td colspan="3" height="57" style="height:57px;width:287px;">
+				EM OUTUBRO TEREMOS ELEI&Ccedil;&Otilde;ES PARA PREFEITURA DE BEL&Eacute;M. SE ESTAS ELEI&Ccedil;&Otilde;ES FOSSEM HOJE, EM QUEM VOC&Ecirc; VOTARIA PARA PREFEITO DE BEL&Eacute;M? (CEN&Aacute;RIO 1)</td>
+		</tr>
+		<tr height="22">
+			<td colspan="2" height="22" style="height:22px;width:287px;">
+				&nbsp;</td>
+			<td style="width:80px;">
+				Percent</td>
+		</tr>
+		<tr height="21">
+			<td height="262" rowspan="13" style="height:262px;width:8px;">
+				&nbsp;</td>
+			<td style="width:279px;">
+				EDMILSON</td>
+			<td style="width:80px;">
+				31,6%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:279px;">
+				EDER MAURO</td>
+			<td style="width:80px;">
+				25,4%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:279px;">
+				ZENALDO</td>
+			<td style="width:80px;">
+				6,3%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:279px;">
+				JORDY</td>
+			<td style="width:80px;">
+				5,2%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:279px;">
+				REITOR MANESCHY</td>
+			<td style="width:80px;">
+				4,3%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:279px;">
+				REGINA BARATA</td>
+			<td style="width:80px;">
+				2,7%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:279px;">
+				DUCIOMAR</td>
+			<td style="width:80px;">
+				2,4%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:279px;">
+				Z&Eacute; CARLOS</td>
+			<td style="width:80px;">
+				0,4%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:279px;">
+				PROF. SIM&Atilde;O</td>
+			<td style="width:80px;">
+				0,3%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:279px;">
+				PIO NETO</td>
+			<td style="width:80px;">
+				0,3%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:279px;">
+				BRANCO/NULO</td>
+			<td style="width:80px;">
+				14,5%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:279px;">
+				N&Atilde;O SABE/N&Atilde;O RESPONDEU</td>
+			<td style="width:80px;">
+				6,9%</td>
+		</tr>
+		<tr height="21">
+			<td height="21" style="height:21px;width:279px;">
+				Total</td>
+			<td style="width:80px;">
+				100,1%</td>
+		</tr>
+	</tbody>
+</table>
+<p>
+	&nbsp;</p>
+<table border="0" cellpadding="0" cellspacing="0" width="366">
+	<colgroup>
+		<col />
+		<col />
+		<col />
+	</colgroup>
+	<tbody>
+		<tr height="50">
+			<td colspan="3" height="50" style="height:50px;width:287px;">
+				EM OUTUBRO TEREMOS ELEI&Ccedil;&Otilde;ES PARA PREFEITURA DE BEL&Eacute;M. SE ESTAS ELEI&Ccedil;&Otilde;ES FOSSEM HOJE, EM QUEM VOC&Ecirc; VOTARIA PARA PREFEITO DE BEL&Eacute;M? (CEN&Aacute;RIO 2)</td>
+		</tr>
+		<tr height="22">
+			<td colspan="2" height="22" style="height:22px;width:287px;">
+				&nbsp;</td>
+			<td style="width:80px;">
+				Percent</td>
+		</tr>
+		<tr height="21">
+			<td height="142" rowspan="7" style="height:142px;width:8px;">
+				&nbsp;</td>
+			<td style="width:279px;">
+				EDMILSON</td>
+			<td style="width:80px;">
+				35,7%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:279px;">
+				EDER MAURO</td>
+			<td style="width:80px;">
+				31,3%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:279px;">
+				ZENALDO</td>
+			<td style="width:80px;">
+				6,3%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:279px;">
+				REITOR MANESCHY</td>
+			<td style="width:80px;">
+				6,3%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:279px;">
+				BRANCO/NULO</td>
+			<td style="width:80px;">
+				14,5%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:279px;">
+				N&Atilde;O SABE/N&Atilde;O RESPONDEU</td>
+			<td style="width:80px;">
+				6,0%</td>
+		</tr>
+		<tr height="21">
+			<td height="21" style="height:21px;width:279px;">
+				Total</td>
+			<td style="width:80px;">
+				100,0%</td>
+		</tr>
+	</tbody>
+</table>
+<p>
+	&nbsp;</p>
+<table border="0" cellpadding="0" cellspacing="0" width="366">
+	<colgroup>
+		<col />
+		<col />
+		<col />
+	</colgroup>
+	<tbody>
+		<tr height="63">
+			<td colspan="3" height="63" style="height:63px;width:287px;">
+				EM OUTUBRO TEREMOS ELEI&Ccedil;&Otilde;ES PARA PREFEITURA DE BEL&Eacute;M. NUM EVENTUAL SEGUNDO TURNO ENTRE EDER MAURO E EDMILSON, EM QUEM VOC&Ecirc; VOTARIA PARA PREFEITO DE BEL&Eacute;M? (CEN&Aacute;RIO 1)</td>
+		</tr>
+		<tr height="22">
+			<td colspan="2" height="22" style="height:22px;width:287px;">
+				&nbsp;</td>
+			<td style="width:80px;">
+				Percent</td>
+		</tr>
+		<tr height="21">
+			<td height="102" rowspan="5" style="height:102px;width:8px;">
+				&nbsp;</td>
+			<td style="width:279px;">
+				EDMILSON</td>
+			<td style="width:80px;">
+				40,9%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:279px;">
+				EDER MAURO</td>
+			<td style="width:80px;">
+				39,9%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:279px;">
+				BRANCO/NULO</td>
+			<td style="width:80px;">
+				15,2%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:279px;">
+				N&Atilde;O SABE/N&Atilde;O RESPONDEU</td>
+			<td style="width:80px;">
+				4,1%</td>
+		</tr>
+		<tr height="21">
+			<td height="21" style="height:21px;width:279px;">
+				Total</td>
+			<td style="width:80px;">
+				100,1%</td>
+		</tr>
+	</tbody>
+</table>
+<p>
+	&nbsp;</p>
+<table border="0" cellpadding="0" cellspacing="0" width="366">
+	<colgroup>
+		<col />
+		<col />
+		<col />
+	</colgroup>
+	<tbody>
+		<tr height="66">
+			<td colspan="3" height="66" style="height:66px;width:287px;">
+				EM OUTUBRO TEREMOS ELEI&Ccedil;&Otilde;ES PARA PREFEITURA DE BEL&Eacute;M. NUM EVENTUAL SEGUNDO TURNO ENTRE EDMILSON E ZENALDO, EM QUEM VOC&Ecirc; VOTARIA PARA PREFEITO DE BEL&Eacute;M? (CEN&Aacute;RIO 2)</td>
+		</tr>
+		<tr height="22">
+			<td colspan="2" height="22" style="height:22px;width:287px;">
+				&nbsp;</td>
+			<td style="width:80px;">
+				Percent</td>
+		</tr>
+		<tr height="21">
+			<td height="102" rowspan="5" style="height:102px;width:8px;">
+				&nbsp;</td>
+			<td style="width:279px;">
+				EDMILSON</td>
+			<td style="width:80px;">
+				58,9%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:279px;">
+				ZENALDO</td>
+			<td style="width:80px;">
+				13,4%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:279px;">
+				BRANCO/NULO</td>
+			<td style="width:80px;">
+				23,3%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:279px;">
+				N&Atilde;O SABE/N&Atilde;O RESPONDEU</td>
+			<td style="width:80px;">
+				4,4%</td>
+		</tr>
+		<tr height="21">
+			<td height="21" style="height:21px;width:279px;">
+				Total</td>
+			<td style="width:80px;">
+				100,0%</td>
+		</tr>
+	</tbody>
+</table>
+<p>
+	&nbsp;</p>
+<table border="0" cellpadding="0" cellspacing="0" width="366">
+	<colgroup>
+		<col />
+		<col />
+		<col />
+	</colgroup>
+	<tbody>
+		<tr height="77">
+			<td colspan="3" height="77" style="height:77px;width:287px;">
+				EM OUTUBRO TEREMOS ELEI&Ccedil;&Otilde;ES PARA PREFEITURA DE BEL&Eacute;M. NUM EVENTUAL SEGUNDO TURNO ENTRE EDMILSON E REITOR MANESCHY, EM QUEM VOC&Ecirc; VOTARIA PARA PREFEITO DE BEL&Eacute;M? (CEN&Aacute;RIO 3)</td>
+		</tr>
+		<tr height="22">
+			<td colspan="2" height="22" style="height:22px;width:287px;">
+				&nbsp;</td>
+			<td style="width:80px;">
+				Percent</td>
+		</tr>
+		<tr height="21">
+			<td height="102" rowspan="5" style="height:102px;width:8px;">
+				&nbsp;</td>
+			<td style="width:279px;">
+				EDMILSON</td>
+			<td style="width:80px;">
+				56,9%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:279px;">
+				REITOR MANESCHY</td>
+			<td style="width:80px;">
+				16,8%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:279px;">
+				BRANCO/NULO</td>
+			<td style="width:80px;">
+				19,6%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:279px;">
+				N&Atilde;O SABE/N&Atilde;O RESPONDEU</td>
+			<td style="width:80px;">
+				6,8%</td>
+		</tr>
+		<tr height="21">
+			<td height="21" style="height:21px;width:279px;">
+				Total</td>
+			<td style="width:80px;">
+				100,0%</td>
+		</tr>
+	</tbody>
+</table>
+<p>
+	&nbsp;</p>
+<table border="0" cellpadding="0" cellspacing="0" width="366">
+	<colgroup>
+		<col />
+		<col />
+		<col />
+	</colgroup>
+	<tbody>
+		<tr height="73">
+			<td colspan="3" height="73" style="height:73px;width:287px;">
+				EM OUTUBRO TEREMOS ELEI&Ccedil;&Otilde;ES PARA PREFEITURA DE BEL&Eacute;M. SE ESTAS ELEI&Ccedil;&Otilde;ES FOSSEM HOJE, EM QUEM VOC&Ecirc; N&Atilde;O VOTARIA DE JEITO NENHUM PARA PREFEITO DE BEL&Eacute;M? (ESTIMULADA)</td>
+		</tr>
+		<tr height="22">
+			<td colspan="2" height="22" style="height:22px;width:287px;">
+				&nbsp;</td>
+			<td style="width:80px;">
+				Percent</td>
+		</tr>
+		<tr height="21">
+			<td height="162" rowspan="8" style="height:162px;width:8px;">
+				&nbsp;</td>
+			<td style="width:279px;">
+				ZENALDO</td>
+			<td style="width:80px;">
+				48,7%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:279px;">
+				EDMILSON</td>
+			<td style="width:80px;">
+				14,0%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:279px;">
+				EDER MAURO</td>
+			<td style="width:80px;">
+				9,6%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:279px;">
+				REITOR MANESCHY</td>
+			<td style="width:80px;">
+				6,0%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:279px;">
+				PODERIA VOTAR EM TODOS.</td>
+			<td style="width:80px;">
+				1,1%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:279px;">
+				N&Atilde;O VOTARIA EM NENHUM</td>
+			<td style="width:80px;">
+				11,3%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:279px;">
+				N&Atilde;O SABE/N&Atilde;O RESPONDEU</td>
+			<td style="width:80px;">
+				9,5%</td>
+		</tr>
+		<tr height="21">
+			<td height="21" style="height:21px;width:279px;">
+				Total</td>
+			<td style="width:80px;">
+				100,1%</td>
+		</tr>
+	</tbody>
+</table>
+<p>
+	<span>Per&iacute;odo de realiza&ccedil;&atilde;o da coleta de dados: 18 a 20/04/2016</span></p>
+<p>
+	Margem de erro: 4%</p>
+<p>
+	N&iacute;vel de confian&ccedil;a: 95%</p>
+<p>
+	N&uacute;mero de entrevistas: 751</p>
+<p>
+	Empresa que realizou a pesquisa: VEIGA CONSULTORIA E PESQUISA LTDA - EPP</p>
+<p>
+	N&uacute;mero de registro da pesquisa:&nbsp; <span id="formPesquisa:grupoPrincipal">PA-09480/2016</span></p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2602]" href="/upload/arq_arquivo/717-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/717-60.jpg" width="79" height="60" style="margin-left:-9.5px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(0) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2602">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2602"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2602" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2602" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2602"/>
+        <input type="hidden" name="ID_PAGINA" value="2602"/>
+      
+    </form>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>23</div>
+            <div>abr</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=Edmilson+lidera+corrida+à+prefeitura+de+Belém&lang=&url=Problema+-+Servidor+com+processamento+alto.+Tente+novamente+IP%3A+66.33.192.154'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=Edmilson+lidera+corrida+%C3%A0+prefeitura+de+Bel%C3%A9m&amp;p[summary]=Zenaldo+aparece+empatado+com+o+Reitor+Maneschy&amp;p[url]=Problema+-+Servidor+com+processamento+alto.+Tente+novamente+IP%3A+66.33.192.154&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2599"> QUEM SÃO OS MANIFESTANTES PRÓ IMPEACHMENT</a>
+                        </h1>
+                        <h3> Veja o resumo da enquete realizado pelo Laboratório de Política da UFPA.</h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>16 de março, 2016 - 06h00</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <div>
+	<img src="/upload/arq_arquivo/716-400.jpg" width="400" /></div>
+<div>
+	<img src="/upload/arq_arquivo/716-400.jpg" width="400" /></div>
+<p>
+	Na manh&atilde; do dia 13 de mar&ccedil;o de 2016 estive coordenando uma a&ccedil;&atilde;o dos alunos de Ci&ecirc;ncia Pol&iacute;tica da UFPA que atenderam a um apelo do Laborat&oacute;rio de nosso mestrado com o objetivo de conhecermos melhor o perfil social e pol&iacute;tico dos manifestantes pr&oacute;-impeachment da presidente Dilma, durante a passeata pelas ruas de Bel&eacute;m. Tratou-se metodologicamente de uma enquete, haja vista que n&atilde;o poder&iacute;amos desenhar uma perfeita amostra dos manifestantes.</p>
+<p>
+	Nossa enquete, realizada por&nbsp; sete alunos, entrevistou 283 manifestantes no percurso da passeata entre a presidente Vargas e a Doca de Souza Franco.&nbsp; Do total dos manifestantes entrevistados 39 , ou &nbsp;13.7%&nbsp; do total compunha-se de pessoas que ganhavam at&eacute; R$ 1.200,00 Reais, enquanto 61% ganhavam a partir de R$ 1.201,00 Reais, destes 40.6% ganhavam acima de R$ 5.000,00 (Cinco Mil Reais), enquanto 20.5% declararam que ganhavam entre&nbsp; R$3.000,00 e R$ 5.000,00 Reais.</p>
+<p>
+	Para o n&iacute;vel de renda da popula&ccedil;&atilde;o paraense podemos dizer que o povo mais pobre esteve ausente desta passeata, e mais, que esta passeata foi em 60% composta por uma classe m&eacute;dia... m&eacute;dia e alta.</p>
+<p>
+	Perguntamos aos entrevistados&nbsp; se concordavam com o impeachment &nbsp;da presidente Dilma, 59% declaram&nbsp; concord&acirc;ncia total, enquanto 23% afirmaram que a presidente deveria sair, somente se houvesse provas do envolvimento desta &nbsp;com corrup&ccedil;&atilde;o.. 14,1%&nbsp; pediram o impeachment com base nas pedaladas fiscais, ou seja, defendiam o impeachment, n&atilde;o com base em corrup&ccedil;&atilde;o da presidente, mas com base em crime de responsabilidade fiscal.</p>
+<p>
+	Em seguida&nbsp; passamos a tentar tra&ccedil;ar o perfil pol&iacute;tico e partid&aacute;rio dos manifestantes. Perguntamos qual o partido que o entrevistado mais simpatizavam, 25.8% declararam simpatia pelo PSDB, 3.2% optaram pelo PMDB, enquanto 67.1% afirmaram que n&atilde;o tinham simpatia por nenhum partido.</p>
+<p>
+	Em seguida perguntamos aos entrevistados, qual o partido que eles mais antipatizavam, 77% declararam&nbsp;&nbsp; antipatia pelo PT, 1.1% pelo PSDB e 2.8% pelo PMDB, 3,9% declararam que n&atilde;o nutriam antipatia por nenhum partido.</p>
+<p>
+	Ent&atilde;o tentamos captar o perfil ideol&oacute;gico dos manifestantes, a partir da no&ccedil;&atilde;o de inclus&atilde;o/exclus&atilde;o social a partir de pol&iacute;ticas p&uacute;blicas do Estado, no eixo direita esquerda estabelecido por Noberto Bobbio. Perguntamos como os manifestantes se posicionavam sobre o sistema de cotas para as minorias existentes nas universidades federais.</p>
+<p>
+	A grande maioria dos manifestantes se declarou contra, ou seja, 61.8% afirmou ser contra as cotas, porque seria uma pol&iacute;tica populista do PT, enquanto 32.2% se declarou a favor das cotas, porque considera como uma importante pol&iacute;tica de inclus&atilde;o social, 6.0% afirmou que n&atilde;o tinham opini&atilde;o a respeito do tema.</p>
+<p>
+	Perguntamos a opini&atilde;o dos entrevistados sobre a Bolsa Fam&iacute;lia, 67.8% se declarou contra, enquanto 25.1% se declarou a favor, 6.7% n&atilde;o tem opini&atilde;o sobre o tema.</p>
+<p>
+	Em seguida, perguntamos a opini&atilde;o dos entrevistados, sobre o envolvimento do ex governador A&eacute;cio Neves com den&uacute;ncias de corrup&ccedil;&atilde;o. 56.5% acredita que A&eacute;cio est&aacute; envolvido com corrup&ccedil;&atilde;o, enquanto 23.3% acha que talvez &nbsp;A&eacute;cio esteja envolvido com as den&uacute;ncias de corrup&ccedil;&atilde;o em curso, 9.5% dos entrevistados declararam que A&eacute;cio n&atilde;o est&aacute; envolvido com corrup&ccedil;&atilde;o, 10.2% afirmaram que n&atilde;o tem opini&atilde;o a respeito do tema.</p>
+<p>
+	&Eacute; de destacar que os jovens entre 16 e 20 anos s&atilde;o os que mais antipatizam com o PT, 91%, mas tamb&eacute;m os que mais ap&oacute;iam o sistema de&nbsp; cotas(66.7%) e a Bolsa Fam&iacute;lia (66.7%). J&aacute; os entrevistados que ganham acima de R$5.000,00 Reais, em 84.3% antipatizam com o PT, e &eacute; os que mais simpatizam com o PSDB (27%), e se declaram sem simpatia por nenhum partido (67%), 70% se declaram contra o sistemas de cotas, 70.4% &eacute; contra a Bolsa Fam&iacute;lia, e 53.9% acredita que A&eacute;cio est&aacute; envolvido com corrup&ccedil;&atilde;o, 77.4% quer a sa&iacute;da imediata da presidente Dilma.</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2599]" href="/upload/arq_arquivo/716-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/716-60.jpg" width="124" height="60" style="margin-left:-32px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(0) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2599">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2599"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2599" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2599" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2599"/>
+        <input type="hidden" name="ID_PAGINA" value="2599"/>
+      
+    </form>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>16</div>
+            <div>mar</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=QUEM+SÃO+OS+MANIFESTANTES+PRÓ+IMPEACHMENT&lang=&url=Problema+-+Servidor+com+processamento+alto.+Tente+novamente+IP%3A+66.33.192.154'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=QUEM+S%C3%83O+OS+MANIFESTANTES+PR%C3%93+IMPEACHMENT&amp;p[summary]=Veja+o+resumo+da+enquete+realizado+pelo+Laborat%C3%B3rio+de+Pol%C3%ADtica+da+UFPA.&amp;p[url]=Problema+-+Servidor+com+processamento+alto.+Tente+novamente+IP%3A+66.33.192.154&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2598"> GOVERNO DO BRASIL: saída fora do marco legal</a>
+                        </h1>
+                        <h3> Rumo  ao impoderável</h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>15 de março, 2016 - 01h27</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <div>
+	<img src="/upload/arq_arquivo/715-400.jpg" width="400" /></div>
+<p>
+	&nbsp;</p>
+<p>
+	Parece-me que alguns fatos, &nbsp;a partir da &nbsp;poss&iacute;vel batida em retirada do PMDB da base do governo Dilma &nbsp;j&aacute; podem ser visualizados no Brasil atual: 1-&nbsp; Existe uma grave crise econ&ocirc;mica em curso, 2- Existe &nbsp;evidente corrup&ccedil;&atilde;o demonstrada pela opera&ccedil;&atilde;o Lava Jato, 3- Existe uma cristalina parcialidade&nbsp; dos grandes meios de comunica&ccedil;&atilde;o de massas, especialmente da rede globo, &nbsp;relacionando a crise econ&ocirc;mica e &nbsp;corrup&ccedil;&atilde;o com o governo federal.</p>
+<p>
+	&nbsp;Neste momento, &nbsp;milh&otilde;es de pessoas est&atilde;o indo &nbsp;&agrave;s ruas em&nbsp; busca de solu&ccedil;&atilde;o imediata para a crise, que passa pela destitui&ccedil;&atilde;o imediata do governo. &nbsp;Este fato vem cindindo a base de sustenta&ccedil;&atilde;o da presidente da rep&uacute;blica, enfim: O GOVERNO DO BRASIL ACABOU. &nbsp;Que fazer? n&atilde;o existe mediador da &nbsp;crise, se &eacute;&nbsp; o Poder Judici&aacute;rio &nbsp;que neste momento joga gasolina na fogueira com amea&ccedil;as sucessivas de pris&atilde;o da principal lideran&ccedil;a pol&iacute;tica brasileira? sem fatos materiais, at&eacute; agora, &nbsp;que comprovem sua liga&ccedil;&atilde;o com a opera&ccedil;&atilde;o Lava Jato.</p>
+<p>
+	N&atilde;o existe fato material que relacione a presidente Dilma Roussef com os esc&acirc;ndalos de corrup&ccedil;&atilde;o detectados pela Opera&ccedil;&atilde;o Lava Jato. Os fatos comprovados j&aacute; se fizeram sentir com as pris&otilde;es de tecnocratas, empres&aacute;rios e pol&iacute;ticos do PT, PMDB e PP.&nbsp; Neste momento os procuradores federais e at&eacute; estaduais de S&atilde;o Paulo tentam for&ccedil;ar, sem fatos materiais, a rela&ccedil;&atilde;o entre a presidente e a corrup&ccedil;&atilde;o.</p>
+<p>
+	Outro estupro &agrave;s mais elementares no&ccedil;&otilde;es de produ&ccedil;&atilde;o de culpa s&atilde;o as amea&ccedil;as de pris&atilde;o contra a maior lideran&ccedil;a pol&iacute;tica do PT, que&nbsp; &eacute; o ex-presidente Lula.&nbsp; Os cart&oacute;rios registram que o Triplex , tanto comentado nas investiga&ccedil;&otilde;es &nbsp;n&atilde;o est&aacute; em nome de Lula, e sim em nome da construtora OAS. Mas os procuradores, sem fato material tentam&nbsp; dizer o contr&aacute;rio, produzindo manchas no nome do ex-presidente de dif&iacute;cil repara&ccedil;&atilde;o.</p>
+<p>
+	Mas o fato central desta conjuntura &eacute; que O GOVERNO DA PRESIDENTE DILMA ACABOU.&nbsp; E mais, n&atilde;o existe sa&iacute;da&nbsp; sem quebrar os marcos legais. Como afastar a presidente se inexiste &nbsp;ind&iacute;cio de culpabilidade da presidente?&nbsp; com a radicaliza&ccedil;&atilde;o da oposi&ccedil;&atilde;o na busca de derrubar o governo, abriu-se um fosso dentro do congresso nacional incontorn&aacute;vel.</p>
+<p>
+	N&atilde;o h&aacute; possibilidade no curto prazo &nbsp;qualquer visualiza&ccedil;&atilde;o de um pacto nacional que salve o governo e a ordem legal. A popula&ccedil;&atilde;o est&aacute; convencida pelos meios de comunica&ccedil;&atilde;o de massas que a presidente &eacute; culpada direta pela corrup&ccedil;&atilde;o em curso.&nbsp; ACRISE ECON&Ocirc;MICA &Eacute; A CADA DIA ALIMENTADA PELA CRISE POL&Iacute;TICA.</p>
+<p>
+	Qualquer sa&iacute;da que passe pela remo&ccedil;&atilde;o dos poderes da presidente ...&eacute; ruptura constitucional, QUE FAZER?&nbsp; creio que o sistema pol&iacute;tico brasileiro vive um momento que deveria realizar uma miss&atilde;o quase imposs&iacute;vel. N&atilde;o existe lideran&ccedil;a capaz de produzir um grande pacto nacional, que passaria pela manuten&ccedil;&atilde;o da presidente e reconstitui&ccedil;&atilde;o de uma base parlamentar para garantir governabilidade.</p>
+<p>
+	O Poder Judici&aacute;rio, especialmente o Supremo tribunal Federal-STF parece impactado pelas grandes mobiliza&ccedil;&otilde;es de ruas contra o governo e nada faz. N&atilde;o temos nenhuma institui&ccedil;&atilde;o capaz de moderar o sistema pol&iacute;tico brasileiro. Enfim...,TUDO INDICA QUE VAI-SE IMPEACHMAR UMA PRESIDENTE PELA INCAPACIDADE DE COMBATER A CRISE ECON&Ocirc;MICA. Parece que teremos uma quebra do marco legal e abriremos um precedente perigoso para futuros governos no Brasil.</p>
+<p>
+	Dizer que as pedaladas fiscais legalizam o impeachment, me parece uma for&ccedil;a&ccedil;&atilde;o de barra. Pedalada fiscal &nbsp;n&atilde;o significa corrup&ccedil;&atilde;o e este expediente j&aacute; foi usado antes , sem qualquer consequ&ecirc;ncia pol&iacute;tica ou legal. E agora STF? e agora Rede Globo?&nbsp; o Brasil parece que est&aacute; num beco sem sa&iacute;da.</p>
+<p>
+	Esta crise revela que nosso sistema pol&iacute;tico e judici&aacute;rio ainda est&atilde;o longe da maturidade. Esta crise acirrar&aacute; a vis&atilde;o ainti-institucional de nossa esquerda e de nossa direita. Ser&aacute; que reviveremos as rep&uacute;blicas de 1934 e de 1946 no Brasil?&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2598]" href="/upload/arq_arquivo/715-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/715-60.jpg" width="77" height="60" style="margin-left:-8.5px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(0) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2598">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2598"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2598" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2598" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2598"/>
+        <input type="hidden" name="ID_PAGINA" value="2598"/>
+      
+    </form>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>15</div>
+            <div>mar</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=GOVERNO+DO+BRASIL:+saída+fora+do+marco+legal&lang=&url=Problema+-+Servidor+com+processamento+alto.+Tente+novamente+IP%3A+66.33.192.154'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=GOVERNO+DO+BRASIL%3A+sa%C3%ADda+fora+do+marco+legal&amp;p[summary]=Rumo++ao+impoder%C3%A1vel&amp;p[url]=Problema+-+Servidor+com+processamento+alto.+Tente+novamente+IP%3A+66.33.192.154&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2594"> Os pobres  e o Brasil pós  PT</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>10 de março, 2016 - 18h52</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <p>
+	N&atilde;o&nbsp; parece existir d&uacute;vida de que o governo Dilma deixou de ser efetivo&nbsp; ap&oacute;s o advento das dela&ccedil;&otilde;es premiadas no ano de 2015. O advento da violenta crise econ&ocirc;mica como consequ&ecirc;ncia do novo modelo de gest&atilde;o da economia&nbsp; inaugurada no contexto do primeiro governo Dilma acabou por comprometer agudamente&nbsp;&nbsp; a credibilidade do governo perante a sociedade.</p>
+<p>
+	Efetivamente o governo Dilma, entre 2011 e 2014, assumiu um perfil mais arrojado nos gastos sociais e, de fato, tratou o superavit prim&aacute;rio, as despesas p&uacute;blicas, e o controle inflacion&aacute;rio&nbsp;&nbsp; com preocupa&ccedil;&atilde;o secund&aacute;ria em rela&ccedil;&atilde;o ao equil&iacute;brio fiscal e or&ccedil;ament&aacute;rio. &Eacute; bom ressaltar que o modelo&nbsp; de Lula na condu&ccedil;&atilde;o da economia,&nbsp; baseado no equil&iacute;brio fiscal, ainda produziu efeitos nos primeiros&nbsp; 2 anos do governo Dilma.</p>
+<p>
+	&Eacute; a combina&ccedil;&atilde;o de aguda crise econ&ocirc;mica com avan&ccedil;o das investiga&ccedil;&otilde;es da opera&ccedil;&atilde;o Lava Jato que acabou por cindir a base do governo na C&acirc;mara do Deputados, produzindo uma violenta crise pol&iacute;tica traduzida na paralisia congressual que vem se mantendo e se aprofundando.</p>
+<p>
+	Hoje podemos constatar que o governo Dilma j&aacute; n&atilde;o consegue aprovar&nbsp; as necess&aacute;rias e antipopulares medidas de controle dos gastos p&uacute;blicos capazes de fazer frente ao descontrole inflacion&aacute;rio e a frear a recess&atilde;o&nbsp; econ&ocirc;mica em curso.</p>
+<p>
+	Do ponto de vista pol&iacute;tico o jogo &nbsp;entre &nbsp;governo e oposi&ccedil;&atilde;o&nbsp; &eacute; absolutamente normal dentro da disputa em curso. Qualquer oposi&ccedil;&atilde;o seja de esquerda, centro ou direita buscaria fustigar ao m&aacute;ximo o governo num contexto de aguda crise econ&ocirc;mica e pol&iacute;tica. O mesmo que a oposi&ccedil;&atilde;o faz hoje com Dilma, em 1992 a oposi&ccedil;&atilde;o tamb&eacute;m agiu assim frente ao governo Collor, tanto no congresso como na sociedade.</p>
+<p>
+	Mas, se &eacute; verdade que o governo Dilma &eacute; contestado por setores significativos de sua base &nbsp;aliada e pela oposi&ccedil;&atilde;o, devido &agrave;s medidas impopulares propostas para fazer frente ao desequil&iacute;brio dos gastos p&uacute;blicos, tamb&eacute;m &eacute; verdade que estas pol&iacute;ticas impopulares s&atilde;o a imagem mais acabada das pol&iacute;ticas tucanas quando governou o Brasil entre 1994 e 2002, n&atilde;o apenas em tempos de crise, mas como um padr&atilde;o de conduta em todos os 8 anos do governo FHC. Afinal, criar gastos sociais &eacute; correr riscos em rela&ccedil;&atilde;o ao equilibrio fiscal num mundo econ&ocirc;mico vol&aacute;til.</p>
+<p>
+	Os governos tucanos, no contexto do presidencialismo de coaliz&atilde;o brasileiro comportaram-se como governo de centro-direita, enquanto os governos petistas se comportaram como governo de centro-esquerda. Os governo tucanos foram muitos ciosos no controle dos gastos sociais, pecando pelo exagero. J&aacute; os governo do PT, especialmente o governo Dilma foi muito cioso em produzir gastos sociais e demonstrou pouca responsabilidade fiscal. Eu diria que o governo Lula conseguiu articular com sucesso, gastos sociais e&nbsp; responsabilidade com o equil&iacute;brio fiscal, num contexto de boom econ&ocirc;mico interno e externo.</p>
+<p>
+	Os governos tucanos n&atilde;o colocaram como centro de sua pol&iacute;tica o enfrentamento efetivo das desigualdades sociais. Os governos do PT, especialmente os governos Lula, colocaram no centro da agenda governamental o enfrentamento das desigualdades sociais. Efetivamente, pela primeira vez a parcela mais pobre da popula&ccedil;&atilde;o sentiu-se contemplada pelas pol&iacute;ticas inclusivas do governo federal.</p>
+<p>
+	Neste momento de grande impopularidade do governo Dilma&nbsp; a maioria da popula&ccedil;&atilde;o brasileira pede a sa&iacute;da da presidente da&nbsp; rep&uacute;blica. Na verdade, somado &agrave;s crises econ&ocirc;mica e pol&iacute;tica,&nbsp; convivemos com o PT em sua quarta gest&atilde;o presidencial.&nbsp; Parece que &nbsp;a roda da altern&acirc;ncia democr&aacute;tica &nbsp;est&aacute; se movimentando e &nbsp;potencializando em grande parte o desejo de mudan&ccedil;a, j&aacute; expresso em 49% nas elei&ccedil;&otilde;es de 2014 e chegando a 65% nos dias de hoje.</p>
+<p>
+	Acontece que passada a crise pol&iacute;tica, seja pelo impeachment de Dilma, seja pela sobreviv&ecirc;ncia&nbsp; vegetativa do atual governo, parece clara a tend&ecirc;ncia de mudan&ccedil;a do governo em dire&ccedil;&atilde;o &acirc; oposi&ccedil;&atilde;o de centro direita. A quest&atilde;o que se apresentar&aacute; ent&atilde;o &eacute;: a centro direita enfrentar&aacute; a agenda p&uacute;blica central do Brasil, que &eacute; o enfrentamento da pobreza e da desigualdade social? creio que n&atilde;o, dever&atilde;o advir pol&iacute;ticas que coloquem a agenda da recaptura do Estado por pol&iacute;ticas distributivistas em dire&ccedil;&atilde;o&nbsp; &agrave;s classes m&eacute;dias e superiores em&nbsp; oposi&ccedil;&atilde;o &agrave; agenda da desigualdade social.</p>
+<p>
+	Este parece ser o cen&aacute;rio que advir&aacute; ap&oacute;s o fim dos governos petistas. As classes subalternas dever&atilde;o reagir intensamente &agrave; quebra de direitos sociais experimentados nos &uacute;ltimos 14 anos. Poder&aacute; acontecer &nbsp;um cis&atilde;o profunda&nbsp; entre governo e popula&ccedil;&atilde;o mais pobre. Em s&iacute;ntese, o que quero&nbsp; dizer &eacute; que o pov&atilde;o dever&aacute; sentir muitas saudade dos&nbsp; governos do PT....caso emerja este cen&aacute;rio, &nbsp;estar&aacute; sendo gerada &nbsp;incertezas &nbsp;para uma hegemonia &agrave; direita, por mais de um governo, &nbsp;na sociedade brasileira.</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2594]" href="/upload/arq_arquivo/714-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/714-60.jpg" width="81" height="60" style="margin-left:-10.5px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(0) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2594">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2594"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2594" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2594" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2594"/>
+        <input type="hidden" name="ID_PAGINA" value="2594"/>
+      
+    </form>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>10</div>
+            <div>mar</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=Os+pobres++e+o+Brasil+pós++PT&lang=&url=Problema+-+Servidor+com+processamento+alto.+Tente+novamente+IP%3A+66.33.192.154'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=Os+pobres++e+o+Brasil+p%C3%B3s++PT&amp;p[summary]=&amp;p[url]=Problema+-+Servidor+com+processamento+alto.+Tente+novamente+IP%3A+66.33.192.154&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2593">  ELEIÇÕES DE 2016: O IMPACTO DA LAVA JATO E DA ECONOMIA</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>04 de março, 2016 - 06h27</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <p>
+	Sem d&uacute;vida nenhuma as elei&ccedil;&otilde;es vindouras de outubro trazem p&eacute;ssimas perspectivas para governantes e parlamentares das grandes e m&eacute;dias cidades brasileiras. N&atilde;o interessa a colora&ccedil;&atilde;o partid&aacute;ria do governante das capitais e de cidades com mais de 200 mil eleitores, quem &eacute; governo e ou det&eacute;m mandato parlamentar estar&aacute; sob profundo questionamento.</p>
+<p>
+	A opera&ccedil;&atilde;o Lava Jato e suas implica&ccedil;&otilde;es demonstram atrav&eacute;s de pesquisas de opini&atilde;o que o descr&eacute;dito da classe pol&iacute;tica se multiplicou na percep&ccedil;&atilde;o do povo brasileiro. Assim, o efeito direto da espetaculariza&ccedil;&atilde;o da pol&iacute;tica atrav&eacute;s do enredo infind&aacute;vel da opera&ccedil;&atilde;o Lava Jato vem trazendo um profundo ceticismo em rela&ccedil;&atilde;o &agrave;s atividades da classe pol&iacute;tica. Na vis&atilde;o do eleitor mediano, se &eacute; pol&iacute;tico...&eacute; ladr&atilde;o.&nbsp;</p>
+<p>
+	As consequ&ecirc;ncias direta desta situa&ccedil;&atilde;o dever&atilde;o se refletir no desempenho de quem &eacute; governo nas elei&ccedil;&otilde;es de 2016. Todos os governantes est&atilde;o sob questionamentos. E num contexto da escalada da viol&ecirc;ncia e da fal&ecirc;ncia dos servi&ccedil;os p&uacute;blicos est&aacute; aberto a porteira para os Free Riders, que s&atilde;o &nbsp;estranhos no ninho.&nbsp;&nbsp; Muitas surpresas eleitorais poder&atilde;o advir deste descr&eacute;dito da classe pol&iacute;tica. Em Bel&eacute;m e em Ananindeua, dois Sheriffs&nbsp; oriundos das Pol&iacute;cias Civil e Militar v&ecirc;m aparecendo muito bem nas sondagens eleitorais.</p>
+<p>
+	Outro fen&ocirc;meno que dever&aacute; deixar em situa&ccedil;&otilde;es dif&iacute;ceis os atuais mandat&aacute;rios municipais &eacute; a crise econ&ocirc;mica em curso que vem diminuindo, m&ecirc;s a m&ecirc;s, os recursos municipais oriundos do Fundo de Participa&ccedil;&atilde;o dos Munic&iacute;pios- FPM e do Imposto sobre Circula&ccedil;&atilde;o de Mercadorias e&nbsp; Servi&ccedil;os-ICMS.&nbsp; As consequ&ecirc;ncias diretas desta queda na arrecada&ccedil;&atilde;o municipal &eacute; a despotencializa&ccedil;&atilde;o da capacidade do gestor na realiza&ccedil;&atilde;o de obras e servi&ccedil;os.&nbsp; Assim o prefeito tende a n&atilde;o cumprir, nem parcialmente suas promessas de campanha.</p>
+<p>
+	Lava Jato e queda na arrecada&ccedil;&atilde;o &nbsp;representam enormes obst&aacute;culos a serem enfrentados pelos atuais gestores municipais, especialmente aqueles das grandes e m&eacute;dias cidades brasileiras. &nbsp;Toda esta situa&ccedil;&atilde;o se complica quando o gestor municipal n&atilde;o &eacute; considerado um&nbsp; realizador. Nesta circunst&acirc;ncia, somente um quadro de enorme fragmenta&ccedil;&atilde;o das oposi&ccedil;&otilde;es poderiam viabilizar a reelei&ccedil;&atilde;o deste gestor mal avaliado.</p>
+<p>
+	N&atilde;o h&aacute; d&uacute;vida, o gestor municipal neste contexto tem de contar com a famosa <em>virt&uacute;</em> maquivelliana que exige do pol&iacute;tico grande capacidade de lidar com conjunturas adversas, nestas circunst&acirc;ncias, somente modernas tecnologias de a&ccedil;&atilde;o pol&iacute;tica embasadas em informa&ccedil;&otilde;es&nbsp; eleitorais confi&aacute;veis poderiam potencializar a reelei&ccedil;&atilde;o de prefeito.</p>
+<p>
+	Em rela&ccedil;&atilde;o ao parlamento, os vereadores ciosos da rela&ccedil;&atilde;o com sua base eleitoral tem pouco a temer. Por&eacute;m os vereadores &quot;Copa do&nbsp; Mundo&quot;, aqueles que aparecem somente &nbsp;em ano eleitoral, estes, &nbsp;ter&atilde;o dificuldades quase intransponiveis eleitoralmente. Creio que estes vereadores fantasmas&nbsp;&nbsp; ter&atilde;o pouca chance nas elei&ccedil;&otilde;es de 2016. Espero uma renova&ccedil;&atilde;o acima de 50% nos legislativos municipais e de 70% dentre os prefeitos municipais.</p>
+<p>
+	<strong>Tenho dito.</strong></p>
+<p>
+	&nbsp;</p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2593]" href="/upload/arq_arquivo/712-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/712-60.jpg" width="78" height="60" style="margin-left:-9px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(0) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2593">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2593"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2593" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2593" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2593"/>
+        <input type="hidden" name="ID_PAGINA" value="2593"/>
+      
+    </form>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>04</div>
+            <div>mar</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=+ELEIÇÕES+DE+2016:+O+IMPACTO+DA+LAVA+JATO+E+DA+ECONOMIA&lang=&url=Problema+-+Servidor+com+processamento+alto.+Tente+novamente+IP%3A+66.33.192.154'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=+ELEI%C3%87%C3%95ES+DE+2016%3A+O+IMPACTO+DA+LAVA+JATO+E+DA+ECONOMIA&amp;p[summary]=&amp;p[url]=Problema+-+Servidor+com+processamento+alto.+Tente+novamente+IP%3A+66.33.192.154&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2591"> LAVA JATO: paralisia decisória e a democracia</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>18 de fevereiro, 2016 - 14h22</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <div>
+	<img src="/upload/arq_arquivo/711-400.jpg" width="400" /></div>
+<p>
+	<strong>A&nbsp; democracia enquanto regime pol&iacute;tico sempre foi caminho sobre um fio de navalha. O prof. Robert Dahl, not&aacute;vel cientista pol&iacute;tico americano, definiu alguns pressupostos que s&atilde;o decisivos para a manuten&ccedil;&atilde;o deste regime por longos per&iacute;odos de estabilidade. Dentre estes pressupostos temos: liberdades individuais e coletivas, imprensa livre, livre organiza&ccedil;&atilde;o pol&iacute;tico-partid&aacute;ria,&nbsp; sociedade majoritariamente de classe m&eacute;dia como resultado de pol&iacute;ticas redistributivistas.</strong></p>
+<p>
+	<strong>Todo este arcabou&ccedil;o jur&iacute;dico-pol&iacute;tico assenta-se num Estado de Direito Democr&aacute;tico, &nbsp;com elei&ccedil;&otilde;es livres e &nbsp;uma legisla&ccedil;&atilde;o eleitoral imparcial e reguladas&nbsp; por leis e normas constru&iacute;das com a participa&ccedil;&atilde;o da sociedade atrav&eacute;s do congresso nacional.&nbsp; No Brasil, este experimento est&aacute; em implanta&ccedil;&atilde;o nos &uacute;ltimos 28 anos.&nbsp; Nossa cultura pol&iacute;tica &eacute; autorit&aacute;ria, fruto de&nbsp; quase dois s&eacute;culos de governos oligarcas ou ditatoriais. Na verdade tivemos dois per&iacute;odos&nbsp; democr&aacute;ticos, 1946-1964&nbsp; e de 1988 at&eacute; os dias atuais, desconsidero a breve &nbsp;Rep&uacute;blica de 1934.</strong></p>
+<p>
+	<strong>O Brasil vive uma paralisia decis&oacute;ria&nbsp; desde janeiro de 2015, portanto 13 meses.&nbsp;&nbsp; Esta paralisia detonada pela opera&ccedil;&atilde;o Lava Jato, que revelou o maior esc&acirc;ndalo de corrup&ccedil;&atilde;o do Brasil, como s&iacute;ntese da simbiose patrimonialista entre sistema pol&iacute;tico, tecnocracia estatal e parte do &nbsp;mundo empresarial.</strong></p>
+<p>
+	<strong>No contexto de envolvimento de altos executivos da Petrobr&aacute;s, de dirigentes e pol&iacute;ticos de Partidos&nbsp; importantes no governo federal como o PT, &nbsp;PMDB e PP, &nbsp;foi deflagrado uma luta pol&iacute;tica sem precedentes na hist&oacute;ria recente do Brasil.&nbsp; A oposi&ccedil;&atilde;o, buscando afastar a presidente da rep&uacute;blica do cargo, promove a luta pol&iacute;tica incessante e transforma a batalha moral como centro de sua a&ccedil;&atilde;o pol&iacute;tica.</strong></p>
+<p>
+	<strong>Com a evolu&ccedil;&atilde;o das investiga&ccedil;&otilde;es baseadas nas dela&ccedil;&otilde;es premiadas, emergiram novos atores na cena da corrup&ccedil;&atilde;o, partidos e pol&iacute;ticos do PSDB, DEM. Hoje podemos dizer a partir das dela&ccedil;&otilde;es premiadas que alguns dos maiores e mais importantes partidos do sistema pol&iacute;tico brasileiro est&atilde;o completamente envolvidos nos esc&acirc;ndalos de corrup&ccedil;&atilde;o externalizados pela opera&ccedil;&atilde;o Lava Jato.</strong></p>
+<p>
+	<strong>No contexto da opera&ccedil;&atilde;o Lava Jato aparece o trabalho di&aacute;rio das m&iacute;dias tradicionais e virtual que transformaram este dia a dia dos &uacute;ltimos 13 meses em assunto principal. Seja nos grandes jornais e televis&otilde;es seja nas redes sociais estamos assistindo uma batalha, entre situa&ccedil;&atilde;o e oposi&ccedil;&atilde;o do governo federal, &nbsp;em batalhas sectarizadas: cada um prova, a cada dia, que todos s&atilde;o ladr&otilde;es e corruptos. E o que &eacute; pior, parece que todos est&atilde;o certos....pelo menos &eacute; assim que percebe o grande p&uacute;blico, &eacute; como se numa noite escura todos os gatos fossem &nbsp;pardos.</strong></p>
+<p>
+	<strong>No rastro da paralisia pol&iacute;tica, a economia brasileira est&aacute; em ladeira abaixo. Institui&ccedil;&otilde;es internacionais de avalia&ccedil;&atilde;o da taxa de risco descredenciam o Brasil a cada m&ecirc;s, o investidor internacional se contrai, o consumidor nacional deixa de comprar e diminui as atividades comerciais e por tabela, diminui a produ&ccedil;&atilde;o industrial e como resultado temos &nbsp;o crescente desemprego e empobrecimento da sociedade. Enfim, vivemos um c&iacute;rculo vicioso continuado.</strong></p>
+<p>
+	<strong>Neste momento, a atividade pol&iacute;tica, os partidos, o congresso e o governo, s&atilde;o alvos de grande rejei&ccedil;&atilde;o popular. Parece que todos os grandes atores da sociedade brasileira, como partidos, pol&iacute;ticos, imprensa, movimentos sociais, perderam a cabe&ccedil;a. N&iacute;ngu&eacute;m est&aacute; observando que o pov&atilde;o est&aacute; com nojo da pol&iacute;tica, dos pol&iacute;ticos, do congresso e dos governos. At&eacute; onde vai esta conjuntura? como fica a cren&ccedil;a democr&aacute;tica?</strong></p>
+<p>
+	<strong>Qual a institui&ccedil;&atilde;o que deve chamar as lideran&ccedil;as pol&iacute;ticas e as lideran&ccedil;as da sociedade civil para a racionalidade democr&aacute;tica estrat&eacute;gica?&nbsp; Como aprovar uma agenda que aponte para a finaliza&ccedil;&atilde;o deste ciclo de paralisia decis&oacute;ria? Estamos numa sinuca de bico...ningu&eacute;m se arrisca a se &quot;queimar&quot; com a sociedade para propor um pacto institucional capaz de garantir a penaliza&ccedil;&atilde;o de corruptos e corruptores e apontar condi&ccedil;&otilde;es pol&iacute;ticas e sociais para encerrar a paralisia decis&oacute;ria.</strong></p>
+<p>
+	<strong>Neste momento, o sistema pol&iacute;tico emite terr&iacute;veis sinais &agrave; sociedade brasileira a partir da sobreviv&ecirc;ncia pol&iacute;tica do presidente da c&acirc;mara dos deputados, Eduardo Cunha. Parece que o congresso nacional est&aacute; ref&eacute;m deste pol&iacute;tico. O supremo Tribunal Federal &nbsp;atua mais como incendi&aacute;rio do que como mediador do conflito. Muitos ministros do STF e procuradores &nbsp;fazem pronunciamentos pol&iacute;ticos que parecem estarem &quot;jogando&quot; para os flashes e c&acirc;meras de TV.</strong></p>
+<p>
+	<strong>Pelos c&aacute;lculos mais pessimistas, caso a opera&ccedil;&atilde;o Lava Jato se ramifique para minist&eacute;rios e outras estatais, podemos pensar em pelo menos mais alguns anos de dura&ccedil;&atilde;o desta investiga&ccedil;&atilde;o. O que sobrar&aacute; da economia, da sociedade e da democracia brasileira? O espet&aacute;culo continua, os &quot;tubar&otilde;es&quot; acusados de corrup&ccedil;&atilde;o ficam uma temporada na cadeia e logo em seguida s&atilde;o liberados a partir da permissividade do c&oacute;digo de processo brasileiro, desmoralizando a Pol&iacute;cia Federal, o Minist&eacute;rio P&uacute;blico e as demais institui&ccedil;&otilde;es judici&aacute;rias. Enquanto isso&nbsp; este show espetaculoso e midi&aacute;tico caminha indefinidamente.</strong></p>
+<p>
+	<strong>Qual o f&ocirc;lego de nossa jovem democracia?</strong></p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2591]" href="/upload/arq_arquivo/711-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/711-60.jpg" width="90" height="60" style="margin-left:-15px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(0) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2591">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2591"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2591" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2591" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2591"/>
+        <input type="hidden" name="ID_PAGINA" value="2591"/>
+      
+    </form>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>18</div>
+            <div>fev</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=LAVA+JATO:+paralisia+decisória+e+a+democracia&lang=&url=Problema+-+Servidor+com+processamento+alto.+Tente+novamente+IP%3A+66.33.192.154'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=LAVA+JATO%3A+paralisia+decis%C3%B3ria+e+a+democracia&amp;p[summary]=&amp;p[url]=Problema+-+Servidor+com+processamento+alto.+Tente+novamente+IP%3A+66.33.192.154&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2589"> IVEIGA: PESQUISA BELÉM: EDER MAURO E EDMILSON   EMPATADOS</a>
+                        </h1>
+                        <h3> ZENALDO COMEÇA A RESPIRAR!</h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>18 de dezembro, 2015 - 09h47</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <p>
+	Apresento a &uacute;ltima pesquisa eleitoral de 2015. Na pesquisa anterior Edmilson e Eder Mauro j&aacute; estavam empatados em primeiro lugar. Zenaldo saiu de 3% no in&iacute;cio do ano, subiu para 6.5% na pesquisa de outubro e fecha o ano com 8.5%. Zenaldo est&aacute; ensaindo uma rea&ccedil;&atilde;o, caso continue crescendo 3 pontos por trimestre, ser&aacute; ator nas elei&ccedil;&otilde;es de 2016.</p>
+<p>
+	&nbsp;</p>
+<p>
+	<strong>DA PESQUISA.</strong></p>
+<p>
+	<strong>REALIZA&Ccedil;&Atilde;O: IVEIGA CONSULTORIA E PESQUISA</strong></p>
+<p>
+	<strong>L&Oacute;CUS: BEL&Eacute;M DO PAR&Aacute;</strong></p>
+<p>
+	<strong>PER&Iacute;ODO: 15/16/17 DE DEZEMBRO DE 2015</strong></p>
+<p>
+	<strong>AMOSTRAGEM: 626 ENTREVISTAS</strong></p>
+<p>
+	<strong>MARGEM DE ERRO: 5% PARA MAIS OU PARA MENOS</strong></p>
+<p>
+	<strong>INTERVALO DE CONFIAN&Ccedil;A: 95%</strong></p>
+<p>
+	<strong>COORDENADOR T&Eacute;CNICO: EDIR VEIGA</strong></p>
+<p>
+	<strong>COORDENADOR DE METODOLOGIA: RUBENS CAMELOT</strong></p>
+<p>
+	&nbsp;</p>
+<p>
+	<strong>P1.Como voc&ecirc; enxerga a atua&ccedil;&atilde;o da prefeitura de Bel&eacute;m no seu&nbsp; bairro? </strong></p>
+<p>
+	[1] Faz muita coisa -3.7%</p>
+<p>
+	[2]Faz pouca coisa-46.3%</p>
+<p>
+	[3] N&atilde;o faz nada- &nbsp; &nbsp;49.5%</p>
+<p>
+	[99] NS/NR- &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 0.5%</p>
+<p>
+	&nbsp;</p>
+<div>
+	<p>
+		<strong>P2. Como voc&ecirc; avalia a atua&ccedil;&atilde;o do prefeito Zenaldo &agrave; frente da prefeitura de Bel&eacute;m?</strong></p>
+	<p>
+		[01] &Oacute;timo - &nbsp; &nbsp; &nbsp; &nbsp;1.1%</p>
+	<p>
+		&nbsp;[02] Bom- &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 6.2%</p>
+	<p>
+		&nbsp;[03] Regular- &nbsp; &nbsp;35%</p>
+	<p>
+		[04] Ruim &nbsp;- &nbsp; &nbsp; &nbsp; &nbsp;26% &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</p>
+	<p>
+		[05] P&eacute;ssimo - &nbsp; 30.4% &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</p>
+	<p>
+		[99] NS/NR- &nbsp; &nbsp; &nbsp; &nbsp;1.3%</p>
+	<div>
+		<p>
+			<strong>P3. Como voc&ecirc; avalia a atua&ccedil;&atilde;o do Governador Jatene &agrave; frente do governo do Par&aacute;?</strong></p>
+		<p>
+			[01] &Oacute;timo &nbsp; &nbsp;- 1.1%</p>
+		<p>
+			[02] Bom- &nbsp; &nbsp; &nbsp; 7.7% &nbsp; &nbsp;</p>
+		<p>
+			[03] Regular-32.6%</p>
+		<p>
+			[04] Ruim &nbsp; &nbsp; -26.7% &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</p>
+		<p>
+			[05] P&eacute;ssimo-30.7% &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</p>
+		<p>
+			&nbsp; [99] NS/NR- 1.3%</p>
+		<p>
+			&nbsp;</p>
+		<p>
+			<strong>P4. Em 2016 teremos elei&ccedil;&atilde;o para prefeito de Bel&eacute;m. Se a elei&ccedil;&atilde;o fosse hoje, Qual o nome que voc&ecirc; avalia que pode a vir a ser um bom prefeito para a cidade? (Espont&acirc;nea)</strong></p>
+		<p>
+			[01] Eder Mauro &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; -5.4%</p>
+		<p>
+			[02] Edmilson &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; -6.5%</p>
+		<p>
+			[03] Dr.Wanderlan &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; -0.3%</p>
+		<p>
+			[04] Prof. Sim&atilde;o &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; -1.1% &nbsp; &nbsp;&nbsp;</p>
+		<p>
+			[05] Regina Barata &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;-1.3%</p>
+		<p>
+			[06] Zenaldo &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; -2.9 &nbsp;</p>
+		<p>
+			[99] NS/NR &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 77.6%</p>
+		<p>
+			[88]OUTRO &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;1.4%</p>
+		<p>
+			BRANCO/NULO &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;-5.6%</p>
+		<p>
+			&nbsp;</p>
+		<p>
+			<strong>P5. Em 2016 teremos elei&ccedil;&atilde;o para prefeito de Bel&eacute;m. Se a elei&ccedil;&atilde;o fosse hoje e&nbsp; estes fossem os candidatos, em qual voc&ecirc; votaria para prefeito? Estimulada</strong></p>
+		<p>
+			[01] Eder Mauro &nbsp; &nbsp; &nbsp; &nbsp;-29.4% &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</p>
+		<p>
+			[02] Edmilson &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;-28.1%</p>
+		<p>
+			[03] Dr.Wanderlan - &nbsp; 2.9%</p>
+		<p>
+			[04] Prof. Sim&atilde;o &nbsp; &nbsp;- &nbsp; &nbsp; 1.1% &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</p>
+		<p>
+			&nbsp;[05] Regina Barata- &nbsp; &nbsp;1.3%</p>
+		<p>
+			[06] Zenaldo- &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 8.5%</p>
+		<p>
+			[07] B/N &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; - &nbsp; 12.5%</p>
+		<p>
+			[99] NS/NR &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;- &nbsp; &nbsp; 15.7%</p>
+		<p>
+			[88] Outro: &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; - &nbsp; &nbsp; &nbsp; 0.6%</p>
+		<p>
+			&nbsp;</p>
+		<div>
+			<p>
+				<strong>P6. Em 2016 teremos elei&ccedil;&atilde;o para prefeito de Bel&eacute;m. Num eventual segundo turno, &nbsp;e estes fossem os candidatos, em qual voc&ecirc; votaria para prefeito? Estimulada</strong></p>
+			<p>
+				[01] Eder Mauro &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;-37.2% &nbsp; &nbsp;&nbsp;</p>
+			<p>
+				[02] &nbsp;Edmilson &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;-36.7%</p>
+			<p>
+				[88] B/N &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; -14.1%</p>
+			<p>
+				[99] NS/NR &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 12%</p>
+			<p>
+				&nbsp;</p>
+			<div>
+				<p>
+					<strong>P7.&nbsp; Em 2016 teremos elei&ccedil;&atilde;o para prefeito de Bel&eacute;m. Num eventual segundo turno, &nbsp;e estes fossem os candidatos, em qual voc&ecirc; votaria para prefeito? Estimulada</strong></p>
+				<p>
+					[01] Eder Mauro &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;-50.2% &nbsp; &nbsp; &nbsp; &nbsp;&nbsp;</p>
+				<p>
+					[02]&nbsp; Zenaldo &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;-17.7%</p>
+				<p>
+					[88] B/N &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;-18.7%</p>
+				<p>
+					[99] NS/NR &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;-13.4%</p>
+				<p>
+					&nbsp;</p>
+				<div>
+					<p>
+						<strong>P8.&nbsp; Em 2016 teremos elei&ccedil;&atilde;o para prefeito de Bel&eacute;m. Num eventual segundo turno, &nbsp;e estes fossem os candidatos, em qual voc&ecirc; votaria para prefeito? Estimulada</strong></p>
+					<p>
+						[01] Edmilson &nbsp; &nbsp; 46.6%&nbsp;</p>
+					<p>
+						[02]&nbsp; Zenaldo &nbsp; &nbsp; &nbsp;21.2%</p>
+					<p>
+						[88] B/N &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; 18.8%</p>
+					<p>
+						[99] NS/NR &nbsp; &nbsp; &nbsp; &nbsp; 13.3%</p>
+				</div>
+				<p>
+					&nbsp;</p>
+			</div>
+			<p>
+				<strong>P9. Em 2016 teremos elei&ccedil;&atilde;o para prefeito de Bel&eacute;m. Se a elei&ccedil;&atilde;o fosse hoje e estes fossem os candidatos, em qual deles voc&ecirc; <em><u>N&Atilde;O VOTARIA</u></em> de jeito nenhum para prefeito? Estimulada.</strong></p>
+			<p>
+				[01] Eder Mauro &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;-12.8% &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</p>
+			<p>
+				[02] Edmilson &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;-14.1%</p>
+			<p>
+				[03] Dr.Wanderlan &nbsp; &nbsp; &nbsp; - 3%</p>
+			<p>
+				[04] Prof. Sim&atilde;o &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; -5% &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;</p>
+			<p>
+				[05] Regina Barata &nbsp; &nbsp; &nbsp;-5.1%</p>
+			<p>
+				[06] Zenaldo- &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;33.1%</p>
+			<p>
+				[07] B/N &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;8.8%</p>
+			<p>
+				[99] NS/NR &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;-17.7%</p>
+			<p>
+				[88] Outro: &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp;0.5%</p>
+		</div>
+		<p>
+			&nbsp;</p>
+		<p>
+			&nbsp;</p>
+	</div>
+</div>
+<p>
+	&nbsp;</p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2589]" href="/upload/arq_arquivo/710-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/710-60.jpg" width="60" height="60" style="margin-left:0px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(0) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2589">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2589"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2589" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2589" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2589"/>
+        <input type="hidden" name="ID_PAGINA" value="2589"/>
+      
+    </form>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>18</div>
+            <div>dez</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=IVEIGA:+PESQUISA+BELÉM:+EDER+MAURO+E+EDMILSON+++EMPATADOS&lang=&url=Problema+-+Servidor+com+processamento+alto.+Tente+novamente+IP%3A+66.33.192.154'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=IVEIGA%3A+PESQUISA+BEL%C3%89M%3A+EDER+MAURO+E+EDMILSON+++EMPATADOS&amp;p[summary]=ZENALDO+COME%C3%87A+A+RESPIRAR%21&amp;p[url]=Problema+-+Servidor+com+processamento+alto.+Tente+novamente+IP%3A+66.33.192.154&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2580"> Crise Política, governabilidade e democracia</a>
+                        </h1>
+                        <h3> Temer   na conspiração?</h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>08 de dezembro, 2015 - 05h59</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <div>
+	<img src="/upload/arq_arquivo/705-400.jpg" width="400" /></div>
+<p>
+	A crise pol&iacute;tica aguda revela algumas dimens&otilde;es factuais do que significa a luta pelo poder pol&iacute;tico. Que a pol&iacute;tica democr&aacute;tica &eacute; a solu&ccedil;&atilde;o negociada e pac&iacute;fica para resolver contendas que foram resolvidas durante mil&ecirc;nios, pelo uso da for&ccedil;a; Que n&atilde;o existe esta hist&oacute;ria de oposi&ccedil;&atilde;o propositiva...a oposi&ccedil;&atilde;o &eacute; como um &ldquo;lobo&rdquo; que se traveste de &ldquo;lebre&rdquo; em momentos de hegemonia pol&iacute;tica, social e moral dos governos incumbentes.</p>
+<p>
+	Quando o governo, seja ele de qualquer natureza que quisermos caracteriz&aacute;-lo, fraqueja, seja por insucesso na gest&atilde;o econ&ocirc;mica, seja por incapacidade de construir maiorias congressuais est&aacute;veis ou por esc&acirc;ndalos de ordem moral, imediatamente a oposi&ccedil;&atilde;o se apresenta para remov&ecirc;-lo do poder. Nestes momentos v&ecirc;-se o real significado do que chamamos de cultura democr&aacute;tica.</p>
+<p>
+	No Brasil em especial esta assertiva s&oacute; vem se confirmando ao longo das democracias populares, especificamente nas Rep&uacute;blicas de 1946 e na atual, de 1988. Em momentos de crises, a oposi&ccedil;&atilde;o operou no sentido de criar paralisia, enfraquecendo estruturalmente a governabilidade congressual com o objetivo de apear imediatamente o governo incumbente do poder.</p>
+<p>
+	Os exemplos mais recentes podem ser recordados nos governos Sarney, Collor, FHC, Lula e Dilma. &nbsp;Mais do que lamentar ou clamar por comportamentos civilizados na pol&iacute;tica democr&aacute;tica, devemos concluir que este &eacute; um comportamento normal e esperado das oposi&ccedil;&otilde;es, sejam elas de esquerda, de centro ou de direita. Afinal, o homus politicus sempre decidiu o governo na base da guerra civil, antes da inven&ccedil;&atilde;o do liberalismo e da democracia popular no ocidente crist&atilde;o.</p>
+<p>
+	Ent&atilde;o podemos concluir que a democracia brasileira no contexto de baixa cultura democr&aacute;tica, da presen&ccedil;a de elites pol&iacute;ticas governantes e oposicionistas patrimonialistas e de uma economia d&uacute;bia, ainda depende centralmente para que tenha estabilidade duradoura de que tr&ecirc;s fatores atuem de forma concomitantes: crescimento da economia, maioria parlamentar &nbsp;e governantes &iacute;ntegros na gest&atilde;o da coisa p&uacute;blica.</p>
+<p>
+	Nossa economia vive o dilema de perder sua estabilidade conquistada nos &uacute;ltimos 20 anos. A maioria parlamentar ser&aacute; sempre vol&aacute;til e a inexist&ecirc;ncia hist&oacute;rica de elites partid&aacute;rias republicanas (no sentido de serem &iacute;ntegras na condu&ccedil;&atilde;o dos recursos p&uacute;blicos), podemos pensar que ainda estamos longe dos fundamentos institucionais, sociais e econ&ocirc;micos que sustentam Estados como o Americano e o Ingl&ecirc;s.</p>
+<p>
+	Neste contexto estrutural da democracia brasileira, nosso Pa&iacute;s precisaria de uma a&ccedil;&atilde;o concertada das elites governantes para que o Pa&iacute;s superasse esta fase inicial, ainda embrion&aacute;ria, de nosso experimento democr&aacute;tico reiniciada em 1985. Mas n&atilde;o, nem a coaliz&atilde;o governista &eacute; solid&aacute;ria com o pr&oacute;prio governo.</p>
+<p>
+	A oposi&ccedil;&atilde;o congressual &nbsp;no Pa&iacute;s n&atilde;o teria for&ccedil;a para criar a paralisia congressual que hoje atravessa o governo brasileiro. Mas a pol&iacute;tica b&aacute;rbara &nbsp;que ainda reina no Brasil mostra sua cara novamente. Parte das elites governantes, mas notadamente setores do PMDB e suas influ&ecirc;ncias congressuais removeram a estabilidade congressual do governo, ao apoiar e eleger um presidente da c&acirc;mara dos deputados, notadamente oposicionista e vistosamente articulado com a oposi&ccedil;&atilde;o ao governo. Este &eacute; o fato detonador da paralisia congressual que o Brasil vive neste momento.</p>
+<p>
+	Enquanto a presidente da rep&uacute;blica luta para reestabelecer maioria congressual para enfrentar a grave crise econ&ocirc;mica, eis que se apresenta aos olhos dos cidad&atilde;os a figura do vice presidente da rep&uacute;blica, como grande aliado do presidente da c&acirc;mara dos deputados e j&aacute; ensaiando comandar a debandada do PMDB da base congressual governista. Interesses pessoais do vice presidente parecem revelar que em busca do poder pol&iacute;tico, Michel Temer poder&aacute; levar o Pa&iacute;s &agrave; uma crise, ainda mais duradoura e, que deixar&aacute; d&uacute;vida, se de fato nossa economia aguentar&aacute; muitos meses sem uma interven&ccedil;&atilde;o saneadora do governo.</p>
+<p>
+	&Eacute; verdade que a raiz da crise econ&ocirc;mica em curso, &eacute; de inteira responsabilidade da presidente da rep&uacute;blica. A condu&ccedil;&atilde;o econ&ocirc;mica iniciada em 2011, a falta de vis&atilde;o estrat&eacute;gica sob a import&acirc;ncia da manuten&ccedil;&atilde;o do super&aacute;vit prim&aacute;rio, a amplia&ccedil;&atilde;o dos gastos sociais em pol&iacute;ticas sociais compensat&oacute;rias, s&atilde;o as ra&iacute;zes da grave crise econ&ocirc;mica que conduziu a presidente a ver sua popularidade ser reduzida h&aacute; percentual de um d&iacute;gito.</p>
+<p>
+	&Eacute; esta crise aguda na economia que derrubou a popularidade da presidente. Temperando e quebrando a legitimidade presidencial est&aacute; o chamado estelionato eleitoral. Tudo que a presidente prometeu na campanha eleitoral de 2014, fez exatamente ao contr&aacute;rio em sua pol&iacute;tica econ&ocirc;mica no in&iacute;cio do segundo mandato. Crise econ&ocirc;mica aguda, crise de credibilidade aguda, opera&ccedil;&atilde;o lava jato revelando a simbiose entre partidos, tecnocracia e empresas, foram os combust&iacute;veis para a instala&ccedil;&atilde;o da crise pol&iacute;tica aguda, materializada em uma base congressual pastosa.</p>
+<p>
+	Mas as regras que organizam o presidencialismo brasileiro n&atilde;o permitem que presidentes sejam removidos do cargo por incompet&ecirc;ncia gerencial do governo. No momento vivemos um debate agudo entre juristas sobre a exist&ecirc;ncia ou n&atilde;o de crime de responsabilidade. As mesmas leis que embasam os discursos jur&iacute;dicos pro impeachment, tamb&eacute;m embasam os discursos jur&iacute;dicos contra o impeachment. Portanto, se juristas respeit&aacute;veis e insuspeitos divergem sobre a exist&ecirc;ncia ou n&atilde;o de crime de responsabilidade, quem poder&aacute; discordar de que esta quest&atilde;o &eacute; controversa?</p>
+<p>
+	O PSDB hoje, a exemplo do PT aos tempos de FHC demonstram a mesma sede pelo poder imediato. Todos quiseram e agora querem fazer atalhos para conquistar o Pal&aacute;cio do Planalto. Estas s&atilde;o constata&ccedil;&otilde;es evidentes e ineg&aacute;veis. Pa&iacute;ses como Estados Unidos, Fran&ccedil;a e Inglaterra tiveram suas elites civilizadas e negociadoras ap&oacute;s muitas guerras civis. Ser&aacute; que o Brasil precisar&aacute; &nbsp;passar por uma guerra civil sangrenta &nbsp;para que suas elites pol&iacute;ticas, finalmente passem a desenvolver apre&ccedil;o pelo Estado Democr&aacute;tico de Direito?</p>
+<p>
+	Muitos me dir&atilde;o. Mas o Collor foi impedido e as institui&ccedil;&otilde;es se fortaleceram. Eu lhes responderia, mas ficou provado a liga&ccedil;&atilde;o direta de Collor com a opera&ccedil;&atilde;o Uruguai e com o famoso PC Farias.&nbsp; At&eacute; a agora n&atilde;o existe nenhum tipo de liga&ccedil;&atilde;o da presidente com os esquemas desvendados na opera&ccedil;&atilde;o Lava Jato. Portanto, o argumento de corrup&ccedil;&atilde;o n&atilde;o pode ser imputado &agrave; presidente.</p>
+<p>
+	Com rela&ccedil;&atilde;o ao crime de responsabilidade, tamb&eacute;m existe controv&eacute;rsias entre juristas sobre o tema. Ouvi uma entusiasmada professora de direito demonstrando a irresponsabilidade fiscal da presidente, seus crimes de responsabilidades. A&iacute; eu fiquei pensando....mas por estes argumentos...n&atilde;o sobraria nenhum presidente anterior a Dilma, e hoje n&atilde;o sobraria nenhum governador ou prefeito no cargo.</p>
+<p>
+	Parece-me que retirar a presidente Dilma do cargo por causa de incompet&ecirc;ncia na gest&atilde;o fiscal do Estado, abrir&aacute; um grave precedente pol&iacute;tico no Brasil. Em vez de &nbsp;aprofundar um respeito pelas institui&ccedil;&otilde;es pol&iacute;ticas e pelas regras do jogo.....estar&aacute; se semeando uma cultura golpista, que ali&aacute;s ainda n&atilde;o morreu no Brasil. Entre as d&eacute;cadas de 1930 e 1960 direita e esquerda no Brasil tinham algo em comum: ambas queriam chegar ao governo central pelo golpe de Estado.</p>
+<p>
+	&Eacute; s&oacute; relembrarmos as inten&ccedil;&otilde;es golpistas da intentona comunista na d&eacute;cada de 1930 e a a&ccedil;&atilde;o da UDN &nbsp;e da esquerda do governo Goulart na Rep&uacute;blica de 1946. N&atilde;o espero sensibilizar nenhum dos atores pol&iacute;ticos atuais. Estou vendo que no Brasil, ainda &eacute; um sonho dourado da oposi&ccedil;&atilde;o dar quarteladas. A democracia brasileira dependeria neste momento da a&ccedil;&atilde;o do Supremo Tribunal Federal....mas quando vejo os discursos de Gilmar Mendes e de outros ministros do STF, vejo que ainda vamos depender da arte da pol&iacute;tica....e principalmente do PMDB n&atilde;o golpista e, da a&ccedil;&atilde;o concertada das institui&ccedil;&otilde;es da sociedade civil&nbsp; para evitar a remo&ccedil;&atilde;o da presidente baseada t&atilde;o somente na vontade pol&iacute;tica da oposi&ccedil;&atilde;o e de setores do PMDB.</p>
+<p>
+	<strong>Tenho Dito.</strong></p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2580]" href="/upload/arq_arquivo/705-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/705-60.jpg" width="90" height="60" style="margin-left:-15px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(0) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2580">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2580"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2580" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2580" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2580"/>
+        <input type="hidden" name="ID_PAGINA" value="2580"/>
+      
+    </form>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>08</div>
+            <div>dez</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=Crise+Política,+governabilidade+e+democracia&lang=&url=http%3A%2F%2Fmigre.me%2FsldhR'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=Crise+Pol%C3%ADtica%2C+governabilidade+e+democracia&amp;p[summary]=Temer+++na+conspira%C3%A7%C3%A3o%3F&amp;p[url]=http%3A%2F%2Fmigre.me%2FsldhR&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2579">  Impeachment:oportunismo ou compromisso democrático?</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>03 de dezembro, 2015 - 05h26</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <div>
+	1-Por que &nbsp;o presidente da c&acirc;mara dos deputados Eduardo Cunha , PSDB, DEM e PPS est&atilde;o tendo&nbsp; audi&ecirc;ncia em fun&ccedil;&atilde;o da proposi&ccedil;&atilde;o de Impeachment da presidente Dilma? 2- Por que este tema ser&aacute; definido a partir de decis&atilde;o do supremo tribunal federal-STF?</div>
+<p>
+	Em minha opini&atilde;o estas s&atilde;o as duas quest&atilde;o centrais que envolvem os pressupostos para iniciarmos uma discuss&atilde;o sobre o acolhimento, por parte do presidente da c&acirc;mara dos deputados, do pedido de impeachment da presidente da rep&uacute;blica.</p>
+<p>
+	Em resposta &agrave; quest&atilde;o 1, digo com absoluta convic&ccedil;&atilde;o que a oposi&ccedil;&atilde;o e Eduardo Cunha est&atilde;o tendo grande audi&ecirc;ncia com rela&ccedil;&atilde;o ao pedido de impeachment, em fun&ccedil;&atilde;o da grave crise econ&ocirc;mica em que vive nosso pa&iacute;s. At&eacute; agora n&atilde;o existe evid&ecirc;ncia e muito menos acusa&ccedil;&atilde;o contra a presidente com &nbsp;rela&ccedil;&atilde;o a opera&ccedil;&atilde;o Lava Jato.</p>
+<p>
+	Caso esta minha primeira assertiva esteja correta, podemos concluir que a oposi&ccedil;&atilde;o est&aacute; submetendo a presidente Dilma a um terceiro turno das elei&ccedil;&otilde;es presidenciais &nbsp;de 2014. E este terceiro turno revelaria &nbsp;oportunismo e descompromisso com as regras que organizam e regem a competi&ccedil;&atilde;o democr&aacute;tica no Brasil, portanto, exp&otilde;e a imaturidade pol&iacute;tica de nossas elites pol&iacute;ticas n&atilde;o governantes.</p>
+<p>
+	Este comportamento da oposi&ccedil;&atilde;o criaria uma trilha dependente de larga repercuss&atilde;o hist&oacute;rica para a democracia brasileira. Ou seja, todas as vezes que um governo atravessar graves crises econ&ocirc;micas ou pol&iacute;ticas, a oposi&ccedil;&atilde;o buscaria argumentos, aparentemente legais, para afastar um presidente, governador ou prefeito legitimamente eleitos.</p>
+<p>
+	Com rela&ccedil;&atilde;o &agrave; quest&atilde;o 2, afirmo: se uma quest&atilde;o pol&iacute;tica, de dimens&atilde;o nacional divide a opini&atilde;o de juristas de reconhecida credibilidade nos meios especializados, podemos afirmar que n&atilde;o existe fatos incontest&aacute;veis sobre o crime de responsabilidade da presidente da rep&uacute;blica. Ou seja, quando uma quest&atilde;o exige participa&ccedil;&atilde;o do poder judici&aacute;rio, &eacute; porque o tema &eacute; controverso, e o STF ser&aacute; acionado.</p>
+<p>
+	Neste momento a presidente exibe &iacute;ndices de avalia&ccedil;&atilde;o positiva desprez&iacute;veis. Portanto, existe uma maioria que est&aacute; odiando a gest&atilde;o da presidente reeleita. Canalizar este descontentamento com&nbsp; o desempenho da gest&atilde;o presidencial para afast&aacute;-la do cargo revela um desprezo pelas regras do jogo....&eacute; atacar a &ldquo;on&ccedil;a com vara curta&rdquo;.</p>
+<p>
+	Quando digo atacar a &ldquo;on&ccedil;a com vara curta&rdquo; estou pensando na teoria pol&iacute;tica. Quando as elites pol&iacute;ticas se sentem lesadas, a partir da subvers&atilde;o das regras de competi&ccedil;&atilde;o pol&iacute;tica....pode-se esperar diversos tipos de rea&ccedil;&otilde;es que podem ter um percurso que pode chegar at&eacute; a luta armada. As hist&oacute;rias passadas e atuais da &Aacute;frica, da &Aacute;sia e da Am&eacute;rica Latina autorizam este tipo de constata&ccedil;&atilde;o emp&iacute;rica.</p>
+<p>
+	A R&uacute;ssia chegou a beira da guerra civil em elei&ccedil;&otilde;es recentes, a partir de acusa&ccedil;&otilde;es de fraudes eleitorais. A n&atilde;o aceita&ccedil;&atilde;o dos resultados da urna conduziu &agrave; uma Ditadura Militar na Arg&eacute;lia. A Venezuela margeia a guerra civil a partir de den&uacute;ncias de fraudes &nbsp;nas elei&ccedil;&otilde;es presidenciais. A oposi&ccedil;&atilde;o mo&ccedil;ambicana denuncia manipula&ccedil;&atilde;o eleitoral nas elei&ccedil;&otilde;es presidenciais e a guerra civil est&aacute; sempre latente.</p>
+<p>
+	N&atilde;o sou filiado a nenhum partido h&aacute; 15 anos. Tenho boas rela&ccedil;&otilde;es com todos os grandes partidos paraenses. N&atilde;o tenho pretens&otilde;es a ocupar cargos de confian&ccedil;a. Afirmado estes pressupostos, informo que tenho muitas d&uacute;vidas sobre este pedido de impeachment da presidente Dilma.</p>
+<p>
+	Contra a presidente n&atilde;o existe acusa&ccedil;&atilde;o de crime de corrup&ccedil;&atilde;o. A acusa&ccedil;&atilde;o de crime de responsabilidade, a partir das chamadas &ldquo;pedaladas fiscais&rdquo; est&atilde;o embasadas em rela&ccedil;&atilde;o ao primeiro mandato desta presidente. Segundo a legisla&ccedil;&atilde;o que embasa o impeachment, os autores &nbsp;do pedido de impeachment tiveram este direito precluido, uma vez que este pedido deveria ter sido formulado durante o per&iacute;odo de 2011-2014. N&atilde;o cabendo &nbsp;enquadramento de uma acusa&ccedil;&atilde;o ocorrido no mandato passado.</p>
+<p>
+	Portanto, este &eacute; um tema a ser definido pelo STF. Uma coisa me parece certa. Caso a economia brasileira estivesse em alta, a quest&atilde;o do impeachment, fundamentado nas chamadas pedaladas fiscais, &nbsp;n&atilde;o teria audi&ecirc;ncia, nem no congresso e muito menos na sociedade. Caso esta minha percep&ccedil;&atilde;o seja aceita, ent&atilde;o estamos diante de uma oposi&ccedil;&atilde;o que est&aacute; se aproveitando de uma crise econ&ocirc;mica para afastar uma presidente eleita.</p>
+<p>
+	Estes fatos me relembram em muito a conjuntura pol&iacute;tica do per&iacute;odo entre 1946 e 1960. &Agrave; revelia da constitui&ccedil;&atilde;o, os liberais da Uni&atilde;o Democr&aacute;tica Nacional-UDN queriam impedir Get&uacute;lio Vargas de assumir em &nbsp;1950. &Agrave; revelia da lei, a UDN alegava que Vargas n&atilde;o tinha obtido maioria absoluta nas elei&ccedil;&otilde;es. O STF rejeitou o pedido golpista.</p>
+<p>
+	Em 1955 a UDN tentou impedir a posse de Juscelino Kubstchek-JK, mas o chefe do minist&eacute;rio da guerra Henrique Lot impediu aquele golpe. Em 1960, os militares e a UDN tentaram impedir que Jo&atilde;o Goulart assumisse a presid&ecirc;ncia da rep&uacute;blica, ap&oacute;s a ren&uacute;ncia do presidente J&acirc;nio Quadros. Os golpistas tiveram sucesso parcial com a retirada dos poderes presidenciais de Goulart. Depois este presidente recuperou os poderes presidenciais em 1963 e foi derrubado pelas for&ccedil;as antidemocr&aacute;ticas em 1964, a partir da alian&ccedil;a de &nbsp;Militares e parte da UDN.</p>
+<p>
+	A quest&atilde;o &eacute; a seguinte: caso a oposi&ccedil;&atilde;o venha a ter &ecirc;xito, a esquerda brasileira &nbsp;que vem acreditando na democracia brasileira passar&aacute; a desacredit&aacute;-la. E a exemplo do per&iacute;odo de 1946/64, poderemos assistir um jogo de golpes e contra golpes entre situa&ccedil;&atilde;o e oposi&ccedil;&atilde;o. O PSDB e a oposi&ccedil;&atilde;o parecem que n&atilde;o perceberam que o ciclo do PT est&aacute; se exaurindo na sociedade brasileira. Est&aacute; tudo desenhado, pela crise pol&iacute;tica, econ&ocirc;mica e moral que a oposi&ccedil;&atilde;o dever&aacute; ganhar a pr&oacute;xima elei&ccedil;&atilde;o presidencial no Brasil.</p>
+<p>
+	Mas os tucanos parecem ter pressa em derrubar o governo eleito no Brasil. Temem que 2006 se repita na pol&iacute;tica brasileira, onde Lula, no contexto do mensal&atilde;o foi reeleito no Brasil. Os quadros tucanos n&atilde;o percebem que a conjuntura econ&ocirc;mica internacional, que em 2006 ajudou Lula, &nbsp;n&atilde;o existir&aacute; at&eacute; a sucess&atilde;o de 2018. E relembremos o que disse o fil&oacute;sofo popular: nem sempre o atalho &eacute; o caminho mais curto, principalmente quando se lida com regras do jogo pol&iacute;tico.</p>
+<p>
+	Neste momento o governo e o PT est&atilde;o manietados pela crise econ&ocirc;mica. Em que pese Dilma n&atilde;o possuir, at&eacute; agora, nenhum envolvimento com as den&uacute;ncias de corrup&ccedil;&atilde;o, o governo est&aacute; carente de apoio dos movimentos sociais organizados, uma vez que o funcionalismo federal e a base social dos grandes sindicatos laborais do setor privado est&aacute; insatisfeita com o desempenho econ&ocirc;mico do atual governo. A opera&ccedil;&atilde;o Lava Jato afastou, por um bom per&iacute;odo de tempo a maioria dos grupos de classes m&eacute;dias moralistas do arraial governista e petista. A grande imprensa e grande parte da m&iacute;dia virtual atacam todo dia o governo, a presidente e o PT. Enfim, a coaliz&atilde;o governista est&aacute; isolada socialmente.</p>
+<p>
+	Neste contexto de grande isolamento pol&iacute;tico, os grupos organizados de partidos de esquerda, ou de direita, quando se sentem lesados, recorrem &agrave; justi&ccedil;a e em caso de derrotas legais e perdas pol&iacute;ticas se preparam para os lances futuros da luta pol&iacute;tica, agora ficar&atilde;o na tocaia antidemocr&aacute;tica para dar o troco.</p>
+<p>
+	&Eacute; isso, o jogo democr&aacute;tico, em toda a sua extens&atilde;o &eacute; um jogo de m&uacute;ltiplos lances. No passado o PT barbarizou com os governos tucanos, hoje est&aacute; sendo barbarizado. Em pa&iacute;ses de democracia em consolida&ccedil;&atilde;o, este tipo de comportamento golpista ou oportunista conduzem a democracia para trilhas da incerteza,,,,e a&iacute;, nesta situa&ccedil;&atilde;o, perdem todos no m&eacute;dio longo prazo.</p>
+<p>
+	<strong>Tenho dito.</strong></p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2579]" href="/upload/arq_arquivo/704-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/704-60.jpg" width="75" height="60" style="margin-left:-7.5px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(0) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2579">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2579"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2579" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2579" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2579"/>
+        <input type="hidden" name="ID_PAGINA" value="2579"/>
+      
+    </form>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>03</div>
+            <div>dez</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=+Impeachment:oportunismo+ou+compromisso+democrático?&lang=&url=Problema+-+Servidor+com+processamento+alto.+Tente+novamente+IP%3A+66.33.192.154'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=+Impeachment%3Aoportunismo+ou+compromisso+democr%C3%A1tico%3F&amp;p[summary]=&amp;p[url]=Problema+-+Servidor+com+processamento+alto.+Tente+novamente+IP%3A+66.33.192.154&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                    </div>
+        <div class="paginacao">
+            <div class="Paginacao">
+            <!--         link Página Anterior -->
+                    <a class="left" href="/index/index/page/1"></a>
+                &nbsp;&nbsp;
+
+        <!--         Paginas Numeradas -->
+                                    <a href="/index/index/page/1" class="Num">1</a>
+                                                <a href="/index/index/page/2" class="NumMarcado">2</a>
+                                                <a href="/index/index/page/3" class="Num">3</a>
+                                                <a href="/index/index/page/4" class="Num">4</a>
+                                                <a href="/index/index/page/5" class="Num">5</a>
+                                                <a href="/index/index/page/6" class="Num">6</a>
+                                                <a href="/index/index/page/7" class="Num">7</a>
+                                                <a href="/index/index/page/8" class="Num">8</a>
+                                                <a href="/index/index/page/9" class="Num">9</a>
+                                                <a href="/index/index/page/10" class="Num">10</a>
+                            &nbsp;&nbsp;
+
+        <!--         Próximas Página -->
+
+        <a class="right" href="/index/index/page/3"></a>
+
+
+    </div>        </div>
+    </div>
+    <div class="right">
+    <div class="count_redes">
+        <div class="twitter">
+            <div>
+                <a  href="https://twitter.com/share" class="twitter-share-button" data-url="http://www.bilhetim.com.br" data-via="felipecslima">Tweet</a>
+                <script>!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0];if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src="//platform.twitter.com/widgets.js";fjs.parentNode.insertBefore(js,fjs);}}(document,"script","twitter-wjs");</script>
+
+            </div>
+            <img src="/imagem/site/lateral_direita_twitter_topo.jpg"><br/>
+        </div>
+        <div class="facebook">
+            <div>
+                <div style="border: medium none;height: 25px;margin-left: -2px;margin-top: 38px;overflow: hidden;width: 83px;" class="fb-like" data-href="http://www.bilhetim.com.br/" data-send="false" data-layout="button_count" data-width="83" data-show-faces="false"></div>
+            </div>
+            <img src="/imagem/site/lateral_direita_facebook_topo.jpg">
+        </div>
+    </div>
+<!--    <img src="/imagem/site/label_video.gif" alt="" /><br/><br/>
+    <iframe width="314" height="236" src="http://www.youtube.com/embed/dYwLBaqWdhs" frameborder="0" allowfullscreen></iframe>-->
+    <div class="bilhetim">
+        <h2></h2>
+        <img src="/imagem/site/caricatura.gif"/>
+        <p>
+            Este Blog é um espaço de informação sintética sobre fatos políticos Nacional e estadual e sobre a vida da comunidade da UFPA. 
+            Quem quiser acompanhar ensaios, artigos, debates políticos e acadêmicos deve
+            acessar <a href="/institucional/artigos/">aqui</a>.   
+        </p>
+        <br/>
+
+        <div class="clear"></div>
+    </div>
+    <div class="tema">
+    <h2></h2>
+                <a href="/institucional/temas/manter/true/ID_TAG/8" class="a4">Política</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/803" class="a1">eleições</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/2" class="a1"> Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/31" class="a1">Belém</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/792" class="a0">Pesquisa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/789" class="a1">Pesquisas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/801" class="a1">Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/799" class="a1">Ananindeua</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/781" class="a0">Brasil</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/785" class="a0">Política Internacional</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/807" class="a1">Greve</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/798" class="a0">PT</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/784" class="a1">Blog</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/879" class="a0">Resultado</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/788" class="a1">UFPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/786" class="a0">Europa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/603" class="a0">Universidades</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/796" class="a1">Candidatos</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/810" class="a0">Mensalão</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/828" class="a0">Recife</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/780" class="a1">Politica Brasil</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/797" class="a0">Partidos</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/787" class="a0">EUA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/889" class="a1">Debate</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/184" class="a1">Pará</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/833" class="a0">Lula</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/849" class="a1">Investigação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/819" class="a0">Reitor</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/836" class="a0">São Paulo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/852" class="a0">Projeto</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/886" class="a1">Governo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/855" class="a1">Encontro Internacional</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/825" class="a0">PSOL</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/893" class="a1">Horário Eleitoral</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/829" class="a0">Porto Alegre</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/845" class="a0">Opinião Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/666" class="a1">Alianças</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/802" class="a0">Código Florestal</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/821" class="a1">Protesto feminino</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/888" class="a1">Radicais</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/857" class="a1">Edmilson</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/106" class="a0">Férias</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/834" class="a1">Aliança Política</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/884" class="a1">Universidade</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/804" class="a1">Educação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/859" class="a1">Evento</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/875" class="a0">Inelegíveis</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/812" class="a1">Jordy</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/897" class="a1">UEPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/762" class="a1">Campanhas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/815" class="a1">Homens</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/865" class="a1">Ambiente</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/882" class="a1">Religião</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/800" class="a1">Copa 2014</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/868" class="a1">Portal da Amazônia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/822" class="a1">Serra</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/839" class="a1">Brasília</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/871" class="a1">Sites</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/790" class="a1">Marketing Político</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/842" class="a1">Renúncia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/858" class="a1">Crise</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/874" class="a1">Maluf</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/793" class="a1">PMDB</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/811" class="a1">CPI</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/861" class="a1">Denúncia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/877" class="a1">Aquecimento Global</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/896" class="a1">GOIANÉSIA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/814" class="a1">Emprego</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/832" class="a1">Rio de Janeiro</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/848" class="a1">Comemoração</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/864" class="a1">ONGs</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/881" class="a1">Ministro da saúde</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/817" class="a1">Real</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/835" class="a1">Ceará</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/851" class="a1">Ana Júlia Carepa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/867" class="a1">Disputa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/885" class="a1">Maneschy</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/838" class="a1">Fortaleza</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/854" class="a1">Medicina</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/870" class="a1">Fragmentação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/805" class="a1">Vestibular</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/824" class="a1">Paraná</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/841" class="a1">Helder</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/873" class="a1">Haddad</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/892" class="a1">Telefonia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/844" class="a1">Ficha Limpa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/860" class="a1">ONU</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/876" class="a1">Rio + 20</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/895" class="a1">São Domingos do Capim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/795" class="a1">Capanema</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/813" class="a1">Crítica</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/831" class="a1">Chico</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/847" class="a1">Bispo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/863" class="a1">Econimia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/898" class="a1">Marituba</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/816" class="a1">Economia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/850" class="a1">Perillo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/866" class="a1">Castanhal</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/820" class="a1">Rio Grande do Sul</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/837" class="a1">Acusação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/853" class="a1">Marabá</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/869" class="a1">Dudu</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/887" class="a1">Corrupção</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/823" class="a1">Familismo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/840" class="a1">ALEPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/856" class="a1">Escola Bosque</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/872" class="a1">Hackers</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/890" class="a1">Poliítica</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/94" class="a1">entrevista</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/791" class="a1">PSDB</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/809" class="a1">Egito</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/827" class="a1">PSTU</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/843" class="a1">Candidatura</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/894" class="a1">Pequisa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/593" class="a1">Informática</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/794" class="a1">Salinas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/830" class="a1">Ficha Suja</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/846" class="a1">Igreja</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/862" class="a1">Suestentabilidade</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/878" class="a1">OAB</a>
+    </div>    <script>
+    $(function(){
+        $("#PERIODO").change(function(){
+            $("#FRM_ARQUIVO").submit();
+        });
+    });
+</script>
+<div class="arquivo">
+    <h2></h2>
+    <form action="/institucional/periodo/manter/true" method="post" id="FRM_ARQUIVO" name="FRM_ARQUIVO">
+        <select name="PERIODO" id="PERIODO"> 
+            <option>Selecione o periodo</option>
+                            <optgroup label="2016">
+                                            <option value="10#2016">outubro</option>
+                                            <option value="9#2016">setembro</option>
+                                            <option value="5#2016">maio</option>
+                                            <option value="4#2016">abril</option>
+                                            <option value="3#2016">março</option>
+                                            <option value="2#2016">fevereiro</option>
+                                    </optgroup>
+                            <optgroup label="2015">
+                                            <option value="12#2015">dezembro</option>
+                                            <option value="11#2015">novembro</option>
+                                            <option value="10#2015">outubro</option>
+                                            <option value="9#2015">setembro</option>
+                                            <option value="8#2015">agosto</option>
+                                            <option value="7#2015">julho</option>
+                                            <option value="5#2015">maio</option>
+                                            <option value="4#2015">abril</option>
+                                            <option value="3#2015">março</option>
+                                            <option value="2#2015">fevereiro</option>
+                                            <option value="1#2015">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2014">
+                                            <option value="12#2014">dezembro</option>
+                                            <option value="10#2014">outubro</option>
+                                            <option value="9#2014">setembro</option>
+                                            <option value="8#2014">agosto</option>
+                                            <option value="6#2014">junho</option>
+                                            <option value="5#2014">maio</option>
+                                            <option value="4#2014">abril</option>
+                                            <option value="3#2014">março</option>
+                                            <option value="2#2014">fevereiro</option>
+                                            <option value="1#2014">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2013">
+                                            <option value="12#2013">dezembro</option>
+                                            <option value="11#2013">novembro</option>
+                                            <option value="10#2013">outubro</option>
+                                            <option value="9#2013">setembro</option>
+                                            <option value="8#2013">agosto</option>
+                                            <option value="7#2013">julho</option>
+                                            <option value="6#2013">junho</option>
+                                            <option value="5#2013">maio</option>
+                                            <option value="4#2013">abril</option>
+                                            <option value="3#2013">março</option>
+                                            <option value="2#2013">fevereiro</option>
+                                            <option value="1#2013">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2012">
+                                            <option value="12#2012">dezembro</option>
+                                            <option value="11#2012">novembro</option>
+                                            <option value="10#2012">outubro</option>
+                                            <option value="9#2012">setembro</option>
+                                            <option value="8#2012">agosto</option>
+                                            <option value="7#2012">julho</option>
+                                            <option value="6#2012">junho</option>
+                                            <option value="5#2012">maio</option>
+                                            <option value="4#2012">abril</option>
+                                            <option value="3#2012">março</option>
+                                            <option value="2#2012">fevereiro</option>
+                                            <option value="1#2012">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2011">
+                                            <option value="12#2011">dezembro</option>
+                                            <option value="11#2011">novembro</option>
+                                            <option value="10#2011">outubro</option>
+                                    </optgroup>
+                    </select>
+    </form>
+</div>
+                <div class="mais_lido">
+    <h2></h2>
+            <div>
+            <span class="n_1"></span>
+            <a href="/institucional/leitura/ID/2636">BELÉM 2016:  EDMILSON LIDERA </a>
+        </div>
+                    <div>
+            <span class="n_2"></span>
+            <a href="/institucional/leitura/ID/852">PM-RJ em estado de greve:  políticos em campanha podem contaminar movimento.</a>
+        </div>
+                    <div>
+            <span class="n_3"></span>
+            <a href="/institucional/leitura/ID/2113">Jefferson Lima no canal 14: alma de cidadão</a>
+        </div>
+                    <div>
+            <span class="n_4"></span>
+            <a href="/institucional/leitura/ID/2021">Belém: Nova pesquisa de intenção de votos do 2º turno</a>
+        </div>
+                    <div>
+            <span class="n_5"></span>
+            <a href="/institucional/leitura/ID/1890">Ananindeua 2012: veja corrida eleitoral</a>
+        </div>
+            
+</div>    
+        
+    
+    <div class="visitantes">
+        <!--        <h2></h2>
+                Start of StatCounter Code for Default Guide 
+                <script type="text/javascript">
+                    var sc_project=7962314; 
+                    var sc_invisible=0; 
+                    var sc_security="9e953207"; 
+                </script>
+                <script type="text/javascript"
+                src="http://www.statcounter.com/counter/counter.js"></script>
+                <noscript><div class="statcounter"><a title="tumblr stats"
+                                                      href="http://statcounter.com/tumblr/" target="_blank"><img
+                            class="statcounter"
+                            src="http://c.statcounter.com/7962314/0/9e953207/0/"
+                            alt="tumblr stats"></a></div></noscript>
+                 End of StatCounter Code for Default Guide 
+                <a
+                    href="http://statcounter.com/p7962314/?guest=1">Statitica</a>-->
+
+    </div>
+</div>
+
+
+                </div>
+                <div class="clear"></div>
+            </div>
+            <div id="RODAPE">
+<!--    <img src="/imagem/site/rodape.jpg"/>-->
+    <div>
+        <p>
+        Este Blog é um espaço de informação sintética sobre fatos políticos Nacional e estadual e sobre a vida da comunidade da UFPA. 
+        Quem quiser acompanhar ensaios, artigos, debates políticos e acadêmicos deve
+        acessar <a href="/institucional/artigos/">aqui</a>.
+        </p>
+    </div>
+    <div>
+        <ul>
+            <li><a href="/index/">Home</a></li>
+            <li><a href="/institucional/biografia/">Biografia</a></li>
+            <li><a href="/institucional/artigos">Artigos</a></li>
+            <li><a href="/institucional/fale">Fale com o Edir</a></li>
+            <li><a href="/institucional/anuncie">Anuncie Aqui</a></li>
+        </ul>
+    </div>
+    <a target="blank" href="http://libradesign.com.br">&nbsp;</a>
+</div>        </div>
+    </body>
+</html>

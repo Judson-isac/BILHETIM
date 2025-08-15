@@ -1,0 +1,4061 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns:fb="http://ogp.me/ns/fb#">
+    <head>
+        <meta property="og:title" content="Bilhetim - Blog do Edir Veiga"/>
+<meta property="og:type" content="blog"/>
+<meta property="og:url" content="http://www.bilhetim.com.br/index/index/page/14"/>
+<meta property="og:image" content="http://www.bilhetim.com.br/imagem/site/imagem/site/miniatura.gif"/>
+<meta property="og:site_name" content=""/>
+<meta property="fb:admins" content="felipecslima"/>
+<meta property="og:description" content="Este Blog é um espaço de informação sintética sobre fatos políticos Nacional e estadual e sobre a vida da comunidade da UFPA. Quem quiser acompanhar
+        ensaios, artigos, debates políticos e acadêmicos deve acessar o site:http://www.bilhetim.com.br"/>
+<title>Bilhetim - Blog do Edir Veiga</title>
+
+        <meta name="language" content="pt-br" />
+        <meta http-equiv="imagetoolbar" content="no"/>
+        <meta http-equiv="Pragma" content="no-cache"/>
+        <link rel="shortcut icon" href="/imagem/icone/favicon.gif" type="image/gif" />
+        <link rel="alternate" type="application/rss+xml" title="Site &raquo; Feed" href="/feed/" />
+        <link href="/library/shadowbox-3.0.3/shadowbox.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="/css/site.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="/library/validationEngine2.1/css/validationEngine.jquery.css" media="screen" rel="stylesheet" type="text/css" /><script type="text/javascript" src="/library/jquery-1.5.2.min.js"></script>
+<script type="text/javascript" src="/library/jquery.cycle.min.js"></script>
+<script type="text/javascript" src="/js/bootstrap_site.js"></script>
+<script type="text/javascript" src="/library/validationEngine2.1/jquery.validationEngine.js"></script>
+<script type="text/javascript" src="/library/validationEngine2.1/languages/jquery.validationEngine-pt.js"></script>
+<script type="text/javascript" src="/library/meio.mask.js"></script>
+<script type="text/javascript" src="/library/shadowbox-3.0.3/shadowbox.js"></script>        <script>
+            $(function(){
+                $(function(){
+                    $("#BUSCA form a").click(function(){
+                        $("#BUSCA form").submit();
+                    });
+                });
+               
+                if ("indexindex"=="indexindex") {
+                    $('.slide_home').cycle({
+                        fx:     'fade',
+                        timeout: 9000,
+                        pager:  '#NAV',
+                        pagerAnchorBuilder: function(idx, slide) { 
+                            return '#NAV li:eq(' + idx + ') a'; 
+                        } 
+                    });
+                }
+
+               
+            });
+            (function(d, s, id) {
+                var js, fjs = d.getElementsByTagName(s)[0];
+                if (d.getElementById(id)) return;
+                js = d.createElement(s); js.id = id;
+                js.src = "//connect.facebook.net/pt_BR/all.js#xfbml=1";
+                fjs.parentNode.insertBefore(js, fjs);
+            }
+            (document, 'script', 'facebook-jssdk'));
+        </script>
+    </head>
+    <body>
+        <div id="fb-root"></div>
+        <div id="CORPO">
+            <div id="TOPO">
+                <a href="/"><img src="/imagem/site/topo_marca.gif"></a>
+            </div>
+            <div id="MENU">
+    <ul>
+        <li class="home ativo">
+            <a href="/index/">&nbsp;</a>
+        </li>
+        <li class="biografia ">
+            <a href="/institucional/biografia/">&nbsp;</a>
+        </li>
+        <li class="artigo ">
+            <a href="/institucional/artigos/">&nbsp;</a>
+        </li>
+        <li class="fale ">
+            <a href="/institucional/fale/">&nbsp;</a>
+        </li>
+<!--        <li class="anuncie ">
+            <a href="/institucional/anuncie/">&nbsp;</a>
+        </li>-->
+    </ul>
+    <div class="clear"></div>
+</div>
+<div id="BUSCA">
+    <form action="/institucional/busca/manter/true" method="POST" id="FRM" name="FRM">
+        <input type="text" name="BUSCA" id="BUSCA" class="validate[required]" autocomplete="off" placeholder="Faça sua pesquisa aqui"/>
+        <a href="javascript:void(0)"></a>
+    </form>
+</div>            <div id="CONTEUDO">
+                <div id="CONTEUDO_CENTRAL">
+                                                                                            <script type="text/javascript">
+    $(function() {
+        
+    });
+</script>
+
+<div class="slide_home">
+ 
+            <div class="destaque_home">
+            <div class="left">
+                <div class="img" style="width:613px;height:293px;overflow: hidden;"><img src="/upload/arq_arquivo/774.jpg" width="613" height="406.74352941176" style="margin-left:0px;margin-top:-56.871764705882px"/></div>            </div>
+            <div class="right">
+                <h1>
+                    BELÉM 2016: EDMILSON 50.24%   ZENALDO  49.76%                </h1>
+                <p>
+                    10% DE INDECISOS DECIDIRÃO ELEIÇÕES NO DIA 30/10.                </p>
+                <div class="continue">
+                                                            <div>0</div>
+                    <p><strong>Por Edir Veiga</strong> 22 de outubro, 2016 - 18h19</p>
+                    <a href="/institucional/leitura/ID/2642">Continue lendo</a>
+                </div>
+            </div>
+        </div>
+            <div class="destaque_home">
+            <div class="left">
+                <div class="img" style="width:613px;height:293px;overflow: hidden;"><img src="/upload/arq_arquivo/773.jpg" width="613" height="462.8355704698" style="margin-left:0px;margin-top:-84.917785234899px"/></div>            </div>
+            <div class="right">
+                <h1>
+                    BELÉM 2016: EDMILSON  LIDERA                </h1>
+                <p>
+                    11% DE INDECISOS PODEM TRAZER SURPRESAS.                </p>
+                <div class="continue">
+                                                            <div>0</div>
+                    <p><strong>Por Edir Veiga</strong> 01 de outubro, 2016 - 18h38</p>
+                    <a href="/institucional/leitura/ID/2640">Continue lendo</a>
+                </div>
+            </div>
+        </div>
+            <div class="destaque_home">
+            <div class="left">
+                <div class="img" style="width:613px;height:293px;overflow: hidden;"><img src="/upload/arq_arquivo/760.png" width="613" height="394.2531120332" style="margin-left:0px;margin-top:-50.626556016598px"/></div>            </div>
+            <div class="right">
+                <h1>
+                    MARITUBA 2016:  MÁRIO FILHO DISPARA                </h1>
+                <p>
+                    TENDÊNCIA OBJETIVA DE VITÓRIA CONSAGRADORA DO ATUAL PREFEITO                </p>
+                <div class="continue">
+                                                            <div>0</div>
+                    <p><strong>Por Edir Veiga</strong> 29 de setembro, 2016 - 00h00</p>
+                    <a href="/institucional/leitura/ID/2638">Continue lendo</a>
+                </div>
+            </div>
+        </div>
+    </div>
+<ul id="NAV">
+            <li><a> &nbsp;</a></li>
+            <li><a> &nbsp;</a></li>
+            <li><a> &nbsp;</a></li>
+    </ul>
+<div class="clear"></div>                                                                <div class="meio">
+    <div class="left">
+        <div class="post">
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2367"> Sucessão de Reitor: Golpe em andamento na UFOPA</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>06 de novembro, 2013 - 08h58</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <div>
+	<img src="/upload/arq_arquivo/587-400.jpg" width="400" /></div>
+<p>
+	Parece brincadeira, mais tudo indica que um golpe caminha a passos largos no processo sucess&oacute;rio para a reitoria da UFOPA. Esta trama antidemocr&aacute;tica est&aacute; sendo perpetrada pela oposi&ccedil;&atilde;o nas elei&ccedil;&otilde;es que se avizinham para o dia 18 de novembro.</p>
+<p>
+	Este golpe come&ccedil;a se desenhar quando um jantar de ades&atilde;o &agrave; candidatura do prof. Aldo Queiroz est&aacute; amea&ccedil;ado de ser criminalizado perante a comiss&atilde;o eleitoral. Esta comiss&atilde;o eleitoral &eacute; majoritariamente controlada por simpatizantes da chapa de oposi&ccedil;&atilde;o aparelhista.</p>
+<p>
+	A ques&atilde;o &eacute; simples: ap&oacute;s o &nbsp;almo&ccedil;o de ades&atilde;o ao Candidato Aldo Queiroz foi constru&iacute;da uma vers&atilde;o fantasiosa de que este jantar significou um abuso de poder econ&ocirc;mico. Ap&oacute;s a den&uacute;ncia na m&iacute;dia virtual ( veja em anexo), imediatamente a chapa oposicionista &nbsp;entrou com um pedido de impugna&ccedil;&atilde;o da chpa do Prof. Aldo Queiroz, que &eacute; denominada: &quot;Orgulho de ser UFOPA&quot;.</p>
+<p>
+	Est&aacute; desenhado o iminente aparelhamento da comiss&atilde;o eleitoral pela chapa dos aparelhistas partid&aacute;rios que querem polarizar as elei&ccedil;&otilde;es acad&ecirc;micas no jarg&atilde;o dicot&ocirc;mico-partid&aacute;rio do tipo: direita versus esquerda, &nbsp;liberal versus social, corruptos versus honestos, e assim por diante.</p>
+<p>
+	Cabe &agrave; comiss&atilde;o eleitoral demonstrar autonomia e altivez, abandonar suas prefer&ecirc;ncias individuais e zelar pelo regimento eleitoral. N&oacute;s estamos que em um Estado de Direito Democr&aacute;tico e certamente as instiui&ccedil;&otilde;es acad&ecirc;micas e jur&iacute;dicas repelir&atilde;o com firmeza qualquer tentativa de aparelhamento da comiss&atilde;o eleitoral.&nbsp;</p>
+<p>
+	Esta postura da oposi&ccedil;&atilde;o aparelhista promete jogar para baixo o n&iacute;vel da primeira elei&ccedil;&atilde;o direta para a reitoria da UFOPA, que s&oacute; tem acumulado resultados positivos nos &uacute;ltimos anos. Tenho convic&ccedil;&atilde;o que a comunidade acad&ecirc;mica da UFOPA saber&aacute; repelir com firmeza &nbsp;este golpe que tenta se desenhar. Veja aqui o ensaio golpista.</p>
+<p>
+	<a href="http://www.blogquartopoder.com.br/2013/11/suposto-crime-eleitoral-na-eleicao-da.html">http://www.blogquartopoder.com.br/2013/11/suposto-crime-eleitoral-na-eleicao-da.html</a></p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2367]" href="/upload/arq_arquivo/587-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/587-60.jpg" width="90" height="60" style="margin-left:-15px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(2) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2367">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2367"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2367" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2367" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2367"/>
+        <input type="hidden" name="ID_PAGINA" value="2367"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>Juliana Galvão  (06 de novembro, 2013 - 19h33)</h2>
+            </div>
+            <p>
+                Não podemos duvidar de nada dessa aliança entre PT e PSOL na comissão eleitoral da UFOPA. É lamentável ver a que ponto os então pesquisadores e professores que compõem a chapa e oposição chegaram.             </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Jota Ninos (15 de novembro, 2013 - 14h41)</h2>
+            </div>
+            <p>
+                Lindo dizer que há aparelhamento na Comissão Eleitoral. E o aparelhamento da Ufopa pelo PSDB, meu caro Edir Veiga? E as manobras com a distribuição de bolsas para os alunos do Parfor? Você não vive a realidade aqui e sua análise se contamina pela raiva que tem do PT. Eu também deixei o partido como você, com problemas com a direção local, mas nunca votaria em Aldo Queiroz, pelo que conhecemos dele enquanto passou 12 anos comandado o campus da UFPA. Escrevo acreditando em seu espírito democrático para liberar meu comentário. Abraços.             </p>
+        </div>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>06</div>
+            <div>nov</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=Sucessão+de+Reitor:+Golpe+em+andamento+na+UFOPA&lang=&url=http%3A%2F%2Fmigre.me%2FgyUAC'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=Sucess%C3%A3o+de+Reitor%3A+Golpe+em+andamento+na+UFOPA&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2FgyUAC&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2365"> GREVE NA SEDUC: O MASSACRE DO GOVERNO JATENE.</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>03 de novembro, 2013 - 04h11</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <div>
+	<img src="/upload/arq_arquivo/586-400.jpg" width="400" /></div>
+<p>
+	Inverteu-se o papel da m&iacute;dia na greve estadual dos professores da SEDUC. Normalmente&nbsp; o movimento grevista ficava sitiado pela imprensa conservadora, que geralmente &nbsp;se posicionava ao lado de seu patrono, o governo estadual.</p>
+<p>
+	Nesta greve comandada pelo SINTEPP &nbsp;assisto pela primeira vez em trinta anos o apoio maci&ccedil;o de uma rede de r&aacute;dio, jornal e TV, ou seja o grupo RBA e, ao mesmo tempo, todos os demais grupos midi&aacute;ticos, como RECORD, LIBERAL E SBT, s&atilde;o premidos pela opini&atilde;o p&uacute;blica favor&aacute;vel&nbsp; &agrave; greve, e passam &nbsp;a noticiar no cotidiano a vers&atilde;o do comando de greve. Dir&iacute;amos que: de cada dez entrevistas &nbsp;sobre o movimento, oito s&atilde;o vozes do comando de greve ou favor&aacute;vel a este &nbsp;e duas &nbsp;vozes repassam a vers&atilde;o do governo. O governo para se comunicar tem de pagar notas informativas. Em s&iacute;ntese: um massacre midi&aacute;tico.</p>
+<p>
+	Para o comando de greve isto &eacute; &oacute;timo, afinal, todos aqueles que fazem movimento reivindicat&oacute;rio sonham em ter o apoio da maioria da popula&ccedil;&atilde;o e este inesperado apoio da grande m&iacute;dia, sem d&uacute;vida, ajuda muito na busca dos objetivos. Por&eacute;m chamo a aten&ccedil;&atilde;o do comando de greve: aproveitem o momento, fechem o acordo e somem vit&oacute;rias, ou, uma vit&oacute;ria em curso pode entrar em colapso.</p>
+<p>
+	Por que disse que &eacute; um apoio inesperado da maioria da m&iacute;dia paraense?&nbsp; Porque est&atilde;o iniciando o embate da sucess&atilde;o governamental no Par&aacute; e, as elites governantes e n&atilde;o governantes come&ccedil;am&nbsp; a realizar uma batalha pela opini&atilde;o p&uacute;blica. Creio que o comando de greve age com sabedoria em saber utilizar a conjuntura favor&aacute;vel &agrave; obten&ccedil;&atilde;o das reivindica&ccedil;&otilde;es, mas, por&eacute;m, todavia, &nbsp;deve avaliar com precis&atilde;o o momento de consolidar as vit&oacute;rias em curso. Lembram da t&aacute;tica do &nbsp;papudinho? &nbsp;que deixou o SINTEPP 90 dias em greve, sequer recebeu o comando de greve e matou a greve por inani&ccedil;&atilde;o? &nbsp;Portanto, &nbsp;cuidado com o apetite voraz, que chega a parecer que est&aacute; tripudiando do governo, que parece est&aacute; prostrado, politicamente neste momento.</p>
+<p>
+	Nesta an&aacute;lise, percebo que o comando de greve surfa numa tsunami midi&aacute;tica. N&atilde;o vejo intelectuais e nem pol&iacute;ticos debatendo a justeza da reivindica&ccedil;&atilde;o dos professores, mas tamb&eacute;m os limites do caixa do governo. Creio que o governo deve abrir o caixa &agrave; sociedade e demonstrar os limites para o atendimento de 100% daquilo que os grevistas exigem.</p>
+<p>
+	N&oacute;s sabemos que o papel do Estado, vai muito al&eacute;m de manter os servi&ccedil;os b&aacute;sicos da popula&ccedil;&atilde;o como: sa&uacute;de, educa&ccedil;&atilde;o, saneamento, seguran&ccedil;a e assist&ecirc;ncia social. Cabe ao estado e ao seu operador, o governo, &nbsp;&nbsp;viabilizar infraestruturas capazes de gerar emprego e renda para produzir o equil&iacute;brio e a ordem social, na capital e no interior do estado. Da&iacute; a necessidade que tem o governo de abrir este debate com a sociedade, abrir o caixa no limite dos gastos constitucionais com pessoal.</p>
+<p>
+	Parece que o jogo do poder &eacute; sempre irracional. A oposi&ccedil;&atilde;o acaba criando armadilhas indissol&uacute;veis para o caixa do governo. Amanh&atilde;, quando a elite n&atilde;o governante chegar ao poder executivo, encontrar&aacute; um estado ingovern&aacute;vel. &Eacute; s&oacute; olharmos para o estado do Rio Grande do Sul, onde o governo est&aacute; engessado, porque aquele estado jamais compatibilizou a rela&ccedil;&atilde;o entre &nbsp;&nbsp;recursos para investimento e gastos com pessoal e custeios.</p>
+<p>
+	Creio que na greve dos professores em curso, o sindicato joga xadrez e o governo joga dama. Creio que os governos precisam deixar de serem amadores nas estrat&eacute;gias pol&iacute;ticas, abandonem a empiria e apostem na ci&ecirc;ncia. Nesta batalha, os trabalhadores da educa&ccedil;&atilde;o est&atilde;o dando um banho, apoiados pela elite n&atilde;o governante e midi&aacute;tica.&nbsp;</p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2365]" href="/upload/arq_arquivo/586-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/586-60.jpg" width="81" height="60" style="margin-left:-10.5px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(2) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2365">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2365"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2365" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2365" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2365"/>
+        <input type="hidden" name="ID_PAGINA" value="2365"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>Moisés Ferreira Pinheiro (08 de novembro, 2013 - 07h38)</h2>
+            </div>
+            <p>
+                O massacre aludido é merecido. Esse Governo peca por não dialogar com os diversos segmentos que reinvidicam o que acham justo. Se o Governo não pode de fato pagar o que pleiteiam, que mostre claramente os dados reais e verídicos que corroborem o que afirma!!!             </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Paulo Humberto dos Santos (15 de janeiro, 2014 - 19h15)</h2>
+            </div>
+            <p>
+                Caro sr. Edir, o responsável pelas greves é o governo federal, sim ou não? Emissão de dinheiro pela Casa da Moeda, para fazer face ao excesso de gastos e desperdício do dinheiro publico, que gera a inflação. Governo estadual não possui esse meio e não pode passar cheque sem fundos, também precisa observar a lei de responsabilidade fiscal            </p>
+        </div>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>03</div>
+            <div>nov</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=GREVE+NA+SEDUC:+O+MASSACRE+DO+GOVERNO+JATENE.&lang=&url=http%3A%2F%2Fmigre.me%2FgC3sh'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=GREVE+NA+SEDUC%3A+O+MASSACRE+DO+GOVERNO+JATENE.&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2FgC3sh&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2364"> 2014: o que os números indicam?</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>28 de outubro, 2013 - 19h33</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <div>
+	<img src="/upload/arq_arquivo/585-400.jpg" width="400" /></div>
+<p>
+	Publiquei a primeira enquete sobre as inten&ccedil;&otilde;es de votos para as elei&ccedil;&otilde;es do ano vindouro. Tracei v&aacute;rios cen&aacute;rios, tentando antecipar tend&ecirc;ncias a partir da emerg&ecirc;ncia de nomes tendo os partidos como seus pontos de partida.</p>
+<p>
+	A pesquisa evidenciou que o PMDB volta a ser&nbsp; uma das duas for&ccedil;as centrais da pol&iacute;tica paraense, desde as elei&ccedil;&otilde;es de 1998, quando J&aacute;der polarizou a disputa com Almir Gabriel. O PT passa, a partir desta elei&ccedil;&atilde;o a ser coadjutor na pol&iacute;tica paraense.</p>
+<p>
+	Como o centro da pol&iacute;tica petista &eacute; a reelei&ccedil;&atilde;o da presidente Dilma, os eleitores &agrave; esquerda dever&atilde;o ter como &uacute;nica op&ccedil;&atilde;o de primeiro turno o PSOL, que poder&aacute; crescer bastante caso venha a apresentar um nome competitivo.</p>
+<p>
+	Esta sondagem das inten&ccedil;&otilde;es de votos deu um choque de realidade nos arraiais tucanos, em especial no pal&aacute;cio dos despachos, que dever&aacute; vestir, a partir de agora, a sand&aacute;lia da humildade, se quiser unificar o PSDB e construir uma ampla coaliz&atilde;o partid&aacute;ria. O entourage do governador parece que vinha construindo cen&aacute;rios dourados perante o chefe do executivo. Estes n&atilde;o devem ter ficado nada satisfeito com minha enquete estadual.</p>
+<p>
+	Para o senado ficou claro de que a disputa est&aacute; em aberto. M&aacute;rio Couto e Sidney Rosas devem dividir as for&ccedil;as e o or&ccedil;amento tucano. J&aacute; PMDB e PT t&ecirc;m todas as possibilidades de virem a eleger Paulo rocha, a partir do interior do estado. Jefferson Lima deve ter boa vota&ccedil;&atilde;o na regi&atilde;o metropolitana e Dudu deve vir mesmo para a disputa proporcional, a n&atilde;o ser que o planalto decida ao contr&aacute;rio e resolva lan&ccedil;a-lo ao governo, pelo PTB, &nbsp;para dividir ainda mais a base de voto na regi&atilde;o metropolitana.</p>
+<p>
+	N&atilde;o tenho nenhuma d&uacute;vida, caso a oposi&ccedil;&atilde;o ao pal&aacute;cio dos despachos venha a rachar os votos na regi&atilde;o metropolitana, dificilmente o PSDB e sua coaliz&atilde;o conduzir&atilde;o Sim&atilde;o Jatene para um terceiro mandato.</p>
+<p>
+	Mas como eu sempre digo e repito, um governador que concorre a reelei&ccedil;&atilde;o &eacute; sempre um osso duro de roer. Estas elei&ccedil;&otilde;es dever&atilde;o ser a mais sectarizada, &nbsp;desde a elei&ccedil;&atilde;o de 1990 que relegeu J&aacute;der em disputa com Sahid Xerfan. O n&iacute;vel da campanha poder&aacute; atingir os apartamentos das minhocas.</p>
+<p>
+	&nbsp;</p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2364]" href="/upload/arq_arquivo/585-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/585-60.jpg" width="122" height="60" style="margin-left:-31px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(4) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2364">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2364"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2364" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2364" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2364"/>
+        <input type="hidden" name="ID_PAGINA" value="2364"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>Tato Ferreira (28 de outubro, 2013 - 20h09)</h2>
+            </div>
+            <p>
+                Edir,
+Acho bom ressaltar que a sondagem não teve o rigor de uma pesquisa eleitoral, com o controle científico de variáveis importantes. Não podemos, então, fazer análises mais profundas através dela.
+Além disso, acho que faltou especificar quais municípios foram sondados, pois isso faz diferença.            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>MILTON BARRETO (29 de outubro, 2013 - 04h01)</h2>
+            </div>
+            <p>
+                - Eu como eleitor do Dudú... desconhecia sua candidatura... no mais... faz sentido...boa analise...!!! continuarei acompanhando...
+            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Moisés Ferreira Pinheiro (29 de outubro, 2013 - 09h51)</h2>
+            </div>
+            <p>
+                Deveras, sua análise é provida de fundamentos sólidos e bem alicerçados. Agora, no que tange ao fato de Dudu ser lançado pelo Planalto à cadeira do Palácio dos Despachos, acho muito remota a possibilidade, posto que parece óbvio que o candidato ungido por Lula e Dilma é mesmo Helder Barbalho. Assim, se o mesmo escolher um Vice bom de voto e fazer uma ampla coalizão, o cavalo está selado e ...            </p>
+        </div>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>28</div>
+            <div>out</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=2014:+o+que+os+números+indicam?&lang=&url=http%3A%2F%2Fmigre.me%2FgC3KN'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=2014%3A+o+que+os+n%C3%BAmeros+indicam%3F&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2FgC3KN&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2362"> UFOPA: eu e minha velha discordância com o PT</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>25 de outubro, 2013 - 11h05</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <div>
+	<img src="/upload/arq_arquivo/584-400.jpg" width="400" /></div>
+<p>
+	Passei 20 anos no PT. Sa&iacute; em 2002 para evitar quebra da disciplina partid&aacute;ria em virtude de estar concluindo o doutorado em ci&ecirc;ncia pol&iacute;tica. Eu sabia que meu posicionamento p&uacute;blico desagradaria o partido. Mas mantive bons amigos dentre os petistas, principalmente entre as correntes &nbsp;n&atilde;o marxistas.</p>
+<p>
+	As grandes pol&ecirc;micas e tristezas que vivi dentro do PT, deram-se em virtude das elei&ccedil;&otilde;es para reitor da UFPA. As correntes e personalidades petistas, desprovidas de nomes reconhecidos academicamente, insistiam para que o PT declarasse apoio para um candidato. Eu discordava vigorosamente desta concep&ccedil;&atilde;o distorcida da rela&ccedil;&atilde;o partido academia.</p>
+<p>
+	Neste debate, tive a solidariedade do&nbsp; grupo do deputado Ganzer, que sempre manteve uma posi&ccedil;&atilde;o&nbsp; anti-aparelhista da rela&ccedil;&atilde;o partido academia. Enfrentamos pesados debates e elei&ccedil;&otilde;es sectarizadas. As elei&ccedil;&otilde;es de 1993, 1997, &nbsp;registram os momentos mais agudos destes conflitos. Felizmente a maioria da academia resistiu aos investimentos de grupos petistas sedentos pelo aparelhamento da UFPA. Hoje a UFPA n&atilde;o corre mais o risco de vir a ser capturada por militantes partid&aacute;rios.</p>
+<p>
+	Foram nestes epis&oacute;dios que grupos petistas tentaram sujar minha imagem em torno de uso de di&aacute;rias em viagem internacional. Cheguei a enfrentar comiss&atilde;o de &eacute;tica no PT e o Minist&eacute;rio P&uacute;blico, denunciado que fui, por petistas enraivecidos pelas derrotas eleitorais consecutivas. Tudo foi superado e ainda hoje sou uma pessoa sem condena&ccedil;&atilde;o de qualquer ordem.</p>
+<p>
+	Pois bem, agora vejo este mesmo filme se repetindo na primeira elei&ccedil;&atilde;o direta para a rec&eacute;m criada Universidade Federal do Oeste do Par&aacute;-UFOPA. Novamente, &nbsp;os dirigentes petistas do oeste do Par&aacute;, apresentam uma chapa comandada por uma not&oacute;ria militante e dirigente hist&oacute;rica do PT, que tem uma vasta ficha de constru&ccedil;&atilde;o partid&aacute;ria, mas que est&aacute; longe de ser uma&nbsp; refer&ecirc;ncia&nbsp; em gest&atilde;o acad&ecirc;mica no Par&aacute;.</p>
+<p>
+	N&atilde;o sei&nbsp; se a comunidade acad&ecirc;mica do baixo amazonas ter&aacute; clareza de perceber o que est&aacute; em disputa neste momento na UFOPA. Est&aacute; em jogo o futuro da universidade, que hoje conta com uma equipe de acad&ecirc;micos comandados pelo reitor pr&oacute;-tempore Seixas Louren&ccedil;o que conseguiu em 4 anos produzir o mais extraordin&aacute;rio servi&ccedil;o de implanta&ccedil;&atilde;o universit&aacute;ria que se tem conhecimento dentre as universidades rec&eacute;m criadas no brasil.</p>
+<p>
+	S&atilde;o doutores de todos os cantos do pa&iacute;s que est&atilde;o implantando um fant&aacute;stico trabalho em pesquisa, ensino e extens&atilde;o. Estes acad&ecirc;micos est&atilde;o no baixo amazonas acreditando e apostando no projeto que lhes foi apresentado pelo atual reitor. Qualquer mudan&ccedil;a de rumos, em torno&nbsp; dos comandantes acad&ecirc;micos da UFOPA trar&aacute; enormes incertezas para estes cientistas, principalmente se uma equipe, comandada por uma l&oacute;gica partid&aacute;ria, vir a assumir a UFOPA. A debandada &nbsp;p&oacute;s eleitoral &nbsp;destes cientistas n&atilde;o seria um cen&aacute;rio absurdo.</p>
+<p>
+	<strong>Que a academia ven&ccedil;a. Mais uma vez. &Eacute; por isso que eu tor&ccedil;o.</strong></p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2362]" href="/upload/arq_arquivo/584-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/584-60.jpg" width="87" height="60" style="margin-left:-13.5px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(1) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2362">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2362"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2362" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2362" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2362"/>
+        <input type="hidden" name="ID_PAGINA" value="2362"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>Edson Akira Asano (26 de outubro, 2013 - 16h28)</h2>
+            </div>
+            <p>
+                Estimado professor Edir Veiga, sou professor da UFOPA e penso que não há o que temer pois a academia já venceu, pois teremos eleições para Reitor da Universidade Federal do Oeste do Pará, numa clara e ampla demonstração de respeito aos princípios da democracia.             </p>
+        </div>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>25</div>
+            <div>out</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=UFOPA:+eu+e+minha+velha+discordância+com+o+PT&lang=&url=http%3A%2F%2Fmigre.me%2Fgrvmd'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=UFOPA%3A+eu+e+minha+velha+discord%C3%A2ncia+com+o+PT&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2Fgrvmd&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2355"> Pará 2014: sai primeira sondagem eleitoral</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>20 de outubro, 2013 - 17h10</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <p align="center">
+	&nbsp;</p>
+<p>
+	Algumas observa&ccedil;&otilde;es precisam ser feitas:</p>
+<p>
+	1- Inten&ccedil;&atilde;o de voto espont&acirc;nea, neste momento, reflete mais a notoriedade das &nbsp;personalidades pol&iacute;ticas.</p>
+<p>
+	2-As sondagens refletem o retrato das inten&ccedil;&otilde;es de votos do momento da coleta dos dados.</p>
+<p>
+	3-Partidos, entidades ou pol&iacute;ticos poder&atilde;o ter acesso ao relat&oacute;rio detalhado. &Eacute; s&oacute; ligar para 8702-9798 &nbsp;ou 81181824 - &nbsp;ou 84081405 (vivo).</p>
+<p>
+	<strong>Enquete de inten&ccedil;&atilde;o de voto para elei&ccedil;&otilde;es de 2014 - Par&aacute;*</strong></p>
+<p>
+	<strong>IVEIGA: Consultoria e Pesquisa</strong></p>
+<p>
+	<strong>Per&iacute;odo de coleta: 14 a 20 de outubro de 2013</strong></p>
+<p>
+	<strong>Amostra: 400 entrevistas</strong></p>
+<p>
+	<strong>Margem de erro: Margem de erro de 5% e Intervalo de confian&ccedil;a de 95%</strong></p>
+<p>
+	<strong>Metodologia: Interceptor Aleat&oacute;rio</strong></p>
+<p>
+	<strong>Locais: 6 mesorregi&otilde;es do Estado do Par&aacute; ( Baixo Amaz&ocirc;nia, Maraj&oacute;, Metropolitana, Nordeste Paraense, Sudeste Paraense, Sudoeste Paraense)</strong></p>
+<p>
+	&nbsp;</p>
+<table border="1" cellpadding="0" cellspacing="0" width="584">
+	<tbody>
+		<tr>
+			<td colspan="6" style="width:583px;">
+				<p align="center" style="margin-left:3.0pt;">
+					<strong>1. Em quem voc&ecirc; votaria nas elei&ccedil;&otilde;es de 2014 para Governador do Par&aacute; (Espont&acirc;neo)</strong></p>
+			</td>
+		</tr>
+		<tr>
+			<td colspan="2" style="width:161px;">
+				<p align="center">
+					&nbsp;</p>
+			</td>
+			<td style="width:88px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Frequ&ecirc;ncia</p>
+			</td>
+			<td style="width:88px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Percentual</p>
+			</td>
+			<td style="width:92px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Percentual</p>
+			</td>
+			<td style="width:153px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Percentual Acumulado</p>
+			</td>
+		</tr>
+		<tr>
+			<td rowspan="11" style="width:17px;">
+				<p style="margin-left:3.0pt;">
+					&nbsp;</p>
+			</td>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Jatene</p>
+			</td>
+			<td style="width:88px;">
+				<p align="center" style="margin-left:3.0pt;">
+					109</p>
+			</td>
+			<td style="width:88px;">
+				<p align="center" style="margin-left:3.0pt;">
+					27.3%</p>
+			</td>
+			<td style="width:92px;">
+				<p align="center" style="margin-left:3.0pt;">
+					27.3%</p>
+			</td>
+			<td style="width:153px;">
+				<p align="center" style="margin-left:3.0pt;">
+					27.3%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Jader Barbalho</p>
+			</td>
+			<td style="width:88px;">
+				<p align="center" style="margin-left:3.0pt;">
+					95</p>
+			</td>
+			<td style="width:88px;">
+				<p align="center" style="margin-left:3.0pt;">
+					23.8%</p>
+			</td>
+			<td style="width:92px;">
+				<p align="center" style="margin-left:3.0pt;">
+					23.8%</p>
+			</td>
+			<td style="width:153px;">
+				<p align="center" style="margin-left:3.0pt;">
+					51.0%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Helder Barbalho</p>
+			</td>
+			<td style="width:88px;">
+				<p align="center" style="margin-left:3.0pt;">
+					19</p>
+			</td>
+			<td style="width:88px;">
+				<p align="center" style="margin-left:3.0pt;">
+					4.8%</p>
+			</td>
+			<td style="width:92px;">
+				<p align="center" style="margin-left:3.0pt;">
+					4.8%</p>
+			</td>
+			<td style="width:153px;">
+				<p align="center" style="margin-left:3.0pt;">
+					55.8%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Edimilson</p>
+			</td>
+			<td style="width:88px;">
+				<p align="center" style="margin-left:3.0pt;">
+					17</p>
+			</td>
+			<td style="width:88px;">
+				<p align="center" style="margin-left:3.0pt;">
+					4.3%</p>
+			</td>
+			<td style="width:92px;">
+				<p align="center" style="margin-left:3.0pt;">
+					4.3%</p>
+			</td>
+			<td style="width:153px;">
+				<p align="center" style="margin-left:3.0pt;">
+					60.0%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Marinor Brito</p>
+			</td>
+			<td style="width:88px;">
+				<p align="center" style="margin-left:3.0pt;">
+					11</p>
+			</td>
+			<td style="width:88px;">
+				<p align="center" style="margin-left:3.0pt;">
+					2.8%</p>
+			</td>
+			<td style="width:92px;">
+				<p align="center" style="margin-left:3.0pt;">
+					2.8%</p>
+			</td>
+			<td style="width:153px;">
+				<p align="center" style="margin-left:3.0pt;">
+					62.8%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Jefferson Lima</p>
+			</td>
+			<td style="width:88px;">
+				<p align="center" style="margin-left:3.0pt;">
+					19</p>
+			</td>
+			<td style="width:88px;">
+				<p align="center" style="margin-left:3.0pt;">
+					4.8%</p>
+			</td>
+			<td style="width:92px;">
+				<p align="center" style="margin-left:3.0pt;">
+					4.8%</p>
+			</td>
+			<td style="width:153px;">
+				<p align="center" style="margin-left:3.0pt;">
+					67.5%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Araceli</p>
+			</td>
+			<td style="width:88px;">
+				<p align="center" style="margin-left:3.0pt;">
+					3</p>
+			</td>
+			<td style="width:88px;">
+				<p align="center" style="margin-left:3.0pt;">
+					0.8%</p>
+			</td>
+			<td style="width:92px;">
+				<p align="center" style="margin-left:3.0pt;">
+					0.8%</p>
+			</td>
+			<td style="width:153px;">
+				<p align="center" style="margin-left:3.0pt;">
+					68.3%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Ana Julia</p>
+			</td>
+			<td style="width:88px;">
+				<p align="center" style="margin-left:3.0pt;">
+					9</p>
+			</td>
+			<td style="width:88px;">
+				<p align="center" style="margin-left:3.0pt;">
+					2.3%</p>
+			</td>
+			<td style="width:92px;">
+				<p align="center" style="margin-left:3.0pt;">
+					2.3%</p>
+			</td>
+			<td style="width:153px;">
+				<p align="center" style="margin-left:3.0pt;">
+					70.5%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Hildegardo Nunes</p>
+			</td>
+			<td style="width:88px;">
+				<p align="center" style="margin-left:3.0pt;">
+					1</p>
+			</td>
+			<td style="width:88px;">
+				<p align="center" style="margin-left:3.0pt;">
+					0.3%</p>
+			</td>
+			<td style="width:92px;">
+				<p align="center" style="margin-left:3.0pt;">
+					0.3%</p>
+			</td>
+			<td style="width:153px;">
+				<p align="center" style="margin-left:3.0pt;">
+					70.8%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					N&atilde;o Sabe/N&atilde;o Opinou</p>
+			</td>
+			<td style="width:88px;">
+				<p align="center" style="margin-left:3.0pt;">
+					117</p>
+			</td>
+			<td style="width:88px;">
+				<p align="center" style="margin-left:3.0pt;">
+					29.3%</p>
+			</td>
+			<td style="width:92px;">
+				<p align="center" style="margin-left:3.0pt;">
+					29.3%</p>
+			</td>
+			<td style="width:153px;">
+				<p align="center" style="margin-left:3.0pt;">
+					100.0%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Total</p>
+			</td>
+			<td style="width:88px;">
+				<p align="center" style="margin-left:3.0pt;">
+					400</p>
+			</td>
+			<td style="width:88px;">
+				<p align="center" style="margin-left:3.0pt;">
+					100.0%</p>
+			</td>
+			<td style="width:92px;">
+				<p align="center" style="margin-left:3.0pt;">
+					100.0%</p>
+			</td>
+			<td style="width:153px;">
+				<p align="center">
+					&nbsp;</p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+<p>
+	Fonte: Instituto I Veiga. Enquete de inten&ccedil;&atilde;o de voto, n&atilde;o se trata de pesquisa eleitoral, descrita no art. 33 da Lei n&deg; <em>9.504/97, </em>mas de &nbsp;levantamento de opini&otilde;es.</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<table border="1" cellpadding="0" cellspacing="0" width="584">
+	<tbody>
+		<tr>
+			<td colspan="6" style="width:583px;">
+				<p align="center" style="margin-left:3.0pt;">
+					<strong>2. Em quem voc&ecirc; votaria nas elei&ccedil;&otilde;es de 2014 para Governador do Par&aacute; (Estimulada 1)</strong></p>
+			</td>
+		</tr>
+		<tr>
+			<td colspan="2" style="width:161px;">
+				<p align="center">
+					&nbsp;</p>
+			</td>
+			<td style="width:91px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Frequ&ecirc;ncia</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Percentual</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Percentual</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Percentual Acumulado</p>
+			</td>
+		</tr>
+		<tr>
+			<td rowspan="7" style="width:17px;">
+				<p style="margin-left:3.0pt;">
+					&nbsp;</p>
+			</td>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Jatene</p>
+			</td>
+			<td style="width:91px;">
+				<p align="center" style="margin-left:3.0pt;">
+					125</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					31.3%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					31.3%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					31.3%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Helder Barbalho</p>
+			</td>
+			<td style="width:91px;">
+				<p align="center" style="margin-left:3.0pt;">
+					142</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					35.5%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					35.5%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					66.8%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Duciomar Costa</p>
+			</td>
+			<td style="width:91px;">
+				<p align="center" style="margin-left:3.0pt;">
+					5</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					1.3%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					1.3%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					68.0%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Jefferson Lima</p>
+			</td>
+			<td style="width:91px;">
+				<p align="center" style="margin-left:3.0pt;">
+					42</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					10.5%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					10.5%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					78.5%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Branco/Nulo</p>
+			</td>
+			<td style="width:91px;">
+				<p align="center" style="margin-left:3.0pt;">
+					21</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					5.3%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					5.3%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					83.8%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					N&atilde;o Sabe/N&atilde;o Opinou</p>
+			</td>
+			<td style="width:91px;">
+				<p align="center" style="margin-left:3.0pt;">
+					65</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					16.3%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					16.3%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					100.0%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:144px;">
+				<p style="margin-left:3.0pt;">
+					Total</p>
+			</td>
+			<td style="width:91px;">
+				<p align="center" style="margin-left:3.0pt;">
+					400</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					100.0%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					100.0%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center">
+					&nbsp;</p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+<p>
+	Fonte: Instituto I Veiga. Enquete de inten&ccedil;&atilde;o de voto, n&atilde;o se trata de pesquisa eleitoral, descrita no art. 33 da Lei n&deg; <em>9.504/97, </em>mas de &nbsp;levantamento de opini&otilde;es.</p>
+<p>
+	&nbsp;</p>
+<table border="1" cellpadding="0" cellspacing="0" width="584">
+	<tbody>
+		<tr>
+			<td colspan="6" style="width:583px;">
+				<p align="center" style="margin-left:3.0pt;">
+					<strong>3. Em quem voc&ecirc; votaria nas elei&ccedil;&otilde;es de 2014 para Governador do Par&aacute; (Estimulada 2)</strong></p>
+			</td>
+		</tr>
+		<tr>
+			<td colspan="2" style="width:167px;">
+				<p align="center">
+					&nbsp;</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Frequ&ecirc;ncia</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Percentual</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Percentual</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Percentual Acumulado</p>
+			</td>
+		</tr>
+		<tr>
+			<td rowspan="9" style="width:17px;">
+				<p style="margin-left:3.0pt;">
+					&nbsp;</p>
+			</td>
+			<td style="width:151px;">
+				<p style="margin-left:3.0pt;">
+					Jatene</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					121</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					30.3%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					30.3%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					30.3%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:151px;">
+				<p style="margin-left:3.0pt;">
+					Jader Barbalho</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					150</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					37.5%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					37.5%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					67.8%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:151px;">
+				<p style="margin-left:3.0pt;">
+					Araceli</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					2</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					0.5%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					0.5%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					68.3%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:151px;">
+				<p style="margin-left:3.0pt;">
+					Duciomar Costa</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					7</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					1.8%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					1.8%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					70.0%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:151px;">
+				<p style="margin-left:3.0pt;">
+					Jo&atilde;o Bernardes</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					1</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					0.3%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					0.3%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					70.3%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:151px;">
+				<p style="margin-left:3.0pt;">
+					Jefferson Lima</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					46</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					11.5%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					11.5%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					81.8%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:151px;">
+				<p style="margin-left:3.0pt;">
+					Branco/Nulo</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					18</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					4.5%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					4.5%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					86.3%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:151px;">
+				<p style="margin-left:3.0pt;">
+					N&atilde;o Sabe/N&atilde;o Opinou</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					55</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					13.8%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					13.8%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					100.0%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:151px;">
+				<p style="margin-left:3.0pt;">
+					Total</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					400</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					100.0%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					100.0%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center">
+					&nbsp;</p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+<p>
+	Fonte: Instituto I Veiga. Enquete de inten&ccedil;&atilde;o de voto, n&atilde;o se trata de pesquisa eleitoral, descrita no art. 33 da Lei n&deg; <em>9.504/97, </em>mas de &nbsp;levantamento de opini&otilde;es.</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<table border="1" cellpadding="0" cellspacing="0" width="584">
+	<tbody>
+		<tr>
+			<td colspan="6" style="width:583px;">
+				<p align="center" style="margin-left:3.0pt;">
+					<strong>4. Em caso de um segundo turno entre Jatene e Helder, em quem voc&ecirc; votaria? (estimulada 1)</strong></p>
+			</td>
+		</tr>
+		<tr>
+			<td colspan="2" style="width:167px;">
+				<p align="center">
+					&nbsp;</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Frequ&ecirc;ncia</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Percentual</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Percentual</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Percentual Acumulado</p>
+			</td>
+		</tr>
+		<tr>
+			<td rowspan="5" style="width:17px;">
+				<p style="margin-left:3.0pt;">
+					&nbsp;</p>
+			</td>
+			<td style="width:151px;">
+				<p style="margin-left:3.0pt;">
+					Jatene</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					152</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					38.0%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					38.0%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					38.0%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:151px;">
+				<p style="margin-left:3.0pt;">
+					Helder Barbalho</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					168</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					42.0%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					42.0%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					80.0%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:151px;">
+				<p style="margin-left:3.0pt;">
+					Branco/Nulo</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					52</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					13.0%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					13.0%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					93.0%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:151px;">
+				<p style="margin-left:3.0pt;">
+					N&atilde;o sabe/N&atilde;o opinou</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					28</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					7.0%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					7.0%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					100.05</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:151px;">
+				<p style="margin-left:3.0pt;">
+					Total</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					400</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					100.0%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					100.0%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center">
+					&nbsp;</p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+<p>
+	Fonte: Instituto I Veiga. Enquete de inten&ccedil;&atilde;o de voto, n&atilde;o se trata de pesquisa eleitoral, descrita no art. 33 da Lei n&deg; <em>9.504/97, </em>mas de levantamento de opini&otilde;es.</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<table border="1" cellpadding="0" cellspacing="0" width="584">
+	<tbody>
+		<tr>
+			<td colspan="6" style="width:583px;">
+				<p align="center" style="margin-left:3.0pt;">
+					<strong>5. Em caso de um segundo turno entre Jatene e Jader, em quem voc&ecirc; votaria? (estimulada 1)</strong></p>
+			</td>
+		</tr>
+		<tr>
+			<td colspan="2" style="width:167px;">
+				<p align="center">
+					&nbsp;</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Frequ&ecirc;ncia</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Percentual</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Percentual</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Percentual Acumulado</p>
+			</td>
+		</tr>
+		<tr>
+			<td rowspan="5" style="width:17px;">
+				<p style="margin-left:3.0pt;">
+					&nbsp;</p>
+			</td>
+			<td style="width:151px;">
+				<p style="margin-left:3.0pt;">
+					Jatene</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					157</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					39.3%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					39.3%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					39.3%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:151px;">
+				<p style="margin-left:3.0pt;">
+					Jader Barbalho</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					164</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					41.0%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					41.0%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					80.3%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:151px;">
+				<p style="margin-left:3.0pt;">
+					Branco/Nulo</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					54</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					13.5%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					13.5%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					93.8%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:151px;">
+				<p style="margin-left:3.0pt;">
+					N&atilde;o sabe/N&atilde;o opinou</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					25</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					6.3%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					6.3%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					100.0%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:151px;">
+				<p style="margin-left:3.0pt;">
+					Total</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					400</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					100.0%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					100.0%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center">
+					&nbsp;</p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+<p>
+	Fonte: Instituto I Veiga. Enquete de inten&ccedil;&atilde;o de voto, n&atilde;o se trata de pesquisa eleitoral, descrita no art. 33 da Lei n&deg; <em>9.504/97, </em>mas de levantamento de opini&otilde;es.</p>
+<p>
+	&nbsp;</p>
+<table border="1" cellpadding="0" cellspacing="0" width="584">
+	<tbody>
+		<tr>
+			<td colspan="6" style="width:583px;">
+				<p align="center" style="margin-left:3.0pt;">
+					<strong>6. Em quem voc&ecirc; votaria nas elei&ccedil;&otilde;es de 2014 para Presidente do Brasil? (estimulado 1)</strong></p>
+			</td>
+		</tr>
+		<tr>
+			<td colspan="2" style="width:167px;">
+				<p align="center">
+					&nbsp;</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Frequ&ecirc;ncia</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Percentual</p>
+			</td>
+			<td style="width:92px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Percentual</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Percentual Acumulado</p>
+			</td>
+		</tr>
+		<tr>
+			<td rowspan="7" style="width:17px;">
+				<p style="margin-left:3.0pt;">
+					&nbsp;</p>
+			</td>
+			<td style="width:151px;">
+				<p style="margin-left:3.0pt;">
+					Dilma</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					143</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					35.8%</p>
+			</td>
+			<td style="width:92px;">
+				<p align="center" style="margin-left:3.0pt;">
+					35.8%</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					35.8%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:151px;">
+				<p style="margin-left:3.0pt;">
+					A&eacute;cio Neves</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					48</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					12.0%</p>
+			</td>
+			<td style="width:92px;">
+				<p align="center" style="margin-left:3.0pt;">
+					12.0%</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					47.8%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:151px;">
+				<p style="margin-left:3.0pt;">
+					Eduardo Campos</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					6</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					1.5%</p>
+			</td>
+			<td style="width:92px;">
+				<p align="center" style="margin-left:3.0pt;">
+					1.5%</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					49.3%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:151px;">
+				<p style="margin-left:3.0pt;">
+					Marina</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					155</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					38.8%</p>
+			</td>
+			<td style="width:92px;">
+				<p align="center" style="margin-left:3.0pt;">
+					38.8%</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					88.0%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:151px;">
+				<p style="margin-left:3.0pt;">
+					Outros</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					24</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					6.0%</p>
+			</td>
+			<td style="width:92px;">
+				<p align="center" style="margin-left:3.0pt;">
+					6.0%</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					94.0%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:151px;">
+				<p style="margin-left:3.0pt;">
+					N&atilde;o Sabe/N&atilde;o opinou</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					24</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					6.0%</p>
+			</td>
+			<td style="width:92px;">
+				<p align="center" style="margin-left:3.0pt;">
+					6.0%</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center" style="margin-left:3.0pt;">
+					100.0%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:151px;">
+				<p style="margin-left:3.0pt;">
+					Total</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					400</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					100.0%</p>
+			</td>
+			<td style="width:92px;">
+				<p align="center" style="margin-left:3.0pt;">
+					100.0%</p>
+			</td>
+			<td style="width:144px;">
+				<p align="center">
+					&nbsp;</p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+<p>
+	Fonte: Instituto I Veiga. Enquete de inten&ccedil;&atilde;o de voto, n&atilde;o se trata de pesquisa eleitoral, descrita no art. 33 da Lei n&deg; <em>9.504/97, </em>mas de levantamento de opini&otilde;es.</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<table border="1" cellpadding="0" cellspacing="0" width="584">
+	<tbody>
+		<tr>
+			<td colspan="6" style="width:583px;">
+				<p align="center" style="margin-left:3.0pt;">
+					<strong>7. Em quem voc&ecirc; votaria nas elei&ccedil;&otilde;es de 2014 para Presidente do Brasil? (estimulado 2)</strong></p>
+			</td>
+		</tr>
+		<tr>
+			<td colspan="2" style="width:159px;">
+				<p align="center">
+					&nbsp;</p>
+			</td>
+			<td style="width:103px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Frequ&ecirc;ncia</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Percentual</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Percentual</p>
+			</td>
+			<td style="width:141px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Percentual Acumulado</p>
+			</td>
+		</tr>
+		<tr>
+			<td rowspan="6" style="width:17px;">
+				<p style="margin-left:3.0pt;">
+					&nbsp;</p>
+			</td>
+			<td style="width:142px;">
+				<p style="margin-left:3.0pt;">
+					Dilma</p>
+			</td>
+			<td style="width:103px;">
+				<p align="center" style="margin-left:3.0pt;">
+					193</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					48.3%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					48.3%</p>
+			</td>
+			<td style="width:141px;">
+				<p align="center" style="margin-left:3.0pt;">
+					48.3%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:142px;">
+				<p style="margin-left:3.0pt;">
+					A&eacute;cio Neves</p>
+			</td>
+			<td style="width:103px;">
+				<p align="center" style="margin-left:3.0pt;">
+					96</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					24.0%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					24.0%</p>
+			</td>
+			<td style="width:141px;">
+				<p align="center" style="margin-left:3.0pt;">
+					72.3%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:142px;">
+				<p style="margin-left:3.0pt;">
+					Eduardo Campos</p>
+			</td>
+			<td style="width:103px;">
+				<p align="center" style="margin-left:3.0pt;">
+					8</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					2.0%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					2.0%</p>
+			</td>
+			<td style="width:141px;">
+				<p align="center" style="margin-left:3.0pt;">
+					74.3%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:142px;">
+				<p style="margin-left:3.0pt;">
+					Outros</p>
+			</td>
+			<td style="width:103px;">
+				<p align="center" style="margin-left:3.0pt;">
+					52</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					13.0%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					13.0%</p>
+			</td>
+			<td style="width:141px;">
+				<p align="center" style="margin-left:3.0pt;">
+					87.3%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:142px;">
+				<p style="margin-left:3.0pt;">
+					N&atilde;o Sabe/N&atilde;o opinou</p>
+			</td>
+			<td style="width:103px;">
+				<p align="center" style="margin-left:3.0pt;">
+					51</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					12.8%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					12.8%</p>
+			</td>
+			<td style="width:141px;">
+				<p align="center" style="margin-left:3.0pt;">
+					100.0%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:142px;">
+				<p style="margin-left:3.0pt;">
+					Total</p>
+			</td>
+			<td style="width:103px;">
+				<p align="center" style="margin-left:3.0pt;">
+					400</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					100.0%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					100.0%</p>
+			</td>
+			<td style="width:141px;">
+				<p align="center">
+					&nbsp;</p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+<p>
+	Fonte: Instituto I Veiga. Enquete de inten&ccedil;&atilde;o de voto, n&atilde;o se trata de pesquisa eleitoral, descrita no art. 33 da Lei n&deg; <em>9.504/97, </em>mas de levantamento de opini&otilde;es.</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<table border="1" cellpadding="0" cellspacing="0" width="593">
+	<tbody>
+		<tr>
+			<td colspan="6" style="width:593px;">
+				<p align="center" style="margin-left:3.0pt;">
+					<strong>8. Em 2014 teremos elei&ccedil;&otilde;es par uma vaga no Senado Federal, em quem voc&ecirc; votaria? (estimulado)</strong></p>
+			</td>
+		</tr>
+		<tr>
+			<td colspan="2" style="width:159px;">
+				<p align="center">
+					&nbsp;</p>
+			</td>
+			<td style="width:103px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Frequ&ecirc;ncia</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Percentual</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Percentual</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Percentual Acumulado</p>
+			</td>
+		</tr>
+		<tr>
+			<td rowspan="9" style="width:17px;">
+				<p style="margin-left:3.0pt;">
+					&nbsp;</p>
+			</td>
+			<td style="width:142px;">
+				<p style="margin-left:3.0pt;">
+					Sidney Rosa</p>
+			</td>
+			<td style="width:103px;">
+				<p align="center" style="margin-left:3.0pt;">
+					2</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					0.5%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					0.5%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					0.5%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:142px;">
+				<p style="margin-left:3.0pt;">
+					M&aacute;rio Couto</p>
+			</td>
+			<td style="width:103px;">
+				<p align="center" style="margin-left:3.0pt;">
+					98</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					24.5%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					24.5%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					25.0%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:142px;">
+				<p style="margin-left:3.0pt;">
+					Jefferson Lima</p>
+			</td>
+			<td style="width:103px;">
+				<p align="center" style="margin-left:3.0pt;">
+					60</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					15.0%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					15.0%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					40.0%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:142px;">
+				<p style="margin-left:3.0pt;">
+					Duciomar Costa</p>
+			</td>
+			<td style="width:103px;">
+				<p align="center" style="margin-left:3.0pt;">
+					27</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					6.8%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					6.8%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					46.8%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:142px;">
+				<p style="margin-left:3.0pt;">
+					Paulo Rocha</p>
+			</td>
+			<td style="width:103px;">
+				<p align="center" style="margin-left:3.0pt;">
+					23</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					5.8%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					5.8%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					52.5%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:142px;">
+				<p style="margin-left:3.0pt;">
+					Marinor Brito</p>
+			</td>
+			<td style="width:103px;">
+				<p align="center" style="margin-left:3.0pt;">
+					60</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					15.0%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					15.0%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					67.5%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:142px;">
+				<p style="margin-left:3.0pt;">
+					Outro</p>
+			</td>
+			<td style="width:103px;">
+				<p align="center" style="margin-left:3.0pt;">
+					30</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					7.5%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					7.5%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					75.0%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:142px;">
+				<p style="margin-left:3.0pt;">
+					N&atilde;o Sabe/N&atilde;o opinou</p>
+			</td>
+			<td style="width:103px;">
+				<p align="center" style="margin-left:3.0pt;">
+					100</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					25.0%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					25.0%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					100.0%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:142px;">
+				<p style="margin-left:3.0pt;">
+					Total</p>
+			</td>
+			<td style="width:103px;">
+				<p align="center" style="margin-left:3.0pt;">
+					400</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					100.0%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					100.0%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center">
+					&nbsp;</p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+<p>
+	Fonte: Instituto I Veiga. Enquete de inten&ccedil;&atilde;o de voto, n&atilde;o se trata de pesquisa eleitoral, descrita no art. 33 da Lei n&deg; <em>9.504/97, </em>mas de levantamento de opini&otilde;es.</p>
+<p>
+	&nbsp;</p>
+<table border="1" cellpadding="0" cellspacing="0" width="593">
+	<tbody>
+		<tr>
+			<td colspan="6" style="width:593px;">
+				<p align="center" style="margin-left:3.0pt;">
+					<strong>9. Como voc&ecirc; avalia o governador Jatene, at&eacute; o momento?</strong></p>
+			</td>
+		</tr>
+		<tr>
+			<td colspan="2" style="width:159px;">
+				<p align="center">
+					&nbsp;</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Frequ&ecirc;ncia</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Percentual</p>
+			</td>
+			<td style="width:104px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Percentual</p>
+			</td>
+			<td style="width:141px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Percentual Acumulado</p>
+			</td>
+		</tr>
+		<tr>
+			<td rowspan="6" style="width:17px;">
+				<p style="margin-left:3.0pt;">
+					&nbsp;</p>
+			</td>
+			<td style="width:142px;">
+				<p style="margin-left:3.0pt;">
+					&Oacute;timo/Bom</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center" style="margin-left:3.0pt;">
+					71</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					17.8%</p>
+			</td>
+			<td style="width:104px;">
+				<p align="center" style="margin-left:3.0pt;">
+					17.8%</p>
+			</td>
+			<td style="width:141px;">
+				<p align="center" style="margin-left:3.0pt;">
+					17.8%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:142px;">
+				<p style="margin-left:3.0pt;">
+					Regular pra Bom</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center" style="margin-left:3.0pt;">
+					225</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					56.3%</p>
+			</td>
+			<td style="width:104px;">
+				<p align="center" style="margin-left:3.0pt;">
+					56.3%</p>
+			</td>
+			<td style="width:141px;">
+				<p align="center" style="margin-left:3.0pt;">
+					74.0%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:142px;">
+				<p style="margin-left:3.0pt;">
+					Regular pra Ruim</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center" style="margin-left:3.0pt;">
+					73</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					18.3%</p>
+			</td>
+			<td style="width:104px;">
+				<p align="center" style="margin-left:3.0pt;">
+					18.3%</p>
+			</td>
+			<td style="width:141px;">
+				<p align="center" style="margin-left:3.0pt;">
+					92.3%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:142px;">
+				<p style="margin-left:3.0pt;">
+					Ruim/P&eacute;ssimo</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center" style="margin-left:3.0pt;">
+					28</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					7.0%</p>
+			</td>
+			<td style="width:104px;">
+				<p align="center" style="margin-left:3.0pt;">
+					7.0%</p>
+			</td>
+			<td style="width:141px;">
+				<p align="center" style="margin-left:3.0pt;">
+					99.3%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:142px;">
+				<p style="margin-left:3.0pt;">
+					N&atilde;o Sabe/N&atilde;o opinou</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center" style="margin-left:3.0pt;">
+					3</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					0.8%</p>
+			</td>
+			<td style="width:104px;">
+				<p align="center" style="margin-left:3.0pt;">
+					0.8%</p>
+			</td>
+			<td style="width:141px;">
+				<p align="center" style="margin-left:3.0pt;">
+					100.0%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:142px;">
+				<p style="margin-left:3.0pt;">
+					Total</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center" style="margin-left:3.0pt;">
+					400</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					100.0%</p>
+			</td>
+			<td style="width:104px;">
+				<p align="center" style="margin-left:3.0pt;">
+					100.0%</p>
+			</td>
+			<td style="width:141px;">
+				<p align="center">
+					&nbsp;</p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+<p>
+	Fonte: Instituto I Veiga. Enquete de inten&ccedil;&atilde;o de voto, n&atilde;o se trata de pesquisa eleitoral, descrita no art. 33 da Lei n&deg; <em>9.504/97, </em>mas de levantamento de opini&otilde;es.</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<table border="1" cellpadding="0" cellspacing="0" width="593">
+	<tbody>
+		<tr>
+			<td colspan="6" style="width:593px;">
+				<p align="center" style="margin-left:3.0pt;">
+					<strong>10. Como voc&ecirc; avalia a presidenta Dilma, at&eacute; o momento?</strong></p>
+			</td>
+		</tr>
+		<tr>
+			<td colspan="2" style="width:159px;">
+				<p align="center">
+					&nbsp;</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Frequ&ecirc;ncia</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Percentual</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Percentual</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Percentual Acumulado</p>
+			</td>
+		</tr>
+		<tr>
+			<td rowspan="6" style="width:17px;">
+				<p style="margin-left:3.0pt;">
+					&nbsp;</p>
+			</td>
+			<td style="width:142px;">
+				<p style="margin-left:3.0pt;">
+					&Oacute;timo/Bom</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center" style="margin-left:3.0pt;">
+					114</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					28.5%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					28.5%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					28.5%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:142px;">
+				<p style="margin-left:3.0pt;">
+					Regular pra Bom</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center" style="margin-left:3.0pt;">
+					203</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					50.8%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					50.8%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					79.3%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:142px;">
+				<p style="margin-left:3.0pt;">
+					Regular pra Ruim</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center" style="margin-left:3.0pt;">
+					61</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					15.3%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					15.3%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					94.5%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:142px;">
+				<p style="margin-left:3.0pt;">
+					Ruim/P&eacute;ssimo</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center" style="margin-left:3.0pt;">
+					20</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					5.0%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					5.0%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					99.5%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:142px;">
+				<p style="margin-left:3.0pt;">
+					N&atilde;o Sabe/N&atilde;o opinou</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center" style="margin-left:3.0pt;">
+					2</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					0.5%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					0.5%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					100.0%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:142px;">
+				<p style="margin-left:3.0pt;">
+					Total</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center" style="margin-left:3.0pt;">
+					400</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					100.0%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					100.0%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center">
+					&nbsp;</p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+<p>
+	Fonte: Instituto I Veiga. Enquete de inten&ccedil;&atilde;o de voto, n&atilde;o se trata de pesquisa eleitoral, descrita no art. 33 da Lei n&deg; <em>9.504/97, </em>mas de levantamento de opini&otilde;es.</p>
+<p>
+	&nbsp;</p>
+<table border="1" cellpadding="0" cellspacing="0" width="593">
+	<tbody>
+		<tr>
+			<td colspan="6" style="width:593px;">
+				<p align="center" style="margin-left:3.0pt;">
+					<strong>11. Em sua opini&atilde;o, qual o melhor Deputado do Par&aacute;?</strong></p>
+			</td>
+		</tr>
+		<tr>
+			<td colspan="2" style="width:169px;">
+				<p align="center">
+					&nbsp;</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Frequ&ecirc;ncia</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Percentual</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Percentual</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					Percentual Acumulado</p>
+			</td>
+		</tr>
+		<tr>
+			<td rowspan="28" style="width:26px;">
+				<p style="margin-left:3.0pt;">
+					&nbsp;</p>
+			</td>
+			<td style="width:143px;">
+				<p style="margin-left:3.0pt;">
+					Edimilson</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center" style="margin-left:3.0pt;">
+					18</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					4.5%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					4.5%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					4.5%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:143px;">
+				<p style="margin-left:3.0pt;">
+					Ana Cunha</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center" style="margin-left:3.0pt;">
+					4</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					1.0%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					1.0%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					5.5%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:143px;">
+				<p style="margin-left:3.0pt;">
+					Augusto Pantoja</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center" style="margin-left:3.0pt;">
+					3</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					.8%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					.8%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					6.3%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:143px;">
+				<p style="margin-left:3.0pt;">
+					Elcione</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center" style="margin-left:3.0pt;">
+					9</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					2.3%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					2.3%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					8.5%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:143px;">
+				<p style="margin-left:3.0pt;">
+					Marinor Brito</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center" style="margin-left:3.0pt;">
+					14</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					3.5%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					3.5%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					12.0%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:143px;">
+				<p style="margin-left:3.0pt;">
+					Beto Faro</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center" style="margin-left:3.0pt;">
+					2</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					.5%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					.5%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					12.5%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:143px;">
+				<p style="margin-left:3.0pt;">
+					Martinho Carmona</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center" style="margin-left:3.0pt;">
+					11</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					2.8%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					2.8%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					15.3%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:143px;">
+				<p style="margin-left:3.0pt;">
+					Haroldo Martins</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center" style="margin-left:3.0pt;">
+					2</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					.5%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					.5%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					15.8%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:143px;">
+				<p style="margin-left:3.0pt;">
+					Paulo Queiroz</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center" style="margin-left:3.0pt;">
+					5</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					1.3%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					1.3%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					17.0%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:143px;">
+				<p style="margin-left:3.0pt;">
+					Ganzer</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center" style="margin-left:3.0pt;">
+					4</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					1.0%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					1.0%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					18.0%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:143px;">
+				<p style="margin-left:3.0pt;">
+					Josu&eacute; Bengtson</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center" style="margin-left:3.0pt;">
+					7</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					1.8%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					1.8%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					19.8%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:143px;">
+				<p style="margin-left:3.0pt;">
+					C&aacute;ssio Andrade</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center" style="margin-left:3.0pt;">
+					3</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					.8%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					.8%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					20.5%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:143px;">
+				<p style="margin-left:3.0pt;">
+					Wlad</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center" style="margin-left:3.0pt;">
+					8</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					2.0%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					2.0%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					22.5%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:143px;">
+				<p style="margin-left:3.0pt;">
+					Mario Couto</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center" style="margin-left:3.0pt;">
+					7</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					1.8%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					1.8%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					24.3%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:143px;">
+				<p style="margin-left:3.0pt;">
+					Duciomar</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center" style="margin-left:3.0pt;">
+					8</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					2.0%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					2.0%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					26.3%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:143px;">
+				<p style="margin-left:3.0pt;">
+					Vandick</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center" style="margin-left:3.0pt;">
+					2</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					.5%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					.5%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					26.8%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:143px;">
+				<p style="margin-left:3.0pt;">
+					Mario Miranda</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center" style="margin-left:3.0pt;">
+					6</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					1.5%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					1.5%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					28.3%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:143px;">
+				<p style="margin-left:3.0pt;">
+					Jader</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center" style="margin-left:3.0pt;">
+					10</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					2.5%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					2.5%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					30.8%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:143px;">
+				<p style="margin-left:3.0pt;">
+					Alfredo Costa</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center" style="margin-left:3.0pt;">
+					3</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					.8%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					.8%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					31.5%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:143px;">
+				<p style="margin-left:3.0pt;">
+					Megale</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center" style="margin-left:3.0pt;">
+					2</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					.5%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					.5%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					32.0%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:143px;">
+				<p style="margin-left:3.0pt;">
+					Zequinha</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center" style="margin-left:3.0pt;">
+					4</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					1.0%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					1.0%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					33.0%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:143px;">
+				<p style="margin-left:3.0pt;">
+					Helder</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center" style="margin-left:3.0pt;">
+					5</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					1.3%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					1.3%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					34.3%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:143px;">
+				<p style="margin-left:3.0pt;">
+					Jefferson Lima</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center" style="margin-left:3.0pt;">
+					2</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					.5%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					.5%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					34.8%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:143px;">
+				<p style="margin-left:3.0pt;">
+					Nilson Pinto</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center" style="margin-left:3.0pt;">
+					2</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					.5%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					.5%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					35.3%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:143px;">
+				<p style="margin-left:3.0pt;">
+					Eliel Faustino</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center" style="margin-left:3.0pt;">
+					1</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					.3%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					.3%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					35.5%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:143px;">
+				<p style="margin-left:3.0pt;">
+					Ant&ocirc;nio Rocha</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center" style="margin-left:3.0pt;">
+					1</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					.3%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					.3%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					35.8%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:143px;">
+				<p style="margin-left:3.0pt;">
+					N&atilde;o sabe/N&atilde;o Opinou</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center" style="margin-left:3.0pt;">
+					257</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					64.3%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					64.3%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center" style="margin-left:3.0pt;">
+					100.0%</p>
+			</td>
+		</tr>
+		<tr>
+			<td style="width:143px;">
+				<p style="margin-left:3.0pt;">
+					Total</p>
+			</td>
+			<td style="width:93px;">
+				<p align="center" style="margin-left:3.0pt;">
+					400</p>
+			</td>
+			<td style="width:85px;">
+				<p align="center" style="margin-left:3.0pt;">
+					100.0%</p>
+			</td>
+			<td style="width:94px;">
+				<p align="center" style="margin-left:3.0pt;">
+					100.0%</p>
+			</td>
+			<td style="width:151px;">
+				<p align="center">
+					&nbsp;</p>
+			</td>
+		</tr>
+	</tbody>
+</table>
+<p>
+	Fonte: Instituto I Veiga. Enquete de inten&ccedil;&atilde;o de voto, n&atilde;o se tratar de pesquisa eleitoral, descrita no art. 33 da Lei n&deg; <em>9.504/97, </em>mas de levantamento de opini&otilde;es.</p>
+<p>
+	&nbsp;</p>
+<p>
+	* Art. 7&deg; As enquetes ou sondagens n&atilde;o necessitam de registro na Justi&ccedil;a Eleitoral, por&eacute;m sua divulga&ccedil;&atilde;o deve trazer expresso o esclarecimento de n&atilde;o se tratar de pesquisa eleitoral, descrita no art. 33 da Lei n&deg; <em>9.504/97, </em>mas de meto levantamento de opini&otilde;es, sem controle de amostra, o qual n&atilde;o utiliza m&eacute;todo cient&iacute;fico para sua realiza&ccedil;&atilde;o, dependendo, apenas, da participa&ccedil;&atilde;o espont&acirc;nea do interessado.</p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2355]" href="/upload/arq_arquivo/583-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/583-60.jpg" width="80" height="60" style="margin-left:-10px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(26) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2355">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2355"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2355" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2355" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2355"/>
+        <input type="hidden" name="ID_PAGINA" value="2355"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>Orlando Reis (20 de outubro, 2013 - 18h29)</h2>
+            </div>
+            <p>
+                Nada me surpreende o desempenho ruim do Jatene. Mas ainda há tempo de fazer a máquina do governo funcionar ao seu favor e reverter essa situação. Caso contrário, corre sério risco do Helder acelerar e quem sabe vencer no primeiro turno.            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Fernando Ponçadilha (21 de outubro, 2013 - 06h38)</h2>
+            </div>
+            <p>
+                Estranho que deputados com relevantes serviços prestados à cidadania e frequentemente nas lentes da grande mídia não constem dessas intenções se em outras pesquisas aparecem bem posicionados.            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Moisés Ferreira Pinheiro (21 de outubro, 2013 - 06h56)</h2>
+            </div>
+            <p>
+                Na minha modesta opinião, apesar de ser muito cedo para termos um quadro mais cristalino da situação, pelo que se observa no cenário, o atual mandatário do Palácio dos despachos corre sério risco de ser despachado. Creio, preclaro Edir, que faltou nessa sondagem ser mensurada a rejeição dos atuais governantes; não sejamos ingênuos, os candidatos deverão ser mesmo Jatene e Helder, posto que o embate já começou!!! E, pode ocorrer algo inédito aqui no Pará, no caso de polarização: a eleição ser decidida no 1º turno!!! Haja trabalho para os marqueteiros!            </p>
+        </div>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>20</div>
+            <div>out</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=Pará+2014:+sai+primeira+sondagem+eleitoral&lang=&url=http%3A%2F%2Fmigre.me%2FglZ1H'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=Par%C3%A1+2014%3A+sai+primeira+sondagem+eleitoral&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2FglZ1H&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2351"> Contra bloqueios e quebra: virei conservador?</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>16 de outubro, 2013 - 16h36</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <div>
+	<img src="/upload/arq_arquivo/582-400.jpg" width="400" /></div>
+<p>
+	Iniciei minha milit&acirc;ncia na universidade aos 20 anos de idade. Apesar de atuar nos gr&ecirc;mios livres desde 1973. Naquele tempo media-se o poder de mobiliza&ccedil;&atilde;o de um grupo social ou de uma categoria pelo poder de organiza&ccedil;&atilde;o, agita&ccedil;&atilde;o p&uacute;blica e capacidade de criar amplas opini&otilde;es p&uacute;blicas favor&aacute;veis &agrave;s reivindica&ccedil;&otilde;es.</p>
+<p>
+	Resist&ecirc;ncia armada s&oacute; se justifica em momentos em que grupos usurpadores assaltam o Estado Democr&aacute;tico de Direito e passam a exercer a Ditadura. N&atilde;o, n&atilde;o foi Marx que defendeu esta tese, mas o liberal John Locke. O Estado democr&aacute;tico de Direito s&oacute; pode existir de forma duradouro se as regras constitucionais forem respeitadas pelos atores pol&iacute;ticos. Neste tipo de Estado, as mudan&ccedil;as &nbsp;emergem a partir das ruas e devem ser processadas dentro das institui&ccedil;&otilde;es democr&aacute;ticas, caso contr&aacute;rio a sociedade vive um estado de anomia, ou aus&ecirc;ncia de ordem, e degenera em guerra civil com consequ&ecirc;ncias imprevis&iacute;veis.</p>
+<p>
+	Claro, em todas as sociedades existem grupos que querem derrubar a ordem estabelecida. E como tal, neste momento no Brasil existem grupos que querem uma nova ordem, baseada no arb&iacute;trio dos grupos vencedores de uma sonhada revolu&ccedil;&atilde;o socialista, ou nazista. Mas seguramente, ningu&eacute;m me convence que existe uma inven&ccedil;&atilde;o institucional superior ao Estado Democr&aacute;tico de Direito. Uma pena que os revolucion&aacute;rios do s&eacute;culo XX n&atilde;o experimentaram a constru&ccedil;&atilde;o de um Estado de Direito Democr&aacute;tico Socialista. Eu rejeito viver em um pa&iacute;s sem que a ordem constitucional governe os governantes e a sociedade. Eu rejeito os governos de fato.</p>
+<p>
+	Pois bem, &eacute; partindo desta premissa que rejeito e repudio vigorosamente todas as situa&ccedil;&otilde;es de for&ccedil;a que conspiram contra a ordem democr&aacute;tica. Quando vejo ruas e estradas bloqueadas por meia d&uacute;zia de pessoas ou meia d&uacute;zia de mascarados quebrando patrim&ocirc;nios p&uacute;blicos e privados, sinto pena e repulsa por estes atos, que representam mais demonstra&ccedil;&atilde;o de fraqueza do que de for&ccedil;a. S&oacute; quem n&atilde;o tem o poder da mobiliza&ccedil;&atilde;o e do convencimento parte, dentro do Estado de Direito Democr&aacute;tico, para a&ccedil;&otilde;es coercitivas e violentas.</p>
+<p>
+	Fico mais pasmo ainda, quando vejo as autoridades parlamentares e judici&aacute;rias ficarem de m&atilde;os atadas frente aos atentados contra o direito de ir e vir e contra o patrim&ocirc;nio. Parece que todos est&atilde;o prisioneiros de um populismo democratista. A sociedade espera e n&atilde;o v&ecirc; a&ccedil;&otilde;es inibit&oacute;rias do Estado Democr&aacute;tico frente a estes atos desvairados.</p>
+<p>
+	Ningu&eacute;m parece que tem coragem de enfrentar esta situa&ccedil;&atilde;o com &ldquo;receio&rdquo; de ser acusado de tentativa de criminalizar os movimentos sociais. Eu assisti em um programa de TV um professor da Universidade de S&atilde;o Paulo-USP, defender o baderneiro que quebrou os bancos, por se tratar de &ldquo;um &oacute;dio de classe anticapitalista&rdquo;.</p>
+<p>
+	O minist&eacute;rio P&uacute;blico deveria exigir do parlamento e do executivo que aprovem em car&aacute;ter de urg&ecirc;ncia uma s&eacute;rie de medidas inibit&oacute;rias contra atos como: bloqueio de estradas, ruas e quebraquebra. As penalidades deveriam variar de penas pecuni&aacute;rias at&eacute; pris&otilde;es por forma&ccedil;&atilde;o de quadrilha, sem direito a fian&ccedil;as.</p>
+<p>
+	N&atilde;o, n&atilde;o confundam alhos com bugalhos. Sei que algu&eacute;m logo dir&aacute;: quem precisa de puni&ccedil;&otilde;es duras s&atilde;o os bandidos e n&atilde;o os moradores e manifestantes. Eu diria: Estas a&ccedil;&otilde;es violentas partem de grupelhos irrespons&aacute;veis &agrave; revelia dos manifestantes aut&ecirc;nticos. Concordo com o endurecimento das penas, tanto para o crime de colarinho branco com nos crimes contra a vida, independente da idade. Mas tamb&eacute;m diria: temos apenas 28 anos de Estado de Direito Democr&aacute;tico e n&atilde;o temos o direito de deixar com que meia d&uacute;zia de fan&aacute;ticos desmoralizem as autoridades e o Estado de Direito Democr&aacute;tico, creiam, tem muita gente sonhando em chamar os ditadores de plant&atilde;o para reestabelecer a ordem que est&aacute; sendo perdida.</p>
+<p>
+	Nada, nenhum movimento armado ou a&ccedil;&atilde;o vanguardista nos bloqueios s&atilde;o mais importantes do que a preserva&ccedil;&atilde;o da ordem constitucional e democr&aacute;tica. Ter poder pol&iacute;tico e social &eacute; colocar milhares de pessoas nas ruas e exercer a&ccedil;&otilde;es pac&iacute;ficas para pressionar as autoridades constitu&iacute;das em busca de direitos. Greves, passeatas e cong&ecirc;neres s&atilde;o instrumentos leg&iacute;timos de press&atilde;o. Bloqueios, depreda&ccedil;&otilde;es, coquet&eacute;is molotoves e tiros s&atilde;o instrumentos de for&ccedil;a injustific&aacute;veis numa ordem constitucional e democr&aacute;tica.</p>
+<p>
+	Tenho dito.</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2351]" href="/upload/arq_arquivo/582-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/582-60.jpg" width="80" height="60" style="margin-left:-10px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(3) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2351">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2351"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2351" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2351" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2351"/>
+        <input type="hidden" name="ID_PAGINA" value="2351"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>Moisés Ferreira Pinheiro (17 de outubro, 2013 - 04h09)</h2>
+            </div>
+            <p>
+                Concordo em gênero, número e grau!!!            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Moisés Ferreira Pinheiro (17 de outubro, 2013 - 04h10)</h2>
+            </div>
+            <p>
+                Muy bien.            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Getúlio Theixeira (28 de outubro, 2013 - 13h14)</h2>
+            </div>
+            <p>
+                Caro Edir,
+Concordando com o inteiro teor da postagem, manifesto a temeridade, cada vez maior, de um confronto em campo aberto envolvendo os grupos prejudico x prejudicados.             </p>
+        </div>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>16</div>
+            <div>out</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=Contra+bloqueios+e+quebra:+virei+conservador?&lang=&url=http%3A%2F%2Fmigre.me%2FgkVry'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=Contra+bloqueios+e+quebra%3A+virei+conservador%3F&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2FgkVry&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2349"> 2014: enquete nas ruas</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>16 de outubro, 2013 - 15h52</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <div>
+	<img src="/upload/arq_arquivo/581-400.jpg" width="400" /></div>
+<p>
+	At&eacute; o final de semana finalizo a primeira sondagem visando as disputas de 2014. Testarei v&aacute;rios cen&aacute;rios para a disputa governamental e para o senado. Divulgo os resultados gerais, aqui. Quem quiser relat&oacute;rio detalhado ligar para 87029798 ou 81181824 ou 84081405 (vivo).</p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2349]" href="/upload/arq_arquivo/581-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/581-60.jpg" width="91" height="60" style="margin-left:-15.5px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(1) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2349">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2349"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2349" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2349" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2349"/>
+        <input type="hidden" name="ID_PAGINA" value="2349"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>Rafael Coimbra (17 de outubro, 2013 - 13h55)</h2>
+            </div>
+            <p>
+                Esperarei até sábado.            </p>
+        </div>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>16</div>
+            <div>out</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=2014:+enquete+nas+ruas&lang=&url=http%3A%2F%2Fmigre.me%2FgkUZi'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=2014%3A+enquete+nas+ruas&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2FgkUZi&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2346"> 2014: A imagem de Marina e a direção de seu voto</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>09 de outubro, 2013 - 04h32</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <div>
+	<img src="/upload/arq_arquivo/580-400.jpg" width="400" /></div>
+<p>
+	De antem&atilde;o n&atilde;o posso trabalhar com a ideia de que Eduardo Campos vai abdicar da candidatura em favor de Marina Silva. Portanto vou produzir uma r&aacute;pida an&aacute;lise trabalhando com a hip&oacute;tese de que Marina apoiar&aacute; Campos.</p>
+<p>
+	&Eacute; fato, os vinte milh&otilde;es de votos de Marina de 2014, em sua maioria, foram votos em oposi&ccedil;&atilde;o ao PT e &agrave; Dilma. &Eacute; fato, Marina descobriu que o eleitorado progressista &agrave; esquerda foi totalmente ocupado pelo PT que vem demonstrando satisfa&ccedil;&atilde;o com a pol&iacute;tica social de Lula e Dilma.</p>
+<p>
+	&Eacute; fato, Marina construiu um discurso do desenvolvimento sustent&aacute;vel em oposi&ccedil;&atilde;o ao desenvolvimentismo do PT. &Eacute; fato, Marina produziu uma esp&eacute;cie de consenso supra classe sobre esta tem&aacute;tica e como tal conseguiu reunir os ambientalistas &agrave; direita e &agrave; esquerda.</p>
+<p>
+	&Eacute; fato, a Rede est&aacute; com paradigmas de an&aacute;lise das competi&ccedil;&otilde;es eleitorais e partid&aacute;rias que n&atilde;o levam em conta o modelo Sartoriano do espectro ideol&oacute;gico no cont&iacute;nuo esquerda-direita-centro. E com esta formula&ccedil;&atilde;o est&aacute; livre para cultivar um eleitorado mais conservador, sem perder &nbsp;ponto de contato com setores mais sinceros do movimento ambientalista.</p>
+<p>
+	&Eacute; fato, que o discurso ambientalista est&aacute; prostitu&iacute;do, servindo tanto a Sirkis e Gabeira como a&nbsp; &nbsp;K&aacute;tia Abreu e Eduardo Campos.</p>
+<p>
+	Quem herdar&aacute; os votos de Marina na corrida presidencial? N&atilde;o existe transfer&ecirc;ncia autom&aacute;tica de voto. O fato de Lula ter transferido votos a Dilma, em 2010, deve-se mais a um voto conservador do povo pobre em torno das pol&iacute;ticas sociais, do que um voto ideol&oacute;gico ou pol&iacute;tico.</p>
+<p>
+	O maior indicador em termos da dire&ccedil;&atilde;o do eleitor &oacute;rf&atilde;o de Marina foi dado pelo segundo turno das elei&ccedil;&otilde;es de 2010. Serra recebeu a maioria dos votos dados a Marina em primeiro turno. &Eacute; de se esperar que as pr&oacute;ximas pesquisas, sem Marina aparecendo como candidata, que haja um crescimento das inten&ccedil;&otilde;es de votos para A&eacute;cio do PSDB.</p>
+<p>
+	Creio que Marina e a Rede cometeram um erro hist&oacute;rico em abdicar de uma candidatura presidencial. Marina, dominando, pragmaticamente, a dire&ccedil;&atilde;o do voto do eleitor brasileiro se situou em um centro pol&iacute;tico conservador.</p>
+<p>
+	Com propostas ambientalistas radicais atraiu partes das classe m&eacute;dias progressistas e com &nbsp;um discurso de uma moral medieval atraiu parcelas do voto protestante. E a partir deste &ldquo;ponto&rdquo; de partida vinha obtendo belas inten&ccedil;&otilde;es de votos.</p>
+<p>
+	O marketing pessoal de Marina&nbsp; vai nesta dire&ccedil;&atilde;o. As vestes, o penteado e a aus&ecirc;ncia de embelezamento, n&atilde;o tenho d&uacute;vida, comunicam estilo de vida, valores e comportamento de uma verdadeira Gandhi de saia na pol&iacute;tica brasileira. E este comunicado semi&oacute;tico&nbsp; tem destino certo. Marina e a Rede, conscientes ou inconscientes transmitem esta imagem.</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2346]" href="/upload/arq_arquivo/580-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/580-60.jpg" width="88" height="60" style="margin-left:-14px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(1) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2346">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2346"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2346" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2346" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2346"/>
+        <input type="hidden" name="ID_PAGINA" value="2346"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>carlos silva (24 de outubro, 2013 - 07h53)</h2>
+            </div>
+            <p>
+                É certo que com sua atitude ousada, Marina ampliou seu potencial eleitoral. È certo que ao aceitar a filiação de Marina, Eduardo não estava abrindo mão de ser o Candidato, mais sabia que sua candidatura é apenas para demarcar com a Lulocracia. Portanto, ao contrário do que se possa supor, Marina será a candidata do psb e estará no segundo turno, se campos for o Candidato não estará e terá que ao final apoiar a lulocracia no segundo turno. Não se queima uma ponte para depois voltar, aceitar Marina foi queimar a ponte com a lulocracia a consequencia para campos será pagar o auto preço será entregar a Marina a legenda para ser a candidata, será um fato inédito, fora da curva, mais será feito.             </p>
+        </div>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>09</div>
+            <div>out</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=2014:+A+imagem+de+Marina+e+a+direção+de+seu+voto&lang=&url=http%3A%2F%2Fmigre.me%2FgjAwN'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=2014%3A+A+imagem+de+Marina+e+a+dire%C3%A7%C3%A3o+de+seu+voto&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2FgjAwN&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2343"> 05-10-2013: Jogo começa a clarear</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>07 de outubro, 2013 - 04h10</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <div>
+	<img src="/upload/arq_arquivo/579-400.jpg" width="400" /></div>
+<p>
+	&nbsp; No &uacute;ltimo dia 05 terminou o prazo para filia&ccedil;&otilde;es ou trocas partid&aacute;rias com vistas &agrave;s elei&ccedil;&otilde;es de 2014. O PR do Par&aacute; perdeu dois deputados Eliel e Luzineide. O PROS e o SDD, dois novos partidos j&aacute; nascem com representa&ccedil;&atilde;o na ALEPA.</p>
+<p>
+	No front majorit&aacute;rio, Jefferson Lima foi confirmado como candidato pelo PP ao senado, assim como M&aacute;rio Couto deve ser confirmado pelo PSDB e Sidney Rosas pelo PSD tamb&eacute;m para disputar a C&acirc;mara Alta. Paulo Rocha &nbsp;deve ser o candidato da coliga&ccedil;&atilde;o PMDB/PT ao senado. Anivaldo Vale tem sinalizado que tamb&eacute;m disputar&aacute; o senado pelo PR. Os principais quadros do PSOL devem ir para a disputa proporcional e a ex deputada Araceli deve ser a candidata ao governo.</p>
+<p>
+	A inc&oacute;gnita continua a ser Duciomar Costa, tudo indica que o caminho natural &eacute; a C&acirc;mara dos Deputados. Mas n&atilde;o deixam de existir aqueles que apostam numa&nbsp; terceira via ao governo estadual, comandada pelo ex-prefeito, numa alian&ccedil;a entre o PTB e o PSC de Zequinha Marinho.</p>
+<p>
+	Para o governo do estado, creio que Jatene tende a contar, at&eacute; este momento com a probabilidade de ter o &nbsp;o apoio de partidos com &nbsp;grande poder de fogo: PSDB, SDD de Wlad Costa, PR de Vale, PP de Gerson Peres, PPS de Jordy&nbsp; e o DEM do Lira Maia e o PSB de Ademir Andrade. No front oposicionista, Helder deve contar, de antem&atilde;o com: PMDB, PT, PC do B, PROS de Salame e o PHS.</p>
+<p>
+	Como 80% da popula&ccedil;&atilde;o vive nas regi&otilde;es urbanas e 65% do eleitorado vive fora da regi&atilde;o metropolitana acredita-se que o governo Jatene ter&aacute; que &ldquo;rebolar&rdquo; para ser bem avaliado no baixo Tocantins, nordeste, sul, sudeste e oeste do Par&aacute;. O que vai decidir as elei&ccedil;&otilde;es ser&aacute; a percep&ccedil;&atilde;o popular sobre o desempenho do atual governo.</p>
+<p>
+	Caso o povo perceba que as realiza&ccedil;&otilde;es superaram as promessas de campanha, e neste caso, Jatene vier a possui mais de 60% de Regular positivo, bom e &oacute;timo nas pesquisas at&eacute; 90 dias antes do pleito, o governador tender&aacute; a obter um terceiro mandato. Por&eacute;m, caso sua avalia&ccedil;&atilde;o de Regular, Bom e &Oacute;timo n&atilde;o ultrapassar os 55% de avalia&ccedil;&atilde;o popular, o governo tende a perder estas elei&ccedil;&otilde;es.</p>
+<p>
+	Caso n&atilde;o haja uma terceira via nas disputas para o governo paraense que obtenha pelo o menos 7% dos votos em primeiro turno, este pleito poder&aacute; ser decidido, pela primeira vez, em turno &uacute;nico.</p>
+<p>
+	&nbsp;</p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2343]" href="/upload/arq_arquivo/579-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/579-60.jpg" width="80" height="60" style="margin-left:-10px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(3) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2343">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2343"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2343" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2343" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2343"/>
+        <input type="hidden" name="ID_PAGINA" value="2343"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>zehma (07 de outubro, 2013 - 06h12)</h2>
+            </div>
+            <p>
+                Estimado prof. Edir, que tal fazer uma analise aqui na CMB , por aqui houveram tbm mudanças ... forte abraço!            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Moisés Ferreira Pinheiro (08 de outubro, 2013 - 08h43)</h2>
+            </div>
+            <p>
+                Análise perfeita!!!            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>default (10 de outubro, 2013 - 04h59)</h2>
+            </div>
+            <p>
+                Vc esqueceu dos emergentes partidos, que a meu ver estarão todos com jatene            </p>
+        </div>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>07</div>
+            <div>out</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=05-10-2013:+Jogo+começa+a+clarear&lang=&url=http%3A%2F%2Fwww.bilhetim.com.br%2Finstitucional%2Fleitura%2FID%2F2343'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=05-10-2013%3A+Jogo+come%C3%A7a+a+clarear&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fwww.bilhetim.com.br%2Finstitucional%2Fleitura%2FID%2F2343&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2340"> Marina e a Rede:  malabarismo político no PSB.</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>06 de outubro, 2013 - 18h51</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <div>
+	<img src="/upload/arq_arquivo/578-400.jpg" width="400" /></div>
+<p>
+	Marina rompeu com o PT devido a diverg&ecirc;ncia em torno do div&oacute;rcio concreto&nbsp; entre desenvolvimento e a quest&atilde;o ambiental. Marina rejeitou as media&ccedil;&otilde;es que o governo Lula e Dilma v&ecirc;m fazendo frente a temas como constru&ccedil;&atilde;o de hidroel&eacute;tricas e a conviv&ecirc;ncia com culturas devastadoras como Soja, cana de a&ccedil;&uacute;car e dend&ecirc;.</p>
+<p>
+	Marina come&ccedil;ou a construir um novo partido para o Brasil chamado Rede de Sustentabilidade. Marina e seu grupo ensaiaram um discurso articulado em todo de UMA NOVA POL&Iacute;TICA tendo como cerne a cr&iacute;tica ao pragmatismo pol&iacute;tico e a &nbsp;oligarquiza&ccedil;&atilde;o dos partidos tradicionais. Na sexta feira (04) o Tribunal Superior Eleitoral (TSE) negou a legaliza&ccedil;&atilde;o deste novo partido.</p>
+<p>
+	A Rede de Sustentabilidade est&aacute; para Marina como o PT est&aacute; para Lula, ou seja, sem Lula o PT fica muito pequeno nas macro disputas nacionais. A diferen&ccedil;a entre Marina e Lula, &eacute; que este &eacute; a maior lideran&ccedil;a carism&aacute;tica da hist&oacute;ria do Brasil conseguindo o feito &uacute;nico de ter eleito um poste como presidente, a atual presidente da rep&uacute;blica. Marina nunca disputou &nbsp;uma elei&ccedil;&atilde;o para o executivo, &nbsp;ou seja, ainda n&atilde;o provou capacidade executiva.</p>
+<p>
+	Ap&oacute;s a fat&iacute;dica decis&atilde;o do TSE, &nbsp;Marina tinha tr&ecirc;s op&ccedil;&otilde;es pol&iacute;ticas: desistir de participar das disputas eleitorais para presidente, emprestar uma legenda para encabe&ccedil;ar ou, como parece que foi decidido, optar por n&atilde;o concorrer a presidente e vir a apoiar um outro candidato, no caso Eduardo Campos do PSB.</p>
+<p>
+	Caso n&atilde;o haja um acordo secreto entre Eduardo Campos e Marina Silva com vista a sair candidato aquele que chegar em melhores condi&ccedil;&otilde;es eleitorais em junho de 2014, creio que Marina e a Rede podem ter cometido um erro hist&oacute;rico de avalia&ccedil;&atilde;o pol&iacute;tica, sen&atilde;o vejamos:</p>
+<p>
+	1-O PSB n&atilde;o tr&aacute;s nada de novo &agrave; pol&iacute;tica&nbsp; nacional, ou seja, este partido &eacute; mais um ator pragm&aacute;tico na pol&iacute;tica brasileira. No plano federal apoiava at&eacute; a semana passada o governo Dilma e no plano estadual &eacute; base do governo Jatene, do PSDB. Nada contra o pragmatismo, o que se deve evitar s&atilde;o os exageros. Afinal no Brasil, partido n&atilde;o passa de legenda para servir de ponte ao executivo e ao legislativo.</p>
+<p>
+	2-Os sustentabilistas da Rede deviam saber que os vinte milh&otilde;es de votos que Marina conquistou em 2010 &eacute;, acima de tudo, &nbsp;patrim&ocirc;nio pessoal. O povo quer saber quem &eacute; o candidato a presidente. Vice n&atilde;o conta no presidencialismo brasileiro. Ou seja, n&atilde;o creio que Marina consiga transferir estes votos a Eduardo Campos, em primeiro turno, numa disputa presidencial. No m&aacute;ximo Marina conseguir&aacute; levar a Campos 10% deste montante obtido em 2010. Quem herdar&aacute; a maioria dos eleitores de Marina ser&aacute;, provavelmente, A&eacute;cio Neves.&nbsp; A pr&oacute;xima pesquisa presidencial j&aacute; dever&aacute; revelar esta tend&ecirc;ncia.</p>
+<p>
+	3-Marina, desde &nbsp;as elei&ccedil;&otilde;es 2010, &nbsp;j&aacute; vinha demonstrando intoler&acirc;ncia com o governo petista. O eleitorado captou esta tend&ecirc;ncia, votou nela em primeiro turno e no segundo, votou por maioria e optou pelo candidato tucano Serra. Portanto, o voto da Marina &eacute; oposicionista, mas n&atilde;o pela esquerda, mas pelo centro.</p>
+<p>
+	4-Entre o PSB e o PPS, quem vem demonstrando mais coer&ecirc;ncia pol&iacute;tica? Sem d&uacute;vida nenhuma &eacute; o PPS, que est&aacute; na oposi&ccedil;&atilde;o ao PT desde 2004. Portanto, os ex-comunistas s&atilde;o menos pragm&aacute;ticos do que o PSB, de Eduardo campos. Ao final das contas, tudo indica que Campos e A&eacute;cio estar&atilde;o juntos contra o PT, num eventual segundo turno em 2014.</p>
+<p>
+	5-Ao concluirmos que a op&ccedil;&atilde;o de Marina e da Rede, foi acima de tudo um malabarismo pol&iacute;tico para tentar evitar a pecha de pragm&aacute;ticos, entendo que a a&ccedil;&atilde;o pr&aacute;tica n&atilde;o conseguiu evitar esta imagem pol&iacute;tica. Marina para ser coerente deveria ter optado por um partido de oposi&ccedil;&atilde;o ao PT, pela esquerda e n&atilde;o pela centro-direita. E num eventual segundo turno se alinhar ao PT. A op&ccedil;&atilde;o de Marina pela neutralidade no segundo turno &nbsp;em 2010, j&aacute; sinalizava um giro mais a direita. A Rede n&atilde;o trabalha mais com os conceitos de Direita e Esquerda, &eacute; por isso que os mesmo parecem cometer enormes incoer&ecirc;ncias pol&iacute;ticas, como assistimos neste momento.</p>
+<p>
+	6-Caso Marina optasse, de antem&atilde;o por emprestar uma legenda para disputar a presid&ecirc;ncia, n&atilde;o deixaria de ser uma a&ccedil;&atilde;o pragm&aacute;tica, por&eacute;m seria plenamente justificada pela decis&atilde;o do TSE. Marina estaria no epicentro da pol&iacute;tica brasileira, nas disputas presidenciais de 2014. Agora, decidir apoiar &nbsp;outro candidato menos cotado, parece mais um ato de devaneio pol&iacute;tico do que uma a&ccedil;&atilde;o anti-pragm&aacute;tica. Marina deixar&aacute; de ser grande protagonista na pol&iacute;tica brasileira. A n&atilde;o ser que aconte&ccedil;a o improv&aacute;vel, Campos abra a m&atilde;o da disputa presidencial em favor de Marina Silva.</p>
+<p>
+	7-Creio que A&eacute;cio assumir&aacute; o segundo lugar nas pesquisas presidenciais e dever&aacute; ser o grande protagonista das oposi&ccedil;&otilde;es no Brasil. Mas, como existiu o junho de 2013, tudo pode acontecer...Como disse o grande fil&oacute;sofo de esquerda: tudo que &eacute; s&oacute;lido desmancha no ar.</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2340]" href="/upload/arq_arquivo/578-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/578-60.jpg" width="60" height="79" style="margin-left:0px;margin-top:-9.5px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(2) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2340">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2340"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2340" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2340" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2340"/>
+        <input type="hidden" name="ID_PAGINA" value="2340"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>conceição alves (06 de outubro, 2013 - 19h44)</h2>
+            </div>
+            <p>
+                muito bom o texto.             </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Moisés Ferreira Pinheiro (08 de outubro, 2013 - 08h45)</h2>
+            </div>
+            <p>
+                Sempre veremos nas hostes políticas em todos os segmentos os atores e atrizes camaleônicos.            </p>
+        </div>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>06</div>
+            <div>out</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=Marina+e+a+Rede:++malabarismo+político+no+PSB.&lang=&url=http%3A%2F%2Fmigre.me%2FgioU9'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=Marina+e+a+Rede%3A++malabarismo+pol%C3%ADtico+no+PSB.&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2FgioU9&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                    </div>
+        <div class="paginacao">
+            <div class="Paginacao">
+            <!--         link Página Anterior -->
+                    <a class="left" href="/index/index/page/13"></a>
+                &nbsp;&nbsp;
+
+        <!--         Paginas Numeradas -->
+                                    <a href="/index/index/page/10" class="Num">10</a>
+                                                <a href="/index/index/page/11" class="Num">11</a>
+                                                <a href="/index/index/page/12" class="Num">12</a>
+                                                <a href="/index/index/page/13" class="Num">13</a>
+                                                <a href="/index/index/page/14" class="NumMarcado">14</a>
+                                                <a href="/index/index/page/15" class="Num">15</a>
+                                                <a href="/index/index/page/16" class="Num">16</a>
+                                                <a href="/index/index/page/17" class="Num">17</a>
+                                                <a href="/index/index/page/18" class="Num">18</a>
+                                                <a href="/index/index/page/19" class="Num">19</a>
+                            &nbsp;&nbsp;
+
+        <!--         Próximas Página -->
+
+        <a class="right" href="/index/index/page/15"></a>
+
+
+    </div>        </div>
+    </div>
+    <div class="right">
+    <div class="count_redes">
+        <div class="twitter">
+            <div>
+                <a  href="https://twitter.com/share" class="twitter-share-button" data-url="http://www.bilhetim.com.br" data-via="felipecslima">Tweet</a>
+                <script>!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0];if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src="//platform.twitter.com/widgets.js";fjs.parentNode.insertBefore(js,fjs);}}(document,"script","twitter-wjs");</script>
+
+            </div>
+            <img src="/imagem/site/lateral_direita_twitter_topo.jpg"><br/>
+        </div>
+        <div class="facebook">
+            <div>
+                <div style="border: medium none;height: 25px;margin-left: -2px;margin-top: 38px;overflow: hidden;width: 83px;" class="fb-like" data-href="http://www.bilhetim.com.br/" data-send="false" data-layout="button_count" data-width="83" data-show-faces="false"></div>
+            </div>
+            <img src="/imagem/site/lateral_direita_facebook_topo.jpg">
+        </div>
+    </div>
+<!--    <img src="/imagem/site/label_video.gif" alt="" /><br/><br/>
+    <iframe width="314" height="236" src="http://www.youtube.com/embed/dYwLBaqWdhs" frameborder="0" allowfullscreen></iframe>-->
+    <div class="bilhetim">
+        <h2></h2>
+        <img src="/imagem/site/caricatura.gif"/>
+        <p>
+            Este Blog é um espaço de informação sintética sobre fatos políticos Nacional e estadual e sobre a vida da comunidade da UFPA. 
+            Quem quiser acompanhar ensaios, artigos, debates políticos e acadêmicos deve
+            acessar <a href="/institucional/artigos/">aqui</a>.   
+        </p>
+        <br/>
+
+        <div class="clear"></div>
+    </div>
+    <div class="tema">
+    <h2></h2>
+                <a href="/institucional/temas/manter/true/ID_TAG/8" class="a4">Política</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/803" class="a0">eleições</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/2" class="a0"> Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/31" class="a0">Belém</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/792" class="a0">Pesquisa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/789" class="a1">Pesquisas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/801" class="a0">Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/799" class="a1">Ananindeua</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/781" class="a1">Brasil</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/785" class="a1">Política Internacional</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/807" class="a1">Greve</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/798" class="a1">PT</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/784" class="a0">Blog</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/879" class="a0">Resultado</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/788" class="a1">UFPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/786" class="a0">Europa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/603" class="a0">Universidades</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/796" class="a0">Candidatos</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/810" class="a0">Mensalão</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/828" class="a0">Recife</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/780" class="a1">Politica Brasil</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/797" class="a1">Partidos</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/787" class="a1">EUA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/889" class="a1">Debate</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/184" class="a1">Pará</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/833" class="a0">Lula</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/849" class="a1">Investigação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/819" class="a0">Reitor</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/836" class="a1">São Paulo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/852" class="a0">Projeto</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/886" class="a1">Governo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/855" class="a0">Encontro Internacional</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/825" class="a0">PSOL</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/893" class="a1">Horário Eleitoral</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/829" class="a1">Porto Alegre</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/845" class="a1">Opinião Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/666" class="a0">Alianças</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/802" class="a0">Código Florestal</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/821" class="a1">Protesto feminino</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/888" class="a1">Radicais</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/857" class="a0">Edmilson</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/106" class="a0">Férias</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/834" class="a1">Aliança Política</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/884" class="a0">Universidade</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/804" class="a1">Educação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/859" class="a1">Evento</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/875" class="a1">Inelegíveis</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/812" class="a0">Jordy</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/897" class="a1">UEPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/762" class="a1">Campanhas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/815" class="a1">Homens</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/865" class="a1">Ambiente</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/882" class="a1">Religião</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/800" class="a1">Copa 2014</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/868" class="a1">Portal da Amazônia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/822" class="a1">Serra</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/839" class="a1">Brasília</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/871" class="a1">Sites</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/790" class="a1">Marketing Político</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/842" class="a1">Renúncia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/858" class="a1">Crise</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/874" class="a1">Maluf</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/793" class="a1">PMDB</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/811" class="a1">CPI</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/861" class="a1">Denúncia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/877" class="a1">Aquecimento Global</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/896" class="a1">GOIANÉSIA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/814" class="a1">Emprego</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/832" class="a1">Rio de Janeiro</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/848" class="a1">Comemoração</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/864" class="a1">ONGs</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/881" class="a1">Ministro da saúde</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/817" class="a1">Real</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/835" class="a1">Ceará</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/851" class="a1">Ana Júlia Carepa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/867" class="a1">Disputa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/885" class="a1">Maneschy</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/838" class="a1">Fortaleza</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/854" class="a1">Medicina</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/870" class="a1">Fragmentação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/805" class="a1">Vestibular</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/824" class="a1">Paraná</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/841" class="a1">Helder</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/873" class="a1">Haddad</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/892" class="a1">Telefonia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/844" class="a1">Ficha Limpa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/860" class="a1">ONU</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/876" class="a1">Rio + 20</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/895" class="a1">São Domingos do Capim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/795" class="a1">Capanema</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/813" class="a1">Crítica</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/831" class="a1">Chico</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/847" class="a1">Bispo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/863" class="a1">Econimia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/898" class="a1">Marituba</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/816" class="a1">Economia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/850" class="a1">Perillo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/866" class="a1">Castanhal</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/820" class="a1">Rio Grande do Sul</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/837" class="a1">Acusação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/853" class="a1">Marabá</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/869" class="a1">Dudu</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/887" class="a1">Corrupção</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/823" class="a1">Familismo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/840" class="a1">ALEPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/856" class="a1">Escola Bosque</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/872" class="a1">Hackers</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/890" class="a1">Poliítica</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/94" class="a1">entrevista</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/791" class="a1">PSDB</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/809" class="a1">Egito</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/827" class="a1">PSTU</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/843" class="a1">Candidatura</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/894" class="a1">Pequisa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/593" class="a1">Informática</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/794" class="a1">Salinas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/830" class="a1">Ficha Suja</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/846" class="a1">Igreja</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/862" class="a1">Suestentabilidade</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/878" class="a1">OAB</a>
+    </div>    <script>
+    $(function(){
+        $("#PERIODO").change(function(){
+            $("#FRM_ARQUIVO").submit();
+        });
+    });
+</script>
+<div class="arquivo">
+    <h2></h2>
+    <form action="/institucional/periodo/manter/true" method="post" id="FRM_ARQUIVO" name="FRM_ARQUIVO">
+        <select name="PERIODO" id="PERIODO"> 
+            <option>Selecione o periodo</option>
+                            <optgroup label="2016">
+                                            <option value="10#2016">outubro</option>
+                                            <option value="9#2016">setembro</option>
+                                            <option value="5#2016">maio</option>
+                                            <option value="4#2016">abril</option>
+                                            <option value="3#2016">março</option>
+                                            <option value="2#2016">fevereiro</option>
+                                    </optgroup>
+                            <optgroup label="2015">
+                                            <option value="12#2015">dezembro</option>
+                                            <option value="11#2015">novembro</option>
+                                            <option value="10#2015">outubro</option>
+                                            <option value="9#2015">setembro</option>
+                                            <option value="8#2015">agosto</option>
+                                            <option value="7#2015">julho</option>
+                                            <option value="5#2015">maio</option>
+                                            <option value="4#2015">abril</option>
+                                            <option value="3#2015">março</option>
+                                            <option value="2#2015">fevereiro</option>
+                                            <option value="1#2015">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2014">
+                                            <option value="12#2014">dezembro</option>
+                                            <option value="10#2014">outubro</option>
+                                            <option value="9#2014">setembro</option>
+                                            <option value="8#2014">agosto</option>
+                                            <option value="6#2014">junho</option>
+                                            <option value="5#2014">maio</option>
+                                            <option value="4#2014">abril</option>
+                                            <option value="3#2014">março</option>
+                                            <option value="2#2014">fevereiro</option>
+                                            <option value="1#2014">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2013">
+                                            <option value="12#2013">dezembro</option>
+                                            <option value="11#2013">novembro</option>
+                                            <option value="10#2013">outubro</option>
+                                            <option value="9#2013">setembro</option>
+                                            <option value="8#2013">agosto</option>
+                                            <option value="7#2013">julho</option>
+                                            <option value="6#2013">junho</option>
+                                            <option value="5#2013">maio</option>
+                                            <option value="4#2013">abril</option>
+                                            <option value="3#2013">março</option>
+                                            <option value="2#2013">fevereiro</option>
+                                            <option value="1#2013">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2012">
+                                            <option value="12#2012">dezembro</option>
+                                            <option value="11#2012">novembro</option>
+                                            <option value="10#2012">outubro</option>
+                                            <option value="9#2012">setembro</option>
+                                            <option value="8#2012">agosto</option>
+                                            <option value="7#2012">julho</option>
+                                            <option value="6#2012">junho</option>
+                                            <option value="5#2012">maio</option>
+                                            <option value="4#2012">abril</option>
+                                            <option value="3#2012">março</option>
+                                            <option value="2#2012">fevereiro</option>
+                                            <option value="1#2012">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2011">
+                                            <option value="12#2011">dezembro</option>
+                                            <option value="11#2011">novembro</option>
+                                            <option value="10#2011">outubro</option>
+                                    </optgroup>
+                    </select>
+    </form>
+</div>
+                <div class="mais_lido">
+    <h2></h2>
+            <div>
+            <span class="n_1"></span>
+            <a href="/institucional/leitura/ID/2636">BELÉM 2016:  EDMILSON LIDERA </a>
+        </div>
+                    <div>
+            <span class="n_2"></span>
+            <a href="/institucional/leitura/ID/852">PM-RJ em estado de greve:  políticos em campanha podem contaminar movimento.</a>
+        </div>
+                    <div>
+            <span class="n_3"></span>
+            <a href="/institucional/leitura/ID/2113">Jefferson Lima no canal 14: alma de cidadão</a>
+        </div>
+                    <div>
+            <span class="n_4"></span>
+            <a href="/institucional/leitura/ID/2021">Belém: Nova pesquisa de intenção de votos do 2º turno</a>
+        </div>
+                    <div>
+            <span class="n_5"></span>
+            <a href="/institucional/leitura/ID/1890">Ananindeua 2012: veja corrida eleitoral</a>
+        </div>
+            
+</div>    
+        
+    
+    <div class="visitantes">
+        <!--        <h2></h2>
+                Start of StatCounter Code for Default Guide 
+                <script type="text/javascript">
+                    var sc_project=7962314; 
+                    var sc_invisible=0; 
+                    var sc_security="9e953207"; 
+                </script>
+                <script type="text/javascript"
+                src="http://www.statcounter.com/counter/counter.js"></script>
+                <noscript><div class="statcounter"><a title="tumblr stats"
+                                                      href="http://statcounter.com/tumblr/" target="_blank"><img
+                            class="statcounter"
+                            src="http://c.statcounter.com/7962314/0/9e953207/0/"
+                            alt="tumblr stats"></a></div></noscript>
+                 End of StatCounter Code for Default Guide 
+                <a
+                    href="http://statcounter.com/p7962314/?guest=1">Statitica</a>-->
+
+    </div>
+</div>
+
+
+                </div>
+                <div class="clear"></div>
+            </div>
+            <div id="RODAPE">
+<!--    <img src="/imagem/site/rodape.jpg"/>-->
+    <div>
+        <p>
+        Este Blog é um espaço de informação sintética sobre fatos políticos Nacional e estadual e sobre a vida da comunidade da UFPA. 
+        Quem quiser acompanhar ensaios, artigos, debates políticos e acadêmicos deve
+        acessar <a href="/institucional/artigos/">aqui</a>.
+        </p>
+    </div>
+    <div>
+        <ul>
+            <li><a href="/index/">Home</a></li>
+            <li><a href="/institucional/biografia/">Biografia</a></li>
+            <li><a href="/institucional/artigos">Artigos</a></li>
+            <li><a href="/institucional/fale">Fale com o Edir</a></li>
+            <li><a href="/institucional/anuncie">Anuncie Aqui</a></li>
+        </ul>
+    </div>
+    <a target="blank" href="http://libradesign.com.br">&nbsp;</a>
+</div>        </div>
+    </body>
+</html>

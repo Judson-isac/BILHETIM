@@ -1,0 +1,4999 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns:fb="http://ogp.me/ns/fb#">
+    <head>
+        <meta property="og:title" content="Bilhetim - Blog do Edir Veiga"/>
+<meta property="og:type" content="blog"/>
+<meta property="og:url" content="http://www.bilhetim.com.br/index/index/page/1"/>
+<meta property="og:image" content="http://www.bilhetim.com.br/imagem/site/imagem/site/miniatura.gif"/>
+<meta property="og:site_name" content=""/>
+<meta property="fb:admins" content="felipecslima"/>
+<meta property="og:description" content="Este Blog é um espaço de informação sintética sobre fatos políticos Nacional e estadual e sobre a vida da comunidade da UFPA. Quem quiser acompanhar
+        ensaios, artigos, debates políticos e acadêmicos deve acessar o site:http://www.bilhetim.com.br"/>
+<title>Bilhetim - Blog do Edir Veiga</title>
+
+        <meta name="language" content="pt-br" />
+        <meta http-equiv="imagetoolbar" content="no"/>
+        <meta http-equiv="Pragma" content="no-cache"/>
+        <link rel="shortcut icon" href="/imagem/icone/favicon.gif" type="image/gif" />
+        <link rel="alternate" type="application/rss+xml" title="Site &raquo; Feed" href="/feed/" />
+        <link href="/library/shadowbox-3.0.3/shadowbox.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="/css/site.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="/library/validationEngine2.1/css/validationEngine.jquery.css" media="screen" rel="stylesheet" type="text/css" /><script type="text/javascript" src="/library/jquery-1.5.2.min.js"></script>
+<script type="text/javascript" src="/library/jquery.cycle.min.js"></script>
+<script type="text/javascript" src="/js/bootstrap_site.js"></script>
+<script type="text/javascript" src="/library/validationEngine2.1/jquery.validationEngine.js"></script>
+<script type="text/javascript" src="/library/validationEngine2.1/languages/jquery.validationEngine-pt.js"></script>
+<script type="text/javascript" src="/library/meio.mask.js"></script>
+<script type="text/javascript" src="/library/shadowbox-3.0.3/shadowbox.js"></script>        <script>
+            $(function(){
+                $(function(){
+                    $("#BUSCA form a").click(function(){
+                        $("#BUSCA form").submit();
+                    });
+                });
+               
+                if ("indexindex"=="indexindex") {
+                    $('.slide_home').cycle({
+                        fx:     'fade',
+                        timeout: 9000,
+                        pager:  '#NAV',
+                        pagerAnchorBuilder: function(idx, slide) { 
+                            return '#NAV li:eq(' + idx + ') a'; 
+                        } 
+                    });
+                }
+
+               
+            });
+            (function(d, s, id) {
+                var js, fjs = d.getElementsByTagName(s)[0];
+                if (d.getElementById(id)) return;
+                js = d.createElement(s); js.id = id;
+                js.src = "//connect.facebook.net/pt_BR/all.js#xfbml=1";
+                fjs.parentNode.insertBefore(js, fjs);
+            }
+            (document, 'script', 'facebook-jssdk'));
+        </script>
+    </head>
+    <body>
+        <div id="fb-root"></div>
+        <div id="CORPO">
+            <div id="TOPO">
+                <a href="/"><img src="/imagem/site/topo_marca.gif"></a>
+            </div>
+            <div id="MENU">
+    <ul>
+        <li class="home ativo">
+            <a href="/index/">&nbsp;</a>
+        </li>
+        <li class="biografia ">
+            <a href="/institucional/biografia/">&nbsp;</a>
+        </li>
+        <li class="artigo ">
+            <a href="/institucional/artigos/">&nbsp;</a>
+        </li>
+        <li class="fale ">
+            <a href="/institucional/fale/">&nbsp;</a>
+        </li>
+<!--        <li class="anuncie ">
+            <a href="/institucional/anuncie/">&nbsp;</a>
+        </li>-->
+    </ul>
+    <div class="clear"></div>
+</div>
+<div id="BUSCA">
+    <form action="/institucional/busca/manter/true" method="POST" id="FRM" name="FRM">
+        <input type="text" name="BUSCA" id="BUSCA" class="validate[required]" autocomplete="off" placeholder="Faça sua pesquisa aqui"/>
+        <a href="javascript:void(0)"></a>
+    </form>
+</div>            <div id="CONTEUDO">
+                <div id="CONTEUDO_CENTRAL">
+                                                                                            <script type="text/javascript">
+    $(function() {
+        
+    });
+</script>
+
+<div class="slide_home">
+ 
+            <div class="destaque_home">
+            <div class="left">
+                <div class="img" style="width:613px;height:293px;overflow: hidden;"><img src="/upload/arq_arquivo/774.jpg" width="613" height="406.74352941176" style="margin-left:0px;margin-top:-56.871764705882px"/></div>            </div>
+            <div class="right">
+                <h1>
+                    BELÉM 2016: EDMILSON 50.24%   ZENALDO  49.76%                </h1>
+                <p>
+                    10% DE INDECISOS DECIDIRÃO ELEIÇÕES NO DIA 30/10.                </p>
+                <div class="continue">
+                                                            <div>0</div>
+                    <p><strong>Por Edir Veiga</strong> 22 de outubro, 2016 - 18h19</p>
+                    <a href="/institucional/leitura/ID/2642">Continue lendo</a>
+                </div>
+            </div>
+        </div>
+            <div class="destaque_home">
+            <div class="left">
+                <div class="img" style="width:613px;height:293px;overflow: hidden;"><img src="/upload/arq_arquivo/773.jpg" width="613" height="462.8355704698" style="margin-left:0px;margin-top:-84.917785234899px"/></div>            </div>
+            <div class="right">
+                <h1>
+                    BELÉM 2016: EDMILSON  LIDERA                </h1>
+                <p>
+                    11% DE INDECISOS PODEM TRAZER SURPRESAS.                </p>
+                <div class="continue">
+                                                            <div>0</div>
+                    <p><strong>Por Edir Veiga</strong> 01 de outubro, 2016 - 18h38</p>
+                    <a href="/institucional/leitura/ID/2640">Continue lendo</a>
+                </div>
+            </div>
+        </div>
+            <div class="destaque_home">
+            <div class="left">
+                <div class="img" style="width:613px;height:293px;overflow: hidden;"><img src="/upload/arq_arquivo/760.png" width="613" height="394.2531120332" style="margin-left:0px;margin-top:-50.626556016598px"/></div>            </div>
+            <div class="right">
+                <h1>
+                    MARITUBA 2016:  MÁRIO FILHO DISPARA                </h1>
+                <p>
+                    TENDÊNCIA OBJETIVA DE VITÓRIA CONSAGRADORA DO ATUAL PREFEITO                </p>
+                <div class="continue">
+                                                            <div>0</div>
+                    <p><strong>Por Edir Veiga</strong> 29 de setembro, 2016 - 00h00</p>
+                    <a href="/institucional/leitura/ID/2638">Continue lendo</a>
+                </div>
+            </div>
+        </div>
+    </div>
+<ul id="NAV">
+            <li><a> &nbsp;</a></li>
+            <li><a> &nbsp;</a></li>
+            <li><a> &nbsp;</a></li>
+    </ul>
+<div class="clear"></div>                                                                <div class="meio">
+    <div class="left">
+        <div class="post">
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2642"> BELÉM 2016: EDMILSON 50.24%   ZENALDO  49.76%</a>
+                        </h1>
+                        <h3> 10% DE INDECISOS DECIDIRÃO ELEIÇÕES NO DIA 30/10.</h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>22 de outubro, 2016 - 18h19</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <div>
+	<img src="/upload/arq_arquivo/774-400.jpg" width="400" /></div>
+<div>
+	&nbsp;</div>
+<div>
+	<img src="/upload/arq_arquivo/776-400.png" width="400" /></div>
+<div>
+	&nbsp;</div>
+<div>
+	<img src="/upload/arq_arquivo/775-400.png" width="400" /></div>
+<div>
+	VEIGA CONSULTORIA E PESQUISA LTDA</div>
+<p>
+	PESQUISA ELEITORAL EM BEL&Eacute;M-PAR&Aacute;</p>
+<p>
+	PER&Iacute;ODO: 19 E 20 DE OUTUBRO DE 2016</p>
+<p>
+	REGISTRO- PA-02681/2016</p>
+<p>
+	ESTAT&Iacute;STICO: M&Aacute;RIO DE LIMA NOBRE</p>
+<p>
+	CONRE: 10020</p>
+<p>
+	AMOSTRAGEM 801&nbsp; ENTREVISTAS</p>
+<p>
+	INTERVALO DE CONFIAN&Ccedil;A: 95%</p>
+<p>
+	MARGEM DE ERRO 3,5% PARA MAIS OU PARA MENOS</p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2642]" href="/upload/arq_arquivo/774-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/774-60.jpg" width="90" height="60" style="margin-left:-15px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2642]" href="/upload/arq_arquivo/775-400.png">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/775-60.png" width="74" height="60" style="margin-left:-7px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2642]" href="/upload/arq_arquivo/776-400.png">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/776-60.png" width="74" height="60" style="margin-left:-7px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(0) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2642">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2642"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2642" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2642" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2642"/>
+        <input type="hidden" name="ID_PAGINA" value="2642"/>
+      
+    </form>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>22</div>
+            <div>out</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=BELÉM+2016:+EDMILSON+50.24%+++ZENALDO++49.76%&lang=&url=Problema+-+Servidor+com+processamento+alto.+Tente+novamente+IP%3A+66.33.192.154'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=BEL%C3%89M+2016%3A+EDMILSON+50.24%25+++ZENALDO++49.76%25&amp;p[summary]=10%25+DE+INDECISOS+DECIDIR%C3%83O+ELEI%C3%87%C3%95ES+NO+DIA+30%2F10.&amp;p[url]=Problema+-+Servidor+com+processamento+alto.+Tente+novamente+IP%3A+66.33.192.154&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2640"> BELÉM 2016: EDMILSON  LIDERA</a>
+                        </h1>
+                        <h3> 11% DE INDECISOS PODEM TRAZER SURPRESAS.</h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>01 de outubro, 2016 - 18h38</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <div>
+	<img src="/upload/arq_arquivo/773-400.jpg" width="400" /></div>
+<div>
+	<img src="/upload/arq_arquivo/772-400.jpg" width="400" /></div>
+<div>
+	&nbsp;</div>
+<div>
+	&nbsp;</div>
+<div>
+	<img src="/upload/arq_arquivo/771-400.jpg" width="400" /></div>
+<div>
+	&nbsp;</div>
+<div>
+	<p>
+		VEIGA CONSULTORIA E PESQUISA LTDA</p>
+	<p>
+		PESQUISA ELEITORAL EM BEL&Eacute;M-PAR&Aacute;</p>
+	<p>
+		PER&Iacute;ODO: 28 E 29 DE SETEMBRO DE 2016</p>
+	<p>
+		REGISTRO- PA-05092/2016</p>
+	<p>
+		ESTAT&Iacute;STICO: M&Aacute;RIO DE LIMA NOBRE</p>
+	<p>
+		CONRE: 10020</p>
+	<p>
+		AMOSTRAGEM 2000 &nbsp;ENTREVISTAS</p>
+	<p>
+		INTERVALO DE CONFIAN&Ccedil;A: 95%</p>
+	<p>
+		MARGEM DE ERRO 2,2% PARA MAIS OU PARA MENOS</p>
+</div>
+<p>
+	&nbsp;</p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2640]" href="/upload/arq_arquivo/771-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/771-60.jpg" width="101" height="60" style="margin-left:-20.5px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2640]" href="/upload/arq_arquivo/772-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/772-60.jpg" width="100" height="60" style="margin-left:-20px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2640]" href="/upload/arq_arquivo/773-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/773-60.jpg" width="79" height="60" style="margin-left:-9.5px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(0) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2640">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2640"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2640" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2640" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2640"/>
+        <input type="hidden" name="ID_PAGINA" value="2640"/>
+      
+    </form>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>01</div>
+            <div>out</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=BELÉM+2016:+EDMILSON++LIDERA&lang=&url=Problema+-+Servidor+com+processamento+alto.+Tente+novamente+IP%3A+66.33.192.154'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=BEL%C3%89M+2016%3A+EDMILSON++LIDERA&amp;p[summary]=11%25+DE+INDECISOS+PODEM+TRAZER+SURPRESAS.&amp;p[url]=Problema+-+Servidor+com+processamento+alto.+Tente+novamente+IP%3A+66.33.192.154&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2639"> Ananindeua 2016: Pioneiro com 58% de votos válidos</a>
+                        </h1>
+                        <h3> Eleição pode ser decidida em primeiro turno</h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>30 de setembro, 2016 - 19h04</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <div>
+	<img src="/upload/arq_arquivo/769-400.jpg" width="400" /></div>
+<div>
+	<img src="/upload/arq_arquivo/762-400.png" width="400" /></div>
+<div>
+	<img src="/upload/arq_arquivo/764-400.png" width="400" /></div>
+<div>
+	<img src="/upload/arq_arquivo/766-400.png" width="400" /></div>
+<div>
+	<img src="/upload/arq_arquivo/768-400.png" width="400" /></div>
+<div>
+	&nbsp;</div>
+<div>
+	&nbsp;</div>
+<div style="text-align: center;">
+	&nbsp;</div>
+<div style="text-align: center;">
+	&nbsp;</div>
+<div style="text-align: center;">
+	<strong>Gr&aacute;fico de Votos V&aacute;lidos</strong></div>
+<div>
+	<img src="/upload/arq_arquivo/765-400.png" width="400" /></div>
+<div>
+	&nbsp;</div>
+<div>
+	&nbsp;</div>
+<div>
+	<p>
+		VEIGA CONSULTORIA E PESQUISA LTDA</p>
+	<p>
+		PESQUISA ELEITORAL EM ANANINDEUA-PAR&Aacute;</p>
+	<p>
+		PER&Iacute;ODO: 28 E 29&nbsp; DE SETEMBRO DE 2016</p>
+	<p>
+		REGISTRO - PA-09109/2016</p>
+	<p>
+		ESTAT&Iacute;STICO: M&Aacute;RIO DE LIMA NOBRE</p>
+	<p>
+		CONRE: 10020</p>
+	<p>
+		AMOSTRAGEM 2000 ENTREVISTAS</p>
+	<p>
+		INTERVALO DE CONFIAN&Ccedil;A: 95%</p>
+	<p>
+		MARGEM DE ERRO 2,2% PARA MAIS OU PARA MENOS</p>
+</div>
+<p>
+	&nbsp;</p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2639]" href="/upload/arq_arquivo/761-400.png">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/761-60.png" width="74" height="60" style="margin-left:-7px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2639]" href="/upload/arq_arquivo/762-400.png">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/762-60.png" width="142" height="60" style="margin-left:-41px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2639]" href="/upload/arq_arquivo/763-400.png">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/763-60.png" width="74" height="60" style="margin-left:-7px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2639]" href="/upload/arq_arquivo/764-400.png">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/764-60.png" width="117" height="60" style="margin-left:-28.5px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2639]" href="/upload/arq_arquivo/765-400.png">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/765-60.png" width="74" height="60" style="margin-left:-7px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2639]" href="/upload/arq_arquivo/766-400.png">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/766-60.png" width="106" height="60" style="margin-left:-23px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2639]" href="/upload/arq_arquivo/767-400.png">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/767-60.png" width="74" height="60" style="margin-left:-7px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2639]" href="/upload/arq_arquivo/768-400.png">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/768-60.png" width="116" height="60" style="margin-left:-28px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2639]" href="/upload/arq_arquivo/769-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/769-60.jpg" width="60" height="77" style="margin-left:0px;margin-top:-8.5px"/></div> 
+                                    </a>
+                                                            </div>
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2639]" href="/upload/arq_arquivo/770-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/770-60.jpg" width="87" height="60" style="margin-left:-13.5px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(0) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2639">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2639"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2639" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2639" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2639"/>
+        <input type="hidden" name="ID_PAGINA" value="2639"/>
+      
+    </form>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>30</div>
+            <div>set</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=Ananindeua+2016:+Pioneiro+com+58%+de+votos+válidos&lang=&url=Problema+-+Servidor+com+processamento+alto.+Tente+novamente+IP%3A+66.33.192.154'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=Ananindeua+2016%3A+Pioneiro+com+58%25+de+votos+v%C3%A1lidos&amp;p[summary]=Elei%C3%A7%C3%A3o+pode+ser+decidida+em+primeiro+turno&amp;p[url]=Problema+-+Servidor+com+processamento+alto.+Tente+novamente+IP%3A+66.33.192.154&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2638"> MARITUBA 2016:  MÁRIO FILHO DISPARA</a>
+                        </h1>
+                        <h3> TENDÊNCIA OBJETIVA DE VITÓRIA CONSAGRADORA DO ATUAL PREFEITO</h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>29 de setembro, 2016 - 00h00</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <div>
+	<img src="/upload/arq_arquivo/760-400.png" width="400" /></div>
+<div>
+	&nbsp;</div>
+<div>
+	<img src="/upload/arq_arquivo/755-400.png" width="400" /></div>
+<div>
+	&nbsp;</div>
+<div>
+	<img src="/upload/arq_arquivo/756-400.png" width="400" /></div>
+<div>
+	&nbsp;</div>
+<div>
+	&nbsp;</div>
+<div>
+	<img src="/upload/arq_arquivo/757-400.png" width="400" /></div>
+<div>
+	&nbsp;</div>
+<div>
+	<img src="/upload/arq_arquivo/758-400.png" width="400" /></div>
+<div style="text-align: center;">
+	&nbsp;</div>
+<div style="text-align: center;">
+	<strong>Gr&aacute;fico de Votos V&aacute;lidos</strong></div>
+<div>
+	<img src="/upload/arq_arquivo/759-400.png" width="400" /></div>
+<div>
+	&nbsp;</div>
+<div>
+	<p>
+		VEIGA CONSULTORIA E PESQUISA LTDA</p>
+	<p>
+		PESQUISA ELEITORAL EM MARITUBA-PAR&Aacute;</p>
+	<p>
+		PER&Iacute;ODO: 28 DE SETEMBRO DE 2016</p>
+	<p>
+		REGISTRO- PA-05854/2016</p>
+	<p>
+		ESTAT&Iacute;STICO: M&Aacute;RIO DE LIMA NOBRE</p>
+	<p>
+		CONRE: 10020</p>
+	<p>
+		AMOSTRAGEM 798 ENTREVISTAS</p>
+	<p>
+		INTERVALO DE CONFIAN&Ccedil;A: 95%</p>
+	<p>
+		MARGEM DE ERRO 3,5% PARA MAIS OU PARA MENOS.</p>
+</div>
+<p>
+	&nbsp;</p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2638]" href="/upload/arq_arquivo/755-400.png">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/755-60.png" width="172" height="60" style="margin-left:-56px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2638]" href="/upload/arq_arquivo/756-400.png">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/756-60.png" width="146" height="60" style="margin-left:-43px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2638]" href="/upload/arq_arquivo/757-400.png">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/757-60.png" width="112" height="60" style="margin-left:-26px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2638]" href="/upload/arq_arquivo/758-400.png">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/758-60.png" width="127" height="60" style="margin-left:-33.5px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2638]" href="/upload/arq_arquivo/759-400.png">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/759-60.png" width="74" height="60" style="margin-left:-7px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2638]" href="/upload/arq_arquivo/760-400.png">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/760-60.png" width="93" height="60" style="margin-left:-16.5px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(0) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2638">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2638"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2638" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2638" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2638"/>
+        <input type="hidden" name="ID_PAGINA" value="2638"/>
+      
+    </form>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>29</div>
+            <div>set</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=MARITUBA+2016:++MÁRIO+FILHO+DISPARA&lang=&url=Problema+-+Servidor+com+processamento+alto.+Tente+novamente+IP%3A+66.33.192.154'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=MARITUBA+2016%3A++M%C3%81RIO+FILHO+DISPARA&amp;p[summary]=TEND%C3%8ANCIA+OBJETIVA+DE+VIT%C3%93RIA+CONSAGRADORA+DO+ATUAL+PREFEITO&amp;p[url]=Problema+-+Servidor+com+processamento+alto.+Tente+novamente+IP%3A+66.33.192.154&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2637"> IVEIGA: ANANINDEUA 2016-  PIONEIRO  LIDERA AMPLAMENTE</a>
+                        </h1>
+                        <h3> TENDÊNCIA DE ELEIÇÃO TERMINAR EM PRIMEIRO TURNO</h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>24 de setembro, 2016 - 08h14</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <div>
+	&nbsp;</div>
+<div>
+	<img src="/upload/arq_arquivo/749-400.jpeg" width="400" /></div>
+<div>
+	<img src="/upload/arq_arquivo/748-400.png" width="400" /></div>
+<div>
+	<img src="/upload/arq_arquivo/747-400.png" width="400" /></div>
+<div>
+	<img src="/upload/arq_arquivo/746-400.png" width="400" /></div>
+<div>
+	<img src="/upload/arq_arquivo/745-400.png" width="400" /></div>
+<div>
+	&nbsp;</div>
+<div>
+	<div>
+		<img src="/upload/arq_arquivo/750-400.png" width="400" /></div>
+	<div>
+		<img src="/upload/arq_arquivo/751-400.png" width="400" /></div>
+	<div>
+		<img src="/upload/arq_arquivo/754-400.png" width="400" /></div>
+	<div>
+		&nbsp;</div>
+	<div>
+		<img src="/upload/arq_arquivo/753-400.png" width="400" /></div>
+	<div>
+		&nbsp;</div>
+</div>
+<div>
+	&nbsp;</div>
+<div>
+	<p>
+		VEIGA CONSULTORIA E PESQUISA LTDA<br />
+		PESQUISA ELEITORAL EM ANANINDEUA-PAR&Aacute;<br />
+		PER&Iacute;ODO: 22 E 23 &nbsp;DE SETEMBRO DE 2016<br />
+		REGISTRO - PA-06726/2016<br />
+		ESTAT&Iacute;STICO: M&Aacute;RIO DE LIMA NOBRE<br />
+		CONRE: 10020<br />
+		AMOSTRAGEM 2000 ENTREVISTAS<br />
+		INTERVALO DE CONFIAN&Ccedil;A: 95%<br />
+		MARGEM DE ERRO 2,2% PARA MAIS OU PARA MENOS</p>
+</div>
+<p>
+	&nbsp;</p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2637]" href="/upload/arq_arquivo/745-400.png">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/745-60.png" width="126" height="60" style="margin-left:-33px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2637]" href="/upload/arq_arquivo/746-400.png">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/746-60.png" width="110" height="60" style="margin-left:-25px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2637]" href="/upload/arq_arquivo/747-400.png">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/747-60.png" width="104" height="60" style="margin-left:-22px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2637]" href="/upload/arq_arquivo/748-400.png">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/748-60.png" width="146" height="60" style="margin-left:-43px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2637]" href="/upload/arq_arquivo/749-400.jpeg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/749-60.jpeg" width="60" height="60" style="margin-left:0px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2637]" href="/upload/arq_arquivo/750-400.png">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/750-60.png" width="74" height="60" style="margin-left:-7px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2637]" href="/upload/arq_arquivo/751-400.png">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/751-60.png" width="74" height="60" style="margin-left:-7px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2637]" href="/upload/arq_arquivo/753-400.png">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/753-60.png" width="74" height="60" style="margin-left:-7px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2637]" href="/upload/arq_arquivo/754-400.png">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/754-60.png" width="74" height="60" style="margin-left:-7px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(0) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2637">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2637"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2637" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2637" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2637"/>
+        <input type="hidden" name="ID_PAGINA" value="2637"/>
+      
+    </form>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>24</div>
+            <div>set</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=IVEIGA:+ANANINDEUA+2016-++PIONEIRO++LIDERA+AMPLAMENTE&lang=&url=Problema+-+Servidor+com+processamento+alto.+Tente+novamente+IP%3A+66.33.192.154'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=IVEIGA%3A+ANANINDEUA+2016-++PIONEIRO++LIDERA+AMPLAMENTE&amp;p[summary]=TEND%C3%8ANCIA+DE+ELEI%C3%87%C3%83O+TERMINAR+EM+PRIMEIRO+TURNO&amp;p[url]=Problema+-+Servidor+com+processamento+alto.+Tente+novamente+IP%3A+66.33.192.154&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2636"> BELÉM 2016:  EDMILSON LIDERA </a>
+                        </h1>
+                        <h3> ZENALDO ULTRAPASSA EDER MAURO</h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>20 de setembro, 2016 - 16h03</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <div>
+	<img src="/upload/arq_arquivo/739-400.jpg" width="400" /></div>
+<div>
+	<img src="/upload/arq_arquivo/741-400.png" width="400" /></div>
+<div>
+	<img src="/upload/arq_arquivo/742-400.png" width="400" /></div>
+<div>
+	<img src="/upload/arq_arquivo/743-400.png" width="400" /></div>
+<div>
+	<img src="/upload/arq_arquivo/744-400.png" width="400" /></div>
+<div>
+	&nbsp;</div>
+<div style="line-height: 22px; max-width: 462px !important; word-wrap: break-word !important; color: rgb(55, 55, 55) !important; text-align: justify !important; border: rgb(231, 229, 222) !important; font-family: Arial !important; padding: 0px !important; background: none 0px 0px repeat scroll rgb(231, 229, 222) !important;">
+	&nbsp;</div>
+<div style="line-height: 22px; max-width: 462px !important; word-wrap: break-word !important; color: rgb(55, 55, 55) !important; text-align: justify !important; border: rgb(231, 229, 222) !important; font-family: Arial !important; padding: 0px !important; background: none 0px 0px repeat scroll rgb(231, 229, 222) !important;">
+	VEIGA CONSULTORIA E PESQUISA LTDA<br />
+	PESQUISA ELEITORAL EM BEL&Eacute;M-PAR&Aacute;<br />
+	PER&Iacute;ODO: 17 E 19 DE SETEMBRO DE 2016<br />
+	REGISTRO- PA-05289/2016<br />
+	ESTAT&Iacute;STICO: M&Aacute;RIO DE LIMA NOBRE<br />
+	CONRE: 10020<br />
+	AMOSTRAGEM 784 ENTREVISTAS<br />
+	INTERVALO DE CONFIAN&Ccedil;A: 95%<br />
+	MARGEM DE ERRO 3,5% PARA MAIS OU PARA MENOS<br />
+	&nbsp;</div>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2636]" href="/upload/arq_arquivo/739-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/739-60.jpg" width="109" height="60" style="margin-left:-24.5px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2636]" href="/upload/arq_arquivo/741-400.png">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/741-60.png" width="156" height="60" style="margin-left:-48px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2636]" href="/upload/arq_arquivo/742-400.png">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/742-60.png" width="109" height="60" style="margin-left:-24.5px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2636]" href="/upload/arq_arquivo/743-400.png">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/743-60.png" width="98" height="60" style="margin-left:-19px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2636]" href="/upload/arq_arquivo/744-400.png">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/744-60.png" width="99" height="60" style="margin-left:-19.5px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(0) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2636">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2636"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2636" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2636" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2636"/>
+        <input type="hidden" name="ID_PAGINA" value="2636"/>
+      
+    </form>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>20</div>
+            <div>set</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=BELÉM+2016:++EDMILSON+LIDERA+&lang=&url=Problema+-+Servidor+com+processamento+alto.+Tente+novamente+IP%3A+66.33.192.154'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=BEL%C3%89M+2016%3A++EDMILSON+LIDERA+&amp;p[summary]=ZENALDO+ULTRAPASSA+EDER+MAURO&amp;p[url]=Problema+-+Servidor+com+processamento+alto.+Tente+novamente+IP%3A+66.33.192.154&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2635"> IVEIGA: SONDAGEM INTENÇÕES DE VOTO PARA VEREADORES</a>
+                        </h1>
+                        <h3> 10 E 11 DE SETEMBRO DE 2016</h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>13 de setembro, 2016 - 13h06</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <div>
+	<img src="/upload/arq_arquivo/731-400.jpg" width="400" /></div>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<table border="0" cellpadding="0" cellspacing="0" style="width:488px;" width="489">
+	<colgroup>
+		<col span="3" />
+	</colgroup>
+	<tbody>
+		<tr height="20">
+			<td colspan="3" height="40" rowspan="2" style="height:40px;width:488px;">
+				Em Outubro teremos elei&ccedil;&otilde;es municipais, se essas elei&ccedil;&otilde;es fossem hoje, em quem voc&ecirc; votaria para VERADOR?(Esp&ocirc;ntanea)</td>
+		</tr>
+		<tr height="20">
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				NS/NR</td>
+			<td>
+				1348</td>
+			<td>
+				67,40%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				NEMIAS</td>
+			<td>
+				14</td>
+			<td>
+				0,70%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				IGOR</td>
+			<td>
+				10</td>
+			<td>
+				0,50%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				SIMONE</td>
+			<td>
+				10</td>
+			<td>
+				0,50%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				ZECA PIR&Atilde;O</td>
+			<td>
+				10</td>
+			<td>
+				0,50%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				MARINOR</td>
+			<td>
+				9</td>
+			<td>
+				0,45%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				JOAQUIM CAMPOS</td>
+			<td>
+				7</td>
+			<td>
+				0,35%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				MAURO FREITAS</td>
+			<td>
+				7</td>
+			<td>
+				0,35%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				MIGUEL RODRIGUES</td>
+			<td>
+				7</td>
+			<td>
+				0,35%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				EDUARDO RAMOS</td>
+			<td>
+				6</td>
+			<td>
+				0,30%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				FABR&Iacute;CIO GAMA</td>
+			<td>
+				6</td>
+			<td>
+				0,30%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				PAULO QUEIR&Oacute;S</td>
+			<td>
+				6</td>
+			<td>
+				0,30%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				ZECA PIRAO</td>
+			<td>
+				6</td>
+			<td>
+				0,30%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				ADRIANO COELHO</td>
+			<td>
+				5</td>
+			<td>
+				0,25%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				IRAN/IVAN&nbsp; MORAES</td>
+			<td>
+				5</td>
+			<td>
+				0,25%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				PEDRO</td>
+			<td>
+				5</td>
+			<td>
+				0,25%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				PIO NETO</td>
+			<td>
+				5</td>
+			<td>
+				0,25%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				RILDO PESSOA</td>
+			<td>
+				5</td>
+			<td>
+				0,25%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				ZUZA PANTOJA</td>
+			<td>
+				5</td>
+			<td>
+				0,25%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				AMARAL</td>
+			<td>
+				4</td>
+			<td>
+				0,20%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				ANA OLIVEIRA</td>
+			<td>
+				4</td>
+			<td>
+				0,20%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				EMERSON SAMPAIO</td>
+			<td>
+				4</td>
+			<td>
+				0,20%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				FRAN&Ccedil;A</td>
+			<td>
+				4</td>
+			<td>
+				0,20%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				IGOR NORMANDO</td>
+			<td>
+				4</td>
+			<td>
+				0,20%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				JO&Atilde;O COSTA</td>
+			<td>
+				4</td>
+			<td>
+				0,20%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Lecheva</td>
+			<td>
+				4</td>
+			<td>
+				0,20%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				MARC&Atilde;O</td>
+			<td>
+				4</td>
+			<td>
+				0,20%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Nilton Neves</td>
+			<td>
+				4</td>
+			<td>
+				0,20%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				PAULO</td>
+			<td>
+				4</td>
+			<td>
+				0,20%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				PINA</td>
+			<td>
+				4</td>
+			<td>
+				0,20%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				RAY</td>
+			<td>
+				4</td>
+			<td>
+				0,20%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				RONALDO</td>
+			<td>
+				4</td>
+			<td>
+				0,20%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				TOR&Eacute;</td>
+			<td>
+				4</td>
+			<td>
+				0,20%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				TOR&Eacute; LIMA</td>
+			<td>
+				4</td>
+			<td>
+				0,20%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				BIECO</td>
+			<td>
+				3</td>
+			<td>
+				0,15%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				BLENDA</td>
+			<td>
+				3</td>
+			<td>
+				0,15%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				CHARLES AVIS</td>
+			<td>
+				3</td>
+			<td>
+				0,15%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				EDUARDO</td>
+			<td>
+				3</td>
+			<td>
+				0,15%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				JACKSOM SANTAR&Eacute;M</td>
+			<td>
+				3</td>
+			<td>
+				0,15%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				JOAQUIM</td>
+			<td>
+				3</td>
+			<td>
+				0,15%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				MARCEL&Atilde;O</td>
+			<td>
+				3</td>
+			<td>
+				0,15%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				NEVES</td>
+			<td>
+				3</td>
+			<td>
+				0,15%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				NILDA PAULA</td>
+			<td>
+				3</td>
+			<td>
+				0,15%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				NILDO PESSOA</td>
+			<td>
+				3</td>
+			<td>
+				0,15%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				PAULO FONTELES</td>
+			<td>
+				3</td>
+			<td>
+				0,15%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				SARG SILVANO</td>
+			<td>
+				3</td>
+			<td>
+				0,15%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				SERGIO</td>
+			<td>
+				3</td>
+			<td>
+				0,15%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				SILVANA</td>
+			<td>
+				3</td>
+			<td>
+				0,15%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				SILVANO</td>
+			<td>
+				3</td>
+			<td>
+				0,15%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				WANDICK</td>
+			<td>
+				3</td>
+			<td>
+				0,15%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				ZE DA FARMACIA</td>
+			<td>
+				3</td>
+			<td>
+				0,15%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				ALTAIR BRANDAO</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				AMARILDO</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				AMAURI BARRA</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				BACABAL</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				BRENDA</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				BRUNO</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				CAETANO</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Celsinho Sabino</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				CLEBER RAYOL</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				DINELIS</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				DINEY</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				DIOGENES BASTOS</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				ELENILSON</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				ELIANE SILVA</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Elias</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				EUCLIDES</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				FERNANDO</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				FILHA DA QUARESMA</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				GIL GOMES</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				GLEYSON</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				GUSTAVO SEFER</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				HENRIQUE SOARES</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				JAIME</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				JAMAICA FRANGO</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Josiane</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				JOSIAS HIGNO</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				LECHEVA</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				LUCIANO</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				LUIZ</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				LUIZ PEREIRA</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				LULU</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				MAICON</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				MARCIEL MANONA</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				MARCO CAVALCANTE</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				NAZARENO</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Nemias Valentin</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				NONATO</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				ORLANDO REIS</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				P&Acirc;MELA MASSOUD</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				PROFESSOR ELIAS</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				PROFESSOR LOBATO</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				RICARDO BARRETO</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				RODRIGO</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				RODRIGO MORAES</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				ROSA SANTOS</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Sergio Menezes</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				SEU BONECO</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				SEU Z&Eacute;</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				SILVIA GIL</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				VANDICK</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				VILOC CUNHA</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				VITOR CUNHA</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				WELLINGTON</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				WELLINGTON MAGALH</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Z&Eacute; AUGUSTO</td>
+			<td>
+				2</td>
+			<td>
+				0,10%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				ABEL</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				ABRAAO COIBRA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				ACARI</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				AGNALDO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				ALBERTO NOCA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				ALEXANDRE PIMENTA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				ALIANE SILVA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				ALTENOR</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				ALVES</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				AMAITA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				ANA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				ANDERSON COSTA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				ANDOMIO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				ANDRA MONTEIRO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Andr&eacute; Boc&atilde;o</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Andrea Monteiro</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				ANGELO LOBATO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				ANTONIO ROCHA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				APOLONIO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				ARI MOREIRA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Armistrong</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				AUTINO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				BAIXINHO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				BETO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				BOA MORAES</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				BONECO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				BUGA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				CAETANO DO SINDIC</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				CAMILA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				CAPITAO SERGIO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				CArlos</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				CARLOS BARRETO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				CARLOS JAMAICA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Carmem</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				carol</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				CASSIO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Caxinau&aacute;</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				CEZINHA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				CHIQUINHO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				CIRIAC&Oacute;</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				CLAUDIA VIANA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				CLAUDIO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Cla&uacute;dio Brand&atilde;o</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				CLEBER BARROS</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				CLEBER SAMPAIO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				CLEISON</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				CLEITON</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				DAVID PANTOJA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Deka</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				DELEGADO GUILHERM</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				DENIS</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				DERM VILENA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				DEZINHO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				DIDI</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				DILAN</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				DILERMANO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				DINEDE</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				DJ. GADA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				DR ALBERTO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				DR FAUSTO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				DR RADISON</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Dr Uziel Pinto</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				DR. ALBERTO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				DR. CHIQUINHO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				DR. ELENILSON</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				EDER</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				EDI</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				EDI NEVES</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				EDIVALDO CARNEIRO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				EDSON DA VAN</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				EDSON MAGALH&Atilde;ES</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				EDUARDA LUXA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				EDUARDO BASTOS</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Eduardo Protasio</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Elias Barreto</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				ELIAS SOUZA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Elinora</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				ELINTON</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				ELIONORA C</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				ELITON CAN</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				ELTON SIDMEY SIMO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				ELZA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				EMERSON</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				ENEY</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				ESMERALDA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Everaldo</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Fabinho</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				F&Aacute;BIO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				FABIO ANDRADE</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				F&Aacute;BIO DA BUZINA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				FABIO JR</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				FABIO MELO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				FABIO PAIXAO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				F&Aacute;BIO RIBEIRO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				FELIPE</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				FERNANDA MARTINS</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				FERNANDES</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				FERNANDINHO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				FERNANDO C</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				FERNANDO CARTEIRO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Fiho</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Filho do L&eacute;lio</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				FRANK</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Frenando Martins</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				GABRIEL SOUZA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				GELERMANO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				GEOVANE</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Geraldo</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				GERALDO SENA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				GINO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				GLEIDSON</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				GLEYCE</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Gugu</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				GUGU</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				GUILERME LESSI</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				HENRI JUNIOR</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				IGOR ANDRADE</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				IGOR BARATA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				JAIRO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				JAMAICA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				JANGO VIDAL</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				JEFERSON LIMA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				JHONWANY</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				J&ocirc; Marine</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				JOAQUIM TAVARES</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				JOCARRE</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				JOGE BROZE</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				JONES</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				JONY</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				JORDE FREITAS</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				JORGE</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				JORGE AL</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				JORGE MIRANDA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				JORGE SOUZA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				JORGE SOUZA FRAN?</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				JOS&Eacute; LIMA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				JOS&Eacute; ROBERTO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				JOSIANE</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				JULIANA RUF</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Junior</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				JUNIOR DI CASA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				JUNIOR TAYKONDOR</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				KLEO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				KLEYSON</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				LEGENDA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				LEXEVA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				LOBATO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				LUIS</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				LUIS CAMR&Atilde;O</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				LUISA SOUZA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				LUIZ JUNIOR</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				MACULA 99</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				MAGO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				MAICON CASTRO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				MAISA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				MAISA TOBIAS</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				MALTO CASTRO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				MANEL</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				MANOEL CASSEI</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				MANOEL CORREA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				MANUEL BORGES</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				MARCELO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Marcelo Mendes</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				MARCELO MENDES</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				MARCELO MIRANDA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				MARCELO RIBAMAR</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				MARCIEL MOURAO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Marcio</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				MARCIO DO TAPANA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				MARCOS</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				MARCOS CARRERA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				MARCOS R&Ecirc;GO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				MARIA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				MARIA JOS&Eacute; DE AB</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Marilia</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				MARILIA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				MAR&Iacute;LIA DO POSTO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				MARIVALDO DO A&Ccedil;A</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Maur&iacute;cio C.</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				MAURO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				MAURO COSTA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				MAYCON</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				MEG BAROS</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				MEMORIA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				MICHEL</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				MIGUEL</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Miguel Rodrigues</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Milena Menezes</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				MILENE</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				MILLENI</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				MILTO NEVES</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				MIUTO PAULA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Moa</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				MOA MORAES</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				MOISES TOBIAS</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				NALDO CARNEIRO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				NANDIR NEVES</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				NATANAEL SODRE</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				NAZAR&Eacute;</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				NAZARENO RIBEIRO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				NEN&Ecirc;</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				NETO GUSTAVO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Ney</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				NICK PILOTO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				NILDA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				NILSON ARIES</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				NONATO FIGUEIRA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				NONATO SIQUEIRA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				NONY GAS</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Oscar neto</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				OSCAR NETO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				PABLO FARA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				PADRE SAMUEL</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				PAIUI</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				P&Acirc;MELA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				PAMENA MAZOLA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Pastor</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				PASTOR</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				PASTOR FRAN&Ccedil;A</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				PASTORA RITA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Paula M</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				PAULA MIRANDA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				PAULO BARROSO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				PAULO BEN&Ccedil;&Atilde;O</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				PAULO BENTO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				PAULO GAIA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				PAULO GAYA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				PAULO MIRANDA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Paulo Sergio</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				PEDRO MAIA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				PERICLES</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Pr Barra</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Pr Fadel</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				PR MAGO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				PR PAULO GURJAO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Pr Rui Batista</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				PR. FRAN&Ccedil;A</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				PR. VAV&Aacute;</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				PROF EDSON</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Prof George</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				PROF PAULO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				PROFESSOR ILDO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				PROFESSOR JUNIOR</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				PROFESSOR MARIO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				RAFAEL LEMO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				RAIANE AMANDA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				RAILA MARIA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				RAIMUNDO CARVALHO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				RAIMUNDO CASTRO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				RAYANE ALMEIDA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Rayane Amanda</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				REGINA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				REIS</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Ricardo</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				RIUDO PESSOA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				ROBSON LUIZ</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Roni</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				RONY RIBEIRO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				ROSANGELA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				RUBENS MOTA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				RUBERVAL FEIO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				RUI BARATA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Rui Begot</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Ruy Begot</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				SACOLA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				SANTINO SOARES</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				SEN BONECO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				SERGENTO SILVANO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				SERGINHO ANJO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				SERGINO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				SILVIA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Silvia Gil</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				SIMONE CALAGNO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Soares</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				SOCORRO MIRANDA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				TALQUINHO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				TAPERA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				THIAGO BRAND&Atilde;O</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				THIAGO QUARESMA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				TIO EDE</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				TITITI</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				VALDOMIRO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				VALTER CUNHA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				VANJA LOBATO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				VANUZA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				VICTOR</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Victor Costa</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				VICTOR DIAS</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				WALDECIR</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				WANDERLAY</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				WANJA LOBATO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				WELILINGTON</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				WELLIGTON</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				WILSON</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				WILSON MARTINS</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				WILSON NETO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				YAN</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				YAN MIRANDA</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				YURY JORDY</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Z&eacute; Doido</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Z&eacute;ca Pir&atilde;o</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				ZEZINHO BRASIL</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				ZITO</td>
+			<td>
+				1</td>
+			<td>
+				0,05%</td>
+		</tr>
+		<tr height="20">
+			<td height="20" style="height:20px;width:163px;">
+				Total</td>
+			<td>
+				2000</td>
+			<td align="right">
+				100,00%</td>
+		</tr>
+	</tbody>
+</table>
+<p>
+	&nbsp;</p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2635]" href="/upload/arq_arquivo/731-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/731-60.jpg" width="90" height="60" style="margin-left:-15px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(0) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2635">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2635"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2635" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2635" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2635"/>
+        <input type="hidden" name="ID_PAGINA" value="2635"/>
+      
+    </form>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>13</div>
+            <div>set</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=IVEIGA:+SONDAGEM+INTENÇÕES+DE+VOTO+PARA+VEREADORES&lang=&url=Problema+-+Servidor+com+processamento+alto.+Tente+novamente+IP%3A+66.33.192.154'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=IVEIGA%3A+SONDAGEM+INTEN%C3%87%C3%95ES+DE+VOTO+PARA+VEREADORES&amp;p[summary]=10+E+11+DE+SETEMBRO+DE+2016&amp;p[url]=Problema+-+Servidor+com+processamento+alto.+Tente+novamente+IP%3A+66.33.192.154&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2633"> IVEIGA- ELEIÇÕES EM BELÉM: JOGO EMBOLADO</a>
+                        </h1>
+                        <h3> Edmilson lidera. Eder e Zenaldo empatados.</h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>13 de setembro, 2016 - 12h40</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <div>
+	<img src="/upload/arq_arquivo/725-400.jpg" width="400" /></div>
+<div>
+	<img src="/upload/arq_arquivo/730-400.png" width="400" /></div>
+<div>
+	<img src="/upload/arq_arquivo/729-400.png" width="400" /></div>
+<div>
+	<img src="/upload/arq_arquivo/728-400.png" width="400" /></div>
+<div>
+	<img src="/upload/arq_arquivo/727-400.png" width="400" /></div>
+<div>
+	<img src="/upload/arq_arquivo/726-400.png" width="400" /></div>
+<div>
+	&nbsp;</div>
+<div>
+	VEIGA CONSULTORIA E PESQUISA LTDA</div>
+<div>
+	PESQUISA ELEITORAL EM BEL&Eacute;M-PAR&Aacute;</div>
+<div>
+	PER&Iacute;ODO: 10 E 11 DE SETEMBRO DE 2016</div>
+<div>
+	REGISTRO- PA-06418/2016</div>
+<div>
+	ESTAT&Iacute;STICO: M&Aacute;RIO DE LIMA NOBRE</div>
+<div>
+	CONRE: 10020</div>
+<div>
+	AMOSTRAGEM 2000 ENTREVISTAS</div>
+<div>
+	INTERVALO DE CONFIAN&Ccedil;A: 95%</div>
+<div>
+	MARGEM DE ERRO 2.2%</div>
+<div>
+	CONTRATANTE: VEIGA CONSULTORIA E PESQUISA LTDA</div>
+<div>
+	&nbsp;</div>
+<div>
+	&nbsp;</div>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2633]" href="/upload/arq_arquivo/725-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/725-60.jpg" width="90" height="60" style="margin-left:-15px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2633]" href="/upload/arq_arquivo/726-400.png">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/726-60.png" width="92" height="60" style="margin-left:-16px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2633]" href="/upload/arq_arquivo/727-400.png">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/727-60.png" width="96" height="60" style="margin-left:-18px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2633]" href="/upload/arq_arquivo/728-400.png">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/728-60.png" width="86" height="60" style="margin-left:-13px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2633]" href="/upload/arq_arquivo/729-400.png">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/729-60.png" width="102" height="60" style="margin-left:-21px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2633]" href="/upload/arq_arquivo/730-400.png">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/730-60.png" width="142" height="60" style="margin-left:-41px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(0) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2633">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2633"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2633" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2633" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2633"/>
+        <input type="hidden" name="ID_PAGINA" value="2633"/>
+      
+    </form>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>13</div>
+            <div>set</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=IVEIGA-+ELEIÇÕES+EM+BELÉM:+JOGO+EMBOLADO&lang=&url=Problema+-+Servidor+com+processamento+alto.+Tente+novamente+IP%3A+66.33.192.154'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=IVEIGA-+ELEI%C3%87%C3%95ES+EM+BEL%C3%89M%3A+JOGO+EMBOLADO&amp;p[summary]=Edmilson+lidera.+Eder+e+Zenaldo+empatados.&amp;p[url]=Problema+-+Servidor+com+processamento+alto.+Tente+novamente+IP%3A+66.33.192.154&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2631"> A DERRUBADA DE DILMA E A CONJUNTURA SEGUINTE</a>
+                        </h1>
+                        <h3> CRISE ECONÔMICA, PATRIMONIALISMO E GOLPE PARLAMENTAR</h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>04 de setembro, 2016 - 07h46</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <div>
+	<img src="/upload/arq_arquivo/723-400.jpg" width="400" /></div>
+<p>
+	<strong>A DERRUBADA DE DILMA E A CONJUNTURA SEGUINT</strong></p>
+<p>
+	1-N&atilde;o h&aacute; d&uacute;vida, a popularidade da ex-presidente Dilma abaixo de dois d&iacute;gitos como consequ&ecirc;ncia direta da crise econ&ocirc;mica aguda veio a fragilizar mortalmente o comando pol&iacute;tico do Brasil.</p>
+<p>
+	2-O erro central do governo federal brasileiro, do ponto de vista econ&ocirc;mico, foi criar enormes despesas sociais no curso do primeiro quadri&ecirc;nio da presidente Dilma contando com receitas oriundos da exporta&ccedil;&atilde;o que n&atilde;o vieram a se concretizar devido a grave crise econ&ocirc;mica internacional na Europa e &Aacute;sia tendo como consequ&ecirc;ncia a abrupta queda dos pre&ccedil;os de produtos como: Petr&oacute;leo e Min&eacute;rios.</p>
+<p>
+	3-A crise econ&ocirc;mica internacional teve como sub produto no Brasil o desequil&iacute;brio das contas p&uacute;blicas entre receitas e despesas colocando na ordem do dia os cortes nos gastos sociais, que foram prontamente iniciados por Dilma no curso do ano de 2015, produzindo enormes resist&ecirc;ncias do mundo sindical e de partidos e parlamentares vinculados a estes grupos de press&atilde;o.</p>
+<p>
+	4-O desequil&iacute;brio das contas p&uacute;blicas gerou de imediato problemas que trouxeram enormes impopularidades a presidenta da rep&uacute;blica, como: infla&ccedil;&atilde;o, desemprego, aumento dos custos do cr&eacute;dito, desaquecimento no comercio e ind&uacute;stria e ao final, uma recess&atilde;o que veio a fazer encolher o Produto Interno Brasileiro-PIB.</p>
+<p>
+	5-Neste terr&iacute;vel contexto econ&ocirc;mico, emerge com muita for&ccedil;a a partir do final de 2014 a opera&ccedil;&atilde;o Lava Jato que veio a desnudar para a sociedade brasileira o enorme esquema de corru&ccedil;&atilde;o na Petrobr&aacute;s e suas subsidi&aacute;rias.&nbsp; Esta corrup&ccedil;&atilde;o teve as digitais do Partido dos Trabalhadores em todas as suas fases.</p>
+<p>
+	6-Esc&acirc;ndalos que envolveram bilh&otilde;es de reais sendo desviados dos cofres p&uacute;blicos e na proa destes esc&acirc;ndalos estava o Partido dos Trabalhadores, as grandes empresas nacionais e a alta burocracia do setor estatal. Secundariamente aparecem pol&iacute;ticos do PMDB e do PP, como parceiros neste cons&oacute;rcio do crime contra a fazenda p&uacute;blica nacional.</p>
+<p>
+	7-De imediato, o povo brasileiro que sinalizava insatisfa&ccedil;&atilde;o crescente com a infla&ccedil;&atilde;o, recess&atilde;o, desemprego foi tomada de enorme indigna&ccedil;&atilde;o com os esc&acirc;ndalos de corrup&ccedil;&atilde;o que colocavam o partido da presidente, o PT, no centro das articula&ccedil;&atilde;o pol&iacute;ticas patrimonialistas no interior da Petrobr&aacute;s.</p>
+<p>
+	8-Neste momento, a repercuss&atilde;o da opera&ccedil;&atilde;o Lava Jato nos meios de comunica&ccedil;&atilde;o, a enorme indigna&ccedil;&atilde;o popular ganha a dimens&atilde;o de enormes manifesta&ccedil;&otilde;es populares, como nunca se viu antes, contra a corrup&ccedil;&atilde;o e contra o governo Dilma, cunhada na famosa frase: FORA DILMA E O PT.</p>
+<p>
+	9-No in&iacute;cio do ano de 2015,&nbsp; o PT cometeu o seu mais profundo erro pol&iacute;tico, ao tentar eleger o presidente da c&acirc;mara dos deputados. Deste erro de c&aacute;lculo pol&iacute;tico, emergiu como presidente da c&acirc;mara baixa, um deputado alinhado com a oposi&ccedil;&atilde;o e que viria ser decisivo na admissibilidade do pedido futuro do impeachment&nbsp; da presidente Dilma, o Sr. Eduardo Cunha.</p>
+<p>
+	10-As pris&otilde;es de dirigentes do PT e de dirigentes de grandes empreiteiros, inaugurou uma nova fase na percep&ccedil;&atilde;o da sociedade brasileira, em torno da ideia de justi&ccedil;a, agora todos viam, seguidamente, os ricose figur&otilde;es pol&iacute;ticos indo para a cadeia. Este fato gerou enorme popularidade para a opera&ccedil;&atilde;o Lava Jato e para o juiz encarregado de julgar os acusados, o juiz S&eacute;rgio Moro.</p>
+<p>
+	11-Das pris&otilde;es seguiram-se as dela&ccedil;&otilde;es premiadas e com elas evidenciou-se enormes organiza&ccedil;&otilde;es criminosas que operavam &agrave;s sombras da legalidade para capturar dinheiro p&uacute;blico, seja para o caixa 2 dos partidos, sejam para o patrim&ocirc;nio pessoal da alta burocracia das empresas estatais. O fato mais c&iacute;nico se traduziu na negocia&ccedil;&atilde;o da refinaria de petr&oacute;leo americana conhecida do Pasadina, que gerou preju&iacute;zo de mais de um bilh&atilde;o de reais aos cofres p&uacute;blicos.</p>
+<p>
+	12-Neste momento houve um consenso contingente entre o notici&aacute;rio dos meios de comunica&ccedil;&atilde;o e a indigna&ccedil;&atilde;o da popula&ccedil;&atilde;o brasileira. Os setores mais bem situados socialmente, as classes m&eacute;dias passaram a exigir o fim do governo Dilma, do PT e pris&atilde;o de todos os corruptos. Milh&otilde;es de pessoas de verde e amarelo tomaram as ruas do Brasil.</p>
+<p>
+	13-Neste momento, a baix&iacute;ssima popularidade da presidente Dilma, a subida acelerada do d&oacute;lar, os indicadores econ&ocirc;micos declinantes e, principalmente, a desconfian&ccedil;a generalizada dos investidos&nbsp; internos e externos, produziu como consequ&ecirc;ncia direta o fim da base parlamentar do governo Dilma.</p>
+<p>
+	14-Agora a oposi&ccedil;&atilde;o come&ccedil;a a dar as cartas no congresso, o PMDB liderado pelo vice presidente Michel Temer assume informalmente o comando pol&iacute;tico do congresso. Agora a oposi&ccedil;&atilde;o tinha o controle parlamentar. Enquanto o governo apresentava medidas para conter a crise econ&ocirc;mica, representada por medidas impopulares que envolviam corte nos gastos p&uacute;blicos e cortes em direitos sociais, a oposi&ccedil;&atilde;o comandada por Eduardo Cunha na c&acirc;mara baixa aprovava as chamadas pautas bombas, que iam em sentido contr&aacute;rio ao desejado pelo governo que buscava &nbsp;enfrentar a crise econ&ocirc;mica.</p>
+<p>
+	15-Em s&iacute;ntese, quem liquidou com a base parlamentar de Dilma e com o seu governo foram as enormes mobiliza&ccedil;&otilde;es populares no contexto da grave crise econ&ocirc;mica e da aguda crise pol&iacute;tica impulsionada pela opera&ccedil;&atilde;o Lava Jato e pela perda da base parlamentar.</p>
+<p>
+	16-As bases sociais da esquerda no Brasil estavam acuadas, sejam pela pacote anti-trabalhista apresentado ao congresso pela presidente Dilma no in&iacute;cio de 2015,&nbsp; alguns deles aprovados, sejam pelos enormes esc&acirc;ndalos de corrup&ccedil;&atilde;o que tinham pol&iacute;ticos e burocratas ligados ao PT na testa de todos os acontecimentos.</p>
+<p>
+	17-Somente a condu&ccedil;&atilde;o coercitiva do ex-presidente Lula pela Pol&iacute;cia Federal &eacute; que gerou as condi&ccedil;&otilde;es para que a milit&acirc;ncia do PT e da esquerda se levantassem em defesa de Lula, e posteriormente contra a derrubada congressual da presidente Dilma.</p>
+<p>
+	18-No segundo semestre de 2015 foram apresentados v&aacute;rios pedidos de impeachment contra a presidente Dilma, por crime de responsabilidade, seja por entidades nacionais como a OAB, seja por renomados juristas brasileiros como H&eacute;lio Bicudo e Miguel Reale Jr.</p>
+<p>
+	19-Todos os pedidos de impeachment se basearam no relat&oacute;rio do Tribunal de Contas da Uni&atilde;o-TCU, tendo por base as chamadas pedaladas fiscais, que se consubstanciaram no ato do governo em pagar despesas sociais com recursos de bancos oficiais, sem o repasse destes recursos do tesouro para estes bancos.</p>
+<p>
+	20-Crime de responsabilidade baseado neste tipo de den&uacute;ncia para fundamentar pedido de impeachment &eacute; fortemente contestado por juristas nacionais e internacionais....sendo a base para que o impeachment, consumado, seja considerado como ilegal por uma parcela da sociedade brasileira e da comunidade internacional, sendo classificado como Golpe Parlamentar.</p>
+<p>
+	21-No final do primeiro semestre de 2016, a sociedade civil organizada do Brasil, deu seu ares de presen&ccedil;a na luta pol&iacute;tica em curso.&nbsp; As grandes cidades do Brasil, em especial as capitais assistiram grandes mobiliza&ccedil;&otilde;es populares em defesa do governo eleito do Brasil, do governo da presidente Dilma.</p>
+<p>
+	22 Este movimentos sinalizaram que a esquerda e a sociedade civil democrata ainda possui enorme poder mobilizat&oacute;rio, mesmo num contexto de defensiva pol&iacute;tica, devido ao envolvimento do PT e de parcelas da burocracia estatal nos crimes de corrup&ccedil;&atilde;o evidenciados pela Opera&ccedil;&atilde;o Lava Jato.</p>
+<p>
+	23-O impeachment foi admitido pela C&acirc;mara dos Deputados. No dia 31 de agosto de 2016 o Senado Federal, julgou e condenou a presidente Dilma com a perda do mandato presidencial. Ascendeu &agrave; presid&ecirc;ncia do Brasil o vice-presidente Michel Temer do PMDB.</p>
+<p>
+	24-Michel Temer ascende sob forte crise de legitimidade. Os grupos sociais que foram &agrave;s ruas combater a corrup&ccedil;&atilde;o e a incompet&ecirc;ncia na gest&atilde;o do governo federal agora convivem com o governo Michel Temer, que emergiu num pacto com os perdedores das elei&ccedil;&otilde;es presidenciais de 2014 e que&nbsp; promete &nbsp;enfrentar a crise econ&ocirc;mica com reformas ultraliberais no incipiente Estado Social brasileiro.</p>
+<p>
+	25-O governo Michel Temer &eacute; sem d&uacute;vida a express&atilde;o da nova correla&ccedil;&atilde;o de for&ccedil;as e compartilhamento de poder entre o legislativo e o executivo. Diria que viveremos at&eacute; 2018 a express&atilde;o de um semi-presidencialismo informal na pol&iacute;tica brasileira, onde congresso e governo dever&atilde;o construir fortes concerta&ccedil;&otilde;es pol&iacute;ticas para produzir governabilidade.</p>
+<p>
+	26-O governo Temer por ser um governo pactuado dentro do congresso nacional e sendo carente de legitimidade popular viver&aacute; sob o reino da ambiguidade. Nenhuma iniciativa isolada da equipe econ&ocirc;mica prosperar&aacute; sem fortes negocia&ccedil;&otilde;es dentro da base aliada do novo governo, representada principalmente por: PMDB. PSDB, DEM, PSD e PPS.</p>
+<p>
+	27- &Eacute; neste contexto que o governo Temer buscar&aacute; aprovar propostas altamente impopulares como a reforma da previd&ecirc;ncia, trabalhista e aprofundar os cortes indiscriminados na &aacute;rea social. O cen&aacute;rio que se avizinha &eacute; de muita resist&ecirc;ncia social onde a esquerda atuar&aacute; de forma combinada nas ruas, nas greves e dentro do congresso nacional.</p>
+<p>
+	28-A perspectiva das lutas sociais contra as pol&iacute;ticas ultraliberais&nbsp; de Temer depender&aacute; em grande parte das coaliz&otilde;es sociais contra este novo governo. Caso a esquerda e o PT&nbsp; construam uma pol&iacute;tica ampla de resist&ecirc;ncia, agrupando todos os setores que se voltar&atilde;o contra o governo, e ai incluindo grande parcela de gente que lutou contra o governo Dilma, este movimento de combate a Temer poder&aacute; ganhar dimens&otilde;es de massas. Em caso contr&aacute;rio, este movimento perder&aacute; em muito seu potencial de ac&uacute;mulo de for&ccedil;a no curto prazo, visando as disputas pol&iacute;ticas de 2018.</p>
+<p>
+	29-Mas voltando ao conte&uacute;do das pol&iacute;ticas Temer de combate ao desequil&iacute;brio das contas p&uacute;blicas, cabe alguns coment&aacute;rios. O Estado brasileiro sempre foi um Estado a servi&ccedil;os de oligarquias, sejam em tempos de democracias restrita (Imp&eacute;rio e Rep&uacute;blica Velha), seja em tempos da Ditadura Militar. Quatrocentos anos de apropria&ccedil;&atilde;o privada do Estado brasileiro foi o suficiente para sermos 84&ordf;, no &Igrave;ndice de Desenvolvimento Humano-IDH, mesmo tendo o s&eacute;timo Produto Interno Bruto-PIB&nbsp; do planeta.</p>
+<p>
+	30- Os governo Lula e Dilma iniciaram uma grande ofensiva no sentido de transformar o Estado brasileiro num instrumento de equaliza&ccedil;&atilde;o social. Lula surfou em per&iacute;odo de um crescimento do Produto interno Bruto-PIB mundial. Os ganhos sociais do per&iacute;odo Lula s&atilde;o inquestion&aacute;vel. O governo Dilma apostou neste mesmo caminho em momento de mudan&ccedil;a de humores da economia mundial.</p>
+<p>
+	31-A firme convic&ccedil;&atilde;o pol&iacute;tica do governo Dilma em manter e ampliar as pol&iacute;ticas sociais no Brasil marchou &agrave; revelia da conjuntura econ&ocirc;mica internacional. A crise econ&ocirc;mica chegou na R&uacute;ssia, China e na Europa.&nbsp; Pol&iacute;ticas s&oacute;cias de Dilma estavam fortemente ancoradas em receitas advindas do com&eacute;rcio exterior.</p>
+<p>
+	32-A queda brusca dos pre&ccedil;os do petr&oacute;leo, de min&eacute;rios e da exporta&ccedil;&otilde;es de outros produtos agr&iacute;colas debilitou seriamente o caixa do tesouro nacional e que teve como subproduto o desequil&iacute;brio da balan&ccedil;a entre receita e despesas em n&iacute;vel interno. Os gastos sociais e da m&aacute;quina de governo continuaram em crescimento. Este processo se instalou e se aprofundou ao longo dos anos de 2013/2014 e 2015.</p>
+<p>
+	33-O governo percebeu a instala&ccedil;&atilde;o deste grave cen&aacute;rio econ&ocirc;mico. Mas existia uma decis&atilde;o a tomar: cortar gastos sociais, conter aumento da folha do funcionalismo e anunciar pacotes altamente impopulares, correndo o risco e perder as elei&ccedil;&otilde;es presidenciais de 2014, ou apostar nos gastos crescentes, ganhar as elei&ccedil;&otilde;es, como de fato veio a ocorrer, e posteriormente tomar iniciativas duras para reestabelecer o equil&iacute;brio da m&aacute;quina p&uacute;blica brasileira.</p>
+<p>
+	34-A op&ccedil;&atilde;o de risco assumida pelo governo Dilma tinha tudo para ser exitoso, afinal ocorreu a reelei&ccedil;&atilde;o de Dilma aconteceu em 2014, se n&atilde;o tivesse emergisse no Brasil o esc&acirc;ndalo da Opera&ccedil;&atilde;o Lava Jato. O gigantesco esc&acirc;ndalo do Petrol&atilde;o, tendo o Partido dos Trabalhadores-PT como o principal acusado, e que veio a mudar todo cen&aacute;rio pol&iacute;tico em favor das oposi&ccedil;&otilde;es no Brasil.</p>
+<p>
+	35-Como ocorreria em qualquer parte do mundo democr&aacute;tico, a oposi&ccedil;&atilde;o iniciou um violento ataque ao PT e ao governo Dilma, responsabilizando-os pela corrup&ccedil;&atilde;o em curso e associando a corrup&ccedil;&atilde;o &agrave;s causas do desequil&iacute;brio das contas p&uacute;blicas, e como tal das mazelas sociais em curso, como a infla&ccedil;&atilde;o, o desemprego e o aumento brusco do valor do d&oacute;lar.</p>
+<p>
+	36-Toda a aten&ccedil;&atilde;o dos notici&aacute;rios voltaram-se para a opera&ccedil;&atilde;o Lava Jato, como era de se esperar. A popula&ccedil;&atilde;o como um todo ficou indignada pelo gigantesco esc&acirc;ndalo de corrup&ccedil;&atilde;o que iam-se revelando a cada depoimento dos indiciados pela Pol&iacute;cia Federal. As pris&otilde;es de grandes empreiteiros e de burocratas das empresas estatais e suas dela&ccedil;&otilde;es comprometiam principalmente o PT.</p>
+<p>
+	37-O povo nas ruas come&ccedil;ou a exigir a sa&iacute;da do governo Dilma.&nbsp; O Brasil virou um palco de mobiliza&ccedil;&otilde;es de ruas. O tema da corrup&ccedil;&atilde;o/crise econ&ocirc;mica ganhou o centro das aten&ccedil;&otilde;es de toda a popula&ccedil;&atilde;o por meses em seguida. Os investidores internos e externos s&atilde;o tomados de enorme desconfian&ccedil;a na capacidade do governo brasileiro em superar a grave crise econ&ocirc;mica e a aguda crise pol&iacute;tica que se instalava a partir das mobiliza&ccedil;&otilde;es de ruas.</p>
+<p>
+	38-O Brasil come&ccedil;ou a ser rebaixado nas ag&ecirc;ncias internacionais de classifica&ccedil;&otilde;es de riscos. A infla&ccedil;&atilde;o demonstrava risco de descontrole. O desemprego aumentava. O d&oacute;lar chegou a quatro reais. Enquanto isso, todas as iniciativas do governo Dilma, para conter a crise econ&ocirc;mica n&atilde;o eram aprovados dentro de um congresso dominado por grupos de oposi&ccedil;&atilde;o, trazendo de rold&atilde;o a base aliada de centro direita da presidente Dilma, inclusive parte da esquerda como o Partido Socialista Brasileiro-PSB.</p>
+<p>
+	39-No in&iacute;cio de 2016, o governo Dilma j&aacute; n&atilde;o governava o Brasil. Perdeu a capacidade de governabilidade congressual, ou seja, viv&iacute;amos uma paralisia decis&oacute;ria. &Eacute; neste contexto que o PMDB, comandado pelo vice presidente Michel Temer iniciou um movimento aberto para afastar a presidente Dilma, via impeachment, na perspectiva de herdar o governo federal.</p>
+<p>
+	40-Por certo houve um afastamento da presidente de forma ilegal, baseado nas chamadas pedaladas fiscais. A presidente efetivamente n&atilde;o cometeu crime de responsabilidade.</p>
+<p>
+	41- O PMDB em vez de arbitrar uma sa&iacute;da negociada, atrav&eacute;s de um pacto pol&iacute;tico que garantisse a normalidade institucional se aliou &agrave; oposi&ccedil;&atilde;o congressual e deu conte&uacute;do &agrave;s reivindica&ccedil;&otilde;es populares e derrubou a presidente Dilma e consumou um GOLPE PARLAMENTAR no Brasil.</p>
+<p>
+	42-&nbsp; E este golpe institucional s&oacute; se efetivou devido a a&ccedil;&atilde;o de outro pemedebista, o deputado Eduardo Cunha, presidente da c&acirc;mara dos deputados, que veio a admitir um pedido de impeachment baseado em pressupostos constitucionais, amplamente contestado por grande parte do mundo jur&iacute;dico e acad&ecirc;mico nacional e internacional.</p>
+<p>
+	43-Este golpe parlamentar gerou, em boa parte da popula&ccedil;&atilde;o brasileira uma quebra de f&eacute; nas institui&ccedil;&otilde;es democr&aacute;ticas brasileira. No presidencialismo, n&atilde;o basta a presidente ser impopular para ser afastada por um impeachment. A impopularidade hoje, vira a popularidade de amanh&atilde;. &Eacute; a economia quem dita se um presidente pode ser ou n&atilde;o impopular.</p>
+<p>
+	44-Hoje o rec&eacute;m empossado presidente Temer vem sendo questionado por grande parte da popula&ccedil;&atilde;o brasileira.&nbsp; Boa parte do povo que foi &agrave;s ruas contra a corrup&ccedil;&atilde;o e a crise econ&ocirc;mica, jamais pediu por Temer. Mas Temer era o vice de Dilma e ter&aacute; de ser engolido pelos pr&oacute;ximos tr&ecirc;s anos, a n&atilde;o ser que seja derrubado por um ato revolucion&aacute;rio, cen&aacute;rio este que n&atilde;o parece plaus&iacute;vel nesta conjuntura vindoura.</p>
+<p>
+	45-As classes m&eacute;dias brasileiras, que majoritariamente apoiaram a queda de Dilma, assistir&atilde;o agora iniciativas de conte&uacute;do ultraliberal para conter a crise. Pol&iacute;ticas contracionistas na educa&ccedil;&atilde;o, no ensino superior, na previd&ecirc;ncia e na Consolida&ccedil;&atilde;o das Leis Trabalhistas, atingir&atilde;o a todos, de forma indiscriminadas.</p>
+<p>
+	46- O Estado brasileiro, que nunca teve nem o lampejo de um Estado de Bem Estar Social ao modelo sueco, mas que assumiu um conte&uacute;do de equalizador nos &uacute;ltimos 12 anos, pode voltar a ser um Estado m&iacute;nimo para as pol&iacute;ticas sociais, e enorme como repassador de recurso para as grandes empresas nacionais e multinacionais.</p>
+<p>
+	47- Temer j&aacute; anunciou suas inten&ccedil;&otilde;es para equilibrar as contas p&uacute;blicas, a tesoura dos cortes atingir&aacute; centralmente o TRABALHO em prote&ccedil;&atilde;o do CAPITAL.&nbsp; Agora o Brasil viver&aacute; uma nova fase de lutas sociais. A oposi&ccedil;&atilde;o deitar&aacute; e rolar&aacute;, nas ruas e nas redes sociais,&nbsp; sobre este novo governo. A tend&ecirc;ncia pr&oacute;xima, parece ser de enfraquecimento perante ao povo pobre da alternativa pol&iacute;tica representada por PMDB e PSDB para as elei&ccedil;&otilde;es de 2018.</p>
+<p>
+	48- Por certo a esquerda acumular&aacute; for&ccedil;a no pr&oacute;ximo per&iacute;odo, independente do que venha a acontecer com o presidente Lula.&nbsp; Mas creio que um novo COLLOR est&aacute; a caminho para ganhar os amores de nossa classe m&eacute;dia, do mundo privado e pequeno burguesa do centro sul do Pa&iacute;s nas elei&ccedil;&otilde;es de 2018.</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2631]" href="/upload/arq_arquivo/723-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/723-60.jpg" width="60" height="60" style="margin-left:0px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(0) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2631">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2631"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2631" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2631" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2631"/>
+        <input type="hidden" name="ID_PAGINA" value="2631"/>
+      
+    </form>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>04</div>
+            <div>set</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=A+DERRUBADA+DE+DILMA+E+A+CONJUNTURA+SEGUINTE&lang=&url=Problema+-+Servidor+com+processamento+alto.+Tente+novamente+IP%3A+66.33.192.154'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=A+DERRUBADA+DE+DILMA+E+A+CONJUNTURA+SEGUINTE&amp;p[summary]=CRISE+ECON%C3%94MICA%2C+PATRIMONIALISMO+E+GOLPE+PARLAMENTAR&amp;p[url]=Problema+-+Servidor+com+processamento+alto.+Tente+novamente+IP%3A+66.33.192.154&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2629"> ELEIÇÕES 2016: PESQUISA EM MARITUBA-PARÁ</a>
+                        </h1>
+                        <h3> MÁRIO FILHO DISPARA NA LIDERANÇA.</h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>03 de setembro, 2016 - 03h20</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <div>
+	<img src="/upload/arq_arquivo/722-400.png" width="400" /></div>
+<div>
+	<img src="/upload/arq_arquivo/721-400.png" width="400" /></div>
+<div>
+	<img src="/upload/arq_arquivo/720-400.png" width="400" /></div>
+<div>
+	<img src="/upload/arq_arquivo/719-400.png" width="400" /></div>
+<div>
+	VEIGA CONSULTORIA E PESQUISA LTDA.</div>
+<div>
+	PESQUISA ELEITORAL EM MARITUBA-PAR&Aacute;</div>
+<div>
+	REGISTRO TRE-PA- 02712/2016</div>
+<div>
+	PER&Iacute;ODO: 30 E 31 DE AGOSTO DE 2016</div>
+<div>
+	AMOSTRAGEM: 798.</div>
+<div>
+	MARGEM DE ERRO: 3.5% PARA MAIS OU PARA MENOS</div>
+<div>
+	INTERVALO DE CONFIAN&Ccedil;A: 95%</div>
+<div>
+	ESTAT&Iacute;STICO: M&Aacute;RIO NOBRE</div>
+<div>
+	CONRE: 10020</div>
+<div>
+	ENTIDADE FINANCIADORA: VEIGA CONSULTORIA E PESQUISA LTDA.</div>
+<div>
+	&nbsp;</div>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2629]" href="/upload/arq_arquivo/719-400.png">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/719-60.png" width="133" height="60" style="margin-left:-36.5px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2629]" href="/upload/arq_arquivo/720-400.png">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/720-60.png" width="132" height="60" style="margin-left:-36px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2629]" href="/upload/arq_arquivo/721-400.png">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/721-60.png" width="115" height="60" style="margin-left:-27.5px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2629]" href="/upload/arq_arquivo/722-400.png">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/722-60.png" width="138" height="60" style="margin-left:-39px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(0) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2629">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2629"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2629" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2629" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2629"/>
+        <input type="hidden" name="ID_PAGINA" value="2629"/>
+      
+    </form>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>03</div>
+            <div>set</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=ELEIÇÕES+2016:+PESQUISA+EM+MARITUBA-PARÁ&lang=&url=Problema+-+Servidor+com+processamento+alto.+Tente+novamente+IP%3A+66.33.192.154'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=ELEI%C3%87%C3%95ES+2016%3A+PESQUISA+EM+MARITUBA-PAR%C3%81&amp;p[summary]=M%C3%81RIO+FILHO+DISPARA+NA+LIDERAN%C3%87A.&amp;p[url]=Problema+-+Servidor+com+processamento+alto.+Tente+novamente+IP%3A+66.33.192.154&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                    </div>
+        <div class="paginacao">
+            <div class="Paginacao">
+            <!--         link Página Anterior -->
+                &nbsp;&nbsp;
+
+        <!--         Paginas Numeradas -->
+                                    <a href="/index/index/page/1" class="NumMarcado">1</a>
+                                                <a href="/index/index/page/2" class="Num">2</a>
+                                                <a href="/index/index/page/3" class="Num">3</a>
+                                                <a href="/index/index/page/4" class="Num">4</a>
+                                                <a href="/index/index/page/5" class="Num">5</a>
+                                                <a href="/index/index/page/6" class="Num">6</a>
+                                                <a href="/index/index/page/7" class="Num">7</a>
+                                                <a href="/index/index/page/8" class="Num">8</a>
+                                                <a href="/index/index/page/9" class="Num">9</a>
+                                                <a href="/index/index/page/10" class="Num">10</a>
+                            &nbsp;&nbsp;
+
+        <!--         Próximas Página -->
+
+        <a class="right" href="/index/index/page/2"></a>
+
+
+    </div>        </div>
+    </div>
+    <div class="right">
+    <div class="count_redes">
+        <div class="twitter">
+            <div>
+                <a  href="https://twitter.com/share" class="twitter-share-button" data-url="http://www.bilhetim.com.br" data-via="felipecslima">Tweet</a>
+                <script>!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0];if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src="//platform.twitter.com/widgets.js";fjs.parentNode.insertBefore(js,fjs);}}(document,"script","twitter-wjs");</script>
+
+            </div>
+            <img src="/imagem/site/lateral_direita_twitter_topo.jpg"><br/>
+        </div>
+        <div class="facebook">
+            <div>
+                <div style="border: medium none;height: 25px;margin-left: -2px;margin-top: 38px;overflow: hidden;width: 83px;" class="fb-like" data-href="http://www.bilhetim.com.br/" data-send="false" data-layout="button_count" data-width="83" data-show-faces="false"></div>
+            </div>
+            <img src="/imagem/site/lateral_direita_facebook_topo.jpg">
+        </div>
+    </div>
+<!--    <img src="/imagem/site/label_video.gif" alt="" /><br/><br/>
+    <iframe width="314" height="236" src="http://www.youtube.com/embed/dYwLBaqWdhs" frameborder="0" allowfullscreen></iframe>-->
+    <div class="bilhetim">
+        <h2></h2>
+        <img src="/imagem/site/caricatura.gif"/>
+        <p>
+            Este Blog é um espaço de informação sintética sobre fatos políticos Nacional e estadual e sobre a vida da comunidade da UFPA. 
+            Quem quiser acompanhar ensaios, artigos, debates políticos e acadêmicos deve
+            acessar <a href="/institucional/artigos/">aqui</a>.   
+        </p>
+        <br/>
+
+        <div class="clear"></div>
+    </div>
+    <div class="tema">
+    <h2></h2>
+                <a href="/institucional/temas/manter/true/ID_TAG/8" class="a4">Política</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/803" class="a0">eleições</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/2" class="a0"> Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/31" class="a0">Belém</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/792" class="a0">Pesquisa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/789" class="a1">Pesquisas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/801" class="a0">Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/799" class="a1">Ananindeua</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/781" class="a1">Brasil</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/785" class="a1">Política Internacional</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/807" class="a0">Greve</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/798" class="a0">PT</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/784" class="a1">Blog</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/879" class="a0">Resultado</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/788" class="a0">UFPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/786" class="a0">Europa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/603" class="a0">Universidades</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/796" class="a0">Candidatos</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/810" class="a1">Mensalão</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/828" class="a0">Recife</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/780" class="a1">Politica Brasil</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/797" class="a1">Partidos</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/787" class="a1">EUA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/889" class="a1">Debate</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/184" class="a1">Pará</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/833" class="a0">Lula</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/849" class="a1">Investigação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/819" class="a1">Reitor</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/836" class="a0">São Paulo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/852" class="a0">Projeto</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/886" class="a0">Governo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/855" class="a1">Encontro Internacional</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/825" class="a1">PSOL</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/893" class="a1">Horário Eleitoral</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/829" class="a1">Porto Alegre</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/845" class="a0">Opinião Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/666" class="a0">Alianças</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/802" class="a1">Código Florestal</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/821" class="a0">Protesto feminino</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/888" class="a1">Radicais</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/857" class="a1">Edmilson</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/106" class="a1">Férias</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/834" class="a1">Aliança Política</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/884" class="a1">Universidade</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/804" class="a0">Educação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/859" class="a1">Evento</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/875" class="a0">Inelegíveis</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/812" class="a0">Jordy</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/897" class="a0">UEPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/762" class="a1">Campanhas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/815" class="a1">Homens</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/865" class="a1">Ambiente</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/882" class="a1">Religião</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/800" class="a1">Copa 2014</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/868" class="a1">Portal da Amazônia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/822" class="a1">Serra</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/839" class="a1">Brasília</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/871" class="a1">Sites</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/790" class="a1">Marketing Político</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/842" class="a1">Renúncia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/858" class="a1">Crise</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/874" class="a1">Maluf</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/793" class="a1">PMDB</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/811" class="a1">CPI</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/861" class="a1">Denúncia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/877" class="a1">Aquecimento Global</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/896" class="a1">GOIANÉSIA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/814" class="a1">Emprego</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/832" class="a1">Rio de Janeiro</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/848" class="a1">Comemoração</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/864" class="a1">ONGs</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/881" class="a1">Ministro da saúde</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/817" class="a1">Real</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/835" class="a1">Ceará</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/851" class="a1">Ana Júlia Carepa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/867" class="a1">Disputa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/885" class="a1">Maneschy</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/838" class="a1">Fortaleza</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/854" class="a1">Medicina</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/870" class="a1">Fragmentação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/805" class="a1">Vestibular</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/824" class="a1">Paraná</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/841" class="a1">Helder</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/873" class="a1">Haddad</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/892" class="a1">Telefonia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/844" class="a1">Ficha Limpa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/860" class="a1">ONU</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/876" class="a1">Rio + 20</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/895" class="a1">São Domingos do Capim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/795" class="a1">Capanema</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/813" class="a1">Crítica</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/831" class="a1">Chico</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/847" class="a1">Bispo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/863" class="a1">Econimia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/898" class="a1">Marituba</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/816" class="a1">Economia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/850" class="a1">Perillo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/866" class="a1">Castanhal</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/820" class="a1">Rio Grande do Sul</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/837" class="a1">Acusação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/853" class="a1">Marabá</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/869" class="a1">Dudu</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/887" class="a1">Corrupção</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/823" class="a1">Familismo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/840" class="a1">ALEPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/856" class="a1">Escola Bosque</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/872" class="a1">Hackers</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/890" class="a1">Poliítica</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/94" class="a1">entrevista</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/791" class="a1">PSDB</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/809" class="a1">Egito</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/827" class="a1">PSTU</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/843" class="a1">Candidatura</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/894" class="a1">Pequisa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/593" class="a1">Informática</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/794" class="a1">Salinas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/830" class="a1">Ficha Suja</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/846" class="a1">Igreja</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/862" class="a1">Suestentabilidade</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/878" class="a1">OAB</a>
+    </div>    <script>
+    $(function(){
+        $("#PERIODO").change(function(){
+            $("#FRM_ARQUIVO").submit();
+        });
+    });
+</script>
+<div class="arquivo">
+    <h2></h2>
+    <form action="/institucional/periodo/manter/true" method="post" id="FRM_ARQUIVO" name="FRM_ARQUIVO">
+        <select name="PERIODO" id="PERIODO"> 
+            <option>Selecione o periodo</option>
+                            <optgroup label="2016">
+                                            <option value="10#2016">outubro</option>
+                                            <option value="9#2016">setembro</option>
+                                            <option value="5#2016">maio</option>
+                                            <option value="4#2016">abril</option>
+                                            <option value="3#2016">março</option>
+                                            <option value="2#2016">fevereiro</option>
+                                    </optgroup>
+                            <optgroup label="2015">
+                                            <option value="12#2015">dezembro</option>
+                                            <option value="11#2015">novembro</option>
+                                            <option value="10#2015">outubro</option>
+                                            <option value="9#2015">setembro</option>
+                                            <option value="8#2015">agosto</option>
+                                            <option value="7#2015">julho</option>
+                                            <option value="5#2015">maio</option>
+                                            <option value="4#2015">abril</option>
+                                            <option value="3#2015">março</option>
+                                            <option value="2#2015">fevereiro</option>
+                                            <option value="1#2015">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2014">
+                                            <option value="12#2014">dezembro</option>
+                                            <option value="10#2014">outubro</option>
+                                            <option value="9#2014">setembro</option>
+                                            <option value="8#2014">agosto</option>
+                                            <option value="6#2014">junho</option>
+                                            <option value="5#2014">maio</option>
+                                            <option value="4#2014">abril</option>
+                                            <option value="3#2014">março</option>
+                                            <option value="2#2014">fevereiro</option>
+                                            <option value="1#2014">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2013">
+                                            <option value="12#2013">dezembro</option>
+                                            <option value="11#2013">novembro</option>
+                                            <option value="10#2013">outubro</option>
+                                            <option value="9#2013">setembro</option>
+                                            <option value="8#2013">agosto</option>
+                                            <option value="7#2013">julho</option>
+                                            <option value="6#2013">junho</option>
+                                            <option value="5#2013">maio</option>
+                                            <option value="4#2013">abril</option>
+                                            <option value="3#2013">março</option>
+                                            <option value="2#2013">fevereiro</option>
+                                            <option value="1#2013">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2012">
+                                            <option value="12#2012">dezembro</option>
+                                            <option value="11#2012">novembro</option>
+                                            <option value="10#2012">outubro</option>
+                                            <option value="9#2012">setembro</option>
+                                            <option value="8#2012">agosto</option>
+                                            <option value="7#2012">julho</option>
+                                            <option value="6#2012">junho</option>
+                                            <option value="5#2012">maio</option>
+                                            <option value="4#2012">abril</option>
+                                            <option value="3#2012">março</option>
+                                            <option value="2#2012">fevereiro</option>
+                                            <option value="1#2012">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2011">
+                                            <option value="12#2011">dezembro</option>
+                                            <option value="11#2011">novembro</option>
+                                            <option value="10#2011">outubro</option>
+                                    </optgroup>
+                    </select>
+    </form>
+</div>
+                <div class="mais_lido">
+    <h2></h2>
+            <div>
+            <span class="n_1"></span>
+            <a href="/institucional/leitura/ID/2636">BELÉM 2016:  EDMILSON LIDERA </a>
+        </div>
+                    <div>
+            <span class="n_2"></span>
+            <a href="/institucional/leitura/ID/852">PM-RJ em estado de greve:  políticos em campanha podem contaminar movimento.</a>
+        </div>
+                    <div>
+            <span class="n_3"></span>
+            <a href="/institucional/leitura/ID/2113">Jefferson Lima no canal 14: alma de cidadão</a>
+        </div>
+                    <div>
+            <span class="n_4"></span>
+            <a href="/institucional/leitura/ID/2021">Belém: Nova pesquisa de intenção de votos do 2º turno</a>
+        </div>
+                    <div>
+            <span class="n_5"></span>
+            <a href="/institucional/leitura/ID/1890">Ananindeua 2012: veja corrida eleitoral</a>
+        </div>
+            
+</div>    
+        
+    
+    <div class="visitantes">
+        <!--        <h2></h2>
+                Start of StatCounter Code for Default Guide 
+                <script type="text/javascript">
+                    var sc_project=7962314; 
+                    var sc_invisible=0; 
+                    var sc_security="9e953207"; 
+                </script>
+                <script type="text/javascript"
+                src="http://www.statcounter.com/counter/counter.js"></script>
+                <noscript><div class="statcounter"><a title="tumblr stats"
+                                                      href="http://statcounter.com/tumblr/" target="_blank"><img
+                            class="statcounter"
+                            src="http://c.statcounter.com/7962314/0/9e953207/0/"
+                            alt="tumblr stats"></a></div></noscript>
+                 End of StatCounter Code for Default Guide 
+                <a
+                    href="http://statcounter.com/p7962314/?guest=1">Statitica</a>-->
+
+    </div>
+</div>
+
+
+                </div>
+                <div class="clear"></div>
+            </div>
+            <div id="RODAPE">
+<!--    <img src="/imagem/site/rodape.jpg"/>-->
+    <div>
+        <p>
+        Este Blog é um espaço de informação sintética sobre fatos políticos Nacional e estadual e sobre a vida da comunidade da UFPA. 
+        Quem quiser acompanhar ensaios, artigos, debates políticos e acadêmicos deve
+        acessar <a href="/institucional/artigos/">aqui</a>.
+        </p>
+    </div>
+    <div>
+        <ul>
+            <li><a href="/index/">Home</a></li>
+            <li><a href="/institucional/biografia/">Biografia</a></li>
+            <li><a href="/institucional/artigos">Artigos</a></li>
+            <li><a href="/institucional/fale">Fale com o Edir</a></li>
+            <li><a href="/institucional/anuncie">Anuncie Aqui</a></li>
+        </ul>
+    </div>
+    <a target="blank" href="http://libradesign.com.br">&nbsp;</a>
+</div>        </div>
+    </body>
+</html>

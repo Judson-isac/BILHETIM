@@ -1,0 +1,531 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns:fb="http://ogp.me/ns/fb#">
+    <head>
+        <meta property="og:title" content="Bilhetim - Eu 33 anos depois: dialogando comigo mesmo."/>
+<meta property="og:type" content="blog"/>
+<meta property="og:url" content="http://www.bilhetim.com.br/institucional/leitura/ID/2384"/>
+<meta property="og:image" content="http://www.bilhetim.com.br/upload/arq_arquivo/595-150.jpg"/>
+<meta property="og:site_name" content=""/>
+<meta property="fb:admins" content="felipecslima"/>
+<meta property="og:description" content=""/>
+<title>Bilhetim - Eu 33 anos depois: dialogando comigo mesmo.</title>
+
+        <meta name="language" content="pt-br" />
+        <meta http-equiv="imagetoolbar" content="no"/>
+        <meta http-equiv="Pragma" content="no-cache"/>
+        <link rel="shortcut icon" href="/imagem/icone/favicon.gif" type="image/gif" />
+        <link rel="alternate" type="application/rss+xml" title="Site &raquo; Feed" href="/feed/" />
+        <link href="/library/shadowbox-3.0.3/shadowbox.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="/css/site.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="/library/validationEngine2.1/css/validationEngine.jquery.css" media="screen" rel="stylesheet" type="text/css" /><script type="text/javascript" src="/library/jquery-1.5.2.min.js"></script>
+<script type="text/javascript" src="/js/bootstrap_site.js"></script>
+<script type="text/javascript" src="/library/validationEngine2.1/jquery.validationEngine.js"></script>
+<script type="text/javascript" src="/library/validationEngine2.1/languages/jquery.validationEngine-pt.js"></script>
+<script type="text/javascript" src="/library/meio.mask.js"></script>
+<script type="text/javascript" src="/library/shadowbox-3.0.3/shadowbox.js"></script>        <script>
+            $(function(){
+                $(function(){
+                    $("#BUSCA form a").click(function(){
+                        $("#BUSCA form").submit();
+                    });
+                });
+               
+                if ("indexindex"=="institucionalleitura") {
+                    $('.slide_home').cycle({
+                        fx:     'fade',
+                        timeout: 9000,
+                        pager:  '#NAV',
+                        pagerAnchorBuilder: function(idx, slide) { 
+                            return '#NAV li:eq(' + idx + ') a'; 
+                        } 
+                    });
+                }
+
+               
+            });
+            (function(d, s, id) {
+                var js, fjs = d.getElementsByTagName(s)[0];
+                if (d.getElementById(id)) return;
+                js = d.createElement(s); js.id = id;
+                js.src = "//connect.facebook.net/pt_BR/all.js#xfbml=1";
+                fjs.parentNode.insertBefore(js, fjs);
+            }
+            (document, 'script', 'facebook-jssdk'));
+        </script>
+    </head>
+    <body>
+        <div id="fb-root"></div>
+        <div id="CORPO">
+            <div id="TOPO">
+                <a href="/"><img src="/imagem/site/topo_marca.gif"></a>
+            </div>
+            <div id="MENU">
+    <ul>
+        <li class="home ">
+            <a href="/index/">&nbsp;</a>
+        </li>
+        <li class="biografia ">
+            <a href="/institucional/biografia/">&nbsp;</a>
+        </li>
+        <li class="artigo ">
+            <a href="/institucional/artigos/">&nbsp;</a>
+        </li>
+        <li class="fale ">
+            <a href="/institucional/fale/">&nbsp;</a>
+        </li>
+<!--        <li class="anuncie ">
+            <a href="/institucional/anuncie/">&nbsp;</a>
+        </li>-->
+    </ul>
+    <div class="clear"></div>
+</div>
+<div id="BUSCA">
+    <form action="/institucional/busca/manter/true" method="POST" id="FRM" name="FRM">
+        <input type="text" name="BUSCA" id="BUSCA" class="validate[required]" autocomplete="off" placeholder="Faça sua pesquisa aqui"/>
+        <a href="javascript:void(0)"></a>
+    </form>
+</div>            <div id="CONTEUDO">
+                <div id="CONTEUDO_CENTRAL">
+                                                            <div class="meio">
+    <div class="left">
+        <div class="post">
+            <div class="agrupado">
+                <div class="post_texto">
+                    <h1>
+                        Eu 33 anos depois: dialogando comigo mesmo.                    </h1>
+                    <h3> </h3>
+                    <h2>
+                        <img src="/imagem/site/post_home_data.gif"/>
+                        em 
+                                                por Edir Veiga 
+                        <b>28 de novembro, 2013 - 14h09</b>
+                    </h2>
+                    <div class="texto">
+                        <p class="jImgFormat">
+                            <div>
+	<img src="/upload/arq_arquivo/595-400.jpg" width="400" /></div>
+<p>
+	Minha primeira entr&acirc;ncia nos movimentos sociais foi aos 13 anos no centro c&iacute;vico de minha escola ginasial. Nesta &eacute;poca est&aacute;vamos em 1973, M&eacute;dice extinguia pela for&ccedil;a os movimentos armados de contesta&ccedil;&atilde;o &agrave; Ditadura. Portanto, nosso movimento estava longe de ser politizado. Quem fizesse pol&iacute;tica naquela &eacute;poca, morria.</p>
+<p>
+	Com minha entrada na UFPA, conheci o movimento estudantil politizado, contestat&oacute;rio e que vinha no embalo das greves de 1977 e na reorganiza&ccedil;&atilde;o da UNE em 1979. Tornei-me rapidamente marxista leninista, sonhava com a redemocratiza&ccedil;&atilde;o e com a revolu&ccedil;&atilde;o socialista. Era estatista at&eacute; os dentes. Tinha horror ao mercado e &agrave; iniciativa privada.</p>
+<p>
+	A partir de 1988, abandonei as perspectivas marxistas leninistas e o comunismo. Tinha conhecido teoricamente e historicamente os Estados socialistas do leste europeu. N&atilde;o queria defender um modelo de sociedade&nbsp; com apenas Estado de Fato. Naquela &eacute;poca j&aacute; defendia um modelo de Estado de Direito Democr&aacute;tico.</p>
+<p>
+	J&aacute; entendia a democracia, o Estado de Direito Democr&aacute;tico, a separa&ccedil;&atilde;o e autonomia constitucional dos poderes, como conquista civilizat&oacute;ria da humanidade. N&atilde;o confundia democracia, Estado de Direito como sin&ocirc;nimo de legado burgu&ecirc;s. N&atilde;o, os intelectuais iluministas s&atilde;o patrim&ocirc;nio de toda civiliza&ccedil;&atilde;o ocidental.</p>
+<p>
+	Assim virei um socialista humanista e n&atilde;o marxista. Enfrentei enormes debates no interior do PT. Liderei a constru&ccedil;&atilde;o da Nova Esquerda no Par&aacute;, corrente que foi taxada de direita por defender que o PT se integrasse &agrave;s regras do jogo democr&aacute;tico, se abrisse &agrave;s coliga&ccedil;&otilde;es partid&aacute;rias e que buscasse alian&ccedil;as ao centro para a conquista de governos federal e estaduais. Esta pol&iacute;tica afinal venceu no PT a partir da d&eacute;cada de 1990.</p>
+<p>
+	Como ativista sindical do setor p&uacute;blico estava profundamente comprometido com o corporativismo, afinal, o papel do sindicato &eacute; defender a parte. Sindicato que perde a perspectiva corporativa desaparece. Assim comecei a me sentir incomodado com o movimento sindical.</p>
+<p>
+	Mesmo atuando nas dire&ccedil;&otilde;es estadual e municipal do PT em Bel&eacute;m, ainda &nbsp;velhas convic&ccedil;&otilde;es me acompanhavam: horror ao controle externo dos servi&ccedil;os p&uacute;blicos, uma esp&eacute;cie de idolatria &agrave; gest&atilde;o estatal dos servi&ccedil;os p&uacute;blicos b&aacute;sicos, horror &agrave;s privatiza&ccedil;&otilde;es, de qualquer natureza, e assim por diante: ainda era um estatista empedernido.</p>
+<p>
+	Resolvi estudar ci&ecirc;ncia pol&iacute;tica na d&eacute;cada de 1990. Mestrei-me e doutorei-me&nbsp; nesta &aacute;rea de conhecimento. Estudei toda a forma&ccedil;&atilde;o do Brasil, conhecendo as principais vertentes te&oacute;ricas. Virei especialista em sistemas partid&aacute;rios e eleitorais. Conheci a trajet&oacute;ria do Welfare State europeu, especialmente a sua decad&ecirc;ncia nos in&iacute;cios da d&eacute;cada de 1980.</p>
+<p>
+	Da mesma maneira que tinha abandonado as velhas convic&ccedil;&otilde;es leninistas e marxistas, passei a enxergar o Estado e sua rela&ccedil;&atilde;o com a sociedade de forma diferente. N&atilde;o via os servi&ccedil;os p&uacute;blicos, a pesar de contar com recursos substanciais, funcionando minimamente, especialmente na esfera municipal do Estado brasileiro.</p>
+<p>
+	Parece que como, Raul Seixas, passei a ser uma metamorfose ambulante. Por&eacute;m, meu compromisso com pol&iacute;ticas p&uacute;blicas redistributivas permanecem: a equidade ainda &eacute; a maior bandeira a ser buscada no Brasil. Mas me desliguei das forma&ccedil;&otilde;es partid&aacute;rias. Em nosso pa&iacute;s, partido n&atilde;o passa de ag&ecirc;ncias que mobilizam para elei&ccedil;&otilde;es, s&atilde;o ponte para acesso ao Estado e recrutadores de novas elites pol&iacute;ticas. Nada mais do que isso.</p>
+<p>
+	Enganam-se aqueles que acham que podem encontrar grandes diferen&ccedil;as nas &nbsp;forma&ccedil;&otilde;es partid&aacute;rias brasileiras. O PSDB que foi liberal nos governos de FHC, n&atilde;o precisa s&ecirc;-lo mais, o Brasil foi saneado economicamente. O PT nunca precisou sanear o Estado brasileiro, onde teve chance n&atilde;o o fez, como no Rio Grande do Sul.Mas o PT cultua o selo social, sem deixar de ser liberal na economia. O que &eacute; bom.</p>
+<p>
+	O PMDB &eacute; um grande partido centrista e congressista, joga tanto &agrave; direita como &agrave; esquerda. A terceira revolu&ccedil;&atilde;o cient&iacute;fica e a globaliza&ccedil;&atilde;o est&atilde;o fundando a sociedade em rede. Os velhos paradigmas precisam ser superados. A idolatrada classe oper&aacute;ria do &ldquo;manifesto&rdquo; se transformou num&nbsp; pequeno segmento, intelectualizado e aristocratizado.</p>
+<p>
+	Hoje vivemos na sociedade de servi&ccedil;os, a sociedade industrial e prolet&aacute;ria, no sentido marxista, n&atilde;o mais existe, a agenda p&uacute;blica &eacute; outra. A internet e as redes sociais assumiram fun&ccedil;&otilde;es que antes eram dos partidos e dos sindicatos. Enfim, para o desespero daqueles que ainda adoram &ldquo;o manifesto&rdquo; e o&rdquo; programa de transi&ccedil;&atilde;o&rdquo;, tenho um aviso: este mundo ruiu.</p>
+<p>
+	Com a queda do muro de Berlin, acabou a guerra leste-oeste. N&atilde;o existe mais combust&iacute;vel ideol&oacute;gico para organizar e mobilizar a juventude e os trabalhadores. O socialismo como objetivo estrat&eacute;gico foi abandonado pelos movimentos sociais em escala nacional e global.</p>
+<p>
+	Agora, sem projeto ideol&oacute;gico de apelo popular, s&oacute; resta reinventar novas formas de organiza&ccedil;&atilde;o e participa&ccedil;&atilde;o. Hoje as mobiliza&ccedil;&otilde;es sociais buscam respostas imediatas e objetivas. Hoje a sociedade exige: servi&ccedil;os p&uacute;blicos de sa&uacute;de, educa&ccedil;&atilde;o, seguran&ccedil;a e transporte que funcionem de fato.</p>
+<p>
+	N&atilde;o adianta tergiversar: O Estado brasileiro, mais do que governos, deve reinventar novas formas de fazer os servi&ccedil;os p&uacute;blicos acontecerem no espa&ccedil;o municipal. Mas como? Se a corrup&ccedil;&atilde;o, a prevarica&ccedil;&atilde;o, o descompromisso s&atilde;o as marcas registradas de nossas elites locais?</p>
+<p>
+	Agora come&ccedil;o a relatar minhas perspectivas sobre o funcionamento do Estado brasileiro. Faliu a administra&ccedil;&atilde;o direta dos servi&ccedil;os p&uacute;blicos b&aacute;sicos. N&atilde;o existe compromisso doutrin&aacute;rio dos funcion&aacute;rios p&uacute;blicos com a fun&ccedil;&atilde;o p&uacute;blica. Os servidores p&uacute;blicos concursados se apossaram dos cargos p&uacute;blicos e o privatizaram.</p>
+<p>
+	&nbsp;N&atilde;o existe nenhum tipo de pol&iacute;tica p&uacute;blica em curso que enfrente o problema da inefici&ecirc;ncia e da inefic&aacute;cia dos servi&ccedil;os p&uacute;blicos e sa&uacute;de, educa&ccedil;&atilde;o, seguran&ccedil;a, saneamento, tr&acirc;nsito e assim por diante. Enfim, H&aacute; uma aus&ecirc;ncia de gest&atilde;o weberiana &agrave; frente do Estado brasileiro, principalmente &nbsp;em sua dimens&atilde;o municipal.</p>
+<p>
+	Com base neste breve diagn&oacute;stico comecei a construir uma nova forma de percep&ccedil;&atilde;o do papel do Estado na sociedade brasileira. Primeiro &eacute; preciso reconhecer que a sociedade brasileira &eacute; muito grande e que o Estado n&atilde;o pode servir de panaceia para todos os males societais.</p>
+<p>
+	Neste contexto de uma sociedade gigante, cabe ao Estado um papel essencial de lideran&ccedil;a em rela&ccedil;&atilde;o a &nbsp;um planejamento estrat&eacute;gico de longo alcance. Este papel planejador, deve ser inserido uma revolu&ccedil;&atilde;o na gest&atilde;o dos servi&ccedil;os p&uacute;blicos em n&iacute;veis local, regional e nacional.</p>
+<p>
+	Este novo Estado, deve ser essencialmente, planejador, regulador e indutor do desenvolvimento econ&ocirc;mico. Cabe &agrave; sociedade criar novas oportunidades de emprego. A parceria com o terceiro setor &nbsp;&eacute; essencial para aumentar a capilaridade estatal em dire&ccedil;&atilde;o &agrave; camadas e grupos sociais perif&eacute;ricos.</p>
+<p>
+	O Estado deve repensar mecanismo das gest&otilde;es locais em sa&uacute;de, educa&ccedil;&atilde;o e seguran&ccedil;a. A constru&ccedil;&atilde;o de indicadores de desempenho &eacute; essencial. &Eacute; preciso agregarmos mecanismos de mercado para &ldquo;medir&rdquo; o desempenho social de nossas pol&iacute;ticas p&uacute;blicas. Assim o fez a Inglaterra para otimizar as institui&ccedil;&otilde;es do Walfere state ingl&ecirc;s.</p>
+<p>
+	&Eacute; preciso criar o governo eletr&ocirc;nico para que o gestor acompanhe diariamente o desempeno de nossas pol&iacute;ticas p&uacute;blicas. &Eacute; preciso sabermos a hora que o m&eacute;dico chega na unidade b&aacute;sica de sa&uacute;de, quantos atende, a qualidade deste atendimento. O povo brasileiro quer respostas objetivas.</p>
+<p>
+	As manifesta&ccedil;&otilde;es de junho de 2013 mostraram que a popula&ccedil;&atilde;o brasileira exige servi&ccedil;os p&uacute;blicos de qualidade. A era dos extremismos pol&iacute;ticos e ideol&oacute;gicos foi superada. A intoler&acirc;ncia com a corrup&ccedil;&atilde;o e com os maus pol&iacute;ticos est&aacute; no centro da agenda p&uacute;blica. A excel&ecirc;ncia nos servi&ccedil;os p&uacute;blicos &eacute; exigida.</p>
+<p>
+	O velho estatismo de esquerda, apesar de apregoada por partidos e militantes de esquerda, n&atilde;o mais se sustenta. O que se quer agora, &eacute; efic&aacute;cia e efici&ecirc;ncia nos servi&ccedil;os p&uacute;blicos. N&atilde;o existe preconceito nem com o mercado e nem com o estatal. O estatal como sin&ocirc;nimo do bem e o mercado como sin&ocirc;nimo do mal foi superado. Esta dicotomia animava os debates aos tempos da guerra fria.</p>
+<p>
+	Agora, o que se exige s&atilde;o resultados objetivos de governos. Quem fugir desta realidade cair&aacute; na vala comum do populismo e da hipocrisia.</p>
+<p>
+	Tenho dito.</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+                        </p>
+                    </div>
+
+
+                    
+                        <div class="galeria">
+                                                            <a rel="shadowbox[galeria2384]" href="/upload/arq_arquivo/595-400.jpg">
+                                    <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/595-60.jpg" width="80" height="60" style="margin-left:-10px;margin-top:0px"/></div> 
+                                </a>
+                                                    </div>
+                                        <div class="clear"></div>
+
+                    <div class="outros">
+                        <img src="/imagem/site/post_bg_outros.gif">
+                        <div class="post_outros">
+                                                    </div>
+                    </div>
+                    <div class="comentario">
+    <p>(2) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2384">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2384"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2384" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2384" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/institucional/leitura/ID/2384"/>
+        <input type="hidden" name="ID_PAGINA" value="2384"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>Fábio (30 de novembro, 2013 - 18h27)</h2>
+            </div>
+            <p>
+                Ótimo, compartilho muito do que exprime aqui. Não estás só. Abs!            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Paulo Humberto dos Santos (15 de janeiro, 2014 - 17h51)</h2>
+            </div>
+            <p>
+                O sr. bem diz numa analise profunda do que ocorre atualmente, o povo quer resultados imediatos, não quer, por exemplo, esperar por um exame de saúde de até 2 meses de espera à ser realizado; com toda razão.            </p>
+        </div>
+    </div>
+
+                </div>
+                <div class="share_post">
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=Eu+33+anos+depois:+dialogando+comigo+mesmo.&lang=&url=http%3A%2F%2Fmigre.me%2Fh1IRf'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=Eu+33+anos+depois%3A+dialogando+comigo+mesmo.&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2Fh1IRf&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                <div class="clear"></div>
+            </div>
+
+        </div>
+    </div>
+    <div class="right">
+    <div class="count_redes">
+        <div class="twitter">
+            <div>
+                <a  href="https://twitter.com/share" class="twitter-share-button" data-url="http://www.bilhetim.com.br" data-via="felipecslima">Tweet</a>
+                <script>!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0];if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src="//platform.twitter.com/widgets.js";fjs.parentNode.insertBefore(js,fjs);}}(document,"script","twitter-wjs");</script>
+
+            </div>
+            <img src="/imagem/site/lateral_direita_twitter_topo.jpg"><br/>
+        </div>
+        <div class="facebook">
+            <div>
+                <div style="border: medium none;height: 25px;margin-left: -2px;margin-top: 38px;overflow: hidden;width: 83px;" class="fb-like" data-href="http://www.bilhetim.com.br/" data-send="false" data-layout="button_count" data-width="83" data-show-faces="false"></div>
+            </div>
+            <img src="/imagem/site/lateral_direita_facebook_topo.jpg">
+        </div>
+    </div>
+<!--    <img src="/imagem/site/label_video.gif" alt="" /><br/><br/>
+    <iframe width="314" height="236" src="http://www.youtube.com/embed/dYwLBaqWdhs" frameborder="0" allowfullscreen></iframe>-->
+    <div class="bilhetim">
+        <h2></h2>
+        <img src="/imagem/site/caricatura.gif"/>
+        <p>
+            Este Blog é um espaço de informação sintética sobre fatos políticos Nacional e estadual e sobre a vida da comunidade da UFPA. 
+            Quem quiser acompanhar ensaios, artigos, debates políticos e acadêmicos deve
+            acessar <a href="/institucional/artigos/">aqui</a>.   
+        </p>
+        <br/>
+
+        <div class="clear"></div>
+    </div>
+    <div class="tema">
+    <h2></h2>
+                <a href="/institucional/temas/manter/true/ID_TAG/8" class="a4">Política</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/803" class="a1">eleições</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/2" class="a1"> Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/31" class="a0">Belém</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/792" class="a1">Pesquisa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/789" class="a0">Pesquisas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/801" class="a0">Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/799" class="a0">Ananindeua</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/781" class="a1">Brasil</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/785" class="a0">Política Internacional</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/798" class="a0">PT</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/807" class="a0">Greve</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/879" class="a0">Resultado</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/788" class="a1">UFPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/784" class="a1">Blog</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/786" class="a1">Europa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/603" class="a0">Universidades</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/796" class="a0">Candidatos</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/810" class="a1">Mensalão</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/828" class="a1">Recife</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/780" class="a0">Politica Brasil</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/797" class="a0">Partidos</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/787" class="a0">EUA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/889" class="a1">Debate</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/184" class="a0">Pará</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/666" class="a0">Alianças</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/802" class="a1">Código Florestal</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/821" class="a0">Protesto feminino</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/888" class="a0">Radicais</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/857" class="a0">Edmilson</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/106" class="a0">Férias</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/834" class="a1">Aliança Política</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/884" class="a0">Universidade</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/804" class="a1">Educação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/859" class="a1">Evento</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/875" class="a1">Inelegíveis</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/812" class="a0">Jordy</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/897" class="a0">UEPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/833" class="a1">Lula</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/849" class="a1">Investigação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/819" class="a1">Reitor</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/836" class="a1">São Paulo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/852" class="a1">Projeto</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/886" class="a1">Governo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/855" class="a0">Encontro Internacional</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/825" class="a0">PSOL</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/893" class="a0">Horário Eleitoral</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/829" class="a0">Porto Alegre</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/845" class="a0">Opinião Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/814" class="a1">Emprego</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/832" class="a1">Rio de Janeiro</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/848" class="a1">Comemoração</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/864" class="a1">ONGs</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/881" class="a1">Ministro da saúde</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/817" class="a1">Real</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/835" class="a1">Ceará</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/851" class="a1">Ana Júlia Carepa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/867" class="a1">Disputa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/885" class="a1">Maneschy</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/838" class="a1">Fortaleza</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/854" class="a1">Medicina</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/870" class="a1">Fragmentação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/805" class="a1">Vestibular</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/824" class="a1">Paraná</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/841" class="a1">Helder</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/873" class="a1">Haddad</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/892" class="a1">Telefonia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/844" class="a1">Ficha Limpa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/860" class="a1">ONU</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/876" class="a1">Rio + 20</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/895" class="a1">São Domingos do Capim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/795" class="a1">Capanema</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/813" class="a1">Crítica</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/831" class="a1">Chico</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/847" class="a1">Bispo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/863" class="a1">Econimia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/898" class="a1">Marituba</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/816" class="a1">Economia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/850" class="a1">Perillo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/866" class="a1">Castanhal</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/820" class="a1">Rio Grande do Sul</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/837" class="a1">Acusação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/853" class="a1">Marabá</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/869" class="a1">Dudu</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/887" class="a1">Corrupção</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/823" class="a1">Familismo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/840" class="a1">ALEPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/856" class="a1">Escola Bosque</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/872" class="a1">Hackers</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/890" class="a1">Poliítica</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/791" class="a1">PSDB</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/809" class="a1">Egito</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/827" class="a1">PSTU</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/843" class="a1">Candidatura</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/894" class="a1">Pequisa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/94" class="a1">entrevista</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/794" class="a1">Salinas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/830" class="a1">Ficha Suja</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/846" class="a1">Igreja</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/862" class="a1">Suestentabilidade</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/878" class="a1">OAB</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/593" class="a1">Informática</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/815" class="a1">Homens</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/865" class="a1">Ambiente</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/882" class="a1">Religião</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/762" class="a1">Campanhas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/800" class="a1">Copa 2014</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/868" class="a1">Portal da Amazônia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/822" class="a1">Serra</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/839" class="a1">Brasília</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/871" class="a1">Sites</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/790" class="a1">Marketing Político</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/842" class="a1">Renúncia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/858" class="a1">Crise</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/874" class="a1">Maluf</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/793" class="a1">PMDB</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/811" class="a1">CPI</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/861" class="a1">Denúncia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/877" class="a1">Aquecimento Global</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/896" class="a1">GOIANÉSIA</a>
+    </div>    <script>
+    $(function(){
+        $("#PERIODO").change(function(){
+            $("#FRM_ARQUIVO").submit();
+        });
+    });
+</script>
+<div class="arquivo">
+    <h2></h2>
+    <form action="/institucional/periodo/manter/true" method="post" id="FRM_ARQUIVO" name="FRM_ARQUIVO">
+        <select name="PERIODO" id="PERIODO"> 
+            <option>Selecione o periodo</option>
+                            <optgroup label="2016">
+                                            <option value="10#2016">outubro</option>
+                                            <option value="9#2016">setembro</option>
+                                            <option value="5#2016">maio</option>
+                                            <option value="4#2016">abril</option>
+                                            <option value="3#2016">março</option>
+                                            <option value="2#2016">fevereiro</option>
+                                    </optgroup>
+                            <optgroup label="2015">
+                                            <option value="12#2015">dezembro</option>
+                                            <option value="11#2015">novembro</option>
+                                            <option value="10#2015">outubro</option>
+                                            <option value="9#2015">setembro</option>
+                                            <option value="8#2015">agosto</option>
+                                            <option value="7#2015">julho</option>
+                                            <option value="5#2015">maio</option>
+                                            <option value="4#2015">abril</option>
+                                            <option value="3#2015">março</option>
+                                            <option value="2#2015">fevereiro</option>
+                                            <option value="1#2015">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2014">
+                                            <option value="12#2014">dezembro</option>
+                                            <option value="10#2014">outubro</option>
+                                            <option value="9#2014">setembro</option>
+                                            <option value="8#2014">agosto</option>
+                                            <option value="6#2014">junho</option>
+                                            <option value="5#2014">maio</option>
+                                            <option value="4#2014">abril</option>
+                                            <option value="3#2014">março</option>
+                                            <option value="2#2014">fevereiro</option>
+                                            <option value="1#2014">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2013">
+                                            <option value="12#2013">dezembro</option>
+                                            <option value="11#2013">novembro</option>
+                                            <option value="10#2013">outubro</option>
+                                            <option value="9#2013">setembro</option>
+                                            <option value="8#2013">agosto</option>
+                                            <option value="7#2013">julho</option>
+                                            <option value="6#2013">junho</option>
+                                            <option value="5#2013">maio</option>
+                                            <option value="4#2013">abril</option>
+                                            <option value="3#2013">março</option>
+                                            <option value="2#2013">fevereiro</option>
+                                            <option value="1#2013">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2012">
+                                            <option value="12#2012">dezembro</option>
+                                            <option value="11#2012">novembro</option>
+                                            <option value="10#2012">outubro</option>
+                                            <option value="9#2012">setembro</option>
+                                            <option value="8#2012">agosto</option>
+                                            <option value="7#2012">julho</option>
+                                            <option value="6#2012">junho</option>
+                                            <option value="5#2012">maio</option>
+                                            <option value="4#2012">abril</option>
+                                            <option value="3#2012">março</option>
+                                            <option value="2#2012">fevereiro</option>
+                                            <option value="1#2012">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2011">
+                                            <option value="12#2011">dezembro</option>
+                                            <option value="11#2011">novembro</option>
+                                            <option value="10#2011">outubro</option>
+                                    </optgroup>
+                    </select>
+    </form>
+</div>
+                <div class="mais_lido">
+    <h2></h2>
+            <div>
+            <span class="n_1"></span>
+            <a href="/institucional/leitura/ID/2636">BELÉM 2016:  EDMILSON LIDERA </a>
+        </div>
+                    <div>
+            <span class="n_2"></span>
+            <a href="/institucional/leitura/ID/852">PM-RJ em estado de greve:  políticos em campanha podem contaminar movimento.</a>
+        </div>
+                    <div>
+            <span class="n_3"></span>
+            <a href="/institucional/leitura/ID/2113">Jefferson Lima no canal 14: alma de cidadão</a>
+        </div>
+                    <div>
+            <span class="n_4"></span>
+            <a href="/institucional/leitura/ID/2021">Belém: Nova pesquisa de intenção de votos do 2º turno</a>
+        </div>
+                    <div>
+            <span class="n_5"></span>
+            <a href="/institucional/leitura/ID/1890">Ananindeua 2012: veja corrida eleitoral</a>
+        </div>
+            
+</div>    
+        
+    
+    <div class="visitantes">
+        <!--        <h2></h2>
+                Start of StatCounter Code for Default Guide 
+                <script type="text/javascript">
+                    var sc_project=7962314; 
+                    var sc_invisible=0; 
+                    var sc_security="9e953207"; 
+                </script>
+                <script type="text/javascript"
+                src="http://www.statcounter.com/counter/counter.js"></script>
+                <noscript><div class="statcounter"><a title="tumblr stats"
+                                                      href="http://statcounter.com/tumblr/" target="_blank"><img
+                            class="statcounter"
+                            src="http://c.statcounter.com/7962314/0/9e953207/0/"
+                            alt="tumblr stats"></a></div></noscript>
+                 End of StatCounter Code for Default Guide 
+                <a
+                    href="http://statcounter.com/p7962314/?guest=1">Statitica</a>-->
+
+    </div>
+</div>
+
+    <div class="paginacao">
+    </div>
+
+                </div>
+                <div class="clear"></div>
+            </div>
+            <div id="RODAPE">
+<!--    <img src="/imagem/site/rodape.jpg"/>-->
+    <div>
+        <p>
+        Este Blog é um espaço de informação sintética sobre fatos políticos Nacional e estadual e sobre a vida da comunidade da UFPA. 
+        Quem quiser acompanhar ensaios, artigos, debates políticos e acadêmicos deve
+        acessar <a href="/institucional/artigos/">aqui</a>.
+        </p>
+    </div>
+    <div>
+        <ul>
+            <li><a href="/index/">Home</a></li>
+            <li><a href="/institucional/biografia/">Biografia</a></li>
+            <li><a href="/institucional/artigos">Artigos</a></li>
+            <li><a href="/institucional/fale">Fale com o Edir</a></li>
+            <li><a href="/institucional/anuncie">Anuncie Aqui</a></li>
+        </ul>
+    </div>
+    <a target="blank" href="http://libradesign.com.br">&nbsp;</a>
+</div>        </div>
+    </body>
+</html>

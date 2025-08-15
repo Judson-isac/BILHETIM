@@ -1,0 +1,1509 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns:fb="http://ogp.me/ns/fb#">
+    <head>
+        <meta property="og:title" content="Bilhetim - Blog do Edir Veiga"/>
+<meta property="og:type" content="blog"/>
+<meta property="og:url" content="http://www.bilhetim.com.br/index/index/page/9"/>
+<meta property="og:image" content="http://www.bilhetim.com.br/imagem/site/imagem/site/miniatura.gif"/>
+<meta property="og:site_name" content=""/>
+<meta property="fb:admins" content="felipecslima"/>
+<meta property="og:description" content="Este Blog é um espaço de informação sintética sobre fatos políticos Nacional e estadual e sobre a vida da comunidade da UFPA. Quem quiser acompanhar
+        ensaios, artigos, debates políticos e acadêmicos deve acessar o site:http://www.bilhetim.com.br"/>
+<title>Bilhetim - Blog do Edir Veiga</title>
+
+        <meta name="language" content="pt-br" />
+        <meta http-equiv="imagetoolbar" content="no"/>
+        <meta http-equiv="Pragma" content="no-cache"/>
+        <link rel="shortcut icon" href="/imagem/icone/favicon.gif" type="image/gif" />
+        <link rel="alternate" type="application/rss+xml" title="Site &raquo; Feed" href="/feed/" />
+        <link href="/library/shadowbox-3.0.3/shadowbox.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="/css/site.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="/library/validationEngine2.1/css/validationEngine.jquery.css" media="screen" rel="stylesheet" type="text/css" /><script type="text/javascript" src="/library/jquery-1.5.2.min.js"></script>
+<script type="text/javascript" src="/library/jquery.cycle.min.js"></script>
+<script type="text/javascript" src="/js/bootstrap_site.js"></script>
+<script type="text/javascript" src="/library/validationEngine2.1/jquery.validationEngine.js"></script>
+<script type="text/javascript" src="/library/validationEngine2.1/languages/jquery.validationEngine-pt.js"></script>
+<script type="text/javascript" src="/library/meio.mask.js"></script>
+<script type="text/javascript" src="/library/shadowbox-3.0.3/shadowbox.js"></script>        <script>
+            $(function(){
+                $(function(){
+                    $("#BUSCA form a").click(function(){
+                        $("#BUSCA form").submit();
+                    });
+                });
+               
+                if ("indexindex"=="indexindex") {
+                    $('.slide_home').cycle({
+                        fx:     'fade',
+                        timeout: 9000,
+                        pager:  '#NAV',
+                        pagerAnchorBuilder: function(idx, slide) { 
+                            return '#NAV li:eq(' + idx + ') a'; 
+                        } 
+                    });
+                }
+
+               
+            });
+            (function(d, s, id) {
+                var js, fjs = d.getElementsByTagName(s)[0];
+                if (d.getElementById(id)) return;
+                js = d.createElement(s); js.id = id;
+                js.src = "//connect.facebook.net/pt_BR/all.js#xfbml=1";
+                fjs.parentNode.insertBefore(js, fjs);
+            }
+            (document, 'script', 'facebook-jssdk'));
+        </script>
+    </head>
+    <body>
+        <div id="fb-root"></div>
+        <div id="CORPO">
+            <div id="TOPO">
+                <a href="/"><img src="/imagem/site/topo_marca.gif"></a>
+            </div>
+            <div id="MENU">
+    <ul>
+        <li class="home ativo">
+            <a href="/index/">&nbsp;</a>
+        </li>
+        <li class="biografia ">
+            <a href="/institucional/biografia/">&nbsp;</a>
+        </li>
+        <li class="artigo ">
+            <a href="/institucional/artigos/">&nbsp;</a>
+        </li>
+        <li class="fale ">
+            <a href="/institucional/fale/">&nbsp;</a>
+        </li>
+<!--        <li class="anuncie ">
+            <a href="/institucional/anuncie/">&nbsp;</a>
+        </li>-->
+    </ul>
+    <div class="clear"></div>
+</div>
+<div id="BUSCA">
+    <form action="/institucional/busca/manter/true" method="POST" id="FRM" name="FRM">
+        <input type="text" name="BUSCA" id="BUSCA" class="validate[required]" autocomplete="off" placeholder="Faça sua pesquisa aqui"/>
+        <a href="javascript:void(0)"></a>
+    </form>
+</div>            <div id="CONTEUDO">
+                <div id="CONTEUDO_CENTRAL">
+                                                                                            <script type="text/javascript">
+    $(function() {
+        
+    });
+</script>
+
+<div class="slide_home">
+ 
+            <div class="destaque_home">
+            <div class="left">
+                <div class="img" style="width:613px;height:293px;overflow: hidden;"><img src="/upload/arq_arquivo/774.jpg" width="613" height="406.74352941176" style="margin-left:0px;margin-top:-56.871764705882px"/></div>            </div>
+            <div class="right">
+                <h1>
+                    BELÉM 2016: EDMILSON 50.24%   ZENALDO  49.76%                </h1>
+                <p>
+                    10% DE INDECISOS DECIDIRÃO ELEIÇÕES NO DIA 30/10.                </p>
+                <div class="continue">
+                                                            <div>0</div>
+                    <p><strong>Por Edir Veiga</strong> 22 de outubro, 2016 - 18h19</p>
+                    <a href="/institucional/leitura/ID/2642">Continue lendo</a>
+                </div>
+            </div>
+        </div>
+            <div class="destaque_home">
+            <div class="left">
+                <div class="img" style="width:613px;height:293px;overflow: hidden;"><img src="/upload/arq_arquivo/773.jpg" width="613" height="462.8355704698" style="margin-left:0px;margin-top:-84.917785234899px"/></div>            </div>
+            <div class="right">
+                <h1>
+                    BELÉM 2016: EDMILSON  LIDERA                </h1>
+                <p>
+                    11% DE INDECISOS PODEM TRAZER SURPRESAS.                </p>
+                <div class="continue">
+                                                            <div>0</div>
+                    <p><strong>Por Edir Veiga</strong> 01 de outubro, 2016 - 18h38</p>
+                    <a href="/institucional/leitura/ID/2640">Continue lendo</a>
+                </div>
+            </div>
+        </div>
+            <div class="destaque_home">
+            <div class="left">
+                <div class="img" style="width:613px;height:293px;overflow: hidden;"><img src="/upload/arq_arquivo/760.png" width="613" height="394.2531120332" style="margin-left:0px;margin-top:-50.626556016598px"/></div>            </div>
+            <div class="right">
+                <h1>
+                    MARITUBA 2016:  MÁRIO FILHO DISPARA                </h1>
+                <p>
+                    TENDÊNCIA OBJETIVA DE VITÓRIA CONSAGRADORA DO ATUAL PREFEITO                </p>
+                <div class="continue">
+                                                            <div>0</div>
+                    <p><strong>Por Edir Veiga</strong> 29 de setembro, 2016 - 00h00</p>
+                    <a href="/institucional/leitura/ID/2638">Continue lendo</a>
+                </div>
+            </div>
+        </div>
+    </div>
+<ul id="NAV">
+            <li><a> &nbsp;</a></li>
+            <li><a> &nbsp;</a></li>
+            <li><a> &nbsp;</a></li>
+    </ul>
+<div class="clear"></div>                                                                <div class="meio">
+    <div class="left">
+        <div class="post">
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2475"> 2014:  Disputa sanguinária em curso.</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>29 de junho, 2014 - 19h46</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <div>
+	<img src="/upload/arq_arquivo/658-400.jpg" width="400" /></div>
+<p>
+	Jatene e Helder formaram super coliga&ccedil;&otilde;es eleitorais. Ou seja, o segundo turno acontecer&aacute; ainda no primeiro. A iminente inviabiliza&ccedil;&atilde;o da candidatura de uma terceira via competitiva, representada pelo ex prefeito Duciomar Costa parece que se materializa. Caso as demais candidaturas dos micro partidos n&atilde;o atinjam 5% &nbsp;de votos, a elei&ccedil;&atilde;o poder&aacute; se decidir em primeiro turno.</p>
+<p>
+	A presen&ccedil;a de diversas candidaturas governistas ao senado&nbsp; potencializa a vit&oacute;ria da candidatura da coliga&ccedil;&atilde;o PMDB/PT, representada pelo ex-deputado federal Paulo Rocha.</p>
+<p>
+	As possibilidades de vit&oacute;ria da recandidatura &nbsp;Jatene &eacute; inversamente proporcional &agrave; estrutura&ccedil;&atilde;o da candidatura Helder nos grandes centros urbanos do estado. Caso os governistas n&atilde;o consigam demonizar Helder, as chances desta oposi&ccedil;&atilde;o moderada aumentam enormemente.</p>
+<p>
+	Assistiremos uma das elei&ccedil;&otilde;es mais sangrentas dos &uacute;ltimos 30 anos para o governo do Par&aacute;. A agenda negativa deve ser hipertrofiada, tendo em conta o equil&iacute;brio da disputa em curso. O voto de esquerda e progressista deve ser dividido entre o PSOL (5%) e os votos brancos e nulos(5%). &nbsp;Os votos brancos e nulos, que sempre ficam em torno de 6%, deve chegar, nestas elei&ccedil;&otilde;es ao montante dos 11%, o que representaria em torno dos 450 mil votos de protesto.</p>
+<p>
+	Contra Jatene pesa o longo per&iacute;odo de mandonismo do PSDB no Par&aacute; e contra Helder pesaria a disputa bipolar dos meios de comunica&ccedil;&atilde;o, &nbsp;onde o nome de J&aacute;der e sua rela&ccedil;&atilde;o com acusa&ccedil;&atilde;o de corrup&ccedil;&atilde;o &eacute; constantemente retroalimentado pelo grupo de comunica&ccedil;&atilde;o rival.</p>
+<p>
+	Jatene enfrentar&aacute; outro advers&aacute;rio terr&iacute;vel que &eacute; a agenda p&uacute;blica que hoje assola o Pa&iacute;s, e que &eacute; materializada por reivindica&ccedil;&otilde;es sintetizadas nas jornadas de junho de 2013, onde a efic&aacute;cia dos servi&ccedil;os p&uacute;blicos &eacute; uma exig&ecirc;ncia do cidad&atilde;o comum das cidades brasileiras: sa&uacute;de, seguran&ccedil;a e saneamento sintetizam estes clamores. Nas grandes cidades soma-se&nbsp; o desejo por uma mobilidade urbana que humanize idas e vindas ao trabalho cotidiano.</p>
+<p>
+	Contra Helder, pesar&aacute; subsidiariamente&nbsp; sua hist&oacute;ria na administra&ccedil;&atilde;o p&uacute;blica, representada pelo balan&ccedil;o de seus 8 anos &agrave; frente do governo de Ananindeua. Enfim, estas elei&ccedil;&otilde;es desnudar&atilde;o os Reis. Quem for podre vai se quebrar.</p>
+<p>
+	Todas minhas pesquisas informais indicam que a experi&ecirc;ncia administrativa e a capacidade em realizar ser&atilde;o os crit&eacute;rios fundamentais para &nbsp;o eleitor mediano escolher seu candidato ao governo.&nbsp; Somente 10% do eleitorado&nbsp; levar&aacute; em conta a quest&atilde;o da corrup&ccedil;&atilde;o para decidir o seu voto. Portanto, ser&aacute; o voto retrospectivo que orientar&aacute; a tomada de decis&atilde;o do eleitor paraense.</p>
+<p>
+	Como esta elei&ccedil;&atilde;o dever&aacute; ser marcada pelo alto grau de acusa&ccedil;&otilde;es m&uacute;tuas, existiria teoricamente o espa&ccedil;o para uma terceira via competitiva. Mas a esquerda, representada pelo PSOL, abriu m&atilde;o de nomes com poder para competir porT esta possibilidade, e por isso, dificilmente a popula&ccedil;&atilde;o encontrar&aacute; uma alternativa perceptiva eleitoralmente capaz de faz&ecirc;-la &nbsp;descartar as alternativas que se apresentar&atilde;o.</p>
+<p>
+	Estas s&atilde;o as tend&ecirc;ncias que percebo hoje. Mas poderemos ser surpreendidos ainda, por um percentual de votos brancos e nulos muito acima de minhas previs&otilde;es iniciais.</p>
+<p>
+	Tenho dito.</p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2475]" href="/upload/arq_arquivo/658-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/658-60.jpg" width="96" height="60" style="margin-left:-18px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(0) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2475">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2475"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2475" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2475" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2475"/>
+        <input type="hidden" name="ID_PAGINA" value="2475"/>
+      
+    </form>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>29</div>
+            <div>jun</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=2014:++Disputa+sanguinária+em+curso.&lang=&url=http%3A%2F%2Fmigre.me%2Fkb6Y5'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=2014%3A++Disputa+sanguin%C3%A1ria+em+curso.&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2Fkb6Y5&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2474"> 2014: o PP  rifará Jefferson Lima?</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>21 de junho, 2014 - 23h30</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <div>
+	<img src="/upload/arq_arquivo/657-400.jpg" width="400" /></div>
+<p>
+	A corrida para o executivo est&aacute; mais ou menos alinhavada. Os candidatos mais competitivos dever&atilde;o ser tr&ecirc;s: Jatene, Helder e Duciomar. Os lances mais surpreendentes dever&atilde;o ficar para a apresenta&ccedil;&atilde;o de candidaturas &agrave; &uacute;nica vaga ao senado federal.</p>
+<p>
+	Parecem certos os nomes de Paulo&nbsp; Rocha pela coliga&ccedil;&atilde;o PMDB/PT e Helenilson Pontes pelo PSD e com apoio expl&iacute;cito do governador do estado.&nbsp; A candidatura de M&aacute;rio Couto pelo PSDB ainda est&aacute; em processo de defini&ccedil;&atilde;o desde que este declarou desist&ecirc;ncia da luta por esta vaga ao senado e a decis&atilde;o de disputar a vaga para o governo na conven&ccedil;&atilde;o do PSDB. Por outro lado o PP anunciou a pr&eacute; candidatura de Jefferson Lima ao senado.</p>
+<p>
+	A quest&atilde;o M&aacute;rio Couto est&aacute; vivendo um impasse e pode chegar as vias dos fatos, pois o senador paraense n&atilde;o admite mais de um candidato na base governista. O c&aacute;lculo &eacute; simples: se a base do governo lan&ccedil;ar mais de um candidato estar&aacute; potencializando a vit&oacute;ria do candidato da alian&ccedil;a PMDB/PT.</p>
+<p>
+	O arranjo que atenderia as reivindica&ccedil;&otilde;es do senador Couto seria a retirada das candidaturas de Helenilson Pontes e de Jefferson Lima. A quest&atilde;o &eacute;: Jatene estaria disposto a &ldquo;bancar&rdquo; esta decis&atilde;o num contexto de claro confronto com o senador &nbsp;M&aacute;rio?</p>
+<p>
+	Por outro lado, Jefferson Lima, se vier a ser candidato ao senado poder&aacute; ser a grande surpresa eleitoral. Hoje ningu&eacute;m se aproxima deste nome em todas as sondagens acad&ecirc;micas que <a>executei</a><a href="#_msocom_1" id="_anchor_1" name="_msoanchor_1" uage="JavaScript">[EV1]</a>&nbsp;. Abortar a candidatura Jefferson Lima poder&aacute; se constituir no maior erro eleitoral do governador Jatene e de Gerson Peres, presidente do PP.</p>
+<p>
+	N&atilde;o tenho d&uacute;vida de que Jefferson Lima, num contexto de fragmenta&ccedil;&atilde;o das candidaturas governistas ao senado &eacute; o &uacute;nico nome que poderia fazer frente &agrave; candidatura Paulo Rocha. Caso o governo venha a abortar esta candidatura teria dupla perda: perderia um nome com densidade eleitoral em todas as regi&otilde;es do estado e mais, potencializaria a ida deste candidato para as hostes da oposi&ccedil;&atilde;o. Sem falar da enorme perda eleitoral &nbsp;que o PP e Gerson Peres acumulariam para o futuro pr&oacute;ximo.</p>
+<p>
+	Creio que tudo pode acontecer at&eacute; o dia 06 de julho. &Eacute; esperar para conferir.</p>
+<div>
+	<hr align="left" size="1" width="33%" />
+	<div>
+		<div id="_com_1" uage="JavaScript">
+			<p>
+				&nbsp;<a href="#_msoanchor_1">[EV1]</a>bort</p>
+		</div>
+	</div>
+</div>
+<p>
+	&nbsp;</p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2474]" href="/upload/arq_arquivo/657-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/657-60.jpg" width="79" height="60" style="margin-left:-9.5px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(0) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2474">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2474"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2474" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2474" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2474"/>
+        <input type="hidden" name="ID_PAGINA" value="2474"/>
+      
+    </form>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>21</div>
+            <div>jun</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=2014:+o+PP++rifará+Jefferson+Lima?&lang=&url=http%3A%2F%2Fmigre.me%2FjXz6W'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=2014%3A+o+PP++rifar%C3%A1+Jefferson+Lima%3F&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2FjXz6W&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2473">  2014:  Todos podem vencer</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>15 de junho, 2014 - 08h17</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <div>
+	<img src="/upload/arq_arquivo/656-400.jpg" width="400" /></div>
+<p>
+	&nbsp; A oposi&ccedil;&atilde;o euf&oacute;rica contabiliza&nbsp; uma coliga&ccedil;&atilde;o eleitoral com 11 partidos, incluindo PR&nbsp; e DEM. Todas sondagens indicam uma percep&ccedil;&atilde;o mais negativa do que positiva do governo incumbente. Jatene s&oacute; mant&eacute;m for&ccedil;a percept&iacute;vel no nordeste paraense.</p>
+<p>
+	Mas um governador recandidato sempre ser&aacute; um osso duro de roer.&nbsp; Os estrategistas tucanos acreditam que Jatene vencer&aacute; bem na regi&atilde;o metropolitana e no nordeste do Par&aacute; e equilibrar&aacute; a disputa no sudoeste e&nbsp; sul do Par&aacute;. Neste cen&aacute;rio, os tucanos chegariam nas elei&ccedil;&otilde;es com boas chances de vit&oacute;ria. Jatene&nbsp;&nbsp; vem sendo amplamente rejeitado no oeste do Par&aacute;.</p>
+<p>
+	O perfil das not&iacute;cias pol&iacute;ticas hoje veiculado no jornal O Liberal j&aacute; nos antecipa a face da campanha que nos aguarda nos pr&oacute;ximos meses. Ser&aacute; uma campanha dur&iacute;ssima em todos os seus aspectos, eu diria que esta disputa nos lembrar&aacute; em muito os anos cinquenta e sessenta da pol&iacute;tica paraense envolvendo baratistas versus n&atilde;o baratistas.</p>
+<p>
+	Enquanto os maiores polarizadores desta competi&ccedil;&atilde;o se preparam para as batalhas &ldquo;sangrentas&rdquo;, onde o passado e o presente de todos ser&atilde;o revisitados, novas perspectivas se abrem para este pleito que poder&aacute; contribuir para amenizar os choques entre PSDB e PMDB. Este fator chama-se terceira via ou Duciomar Costa do PTB.&nbsp; Todas as informa&ccedil;&otilde;es fidedignas que recebo indicam que Dudu ser&aacute; candidato at&eacute; com 40 segundo de TV. Hoje Dudu j&aacute; contaria com dois minutos, que seriam o tempo do PTB, PRB e PRTB.</p>
+<p>
+	Dudu contaria com tr&ecirc;s fatores que se somariam desde j&aacute; em seu favor. Primeiro &eacute; que a marca da corrup&ccedil;&atilde;o ou&nbsp; malversa&ccedil;&atilde;o de recursos p&uacute;blicos &eacute; uma caracter&iacute;stica que j&aacute; est&aacute; impregnada em todos os tr&ecirc;s principais candidatos. Na verdade o pov&atilde;o acha que todos os tr&ecirc;s candidatos&nbsp; s&atilde;o corruptos. E como tal, o que os diferenciar&aacute; ser&aacute; a capacidade de realiza&ccedil;&atilde;o retrospectiva. O Mais realizador ter&aacute; mais chance de crescer.</p>
+<p>
+	Os assessores de Dudu &nbsp;entendem que o mesmo &eacute; &nbsp;muito conhecido nas regi&otilde;es pr&oacute;ximas de Bel&eacute;m e por ter sido eleito senador, n&atilde;o seria desconhecido no Par&aacute;. O pouco tempo na TV n&atilde;o o prejudicaria, haja vista que j&aacute; &eacute; uma figura p&uacute;blica de grande notoriedade.</p>
+<p>
+	Um segundo fator amplamente visualizado pelos observadores pol&iacute;ticos e por Dudu, em particular, &eacute; que todo o racha protagonizado dentro do PSDB tende a desaguar no porto do &ldquo;homenzinho de Traquateua&rdquo;. Dudu espera receber muitos apoiadores oriundos do grupo do senador defenestrado M&aacute;rio Couto. Ningu&eacute;m deixa de perceber que Couto tem um grande aliado dentro do PSDB, que &eacute; o deputado Nilson Pinto, e a terceira via sonha com estas ades&otilde;es, mesmo que venham a ser informais.</p>
+<p>
+	Uma terceira grande perspectiva dos formuladores da terceira via &eacute; contar com o arrefecimento da inten&ccedil;&atilde;o de voto no candidato do PMDB Helder Barbalho. Todos esperam que o que ocorreu com Socorro Gomes em 1992, Elcione em 1996 e Priante em 2012 venha a se repetir em 2014 com a candidatura Helder. Estes candidatos, segundo estes observadores, naufragaram ap&oacute;s serem explicitamente conectados, em Bel&eacute;m, &agrave; figura do senador J&aacute;der Barbalho, nas disputas para a prefeitura. Assim todos esperam que Helder venha sofrer este mesmo fen&ocirc;meno nas regi&otilde;es urbanas dos grandes centros eleitorais do estado.</p>
+<p>
+	Como o voto de Helder &eacute; um voto anti-Jatene, uma poss&iacute;vel&nbsp; queda da prefer&ecirc;ncia eleitoral em Helder teria como destinat&aacute;rio a terceira via, representada pelo pequenino de Traquateua. O mais novo c&aacute;lculo dos arraiais&nbsp; da terceira via &eacute; a certeza de que a escolha do DEM como vice do PMDB, reduziria o voto petista mais program&aacute;tico e ideol&oacute;gico no candidato do PMDB. Este voto seguiria o rumo do PSOL. Assim o PMDB perderia mais uma parcela significativo de votos nas regi&otilde;es mais populosas do estado.</p>
+<p>
+	Nesta percep&ccedil;&atilde;o da distribui&ccedil;&atilde;o espacial do voto nas elei&ccedil;&otilde;es estaduais de 2014, a terceira via, n&atilde;o teria, em nenhuma hip&oacute;tese menos de 17% dos votos v&aacute;lidos, o que equivaleria dizer que Dudu se transformaria no maior eleitor do Par&aacute; num eventual segundo turno. Ou seja, sobraria para a elite pol&iacute;tica apoiadora do terceira via, farto espa&ccedil;o no secretariado do governador eleito. Todos&nbsp; estariam bem posicionados para os pr&oacute;ximos 4 anos.</p>
+<p>
+	Como vemos, o cen&aacute;rio pol&iacute;tico do Par&aacute; est&aacute; clareando. Os tucanos podem vencer. O PMDB pode vencer. E a terceira pode vir a fazer a diferen&ccedil;a. O jogo ainda est&aacute; aberto.</p>
+<p>
+	&nbsp;</p>
+<p>
+	Tenho dito.</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2473]" href="/upload/arq_arquivo/656-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/656-60.jpg" width="80" height="60" style="margin-left:-10px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(4) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2473">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2473"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2473" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2473" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2473"/>
+        <input type="hidden" name="ID_PAGINA" value="2473"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>Pedro Diono (15 de junho, 2014 - 10h13)</h2>
+            </div>
+            <p>
+                Boa análise!             </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>ALAN WANTUIR (15 de junho, 2014 - 11h40)</h2>
+            </div>
+            <p>
+                CONCORDO EM PARTE DESTA VEZ PROFESSOR, EU É QUE NÃO IRIA QUERER DO MEU LADO PRA FAZER PALANQUE AQUI NA CAPITAL AQUELE QUE É O PAI DO PIOR PROJETO DE MOBILIDADE URBANA QUE O MUNDO JÁ VIU E QUE TORROU UMA GRANA PRETA PARA OS BOLSOS DE NINGUÉM SABE. NA POLÍTICA MUITA COISA NÃO SE RETRATA EM NÚMEROS, ELA É CIRCUNSTANCIAL, ENTÃO, POR ISSO, EM PARTE CORCORDO COM SUA ANÁLISE.            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Alberio (15 de junho, 2014 - 12h52)</h2>
+            </div>
+            <p>
+                 E as duas eleições de Helder? Como se explica. Ananindeua não é o segundo colegio eleitoral da RMB?.A verdade não seria que Priante nunca foi, realmente, candido do (e não pelo) PMDB?            </p>
+        </div>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>15</div>
+            <div>jun</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=+2014:++Todos+podem+vencer&lang=&url=http%3A%2F%2Fmigre.me%2FjQb98'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=+2014%3A++Todos+podem+vencer&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2FjQb98&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2472"> 2014: novo ator no tabuleiro político.</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>09 de junho, 2014 - 05h13</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <div>
+	<img src="/upload/arq_arquivo/655-400.jpg" width="400" /></div>
+<p>
+	Em todas as sondagens informais que tenho feito, de interesse acad&ecirc;mico, uma figura vem aparecendo de forma &nbsp;espetacular, quase inacredit&aacute;vel, &eacute; a figura do radialista, apresentador de TV e ex-candidato a prefeito pelo PP, Jefferson Lima.&nbsp; Para voc&ecirc;s terem uma ideia, este nome &eacute; o mais citado expontaneamente &nbsp;para as disputas que vai de deputado estadual, federal. Para o&nbsp; senado, det&eacute;m maioria esmagadora das cita&ccedil;&otilde;es na regi&atilde;o metropolitana e domina, por pouca diferen&ccedil;a, &nbsp;todo o estado.. Mesmo nas elei&ccedil;&otilde;es para o governo J. Lima fica entre os tr&ecirc;s primeiros.</p>
+<p>
+	Nas pesquisas qualitativas que tenho procedido sobre o nome de Jefferson Lima observo uma grande aceita&ccedil;&atilde;o no seio das camadas mais pobre da popula&ccedil;&atilde;o e uma super rejei&ccedil;&atilde;o nas camadas m&eacute;dias e intelectualizadas da sociedade.</p>
+<p>
+	A raz&atilde;o da grande rejei&ccedil;&atilde;o de Jefferson Lima nas camadas m&eacute;dias e intelectualizadas deve-se &agrave; p&eacute;ssima lembran&ccedil;a retrospectiva que o eleitorado guarda da g&ecirc;nese e ascens&atilde;o &nbsp;&nbsp;do radialista e apresentador de TV Wladimir Costa na pol&iacute;tica paraense. O deputado Wladimir &eacute; muito rejeitado pelas classes m&eacute;dias belenenses, e tem muito a ver com seu estilo de &ldquo;fazer pol&iacute;tica&rdquo; pouco apreciado pela intelectualidade.</p>
+<p>
+	As classes m&eacute;dias da regi&atilde;o metropolitana veem em Jefferson Lima uma esp&eacute;cie de clone do deputado Wladimir Costa, da&iacute; a enorme rejei&ccedil;&atilde;o de Lima neste segmento social. J. Lima tem voz semelhante a Wladimir, &eacute; denunciador, semelhante a Wladimir e come&ccedil;a a trilhar no sentido da pol&iacute;tica como Wladimir, resultado J. Lima &eacute; rejeitado pelos segmentos mais esclarecidos da sociedade.</p>
+<p>
+	As sondagens indicam que Jefferson Lima ser&aacute; um fen&ocirc;meno eleitoral dentre os segmentos mais pobres do eleitorado, ou seja, Lima tem densidade pr&oacute;pria e n&atilde;o depende de nenhum outro candidato e nem depender&aacute; de m&aacute;quina administrativa ou financeira. J. Lima dever&aacute; obter o famoso voto de opini&atilde;o de quem n&atilde;o tem opini&atilde;o, ou seja, do esquecido pelo poder p&uacute;blico, do despolitizado, do desideologizado, enfim do lupem proletariado. Aquela massa amorfa de quem nos falou Marx no 18 de Brum&aacute;rio.</p>
+<p>
+	Creio que Jefferson Lima dever&aacute; neste momento se preparar para ser um novo ator na pol&iacute;tica paraense. Para isso dever&aacute; firmar um perfil republicano que combine governan&ccedil;a na tomada de decis&atilde;o e controle p&uacute;blico nos resultados de governo. Enfim, na seara das elites paraenses, est&aacute; surgindo um filho do proletariado, que se bem preparado pelo seu partido, o PP, poder&aacute; trazer novas perspectiva para o povo pobre das periferias, aquele povo que ainda n&atilde;o foi atingido pelos servi&ccedil;os p&uacute;blicos no cotidiano.</p>
+<p>
+	Mas J.Lima, que neste momento se prop&otilde;e a ser candidato ao senado federal, com grandes chances, caso o saiam candidatos M&aacute;rio Couto e Helenilson Pontes, e caso Paulo Rocha n&atilde;o cres&ccedil;a na regi&atilde;o metropolitana, precisar&aacute; dominar &nbsp;temas complexos de dimens&atilde;o federal como: O estado Federativo, Pacto Federativo em dimens&otilde;es pol&iacute;tica, econ&ocirc;mica, educacional, sa&uacute;de, saneamento&nbsp; etc. Assim, como toda a arquitetura te&oacute;rica do Estado brasileiro. A tarefa n&atilde;o &eacute; f&aacute;cil para quem est&aacute; debutando na atividade pol&iacute;tica de forma competitiva.</p>
+<p>
+	Mas J.Lima &eacute; bom de voto e com certeza saber&aacute; enfrentar suas defici&ecirc;ncias te&oacute;ricas e pol&iacute;tics. Tomara que com sua pr&aacute;tica venha a convencer os segmentos m&eacute;dios e intelectuais de que pode ser sim, um republicano e venha quebrar o preconceito&nbsp; wladimiriano de que est&aacute; acometido.</p>
+<p>
+	&nbsp;</p>
+<p>
+	Bem vindo ao mundo da pol&iacute;tica Jefferson Lima</p>
+<p>
+	&nbsp;</p>
+<p>
+	Tenho dito.</p>
+<p>
+	&nbsp;</p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2472]" href="/upload/arq_arquivo/655-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/655-60.jpg" width="90" height="60" style="margin-left:-15px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(8) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2472">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2472"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2472" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2472" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2472"/>
+        <input type="hidden" name="ID_PAGINA" value="2472"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>Carlos Baía (09 de junho, 2014 - 07h09)</h2>
+            </div>
+            <p>
+                Falou Tudo!!!!
+
+Seja bem vindo, Jefferson Lima, a juventude (me incluo) te colocaremos lá, mas não nos decepcione, como outros já fizeram. 
+
+Boa Sorte!!!            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Luciano Santos (09 de junho, 2014 - 10h51)</h2>
+            </div>
+            <p>
+                Acredito na mudança e na oportunidade que o Jefferson Lima está tendo, acredito que J.L será um ótimo Senador.             </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Sousa (09 de junho, 2014 - 11h39)</h2>
+            </div>
+            <p>
+                Quais são as possibilidades de Jefferson Lima tornar-se o herdeiro do eleitorado que um dia foi foi de Duciomar Costa?            </p>
+        </div>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>09</div>
+            <div>jun</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=2014:+novo+ator+no+tabuleiro+político.&lang=&url=http%3A%2F%2Fmigre.me%2FjITcb'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=2014%3A+novo+ator+no+tabuleiro+pol%C3%ADtico.&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2FjITcb&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2471"> 2014: Helder avança Jatene patina</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>08 de junho, 2014 - 08h24</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <div>
+	<img src="/upload/arq_arquivo/654-400.jpg" width="400" /></div>
+<p>
+	Esta semana que passou o candidato do PMDB Helder Barbalho anunciou seu candidato a vice governador. &Eacute; o deputado federal e ex-prefeito de Santar&eacute;m Lira Mais. Esta &ldquo;mexida&rdquo; de pedra mata dois coelhos com uma s&oacute; cajadada: amplia suas chances no oeste do Par&aacute; e cria enormes constrangimentos para o deputado M&aacute;rcio Miranda, que &eacute; do DEM, presidente da ALEPA, e grande amigo do governador Jatene. Miranda est&aacute; impedido de subir no palanque de Jatene, de acordo com a legisla&ccedil;&atilde;o eleitoral.</p>
+<p>
+	Mas, esta n&atilde;o &eacute; a consequ&ecirc;ncia &uacute;nica&nbsp; da vinda do DEM para a alian&ccedil;a oposicionista no estado. A vinda do DEM significa a amplia&ccedil;&atilde;o do isolamento partid&aacute;rio PSDB e do governador do estado perante &nbsp;aliados cl&aacute;ssicos como o DEM. &nbsp;O PR ser&aacute; o pr&oacute;ximo desertor. Eu diria que o governador cometeu um erro crasso do ponto de vista da t&aacute;tica eleitoral. Lira Maia tentou ser o vice de Jatene. Lira &eacute; a maior lideran&ccedil;a do oeste do Par&aacute; e de Santar&eacute;m. Jatene tem enorme interdi&ccedil;&atilde;o eleitoral nesta regi&atilde;o devido ao processo da disputa plebiscit&aacute;ria pela cria&ccedil;&atilde;o do estado do Tapaj&oacute;s. Mas Jatene recusou Lira como companheiro de chapa.</p>
+<p>
+	A capacidade de constru&ccedil;&atilde;o de amplas coliga&ccedil;&otilde;es &eacute; o primeiro passo para percebermos a aceita&ccedil;&atilde;o de um determinado candidato perante o espectro partid&aacute;rio dentro de uma determinada competi&ccedil;&atilde;o eleitoral.&nbsp; A candidatura oposicionista em vampliando a ocupa&ccedil;&atilde;o de espa&ccedil;os dentre partidos at&eacute; ent&atilde;o aliados do governador Jatene como o DEM, e possivelmente o PR. O PTB tenta viabilizar a terceira via no Par&aacute;, e este partido era um aliado fiel do governador Jatene.</p>
+<p>
+	Por outro lado, os &uacute;ltimos 30 dias foram eivados de not&iacute;cias nos grandes meios de comunica&ccedil;&atilde;o do &ldquo;racha&rdquo; entre o senador M&aacute;rio Couto e o governador Jatene.&nbsp; Couto teria&nbsp; ficado indignado quando soube de uma reuni&atilde;o comandada pelo governador que pretendia substitu&iacute;-lo como candidato do PSDB e da coliga&ccedil;&atilde;o governista ao senado na disputa de 2014. Segundo a grande imprensa. Couto teria &ldquo;chegado&rdquo; nesta reuni&atilde;o e virado a&nbsp; mesa. A partir de ent&atilde;o estas duas personalidades pol&iacute;ticas dificilmente voltar&atilde;o a ter rela&ccedil;&atilde;o pol&iacute;ticas pr&oacute;ximas.</p>
+<p>
+	Esta semana foi confirmada a candidatura do vice governador Helenilson Pontes ao senado, com o apoio expl&iacute;cito do atual governador. Jefferson Lima avisa: se abortarem sua candidatura ao senado, se desfilia do PP e far&aacute; campanha contra quem o detonar, e que no caso, seria o bloco governista.</p>
+<p>
+	Enquanto a oposi&ccedil;&atilde;o se fortalece a cada dia, nos hostes governista, a situa&ccedil;&atilde;o &eacute; exatamente o contr&aacute;rio. A Capacidade de construir coaliz&otilde;es &eacute; um dos indicadores chaves para a ci&ecirc;ncia pol&iacute;tica analisar as possibilidades dos candidatos em uma disputa majorit&aacute;ria, como esta que se avizinha no Par&aacute;.</p>
+<p>
+	Creio que uma disputa envolvendo um candidato que exerce o cargo de governador, &eacute; &nbsp;e sempre ser&aacute; dif&iacute;cil. A m&aacute;quina administrativa e or&ccedil;ament&aacute;ria t&ecirc;m pesos fundamentais em regi&otilde;es de um pa&iacute;s que congrega a metade sua popula&ccedil;&atilde;o economicamente ativa &nbsp;vivendo com at&eacute; um sal&aacute;rio m&iacute;nimo. Portanto o jogo ainda n&atilde;o est&aacute; decidido, mas o governo vem jogando muito mal nas preliminares.</p>
+<p>
+	Os pr&oacute;ximos lances ser&atilde;o dados nas pr&oacute;ximas semanas. Aten&ccedil;&atilde;o especial deve ser dado ao PR de Anivaldo Vale, ao PTB de Duciomar Costa e ao PRB do vereador Raul Batista. PPS e PSB devem fechar com Jatene no plano estadual e apoiar Eduardo Campos na elei&ccedil;&atilde;o presidencial. &nbsp;</p>
+<p>
+	Tenho dito.</p>
+<p>
+	&nbsp;</p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2471]" href="/upload/arq_arquivo/654-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/654-60.jpg" width="118" height="60" style="margin-left:-29px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(6) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2471">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2471"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2471" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2471" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2471"/>
+        <input type="hidden" name="ID_PAGINA" value="2471"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>Aílton Teixeira (08 de junho, 2014 - 10h18)</h2>
+            </div>
+            <p>
+                Quem sair por ultimo apague a luz. Falta alguém de bom senso no ninho tucano para avisar ao Jatene que a barca furou e não tem coletes salva vidas para todos
+ ....            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Wilson nunes (08 de junho, 2014 - 17h42)</h2>
+            </div>
+            <p>
+                É isso ai meu professor,  como sempre dando show em suas pastagens políticas' deixando o eleitorado paráense sempre informado.            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Marcio Montoril (08 de junho, 2014 - 17h49)</h2>
+            </div>
+            <p>
+                Imagino que o Helder está sendo muito mais esperto do que o Jatene. No caso o Dudu será o menino dos olhos de ouro, como vc mesmo diz, no caso de um segundo segundo turno no caso se ele chegar aos 10% do eleitorado, entendo que ele poderá ser uma peça fundamental e poderá barganhar alguma coisa do futuro governo. Será?            </p>
+        </div>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>08</div>
+            <div>jun</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=2014:+Helder+avança+Jatene+patina&lang=&url=http%3A%2F%2Fmigre.me%2FjHWkH'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=2014%3A+Helder+avan%C3%A7a+Jatene+patina&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2FjHWkH&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2470"> 2014:a engenharia para a conquista de mandato parlamentar</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>02 de junho, 2014 - 05h21</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <div>
+	<img src="/upload/arq_arquivo/653-400.jpg" width="400" /></div>
+<p>
+	Muitos pol&iacute;ticos estar&atilde;o disputando mandato parlamentar. Uns buscando a reelei&ccedil;&atilde;o outros tentando &ldquo;varar&rdquo; neste concorrido mercado. No Par&aacute; temos pelo menos 5 milh&otilde;es de eleitores e 41 deputados estaduais e 17 deputados federais. O TSE aprovou a amplia&ccedil;&atilde;o deste n&uacute;meros para 45 e 21 respectivamente, mas esta iniciativa enfrenta barreiras pol&iacute;ticas no congresso nacional com as bancadas do sul e sudeste.</p>
+<p>
+	Os&nbsp; pol&iacute;ticos que j&aacute; det&eacute;m mandato e os pol&iacute;ticos que lutar&atilde;o por um mandato devem estar antenados com as regras do jogo e devem saber us&aacute;-las em seu favor. A primeira pergunta que o candidato deve fazer &eacute; qual o quociente eleitoral prov&aacute;vel para a elei&ccedil;&atilde;o de um&nbsp; deputado, seja ele federal ou estadual, dependendo de qual cargo&nbsp; se vai disputar.</p>
+<p>
+	O quociente eleitoral se obt&eacute;m dividindo o n&uacute;mero de votos v&aacute;lidos pelo n&uacute;mero de assento parlamentar em&nbsp; disputa.&nbsp; Em seguida o candidato deve fazer outra pergunta: qual o quociente eleitoral prov&aacute;vel de meu partido? Obt&eacute;m-se o quociente partid&aacute;rio dividindo o n&uacute;mero de votos do partido pelo quociente eleitoral.</p>
+<p>
+	De posse destas informa&ccedil;&otilde;es b&aacute;sicas, o candidato deve estar muito bem &ldquo;consultado&rdquo; sobre o poder &nbsp;eleitoral/parlamentar de seu partido e se auto-perguntar, novamente:&nbsp; meu partido tem condi&ccedil;&otilde;es sozinho de &ldquo;fazer&rdquo; o quociente eleitoral? Caso positivo, qual o potencial de votos de meu partido? Quantos assentos podem ser conquistados pela minha legenda?</p>
+<p>
+	Caso o partido seja pequeno ou &ldquo;nanico&rdquo;. &nbsp;Um partido eleitoral nanico det&eacute;m entre 0 e 4.99% dos votos, e um partido pequeno entre 5 e 10% dos votos v&aacute;lidos. Um partido m&eacute;dio entre 10.1 e 20% dos votos e um partido grande acima dos 20% dos votos. A mesma m&eacute;trica se usa para classificar os partidos quanto ao seu tamanho parlamentar.</p>
+<p>
+	Caso o candidato seja um pol&iacute;tico de primeira viagem, a necessidade de ter muitas informa&ccedil;&otilde;es sist&ecirc;mica sobre as regras do jogo e sua operacionaliza&ccedil;&atilde;o &eacute; imprescind&iacute;vel. Afinal, em uma elei&ccedil;&atilde;o temos candidato que se elege deputado estadual com 10.000 votos e outro que n&atilde;o se elegeu com 40 mil votos. S&oacute; o dom&iacute;nio das regras evita este tipo de situa&ccedil;&atilde;o.</p>
+<p>
+	Respondido a pergunta sobre o potencial de voto de um partido, caso a resposta seja negativa em rela&ccedil;&atilde;o &agrave; conquista do quociente eleitoral, o candidato enfrentar&aacute; outro dilema estrat&eacute;gico para suas possibilidades eleitorais:&nbsp; precisa-se de uma coliga&ccedil;&atilde;o eleitoral, e a&iacute; surge mais uma pergunta: com qual o partido deve se coligar, com partidos pequenos, m&eacute;dios ou grandes?</p>
+<p>
+	Caso um partido nanico ou pequeno opte em fazer uma coliga&ccedil;&atilde;o eleitoral, ent&atilde;o surge uma diretriz de imediato: deve-se procurar parceiros que impulsionem a obten&ccedil;&atilde;o de pelo menos dois assentos parlamentares. Mas n&atilde;o basta escolher qualquer parceiro. Deve-se escolher parceiros que n&atilde;o disponham de candidatos que j&aacute; possuem mandatos parlamentares. Caso este pressuposto seja atendido, a disputa dentro da coliga&ccedil;&atilde;o fica mais sim&eacute;trica. Ou seja, partidos m&eacute;dios e grandes devem ser, de pronto, descartados.</p>
+<p>
+	Para chegar a estes parceiros ideais &eacute; necess&aacute;rio um estudo do desempenho eleitoral, em elei&ccedil;&otilde;es pret&eacute;ritas, de todos os parceiros ou candidatos a parceiros de coliga&ccedil;&atilde;o. Verificar se estes partidos mant&eacute;m o mesmo poder de fogo agora, semelhante ao que ostentou nas elei&ccedil;&otilde;es de 2010. Verificar a capilariza&ccedil;&atilde;o municipal de cada partido candidato &agrave; coliga&ccedil;&atilde;o. E por &uacute;ltimo produzir uma chapa proporcional formulada a partir de uma vis&atilde;o geopol&iacute;tica da disputa eleitoral e que contemple, claramente, a figura de puxadores de votos para potencializar o desempenho eleitoral da coliga&ccedil;&atilde;o.</p>
+<p>
+	No rumo de tomar a decis&atilde;o de qual coliga&ccedil;&atilde;o deve-se se somar, &eacute; decisivo que o candidato tenha em m&atilde;os um estudo cient&iacute;fico sobre o desempenho dos partidos e coliga&ccedil;&atilde;o nas elei&ccedil;&otilde;es de 2010, verificar o potencial de voto atual. Projetar a bancada de cada partido e coliga&ccedil;&atilde;o, verificar quantos assentos poder&atilde;o, de fato, ser conquistado pela sua coliga&ccedil;&atilde;o. Assim, a possibilidade de disputar uma elei&ccedil;&atilde;o &ldquo;como bucha de canh&atilde;o&rdquo; de outros candidatos diminui bastante.</p>
+<p>
+	Ahh, bucha de canh&atilde;o significa, participar de uma elei&ccedil;&atilde;o, gastar recursos mat&eacute;riais e organizativos para somar legenda para os candidatos mais bem estruturados em todos os sentidos. Logicamente que o conjunto das regras que regem a captura de sufr&aacute;gio deve ser obedecida, sob pena de cassa&ccedil;&atilde;o de mandato a posteriori.&nbsp; A figura do cientista pol&iacute;tica e do advogado eleitoral s&atilde;o decisivos para enfrentar, ganhar o jogo, e evitar perder mandato por desrespeito &agrave;s regras da competi&ccedil;&atilde;o eleitoral, em s&iacute;.</p>
+<p>
+	Tenho dito. Boa sorte na disputa.</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2470]" href="/upload/arq_arquivo/653-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/653-60.jpg" width="60" height="80" style="margin-left:0px;margin-top:-10px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(2) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2470">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2470"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2470" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2470" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2470"/>
+        <input type="hidden" name="ID_PAGINA" value="2470"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>Bruno Menezes (02 de junho, 2014 - 07h15)</h2>
+            </div>
+            <p>
+                Prezado Cientista, de forma singela e bem contemporânea é a máxima que:
+ Com a semente plantada do separatismo do estado, hoje o candidato deve pensar bem antes de subir ou descer o estado, pois quem levantou a bandeira do "não" terá muitas dificuldades de garimpar votos pro sul do Pará e assim de forma contrária. Eu que trabalho com política no Sul do Pará, vejo nas discussões de rodas de amigos, bares, restaurantes, nas ruas e principalmente nos faces, nas mídias sociais…Tá difícil até do candidato fechar com o prefeito ou com os vereadores da cidade para o sucesso nas urnas, a população está mais informada e politizada. De fato, o estado de Carajás já existe, mas o de direito, ainda não!
+Buenas a todos e excelente semana!            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Marcos Antonio Leal de Almeida (05 de junho, 2014 - 18h34)</h2>
+            </div>
+            <p>
+                Brilhante como sempre professor/cientista político Edir veiga, parabéns suas postagens muito contribuem para o pleno exercício da Democracia...Abrçs!!            </p>
+        </div>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>02</div>
+            <div>jun</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=2014:a+engenharia+para+a+conquista+de+mandato+parlamentar&lang=&url=http%3A%2F%2Fmigre.me%2FjyRuX'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=2014%3Aa+engenharia+para+a+conquista+de+mandato+parlamentar&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2FjyRuX&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2469"> 2014: a busca do vice ideal.</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>26 de maio, 2014 - 06h27</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <div>
+	<img src="/upload/arq_arquivo/651-400.jpg" width="400" /></div>
+<p>
+	Neste momento Jatene, Helder e Dudu buscam o vice ideal para suas chapas. Em uma chapa majorit&aacute;ria parte-se de um pressuposto geopol&iacute;tico para a escolha do nome tido como ideal. Por exemplo: Jatene busca um vice que venha do sul, sudeste ou oeste do Par&aacute;. Helder deve estar pensando num vice que venha a dividir a vota&ccedil;&atilde;o com Jatene nas regi&otilde;es metropolitana e nordeste do Par&aacute;.&nbsp; Dudu deve estar pensando num vice que traga dividendos de qualquer regi&atilde;o do interior. Dudu tem sua base na capital.</p>
+<p>
+	Semana que passou circulou a not&iacute;cia de que Jatene havia escolhido como vice o deputado federal Zequinha Marinho. Zequinha &eacute; pastor evang&eacute;lico e tem grande vota&ccedil;&atilde;o no sul e sudeste do Par&aacute;. Helder se movimenta entre Lira Maia, que &eacute; uma grande lideran&ccedil;a no oeste do Par&aacute; e um poss&iacute;vel nome vindo do sul do Par&aacute; a ser pactuado com o prefeito de Marab&aacute; Jo&atilde;o Salame. Dudu, na surdina sonda nomes&nbsp; como Lira Maia, L&uacute;cio Vale, e at&eacute; um nome egresso da terceira via representada aqui no Par&aacute; pelo PSB e PPS.</p>
+<p>
+	Uma coisa parece certa, todos fazem c&aacute;lculo de quem mais agrega voto ao candidato majorit&aacute;rio. Segundo informa&ccedil;&otilde;es de bastidores, o deputado Lira Maia vem exigindo a candidatura de vice governador como condi&ccedil;&atilde;o para a ades&atilde;o do DEM. Caso Jatene de fato venha a preterir Lira Maia na vice este pode migrar para o candidato do PMDB ou do PTB.</p>
+<p>
+	Pesquisas recentes detectam que Lira Maia vem sofrendo o mesmo efeito &ldquo;divis&atilde;o do Par&aacute;&rdquo;&nbsp; na regi&atilde;o metropolitana de Bel&eacute;m semelhante ao que Jatene&nbsp; vem sentindo nas regi&otilde;es oeste, sul e sudeste do Par&aacute;. Ou seja, a mesma rejei&ccedil;&atilde;o que Jatene ostenta nestas regi&otilde;es, Lira Maia, como um dos baluarte da luta pela cria&ccedil;&atilde;o do estado de Tapaj&oacute;s, vem sentindo &nbsp;perante o povo da regi&atilde;o metropolitana, muito especialmente dentre o eleitorado de Bel&eacute;m.</p>
+<p>
+	Segundo especialistas, se for feito um jogo matem&aacute;tico entre ganhos e perdas, Lira Maia teria boa influ&ecirc;ncia entre o eleitorado do oeste do Par&aacute;, mas perderia em escala dentre o grande &nbsp;eleitorado da regi&atilde;o metropolitana, especialmente Bel&eacute;m. No final, o que prevaleceria seria as perdas em rela&ccedil;&atilde;o aos ganhos eleitorais. Em s&iacute;ntese, quando o eleitorado &eacute; perguntado sobre sua disposi&ccedil;&atilde;o de votar em um candidato tendo Lira Maia como candidato a vice governador, em Bel&eacute;m, &eacute; fant&aacute;stico o ex&eacute;rcito de eleitores que afirmam que diminuiria sua vontade em votar neste candidato ao governo que teria Lira como vice.</p>
+<p>
+	Enfim, nomes que venham a disputar os cargos de candidato a vice governador, assim como nomes ao senado, se transformam em quest&otilde;es cruciais dentro da estrat&eacute;gia eleitoral que embala cada candidatura ao governo do estado. Novos lances deste jogo devem surgir nas pr&oacute;ximas semanas. &Eacute; esperar para conferir.</p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2469]" href="/upload/arq_arquivo/651-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/651-60.jpg" width="60" height="86" style="margin-left:0px;margin-top:-13px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(3) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2469">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2469"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2469" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2469" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2469"/>
+        <input type="hidden" name="ID_PAGINA" value="2469"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>Marcio Montoril (26 de maio, 2014 - 18h28)</h2>
+            </div>
+            <p>
+                Entendo eu que o correto seria verificar as intenções de voto para Lira Maia na região de sua origem. Se por acaso a aceitação do seu nome favorecer um percentual acima de 70 % era conveniente o risco, do contrário o risco poderia ser desastroso. Se considerar o mesmo percentual com a quantidade de eleitor de cada região, é lógico que a nossa cobriria todas elas, afinal, a quantidade de eleitores daquí é muito maior. O ceerto é mesmo saber se Lira Maia está com essa bola toda no seu lugar.            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>julio branches (28 de maio, 2014 - 09h24)</h2>
+            </div>
+            <p>
+                Parabens pela materia,mas minha opiniao(comunidades)as quais tenho acesso/contato,em maioria concordam que alem desse bom transito pelas diversas localidades... deve ser " uma candidata'.            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>julio branches (30 de maio, 2014 - 04h25)</h2>
+            </div>
+            <p>
+                Prof. Continuarei,claro, a ler e admirar suas materias...mas, nao vou " achar"mais nada pois o que "acho" nao passa no crivo e consequentemente nao e' divulgado,logo...??? Grande abraço!            </p>
+        </div>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>26</div>
+            <div>mai</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=2014:+a+busca+do+vice+ideal.&lang=&url=http%3A%2F%2Fmigre.me%2Fjm4Hp'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=2014%3A+a+busca+do+vice+ideal.&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2Fjm4Hp&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2468"> Eu, minhas opções e a posição de um cientista.</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>24 de maio, 2014 - 19h27</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <div>
+	<img src="/upload/arq_arquivo/650-400.jpg" width="400" /></div>
+<p>
+	Eu gostaria que a Dilma se reelegesse porque foi o PT quem melhor cuidou das universidades federais. FHC quase destruiu a academia. Gosto muito do governador Jatene porque ele busca sempre racionalizar a m&aacute;quina p&uacute;blica e possui uma tremenda responsabilidade fiscal, o que &eacute; muito bom para o Estado, que sempre deve ser utilizado para o investimento em todos os setores da sociedade e n&atilde;o ficar capturado por grupos corporativos, sejam eles p&uacute;blicos ou privados.</p>
+<p>
+	Gosto das pol&iacute;ticas sociais dos governos populares, mas detesto quando estes perdem o equil&iacute;brio entre receita e despesa, e em nome da reelei&ccedil;&atilde;o produzem gastos sociais para al&eacute;m da capacidade arrecadadora do Estado. Gosto das pol&iacute;ticas de controle fiscal da direita, mas detesto quando os gastos sociais s&atilde;o menosprezados.</p>
+<p>
+	Detesto governos democr&aacute;ticos que, em nome de um populismo disfar&ccedil;ado, admitem como normal depreda&ccedil;&atilde;o do patrim&ocirc;nio p&uacute;blico e privado ou a captura, sistem&aacute;tica, das vias p&uacute;blicas e rodovias por minorias inconsequentes.</p>
+<p>
+	Mas como cientista busco assumir a condi&ccedil;&atilde;o de um analista imparcial, o que n&atilde;o &eacute; f&aacute;cil. N&atilde;o consigo ficar calado quando percebo nos meandros das pesquisas quali-quantitativas os ind&iacute;cios de tend&ecirc;ncias eleitorais, mesmo que pare&ccedil;am impercept&iacute;vel para o cidad&atilde;o comum ou para o partid&aacute;rio apaixonado.</p>
+<p>
+	Vejo informa&ccedil;&otilde;es localizadas e consistente que apontam para macrotend&ecirc;ncias nas elei&ccedil;&otilde;es de 2014. 70% do eleitorado sinalizam para mudan&ccedil;as no rumo do governo. Vejo o povo nas ruas denunciando a fal&ecirc;ncia dos servi&ccedil;os p&uacute;blicos. Percebo que a democracia tende a substituir grupos e partidos que ficam na dire&ccedil;&atilde;o do governo por mais de tr&ecirc;s elei&ccedil;&otilde;es consecutivas. Parece claro que a popula&ccedil;&atilde;o rejeita o modelo do sistema pol&iacute;tico brasileiro, mesmo de forma fragment&aacute;ria e inconsciente.</p>
+<p>
+	Creio que a conjuntura estrutural deste momento aponta para a degola de governantes, seja ele de direita ou de esquerda. Seja governante estadual ou federal. L&oacute;gico que muitos governadores, e at&eacute; a presidente, usando da virt&uacute;, poder&atilde;o sobreviver &agrave; tsunami pac&iacute;fica que varrer&aacute; as urnas em 2014.</p>
+<p>
+	O PT peca no governo federal no tratamento da economia, na responsabilidade fiscal e em rela&ccedil;&atilde;o ao tratamento republicano da coisa p&uacute;blica. Estes erros trar&atilde;o grande dificuldade na sucess&atilde;o presidencial em curso. Os tucanos pecam na dire&ccedil;&atilde;o do governo do Par&aacute; por n&atilde;o terem minorado os problemas da viol&ecirc;ncia, da assist&ecirc;ncia &agrave; sa&uacute;de e da mobilidade urbana.</p>
+<p>
+	Hoje Dilma seria reeleita e Jatene derrotado. Daqui a&nbsp; 150 dias, casos as macrotend&ecirc;ncias tomem corpo e A&eacute;cio e Campos se tornem conhecido do pov&atilde;o, que combinado com a percep&ccedil;&atilde;o negativa da economia, poderemos ver garantido o segundo turno com a subsequente &nbsp;dificuldades para que o PT mantenha o controle do governo federal.</p>
+<p>
+	&nbsp;Sem d&uacute;vida, vari&aacute;veis institucionais, administrativa e de patronagem d&atilde;o enorme vantagem na largada desta corrida aos governantes que buscam a reelei&ccedil;&atilde;o. Funcionam como verdadeiro doping eleitoral. &nbsp;Mas s&oacute; no momento da largada. Depois a popula&ccedil;&atilde;o entrar&aacute; em contato com programas, projetos e balan&ccedil;o cr&iacute;tico destes governos. Neste momento diminui em muito o poder do governo sobre o eleitorado.</p>
+<p>
+	O trabalho de constru&ccedil;&atilde;o e desconstru&ccedil;&atilde;o ser&atilde;o armas da situa&ccedil;&atilde;o e da oposi&ccedil;&atilde;o. O candidato governista maximizando suas realiza&ccedil;&otilde;es e minimizando suas omiss&otilde;es. A oposi&ccedil;&atilde;o maximizando as omiss&otilde;es do governo e minimizando as realiza&ccedil;&otilde;es.</p>
+<p>
+	O povo ser&aacute; o &aacute;rbitro. As propagandas fantasiosas ser&atilde;o desmascaradas e o trabalho concreto ser&aacute; evidenciado. As mentiras ser&atilde;o anuladas e as verdades ser&atilde;o comprovadas com fatos, depoimentos e a visualiza&ccedil;&atilde;o objetiva. Quem &eacute; &ldquo;podre&rdquo; se quebra. Esta &eacute; a beleza da democracia competitiva e de massas.</p>
+<p>
+	As urnas rejeitam o baixo n&iacute;vel e elogiam o bom combate. Grupos governantes favoritos podem virar p&oacute; no curso de 45 dias. Quem cuida da cidade, do Estado e do pa&iacute;s &nbsp;a partir de projetos estruturantes e a&ccedil;&otilde;es transparentes e republicanas tender&atilde;o a permanecer na vida p&uacute;blica. O corrupto e o enganador tendem a desaparecer. Esta &eacute; a bela hist&oacute;ria da democracia ocidental. O Brasil caminha neste sentido.</p>
+<p>
+	Continuarei a evidenciar as macrotend&ecirc;ncias doa a quem doer. Esta &eacute; minha natureza</p>
+<p>
+	<strong>Tenho dito.</strong></p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2468]" href="/upload/arq_arquivo/650-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/650-60.jpg" width="60" height="76" style="margin-left:0px;margin-top:-8px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(2) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2468">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2468"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2468" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2468" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2468"/>
+        <input type="hidden" name="ID_PAGINA" value="2468"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>Marcio Montoril (25 de maio, 2014 - 19h44)</h2>
+            </div>
+            <p>
+                Bom, toda esta análise está correta, eu como cidadão clamando por mudanças, queria muito que tudo isso acontecesse. Na minha opinião ainda acho que não será nessa eleição. Quem dera que o povo fosse mesmo um árbitro implacável e que não se vendesse por meia duzia de ovos. Quisera vc  estar certo, quisera ...            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Marcos Antonio Leal de Almeida (27 de maio, 2014 - 18h07)</h2>
+            </div>
+            <p>
+                Parabéns Edir Veiga por seus comentários Políticos sempre com o intuíto de informar da melhor maneira nosso povo, sempre  busco informações em seu blog, sou seu fã...Abrçs            </p>
+        </div>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>24</div>
+            <div>mai</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=Eu,+minhas+opções+e+a+posição+de+um+cientista.&lang=&url=http%3A%2F%2Fmigre.me%2FjkQey'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=Eu%2C+minhas+op%C3%A7%C3%B5es+e+a+posi%C3%A7%C3%A3o+de+um+cientista.&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2FjkQey&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2467"> Sucessão de governo: levante de 2013 afetará urnas em 2014?</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>18 de maio, 2014 - 06h39</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <div>
+	<img src="/upload/arq_arquivo/649-400.jpg" width="400" /></div>
+<p>
+	Venho falando desde o p&oacute;s junho de 2013 que aquelas memor&aacute;veis jornadas representaram a entrada em &nbsp;cena, no Brasil, da sociedade civil do s&eacute;culo XXI. Este mesmo fen&ocirc;meno, por outras motiva&ccedil;&otilde;es j&aacute; haviam varrido o oriente m&eacute;dio e a &Aacute;frica com a primavera &Aacute;rabe. Nestes pa&iacute;ses ditatoriais, foi uma luta pela primeira gera&ccedil;&atilde;o de direitos, ou seja, a prote&ccedil;&atilde;o do indiv&iacute;duo e da sociedade contra o arb&iacute;trio do governante absoluto.</p>
+<p>
+	Aqui no Brasil, as mobiliza&ccedil;&otilde;es refletiram uma luta por direitos de terceira e quarta gera&ccedil;&atilde;o:&nbsp; direitos sociais, funcionamento dos servi&ccedil;os p&uacute;blicos, desenvolvimento sustent&aacute;vel, transpar&ecirc;ncia na pol&iacute;tica e luta contra a corrup&ccedil;&atilde;o.</p>
+<p>
+	Mas as jornadas do centavo, que foi o mote para aquele grande movimento, revela muito mais do que os nossos sentidos perceberam. Aquele movimento &nbsp;q revelaria algumas caracter&iacute;sticas &uacute;nicas para a hist&oacute;ria recente dos movimentos pol&iacute;ticos no Brasil. A convoca&ccedil;&atilde;o foi individualizada atrav&eacute;s das redes sociais. Cada pessoa ou pequeno grupo expressa um tipo de reivindica&ccedil;&atilde;o(self opinion), N&atilde;o havia comando centralizado e as centrais sindicais, os partidos, os governos e congressos foram amplamente repudiados.</p>
+<p>
+	Lembro-me bem quando o Movimento Passe Livre de S&atilde;o Paulo suspendeu seus chamados &agrave; ruas, e o povo continuou em mobiliza&ccedil;&atilde;o. Este fato retirou qualquer d&uacute;vida em torno de quem era &ldquo;dono&rdquo; daquelas manifesta&ccedil;&otilde;es...ningu&eacute;m...e...todos. Cada um presente era seu pr&oacute;prio dono e n&atilde;o obedecia a comandos pol&iacute;ticos ou ideol&oacute;gicos.</p>
+<p>
+	O s&eacute;culo XVIII assistiu grandes revolu&ccedil;&otilde;es que lutavam por liberdade, a exemplo das revolu&ccedil;&otilde;es americana e Francesa. O S&eacute;culo XX assistiu grandes revolu&ccedil;&otilde;es que lutavam pela igualdade, a exemplo das revolu&ccedil;&otilde;es Russa e Chinesa, parece que o s&eacute;culo XXI assistir&aacute; as revolu&ccedil;&otilde;es pela&nbsp; efic&aacute;cia, efici&ecirc;ncia e efetividade dos servi&ccedil;os p&uacute;blicos, ou seja &eacute; a era das revolu&ccedil;&otilde;es desideologizadas, despartidarizadas, que n&atilde;o tem prefer&ecirc;ncia e nem preconceito com nenhum tipo de governantes, seja ele de centro, direita ou esquerda: o povo quer ver seus impostos bem empregados e os servi&ccedil;os p&uacute;blicos funcionando de fato e com qualidade.</p>
+<p>
+	Caso estes pressupostos, sobre o ano de 2013, &nbsp;guardem alguma rela&ccedil;&atilde;o com a realidade, poder&iacute;amos inferir algumas tend&ecirc;ncias que poderiam vir a ocorrer durante o ano eleitoral de 2014. Quem for governo, seja nos planos estadual, seja no plano federal, dever&atilde;o ser responsabilizados pelos p&eacute;ssimos servi&ccedil;os p&uacute;blicos de sa&uacute;de, seguran&ccedil;a e mobilidade urbana.</p>
+<p>
+	Firmando estes pressupostos, poder&iacute;amos concluir que h&aacute; uma enorme tend&ecirc;ncia psicol&oacute;gica de que quem for governo est&aacute; com a cabe&ccedil;a na guilhotina. Isto n&atilde;o quer dizer que todos os governantes incumbentes ser&atilde;o derrotados, o que estamos afirmando &eacute; que existe uma tend&ecirc;ncia nesta dire&ccedil;&atilde;o.</p>
+<p>
+	A &uacute;ltima pesquisa &nbsp;divulgada pela CNI/IBOPE em dezembro de 2013, revelou&nbsp; que dos 27 governadores apenas 4 obtiveram nota superior a 5. Ou seja, 90% dos governadores estavam reprovados na opini&atilde;o p&uacute;blica dos estados naquele momento. Estes dados emp&iacute;rico revelam, desde aquele momento, &nbsp;uma tend&ecirc;ncia de derrota que dever&aacute; perseguir os governantes incumbentes em 2014 no Brasil.</p>
+<p>
+	Existe uma tend&ecirc;ncia subjetiva de que as memor&aacute;veis jornadas de 2013 desemboquem nas urnas em 2014. Caso esta tend&ecirc;ncia se materialize assistiremos a maior degola, do per&iacute;odo republicano, &nbsp;de governantes e seus candidatos neste pleito pr&oacute;ximo vindouro. Parece que vivemos o efeito de enxaqueca pol&iacute;tica da popula&ccedil;&atilde;o causada pela insufici&ecirc;ncia dos servi&ccedil;os p&uacute;blicos e pelo festival de esc&acirc;ndalos protagonizados pela classe pol&iacute;tica e hipertrofiado pela m&iacute;dia sensacionalista. Traduzindo: enquanto n&atilde;o for enfrentado da inefic&aacute;cia, inefici&ecirc;ncia e inefetividade dos servi&ccedil;os p&uacute;blicos a popula&ccedil;&atilde;o tender&aacute; a conceder avalia&ccedil;&atilde;o negativa aos governantes, mesmo que eles tenham feitos outras obras, mas que n&atilde;o atendam a infraestrutura social. Notem, este &eacute; um texto ensa&iacute;sta e que produz cen&aacute;rio prov&aacute;veis.</p>
+<p>
+	Creio que a renova&ccedil;&atilde;o parlamentar mantar&aacute; a m&eacute;dia entre 40 e 50%, e os votos brancos e nulos dever&aacute; ter um incremento entre 10 e 15%, a m&eacute;dia tem sido de 4 a 6%, devido ao &ldquo;aborrecimento&rdquo; de parte da popula&ccedil;&atilde;o com a atua&ccedil;&atilde;o da classe pol&iacute;tica.</p>
+<p>
+	Em s&iacute;ntese: quem for governante que coloque a &ldquo;barba de molho&rdquo;, 2014 &eacute; um ano de ajustes de contas. Talvez tenhamos um ou outro governante que escape desta degola. Em que pese a avalia&ccedil;&atilde;o da presidente Dilma vir se deteriorando paulatinamente, esta ainda possui muitos recursos, para al&eacute;m dos governadores, para tentar reverter esta tend&ecirc;ncia de queda. Dilma j&aacute; vem perdendo no sul, sudeste e centro-oeste, e parece que esta tend&ecirc;ncia chega ao norte. N&atilde;o tenhamos d&uacute;vida, Eduardo Campos ter&aacute; vota&ccedil;&atilde;o significa no nordeste e grande parte deste voto migrar&aacute; do PT para o PSB, de Dilma para Eduardo.</p>
+<p>
+	Tr&ecirc;s fatores alterar&atilde;o este ambiente de pessimismo em rela&ccedil;&atilde;o &agrave; candidatura da presidente Dilma:1- que o esc&acirc;ndalo da Petrobr&aacute;s seja minimizado na cabe&ccedil;a da popula&ccedil;&atilde;o, 2- que o esc&acirc;ndalo de superfaturamento das obras da copa sejam atenuados, e 3- que a economia brasileira pare&ccedil;a aos agentes econ&ocirc;micos e &agrave; sociedade que est&aacute; sob controle. Creio que estas tr&ecirc;s possibilidades s&atilde;o de baixa probabilidade de vir a acontecer nos pr&oacute;ximos&nbsp; 6 meses.</p>
+<p>
+	Portanto o cen&aacute;rio aponta para uma tend&ecirc;ncia de degola dos governantes incumbentes, ou seja, aqueles que est&atilde;o no exerc&iacute;cio do governo.</p>
+<p>
+	Tenho dito.</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2467]" href="/upload/arq_arquivo/649-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/649-60.jpg" width="90" height="60" style="margin-left:-15px;margin-top:0px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(4) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2467">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2467"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2467" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2467" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2467"/>
+        <input type="hidden" name="ID_PAGINA" value="2467"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>Fagner (18 de maio, 2014 - 08h44)</h2>
+            </div>
+            <p>
+                Falta considerar as jornadas de junho de 2014, que não tardarão!            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Pedro Diono (18 de maio, 2014 - 09h48)</h2>
+            </div>
+            <p>
+                Vc ta com uma análise bem focada.             </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Marcio Montoril (19 de maio, 2014 - 05h49)</h2>
+            </div>
+            <p>
+                Meu caro Edir. Diz um ditado "O futebol é o ópio anestésico do povo". Se por acaso o Brasil ganhar a Copa do Mundo, será que este cenário do qual vc comenta  pode sofre mudanças significativas a favor do governo ? Será que a oposição radical está mais preocupada em ganhar o governo do que torcer para o Brasil ser campeão ? Qual a sua opinião ?            </p>
+        </div>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>18</div>
+            <div>mai</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=Sucessão+de+governo:+levante+de+2013+afetará+urnas+em+2014?&lang=&url=http%3A%2F%2Fmigre.me%2FjekMO'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=Sucess%C3%A3o+de+governo%3A+levante+de+2013+afetar%C3%A1+urnas+em+2014%3F&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2FjekMO&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2465"> Senado 2014: situação fragmentada faz oposição favorita</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>10 de maio, 2014 - 17h18</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <div>
+	<img src="/upload/arq_arquivo/648-400.jpg" width="400" /></div>
+<p>
+	O cen&aacute;rio que come&ccedil;a a ser descortinado&nbsp; no meio pol&iacute;tico paraense no que concerne &agrave;s elei&ccedil;&otilde;es senatoriais, j&aacute; nos autorizam a produzir algumas especula&ccedil;&otilde;es&nbsp; sobre os poss&iacute;veis arranjos das for&ccedil;as pol&iacute;ticas e as prov&aacute;veis consequ&ecirc;ncias&nbsp; eleitorais.</p>
+<p>
+	Neste momento est&atilde;o sendo especulados v&aacute;rios nomes que se situam no espectro governista-tucano: M&aacute;rio Couto PSDB, Sidney Rosas PSB, Helenilson Pontes PSD e Jefferson Lima PP. Por outro lado, pelo campo oposicionista,&nbsp; at&eacute; o momento, com poder de competi&ccedil;&atilde;o surge apenas um nome , o ex-deputado do PT, Paulo Rocha.</p>
+<p>
+	N&atilde;o &eacute; preciso ser nenhum expert em pol&iacute;tica para concluir, que se este cen&aacute;rio de fragmenta&ccedil;&atilde;o das for&ccedil;as governista for mantido na disputa senatorial, o favoritismo do candidato do PT, representando a oposi&ccedil;&atilde;o &nbsp;&eacute; total.</p>
+<p>
+	Caso as for&ccedil;as governistas viessem a se unificar em torno de um &uacute;nico nome para o senado, o cen&aacute;rio da disputa seria bem diferente para a coaliz&atilde;o eleitoral comandada pelos tucanos. N&atilde;o tenhamos d&uacute;vida. O governador Jatene tentar&aacute; unificar for&ccedil;as em torno de uma &uacute;nica candidatura.</p>
+<p>
+	Para atingir este objetivo o governador&nbsp; tentar&aacute;, em acordo com o PP, abortar a candidatura ao senado do radialista e apresentador de TV Jefferson Lima, assim como, sentar na mesa M&aacute;rio Couto, Sidney Rosa e Helenilson Pontes para chegar a um &uacute;nico nome.</p>
+<p>
+	O PSD Nacional, representado pelo ex-prefeito de S&atilde;o Paulo, Kassab, segundo fontes confi&aacute;veis, afirma de que n&atilde;o abrir&aacute; m&atilde;o de uma posi&ccedil;&atilde;o majorit&aacute;ria na chapa de Jatene. Ou seja, o PSD&nbsp; quer no m&iacute;nimo uma vaga ao senado ou ocupar o cargo de candidato a vice governador. O senador M&aacute;rio Couto j&aacute; avisou, n&atilde;o abre m&atilde;o de sua candidatura ao senado, uma vez que se acha um candidato natural do partido, por j&aacute; estar ocupando esta vaga.</p>
+<p>
+	Jefferson Lima tamb&eacute;m j&aacute; mandou recados, caso sua candidatura seja retirada &agrave; sua revelia, se desfiliar&aacute; do PP e assumir&aacute; uma postura independente nas disputas de 2014. Parece que o nome de Sidney Rosa &eacute; o &uacute;nico que se submeteria &agrave; uma aprecia&ccedil;&atilde;o individual do atual governador e candidato Sim&atilde;o Jatene.</p>
+<p>
+	O desafio que o governador Sim&atilde;o Jatene tem pela frente para construir uma t&aacute;tica eleitoral competitiva para a disputa senatorial, n&atilde;o &eacute; pequeno.&nbsp; Creio&nbsp; que M&aacute;rio Couto, pelo peso que possui na m&aacute;quina partid&aacute;ria estadual e no n&uacute;cleo duro do tucanato nacional n&atilde;o ser&aacute; limado. Neste cen&aacute;rio Helenilson Pontes, Sidney Rosas e Jefferson Lima s&atilde;o candidat&iacute;ssimo &agrave; degola.</p>
+<p>
+	Por certo a coaliz&atilde;o tucana ao senado sofrer&aacute; razo&aacute;vel abalo ap&oacute;s esta dif&iacute;cil decis&atilde;o pol&iacute;tica. Caso&nbsp; o governador fosse levar em conta o poder de competi&ccedil;&atilde;o eleitoral de cada pr&eacute;-candidato, sem d&uacute;vida nenhuma, o nome de M&aacute;rio Couto sairia na frente, seguido de perto por Jefferson Lima, que vinha surpreendendo em todas as sondagens de opini&atilde;o p&uacute;blica realizada at&eacute; dezembro de 2013.</p>
+<p>
+	Por outro lado, a oposi&ccedil;&atilde;o em qualquer cen&aacute;rio &eacute; favorita na disputa para o senado. O candidato do PT, seja ele Paulo Rocha ou Ana J&uacute;lia, possui visibilidade pol&iacute;tica suficiente para se transformar em nomes competitivos, afinal estes dois nomes j&aacute; disputaram elei&ccedil;&otilde;es majorit&aacute;rias estaduais, e t&ecirc;m ampla notoriedade perante o eleitorado estadual.</p>
+<p>
+	Em s&iacute;ntese: se a situa&ccedil;&atilde;o sair dividida, perde, por antecipa&ccedil;&atilde;o, &nbsp;as elei&ccedil;&otilde;es senatorias no Par&aacute;.</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	<object height="0" id="395afa8a-f8fa-a88f-39ba-38b99b93b782" type="application/gas-events-bb" width="0"></object></p>
+                            </p>
+                        </div>
+
+                        
+                            <div class="galeria">
+                                                                    <a rel="shadowbox[galeria2465]" href="/upload/arq_arquivo/648-400.jpg">
+                                        <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/648-60.jpg" width="60" height="80" style="margin-left:0px;margin-top:-10px"/></div> 
+                                    </a>
+                                                            </div>
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(3) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2465">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2465"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2465" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2465" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2465"/>
+        <input type="hidden" name="ID_PAGINA" value="2465"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>Marinho (10 de maio, 2014 - 18h00)</h2>
+            </div>
+            <p>
+                Prezado Edir. Concordo com sua avaliação quanto a divisão do lado governista entretanto tenho conversado com as pessoas por vários municípios (nordeste, oeste e metropolitana) percebo o desgaste desses candidatos do PT. Precisamos debater mais. Aguardo seu contato.            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Omar Bueres  (12 de maio, 2014 - 09h22)</h2>
+            </div>
+            <p>
+                A leitura acerca da disputa a única vaga ao Senado, em parte, tem minha concordância, fazendo reparos apenas no que se refere às candidaturas de Mário Couto e Ana Júlia Carepa. O primeiro, em que pese haver até se destacado como oposição, não mais consegue unir em torno de seu nome não apenas o tucanato, mas também, ao contrário da vez passada, os partidos aliados. Seus longos ausentamentos de suas bases o enfraqueceram perante o eleitorado, o que também já ocorreu com outros, a exemplo de Jarbas Passarinho, Aluísio Chaves e Ademir Andrade, o que é um risco que todos os senadores assumem, pois o exercício do mandato verdadeiramente os prende em Brasília. Já a Ana Júlia saiu do governo, em razão da derrota para Jatene, com a imagem desgastada, o que não conseguiu reverter ao longo de 4 anos, dada sua total ausência dos grandes embates eleitorais desde então, sem falar nos escândalos provocados vez em quando por decisões da Justiça Eleitoral, havendo grande repercussão sobre a notícia de que ela e Anivaldo Vale estão inelegíveis. Há, contudo, perfeitas condições de Ana Júlia se eleger para cargo proporcional. Seja qual for a opção, ainda terá que vencer as divisões internas do PT, onde sabemos que a Dilma, sua facção, é minoritária.             </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Davi Batalha (14 de maio, 2014 - 18h05)</h2>
+            </div>
+            <p>
+                Clap clap clap! Palmas estridentes para a ciência da política ou, como preferem os acadêmicos como o professor Edir, para a ciência política. O post simplesmente antecedeu as jogadas que aconteceriam no tabuleiro político senatorial essa semana aqui pelas terras parauaras ( ver http://blogdoespacoaberto.blogspot.com.br/2014/05/mario-couto-disposta-chutar-o-pau-da.html), especialmente no que tange à fragmentação da chapa governista, que detém multicandidaturas ao Senado e que dá a preferência ao fiel vice-governador Helenilson Pontes. A postura do governador - antevista brilhantemente pelo professor no post supracitado, e com todas as principais consequências possíveis - de preferir um quadro do PSD em detrimento de um Senador do próprio partido, e do racha que beneficia principalmente a fortíssima candidatura de Paulo Rocha do PT, se consumou ontem na reunião tucana - com a presença do governador e sua preocupação exclusiva com sua reeleição a argumentar o sacrifício da candidatura do Senador Mário Couto em prol de sua própria. Mário ameaçou bater chapa com Jatene na convenção para indicar o nome para o governo, e Jatene saiu fora da réu antes do final. Se se estender a elocubração para o cargo de Governador, e a situação sair fragmentada para a disputa, quem ganha mais com isso? Helder, Duciomar, Araceli? Com a palavra, O Príncipe da ciência política local, que desde as eleições passadas têm brindado seus leitores e alunos com o que há demelhor na pesquisa e análise de dados e cenários políticos do Pará, Edir Veiga! 
+Abraços Davi Batalha            </p>
+        </div>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>10</div>
+            <div>mai</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=Senado+2014:+situação+fragmentada+faz+oposição+favorita&lang=&url=http%3A%2F%2Fmigre.me%2Fj9ZzP'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=Senado+2014%3A+situa%C3%A7%C3%A3o+fragmentada+faz+oposi%C3%A7%C3%A3o+favorita&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2Fj9ZzP&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                    </div>
+        <div class="paginacao">
+            <div class="Paginacao">
+            <!--         link Página Anterior -->
+                    <a class="left" href="/index/index/page/8"></a>
+                &nbsp;&nbsp;
+
+        <!--         Paginas Numeradas -->
+                                    <a href="/index/index/page/5" class="Num">5</a>
+                                                <a href="/index/index/page/6" class="Num">6</a>
+                                                <a href="/index/index/page/7" class="Num">7</a>
+                                                <a href="/index/index/page/8" class="Num">8</a>
+                                                <a href="/index/index/page/9" class="NumMarcado">9</a>
+                                                <a href="/index/index/page/10" class="Num">10</a>
+                                                <a href="/index/index/page/11" class="Num">11</a>
+                                                <a href="/index/index/page/12" class="Num">12</a>
+                                                <a href="/index/index/page/13" class="Num">13</a>
+                                                <a href="/index/index/page/14" class="Num">14</a>
+                            &nbsp;&nbsp;
+
+        <!--         Próximas Página -->
+
+        <a class="right" href="/index/index/page/10"></a>
+
+
+    </div>        </div>
+    </div>
+    <div class="right">
+    <div class="count_redes">
+        <div class="twitter">
+            <div>
+                <a  href="https://twitter.com/share" class="twitter-share-button" data-url="http://www.bilhetim.com.br" data-via="felipecslima">Tweet</a>
+                <script>!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0];if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src="//platform.twitter.com/widgets.js";fjs.parentNode.insertBefore(js,fjs);}}(document,"script","twitter-wjs");</script>
+
+            </div>
+            <img src="/imagem/site/lateral_direita_twitter_topo.jpg"><br/>
+        </div>
+        <div class="facebook">
+            <div>
+                <div style="border: medium none;height: 25px;margin-left: -2px;margin-top: 38px;overflow: hidden;width: 83px;" class="fb-like" data-href="http://www.bilhetim.com.br/" data-send="false" data-layout="button_count" data-width="83" data-show-faces="false"></div>
+            </div>
+            <img src="/imagem/site/lateral_direita_facebook_topo.jpg">
+        </div>
+    </div>
+<!--    <img src="/imagem/site/label_video.gif" alt="" /><br/><br/>
+    <iframe width="314" height="236" src="http://www.youtube.com/embed/dYwLBaqWdhs" frameborder="0" allowfullscreen></iframe>-->
+    <div class="bilhetim">
+        <h2></h2>
+        <img src="/imagem/site/caricatura.gif"/>
+        <p>
+            Este Blog é um espaço de informação sintética sobre fatos políticos Nacional e estadual e sobre a vida da comunidade da UFPA. 
+            Quem quiser acompanhar ensaios, artigos, debates políticos e acadêmicos deve
+            acessar <a href="/institucional/artigos/">aqui</a>.   
+        </p>
+        <br/>
+
+        <div class="clear"></div>
+    </div>
+    <div class="tema">
+    <h2></h2>
+                <a href="/institucional/temas/manter/true/ID_TAG/8" class="a4">Política</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/803" class="a1">eleições</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/2" class="a0"> Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/31" class="a1">Belém</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/792" class="a0">Pesquisa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/789" class="a1">Pesquisas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/801" class="a1">Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/799" class="a0">Ananindeua</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/781" class="a1">Brasil</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/785" class="a1">Política Internacional</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/807" class="a1">Greve</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/798" class="a0">PT</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/784" class="a0">Blog</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/879" class="a1">Resultado</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/788" class="a0">UFPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/786" class="a0">Europa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/603" class="a1">Universidades</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/796" class="a1">Candidatos</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/810" class="a0">Mensalão</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/828" class="a0">Recife</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/780" class="a0">Politica Brasil</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/797" class="a0">Partidos</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/787" class="a1">EUA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/889" class="a0">Debate</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/184" class="a1">Pará</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/833" class="a1">Lula</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/849" class="a1">Investigação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/819" class="a1">Reitor</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/836" class="a1">São Paulo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/852" class="a0">Projeto</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/886" class="a0">Governo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/855" class="a1">Encontro Internacional</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/825" class="a0">PSOL</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/893" class="a1">Horário Eleitoral</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/829" class="a1">Porto Alegre</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/845" class="a1">Opinião Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/666" class="a1">Alianças</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/802" class="a0">Código Florestal</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/821" class="a0">Protesto feminino</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/888" class="a1">Radicais</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/857" class="a0">Edmilson</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/106" class="a0">Férias</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/834" class="a0">Aliança Política</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/884" class="a1">Universidade</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/804" class="a1">Educação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/859" class="a0">Evento</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/875" class="a1">Inelegíveis</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/812" class="a1">Jordy</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/897" class="a1">UEPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/762" class="a1">Campanhas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/815" class="a1">Homens</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/865" class="a1">Ambiente</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/882" class="a1">Religião</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/800" class="a1">Copa 2014</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/868" class="a1">Portal da Amazônia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/822" class="a1">Serra</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/839" class="a1">Brasília</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/871" class="a1">Sites</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/790" class="a1">Marketing Político</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/842" class="a1">Renúncia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/858" class="a1">Crise</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/874" class="a1">Maluf</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/793" class="a1">PMDB</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/811" class="a1">CPI</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/861" class="a1">Denúncia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/877" class="a1">Aquecimento Global</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/896" class="a1">GOIANÉSIA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/814" class="a1">Emprego</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/832" class="a1">Rio de Janeiro</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/848" class="a1">Comemoração</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/864" class="a1">ONGs</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/881" class="a1">Ministro da saúde</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/817" class="a1">Real</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/835" class="a1">Ceará</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/851" class="a1">Ana Júlia Carepa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/867" class="a1">Disputa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/885" class="a1">Maneschy</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/838" class="a1">Fortaleza</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/854" class="a1">Medicina</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/870" class="a1">Fragmentação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/805" class="a1">Vestibular</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/824" class="a1">Paraná</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/841" class="a1">Helder</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/873" class="a1">Haddad</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/892" class="a1">Telefonia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/844" class="a1">Ficha Limpa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/860" class="a1">ONU</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/876" class="a1">Rio + 20</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/895" class="a1">São Domingos do Capim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/795" class="a1">Capanema</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/813" class="a1">Crítica</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/831" class="a1">Chico</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/847" class="a1">Bispo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/863" class="a1">Econimia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/898" class="a1">Marituba</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/816" class="a1">Economia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/850" class="a1">Perillo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/866" class="a1">Castanhal</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/820" class="a1">Rio Grande do Sul</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/837" class="a1">Acusação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/853" class="a1">Marabá</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/869" class="a1">Dudu</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/887" class="a1">Corrupção</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/823" class="a1">Familismo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/840" class="a1">ALEPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/856" class="a1">Escola Bosque</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/872" class="a1">Hackers</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/890" class="a1">Poliítica</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/94" class="a1">entrevista</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/791" class="a1">PSDB</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/809" class="a1">Egito</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/827" class="a1">PSTU</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/843" class="a1">Candidatura</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/894" class="a1">Pequisa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/593" class="a1">Informática</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/794" class="a1">Salinas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/830" class="a1">Ficha Suja</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/846" class="a1">Igreja</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/862" class="a1">Suestentabilidade</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/878" class="a1">OAB</a>
+    </div>    <script>
+    $(function(){
+        $("#PERIODO").change(function(){
+            $("#FRM_ARQUIVO").submit();
+        });
+    });
+</script>
+<div class="arquivo">
+    <h2></h2>
+    <form action="/institucional/periodo/manter/true" method="post" id="FRM_ARQUIVO" name="FRM_ARQUIVO">
+        <select name="PERIODO" id="PERIODO"> 
+            <option>Selecione o periodo</option>
+                            <optgroup label="2016">
+                                            <option value="10#2016">outubro</option>
+                                            <option value="9#2016">setembro</option>
+                                            <option value="5#2016">maio</option>
+                                            <option value="4#2016">abril</option>
+                                            <option value="3#2016">março</option>
+                                            <option value="2#2016">fevereiro</option>
+                                    </optgroup>
+                            <optgroup label="2015">
+                                            <option value="12#2015">dezembro</option>
+                                            <option value="11#2015">novembro</option>
+                                            <option value="10#2015">outubro</option>
+                                            <option value="9#2015">setembro</option>
+                                            <option value="8#2015">agosto</option>
+                                            <option value="7#2015">julho</option>
+                                            <option value="5#2015">maio</option>
+                                            <option value="4#2015">abril</option>
+                                            <option value="3#2015">março</option>
+                                            <option value="2#2015">fevereiro</option>
+                                            <option value="1#2015">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2014">
+                                            <option value="12#2014">dezembro</option>
+                                            <option value="10#2014">outubro</option>
+                                            <option value="9#2014">setembro</option>
+                                            <option value="8#2014">agosto</option>
+                                            <option value="6#2014">junho</option>
+                                            <option value="5#2014">maio</option>
+                                            <option value="4#2014">abril</option>
+                                            <option value="3#2014">março</option>
+                                            <option value="2#2014">fevereiro</option>
+                                            <option value="1#2014">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2013">
+                                            <option value="12#2013">dezembro</option>
+                                            <option value="11#2013">novembro</option>
+                                            <option value="10#2013">outubro</option>
+                                            <option value="9#2013">setembro</option>
+                                            <option value="8#2013">agosto</option>
+                                            <option value="7#2013">julho</option>
+                                            <option value="6#2013">junho</option>
+                                            <option value="5#2013">maio</option>
+                                            <option value="4#2013">abril</option>
+                                            <option value="3#2013">março</option>
+                                            <option value="2#2013">fevereiro</option>
+                                            <option value="1#2013">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2012">
+                                            <option value="12#2012">dezembro</option>
+                                            <option value="11#2012">novembro</option>
+                                            <option value="10#2012">outubro</option>
+                                            <option value="9#2012">setembro</option>
+                                            <option value="8#2012">agosto</option>
+                                            <option value="7#2012">julho</option>
+                                            <option value="6#2012">junho</option>
+                                            <option value="5#2012">maio</option>
+                                            <option value="4#2012">abril</option>
+                                            <option value="3#2012">março</option>
+                                            <option value="2#2012">fevereiro</option>
+                                            <option value="1#2012">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2011">
+                                            <option value="12#2011">dezembro</option>
+                                            <option value="11#2011">novembro</option>
+                                            <option value="10#2011">outubro</option>
+                                    </optgroup>
+                    </select>
+    </form>
+</div>
+                <div class="mais_lido">
+    <h2></h2>
+            <div>
+            <span class="n_1"></span>
+            <a href="/institucional/leitura/ID/2636">BELÉM 2016:  EDMILSON LIDERA </a>
+        </div>
+                    <div>
+            <span class="n_2"></span>
+            <a href="/institucional/leitura/ID/852">PM-RJ em estado de greve:  políticos em campanha podem contaminar movimento.</a>
+        </div>
+                    <div>
+            <span class="n_3"></span>
+            <a href="/institucional/leitura/ID/2113">Jefferson Lima no canal 14: alma de cidadão</a>
+        </div>
+                    <div>
+            <span class="n_4"></span>
+            <a href="/institucional/leitura/ID/2021">Belém: Nova pesquisa de intenção de votos do 2º turno</a>
+        </div>
+                    <div>
+            <span class="n_5"></span>
+            <a href="/institucional/leitura/ID/1890">Ananindeua 2012: veja corrida eleitoral</a>
+        </div>
+            
+</div>    
+        
+    
+    <div class="visitantes">
+        <!--        <h2></h2>
+                Start of StatCounter Code for Default Guide 
+                <script type="text/javascript">
+                    var sc_project=7962314; 
+                    var sc_invisible=0; 
+                    var sc_security="9e953207"; 
+                </script>
+                <script type="text/javascript"
+                src="http://www.statcounter.com/counter/counter.js"></script>
+                <noscript><div class="statcounter"><a title="tumblr stats"
+                                                      href="http://statcounter.com/tumblr/" target="_blank"><img
+                            class="statcounter"
+                            src="http://c.statcounter.com/7962314/0/9e953207/0/"
+                            alt="tumblr stats"></a></div></noscript>
+                 End of StatCounter Code for Default Guide 
+                <a
+                    href="http://statcounter.com/p7962314/?guest=1">Statitica</a>-->
+
+    </div>
+</div>
+
+
+                </div>
+                <div class="clear"></div>
+            </div>
+            <div id="RODAPE">
+<!--    <img src="/imagem/site/rodape.jpg"/>-->
+    <div>
+        <p>
+        Este Blog é um espaço de informação sintética sobre fatos políticos Nacional e estadual e sobre a vida da comunidade da UFPA. 
+        Quem quiser acompanhar ensaios, artigos, debates políticos e acadêmicos deve
+        acessar <a href="/institucional/artigos/">aqui</a>.
+        </p>
+    </div>
+    <div>
+        <ul>
+            <li><a href="/index/">Home</a></li>
+            <li><a href="/institucional/biografia/">Biografia</a></li>
+            <li><a href="/institucional/artigos">Artigos</a></li>
+            <li><a href="/institucional/fale">Fale com o Edir</a></li>
+            <li><a href="/institucional/anuncie">Anuncie Aqui</a></li>
+        </ul>
+    </div>
+    <a target="blank" href="http://libradesign.com.br">&nbsp;</a>
+</div>        </div>
+    </body>
+</html>

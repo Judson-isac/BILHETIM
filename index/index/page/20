@@ -1,0 +1,1324 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns:fb="http://ogp.me/ns/fb#">
+    <head>
+        <meta property="og:title" content="Bilhetim - Blog do Edir Veiga"/>
+<meta property="og:type" content="blog"/>
+<meta property="og:url" content="http://www.bilhetim.com.br/index/index/page/20"/>
+<meta property="og:image" content="http://www.bilhetim.com.br/imagem/site/imagem/site/miniatura.gif"/>
+<meta property="og:site_name" content=""/>
+<meta property="fb:admins" content="felipecslima"/>
+<meta property="og:description" content="Este Blog é um espaço de informação sintética sobre fatos políticos Nacional e estadual e sobre a vida da comunidade da UFPA. Quem quiser acompanhar
+        ensaios, artigos, debates políticos e acadêmicos deve acessar o site:http://www.bilhetim.com.br"/>
+<title>Bilhetim - Blog do Edir Veiga</title>
+
+        <meta name="language" content="pt-br" />
+        <meta http-equiv="imagetoolbar" content="no"/>
+        <meta http-equiv="Pragma" content="no-cache"/>
+        <link rel="shortcut icon" href="/imagem/icone/favicon.gif" type="image/gif" />
+        <link rel="alternate" type="application/rss+xml" title="Site &raquo; Feed" href="/feed/" />
+        <link href="/library/shadowbox-3.0.3/shadowbox.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="/css/site.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="/library/validationEngine2.1/css/validationEngine.jquery.css" media="screen" rel="stylesheet" type="text/css" /><script type="text/javascript" src="/library/jquery-1.5.2.min.js"></script>
+<script type="text/javascript" src="/library/jquery.cycle.min.js"></script>
+<script type="text/javascript" src="/js/bootstrap_site.js"></script>
+<script type="text/javascript" src="/library/validationEngine2.1/jquery.validationEngine.js"></script>
+<script type="text/javascript" src="/library/validationEngine2.1/languages/jquery.validationEngine-pt.js"></script>
+<script type="text/javascript" src="/library/meio.mask.js"></script>
+<script type="text/javascript" src="/library/shadowbox-3.0.3/shadowbox.js"></script>        <script>
+            $(function(){
+                $(function(){
+                    $("#BUSCA form a").click(function(){
+                        $("#BUSCA form").submit();
+                    });
+                });
+               
+                if ("indexindex"=="indexindex") {
+                    $('.slide_home').cycle({
+                        fx:     'fade',
+                        timeout: 9000,
+                        pager:  '#NAV',
+                        pagerAnchorBuilder: function(idx, slide) { 
+                            return '#NAV li:eq(' + idx + ') a'; 
+                        } 
+                    });
+                }
+
+               
+            });
+            (function(d, s, id) {
+                var js, fjs = d.getElementsByTagName(s)[0];
+                if (d.getElementById(id)) return;
+                js = d.createElement(s); js.id = id;
+                js.src = "//connect.facebook.net/pt_BR/all.js#xfbml=1";
+                fjs.parentNode.insertBefore(js, fjs);
+            }
+            (document, 'script', 'facebook-jssdk'));
+        </script>
+    </head>
+    <body>
+        <div id="fb-root"></div>
+        <div id="CORPO">
+            <div id="TOPO">
+                <a href="/"><img src="/imagem/site/topo_marca.gif"></a>
+            </div>
+            <div id="MENU">
+    <ul>
+        <li class="home ativo">
+            <a href="/index/">&nbsp;</a>
+        </li>
+        <li class="biografia ">
+            <a href="/institucional/biografia/">&nbsp;</a>
+        </li>
+        <li class="artigo ">
+            <a href="/institucional/artigos/">&nbsp;</a>
+        </li>
+        <li class="fale ">
+            <a href="/institucional/fale/">&nbsp;</a>
+        </li>
+<!--        <li class="anuncie ">
+            <a href="/institucional/anuncie/">&nbsp;</a>
+        </li>-->
+    </ul>
+    <div class="clear"></div>
+</div>
+<div id="BUSCA">
+    <form action="/institucional/busca/manter/true" method="POST" id="FRM" name="FRM">
+        <input type="text" name="BUSCA" id="BUSCA" class="validate[required]" autocomplete="off" placeholder="Faça sua pesquisa aqui"/>
+        <a href="javascript:void(0)"></a>
+    </form>
+</div>            <div id="CONTEUDO">
+                <div id="CONTEUDO_CENTRAL">
+                                                                                            <script type="text/javascript">
+    $(function() {
+        
+    });
+</script>
+
+<div class="slide_home">
+ 
+            <div class="destaque_home">
+            <div class="left">
+                <div class="img" style="width:613px;height:293px;overflow: hidden;"><img src="/upload/arq_arquivo/774.jpg" width="613" height="406.74352941176" style="margin-left:0px;margin-top:-56.871764705882px"/></div>            </div>
+            <div class="right">
+                <h1>
+                    BELÉM 2016: EDMILSON 50.24%   ZENALDO  49.76%                </h1>
+                <p>
+                    10% DE INDECISOS DECIDIRÃO ELEIÇÕES NO DIA 30/10.                </p>
+                <div class="continue">
+                                                            <div>0</div>
+                    <p><strong>Por Edir Veiga</strong> 22 de outubro, 2016 - 18h19</p>
+                    <a href="/institucional/leitura/ID/2642">Continue lendo</a>
+                </div>
+            </div>
+        </div>
+            <div class="destaque_home">
+            <div class="left">
+                <div class="img" style="width:613px;height:293px;overflow: hidden;"><img src="/upload/arq_arquivo/773.jpg" width="613" height="462.8355704698" style="margin-left:0px;margin-top:-84.917785234899px"/></div>            </div>
+            <div class="right">
+                <h1>
+                    BELÉM 2016: EDMILSON  LIDERA                </h1>
+                <p>
+                    11% DE INDECISOS PODEM TRAZER SURPRESAS.                </p>
+                <div class="continue">
+                                                            <div>0</div>
+                    <p><strong>Por Edir Veiga</strong> 01 de outubro, 2016 - 18h38</p>
+                    <a href="/institucional/leitura/ID/2640">Continue lendo</a>
+                </div>
+            </div>
+        </div>
+            <div class="destaque_home">
+            <div class="left">
+                <div class="img" style="width:613px;height:293px;overflow: hidden;"><img src="/upload/arq_arquivo/760.png" width="613" height="394.2531120332" style="margin-left:0px;margin-top:-50.626556016598px"/></div>            </div>
+            <div class="right">
+                <h1>
+                    MARITUBA 2016:  MÁRIO FILHO DISPARA                </h1>
+                <p>
+                    TENDÊNCIA OBJETIVA DE VITÓRIA CONSAGRADORA DO ATUAL PREFEITO                </p>
+                <div class="continue">
+                                                            <div>0</div>
+                    <p><strong>Por Edir Veiga</strong> 29 de setembro, 2016 - 00h00</p>
+                    <a href="/institucional/leitura/ID/2638">Continue lendo</a>
+                </div>
+            </div>
+        </div>
+    </div>
+<ul id="NAV">
+            <li><a> &nbsp;</a></li>
+            <li><a> &nbsp;</a></li>
+            <li><a> &nbsp;</a></li>
+    </ul>
+<div class="clear"></div>                                                                <div class="meio">
+    <div class="left">
+        <div class="post">
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2252"> UFPA pariu mais uma filha</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>10 de junho, 2013 - 06h45</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <p>
+	Na semana que passou &nbsp;a presidenta Dilma sancionou a cria&ccedil;&atilde;o da Universidade Federal do Sul e Sudeste do Par&aacute;-Unissespa. Esta universidade significa a materializa&ccedil;&atilde;o de uma vis&atilde;o estrat&eacute;gica sobre o desenvolvimento do Par&aacute; &nbsp;iniciado com a nomea&ccedil;&atilde;o do reitor Seixas Louren&ccedil;o em 1985.</p>
+<p>
+	Seixas Louren&ccedil;o, hoje reitor da UFOPA, assumiu a reitoria da UFPA ungido pela uni&atilde;o entre doutores, Nova Rep&uacute;blica &nbsp;e a esquerda da UFPA, presente nos movimentos estudantil, docente e t&eacute;cnico-administrativo.</p>
+<p>
+	Louren&ccedil;o geriu a UFPA em tempos dif&iacute;ceis, onde a economia da pa&iacute;s se encontrava ca&oacute;tica ao per&iacute;odo do governo de transi&ccedil;&atilde;o do presidente Jos&eacute; Sarney. Por&eacute;m Louren&ccedil;o iniciou a implanta&ccedil;&atilde;o de um projeto que transformaria a UFPA, 30 anos depois, na universidade mais interiorizada do Brasil.</p>
+<p>
+	O Pr&oacute;-Reitor de Extens&atilde;o, NIlson Pinto, um jovem de 34 anos, &nbsp;ficou respons&aacute;vel &nbsp;em iniciar a implanta&ccedil;&atilde;o dos campi em todo o estado do Par&aacute;. Naquela &eacute;poca, o hoje deputado federal, dava seus primeiros passos no territ&oacute;rio da pol&iacute;tica, e 4 anos anos depois seria eleito reitor da UFPA..</p>
+<p>
+	Depois de Louren&ccedil;o tivemos um c&iacute;rculo virtuoso de doutores &agrave; frente da UFPA, como: Nilson, Ximenes, Crist&aacute;vam, Alex e hoje Maneschy. Sem d&uacute;vida nehuma, a UFPA &eacute; um exemplo de sucesso na implata&ccedil;&atilde;o de uma vis&atilde;o de longo prazo.</p>
+<p>
+	Al&eacute;m da UFOPA e da UNISSESPA, a Par&aacute; conta com a universidade federal bem estruturada com campi em expans&atilde;o, com um razo&aacute;vel patrim&ocirc;nio f&iacute;sico e intelectual. Em breve a luta por novas universidades deve continuar. Afinal Minas Gerais conta com 7 universidades federais.</p>
+<p>
+	&nbsp;</p>
+<p>
+	Parab&eacute;ns ao Sul e ao Sudeste do Par&aacute;. Parab&eacute;ns &agrave; presidenta Dilma. Parab&eacute;ns &agrave; classe pol&iacute;tica paraense e brasileira. Parab&eacute;ns &agrave; toda &nbsp;UFPA pelo nascimento de mais uma filhota acad&ecirc;mica.</p>
+                            </p>
+                        </div>
+
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(0) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2252">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2252"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2252" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2252" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2252"/>
+        <input type="hidden" name="ID_PAGINA" value="2252"/>
+      
+    </form>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>10</div>
+            <div>jun</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=UFPA+pariu+mais+uma+filha&lang=&url=http%3A%2F%2Fmigre.me%2FeXaqD'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=UFPA+pariu+mais+uma+filha&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2FeXaqD&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2251"> Novo Secretário de Saúde</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                            <a href="/institucional/busca/ID_TAG/31">
+                                    <b>Belém</b>
+                                </a> 
+                                                        por Edir Veiga 
+                            <b>05 de junho, 2013 - 06h58</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <p>
+	O prefeito Zenaldo Coutinho tem um abacaxi nas m&atilde;os para descascar. Com a sa&iacute;da do m&eacute;dico Joaquim Ramos do comando da Secret&aacute;rio Municipal de Sa&uacute;de, Z&ecirc; precisa encontrar um gestor para a pasta. Este novo secret&aacute;rio tem que ter vasta experi&ecirc;ncia em gest&atilde;o p&uacute;blica e planejamento. Alguns nomes s&atilde;o cogitados no meio acad&ecirc;mico, entre eles os nomes dos professores Erick Pedreira e Silvio Gusm&atilde;o. Esta Secretaria tem sido o grande calcanhar de Aqulis dos prefeitos de Bel&eacute;m. S&oacute; na gest&atilde;o Duciomar, a Sesma trocou de comando mais de 8 vezes (me perdoem se erro na conta, mas foram tantos que passaram...).</p>
+<h2 style="font-size: 16px; color: rgb(96, 96, 96); font-weight: normal; margin: 0px 0px 10px; font-family: Arial, Helvetica, sans-serif; line-height: 21px;">
+	&nbsp;</h2>
+<h1 class="name" style="background-image: none; background-attachment: scroll; background-color: transparent; border: 0px none; font-size: 18px; margin: -3px 0px 13px; padding: 0px; outline: none 0px; vertical-align: baseline; font-weight: normal; color: rgb(50, 109, 154); white-space: nowrap; background-position: 0px 0px; background-repeat: repeat repeat;" tabindex="0">
+	Erick Nelo Pedreira</h1>
+<h2 class="nome" style="background-image: none; background-attachment: scroll; border: 0px none; font-size: 19px; margin: 0px 0px 12px; padding: 8px 0px 0px; outline: none 0px; vertical-align: baseline; font-family: Tahoma, Geneva, sans-serif; line-height: 12px; color: rgb(0, 119, 198) !important; background-position: 0px 0px; background-repeat: repeat repeat;" tabindex="0">
+	&nbsp;</h2>
+<div class="title-wrapper" style="background-image: none; background-attachment: scroll; background-color: rgb(225, 234, 242); border: 0px none; margin: 0px; padding: 0px 0px 5px; outline: none 0px; vertical-align: baseline; position: relative; color: rgb(0, 0, 0); background-position: 0px 0px; background-repeat: repeat repeat;">
+	&nbsp;</div>
+<div style="background-image: none; background-attachment: scroll; background-color: rgb(225, 234, 242); border: 0px none; margin: 0px; padding: 0px 0px 5px; outline: none 0px; vertical-align: baseline; color: rgb(0, 0, 0); background-position: 0px 0px; background-repeat: repeat repeat;">
+	<p class="resumo" style="background-image: none; background-attachment: scroll; background-color: transparent; border: 0px none; font-size: 11px; margin: -8px 0px 0px; padding: 5px; outline: none 0px; vertical-align: baseline; text-align: justify; line-height: 18px; text-indent: 20px; background-position: 0px 0px; background-repeat: repeat repeat;">
+		<img alt="Foto" class="foto" src="http://servicosweb.cnpq.br/wspessoa/servletrecuperafoto?tipo=1&amp;id=K4771000Y6" style="background-image: none; background-attachment: scroll; background-color: transparent; border: 1px solid rgb(160, 186, 213); margin: 5px; padding: 0px; outline: none 0px; vertical-align: baseline; text-align: left; border-top-left-radius: 8px; border-top-right-radius: 8px; border-bottom-right-radius: 8px; border-bottom-left-radius: 8px; display: block; float: left; width: 95px; background-position: 0px 0px; background-repeat: repeat repeat;" width="95" /><span style="background-color: transparent;">Possui gradua&ccedil;&atilde;o em Odontologia pela Universidade Federal do Par&aacute; (1997); mestrado em Odontologia (Diagn&oacute;stico Bucal) pela Universidade de S&atilde;o Paulo (2001) e doutorado em Odontologia (Patologia Bucal) pela Faculdade de Odontologia de Bauru da Universidade de S&atilde;o Paulo (2007). Foi Pr&oacute;-Reitor de Planejamento e Desenvolvimento institucional (PROPLAN) da UFPA. Professor Adjunto da Faculdade de Odontologia da Universidade Federal do Par&aacute;. Foi Coordenador do Projeto de Extens&atilde;o: Servi&ccedil;o Integrado de Diagn&oacute;stico Oral e Atendimento Odontol&oacute;gico a Pacientes Especiais da Faculdade de Odontologia da Universidade Federal do Par&aacute;. Professor Regular do Programa de P&oacute;s-Gradua&ccedil;&atilde;o em Odontologia - Nivel Mestrado do Instituto de Ci&ecirc;ncias da Sa&uacute;de da Universidade Federal do Par&aacute;. &Eacute; membro da diretoria da Sociedade Brasileira de Estomatologia e Patologia Oral - SOBEP.&nbsp;</span>Atualmente presidende o Instituto de Previd&ecirc;ncia e Assist&ecirc;ncia do Munic&iacute;pio de Bel&eacute;m-IPAMB.</p>
+</div>
+<h2 class="nome" style="background-image: none; background-attachment: scroll; border: 0px none; font-size: 19px; margin: 0px 0px 12px; padding: 8px 0px 0px; outline: none 0px; vertical-align: baseline; font-family: Tahoma, Geneva, sans-serif; line-height: 12px; color: rgb(0, 119, 198) !important; background-position: 0px 0px; background-repeat: repeat repeat;" tabindex="0">
+	<span style="color: rgb(0, 0, 0); font-size: 11px; line-height: 18px; text-align: justify; text-indent: 20px; background-color: rgb(225, 234, 242);">Veja o curr&iacute;culo completo&nbsp;</span><a href="http://http://lattes.cnpq.br/8402196666792363" style="font-size: 11px; line-height: 18px; text-align: justify; text-indent: 20px;">aqui</a></h2>
+<h2 class="nome" style="background-image: none; background-attachment: scroll; border: 0px none; font-size: 19px; margin: 0px 0px 12px; padding: 8px 0px 0px; outline: none 0px; vertical-align: baseline; font-family: Tahoma, Geneva, sans-serif; line-height: 12px; color: rgb(0, 119, 198) !important; background-position: 0px 0px; background-repeat: repeat repeat;" tabindex="0">
+	&nbsp;</h2>
+<h1 class="name" style="background-image: none; background-attachment: scroll; background-color: transparent; border: 0px none; font-size: 18px; margin: -3px 0px 13px; padding: 0px; outline: none 0px; vertical-align: baseline; font-weight: normal; white-space: nowrap; color: rgb(0, 119, 198) !important; background-position: 0px 0px; background-repeat: repeat repeat;" tabindex="0">
+	Silvio Romero Buarque de Gusm&atilde;o</h1>
+<h2 class="nome" style="background-image: none; background-attachment: scroll; border: 0px none; font-size: 19px; margin: 0px 0px 12px; padding: 8px 0px 0px; outline: none 0px; vertical-align: baseline; font-family: Tahoma, Geneva, sans-serif; line-height: 12px; color: rgb(0, 119, 198) !important; background-position: 0px 0px; background-repeat: repeat repeat;" tabindex="0">
+	&nbsp;</h2>
+<div class="title-wrapper" style="background-image: none; background-attachment: scroll; background-color: rgb(225, 234, 242); border: 0px none; margin: 0px; padding: 0px 0px 5px; outline: none 0px; vertical-align: baseline; position: relative; color: rgb(0, 0, 0); background-position: 0px 0px; background-repeat: repeat repeat;">
+	&nbsp;</div>
+<div style="background-image: none; background-attachment: scroll; background-color: rgb(225, 234, 242); border: 0px none; margin: 0px; padding: 0px 0px 5px; outline: none 0px; vertical-align: baseline; color: rgb(0, 0, 0); background-position: 0px 0px; background-repeat: repeat repeat;">
+	<p class="resumo" style="background-image: none; background-attachment: scroll; background-color: transparent; border: 0px none; font-size: 11px; margin: -8px 0px 0px; padding: 5px; outline: none 0px; vertical-align: baseline; text-align: justify; line-height: 18px; text-indent: 20px; background-position: 0px 0px; background-repeat: repeat repeat;">
+		<img alt="Foto" class="foto" src="http://servicosweb.cnpq.br/wspessoa/servletrecuperafoto?tipo=1&amp;id=K4780451P7" style="background-image: none; background-attachment: scroll; background-color: transparent; border: 1px solid rgb(160, 186, 213); margin: 5px; padding: 0px; outline: none 0px; vertical-align: baseline; text-align: left; border-top-left-radius: 8px; border-top-right-radius: 8px; border-bottom-right-radius: 8px; border-bottom-left-radius: 8px; display: block; float: left; width: 95px; background-position: 0px 0px; background-repeat: repeat repeat;" width="95" />Graduado em Medicina pela Universidade Federal do Par&aacute; (1973), Doutor em Ci&ecirc;ncias &Aacute;rea de Concentra&ccedil;&atilde;o Biologia (Gen&eacute;tica) pelo Instituto de Bioc&ecirc;ncias da Universidade de S&atilde;o Paulo (1988) e p&oacute;s-doutorado no Departamento de Pediatria da UNIFESP/EPM (1990), Fellow no Department Maternal-Fetal Medicine da Eastern Virginia Medical School / EUA. Professor Adjunto aposentado da Universidade Federal do Par&aacute;, Professor Titular do Departamento de Morfologia e Ci&ecirc;ncias Fisiol&oacute;gicas da Universidade do Estado do Par&aacute;. Presidente da Sociedade Brasileira de Ultra-sonografia Sec&ccedil;&atilde;o do Par&aacute;. Atua em ultra-sonografia com &ecirc;nfase no diagn&oacute;stico morfol&oacute;gico do feto, e na &aacute;rea da fisiologia e ultra-estrutura celular. Foi Pr&oacute;-Reitor de Pesquisa e P&oacute;s-Gradua&ccedil;&atilde;o da Universidade do Estado do Par&aacute;.</p>
+</div>
+<h2 class="nome" style="background-image: none; background-attachment: scroll; border: 0px none; font-size: 19px; margin: 0px 0px 12px; padding: 8px 0px 0px; outline: none 0px; vertical-align: baseline; font-family: Tahoma, Geneva, sans-serif; line-height: 12px; color: rgb(0, 119, 198) !important; background-position: 0px 0px; background-repeat: repeat repeat;" tabindex="0">
+	<span style="background-color: rgb(225, 234, 242); color: rgb(0, 0, 0); font-size: 11px; line-height: 18px; text-align: justify; text-indent: 20px;">Veja o curr&iacute;culo completo </span><a href="http://lattes.cnpq.br/5965559391455423" style="font-size: 11px; line-height: 18px; text-align: justify; text-indent: 20px;">aqui</a></h2>
+                            </p>
+                        </div>
+
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                                    <img src="/imagem/site/post_bg_outros.gif">
+                                    <h3>
+                                        <a href="/institucional/leitura/ID/1887"> Belém 2012: Veja a corrida eleitoral em Belém</a><br/>
+                                        <spam class="data_post">
+                                            <img src="/imagem/site/post_home_data.gif"/>
+                                            por Edir Veiga <b>25 de junho, 2012 - 05h47</b>
+                                        </spam>
+                                    </h3>
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(0) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2251">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2251"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2251" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2251" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2251"/>
+        <input type="hidden" name="ID_PAGINA" value="2251"/>
+      
+    </form>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>05</div>
+            <div>jun</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=Novo+Secretário+de+Saúde&lang=&url=http%3A%2F%2Fmigre.me%2FeSJS8'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=Novo+Secret%C3%A1rio+de+Sa%C3%BAde&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2FeSJS8&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2250"> A PEC 37:   contra ofensiva patrimonialista</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>03 de junho, 2013 - 17h45</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <p>
+	Historicamente todas as grandes mudan&ccedil;as na sociedade brasileira se deram de cima para baixo, sempre em favor dos grupos dominantes e, sistematicamente, do Estado para a sociedade.</p>
+<p>
+	A independ&ecirc;ncia brasileira foi comandada por um pr&iacute;ncipe portugu&ecirc;s. A rep&uacute;blica foi proclamada por generais monarquistas. A Revolu&ccedil;&atilde;o industrial de 1930 foi comandada por um pol&iacute;tico da elite da&nbsp; rep&uacute;blica caf&eacute; com leite. A nova Rep&uacute;blica foi fundada&nbsp; em grande parte pela elite oriunda da Ditadura Militar.</p>
+<p>
+	As transforma&ccedil;&otilde;es&nbsp; conservadoras &nbsp;a&nbsp; partir do &ldquo;alto&rdquo; com a exclus&atilde;o popular, &eacute; a marca desta trajet&oacute;ria em nossa sociedade. Em s&iacute;ntese, foi a chamada via prussiana para as mudan&ccedil;as econ&ocirc;micas e sociais brasileiras, muito semelhante &agrave; experi&ecirc;ncia alem&atilde; a partir de Bismarck.</p>
+<p>
+	O Estado tem sido a ferramenta de mudan&ccedil;as&nbsp; na sociedade brasileira, desde os tempos imperiais at&eacute; a Nova Rep&uacute;blica. No passado em desfavor da rep&uacute;blica e do povo brasileiro. Hoje, em plena era do real parece que parcelas importantes do Estado&nbsp; v&ecirc;m mudando esta hist&oacute;ria, em favor da rep&uacute;blica e do povo brasileiro.</p>
+<p>
+	A nova classe m&eacute;dia, intelectualizada e surgida das universidades, parece implac&aacute;vel com o patrimonialismo na gest&atilde;o p&uacute;blica e com os corruptos em particular. Esta classe m&eacute;dia est&aacute; inserindo-se paulatinamente nos minist&eacute;rios p&uacute;blicos, no poder judici&aacute;rio e na pol&iacute;cia federal. O resultado desta nova conjuntura institucional brasileira est&aacute; expressa no duro combate &agrave; corrup&ccedil;&atilde;o pol&iacute;tica, empresarial e trabalhista.</p>
+<p>
+	A esquerda parece envelhecida e com seu discurso em favor da sociedade civil reproduz as velhas pr&aacute;ticas das elites patrimonialistas tradicionais, a exemplo da a&ccedil;&atilde;o do PT no mensal&atilde;o, da CUT e seu atrelamento governamental e da UNE e seu governismo n&atilde;o disfar&ccedil;ado.</p>
+<p>
+	O Estado Nacional Brasileiro que sempre esteve a servi&ccedil;o das oligarquias&nbsp; capitalistas parece que mostra sinais de uma guinada republicana, a partir de suas institui&ccedil;&otilde;es estatais. Hoje h&aacute; claros sinais de que esta nova elite intelectual, concursada, mostra um indel&eacute;vel compromisso com a coisa p&uacute;blica, parece que o republicanismo est&aacute; a caminho na sociedade brasileira.</p>
+<p>
+	Tudo indica que existe uma forte tend&ecirc;ncia pela republicaniza&ccedil;&atilde;o das institui&ccedil;&otilde;es do Estado e das institui&ccedil;&otilde;es representativas da sociedade civil, &nbsp;a partir do Estado. O vigoroso combate &agrave; promiscuidade entre agentes p&uacute;blicos e privados tem sido uma constante. O desbaratamento de quadrilhas que se apropriam de recursos p&uacute;blicos &eacute; uma realidade. At&eacute; institui&ccedil;&otilde;es civis que deveriam fiscalizar as pol&iacute;ticas p&uacute;blicas &nbsp;t&ecirc;m sido flagradas em a&ccedil;&otilde;es patrimonialistas a exemplo de sindicatos e organiza&ccedil;&otilde;es n&atilde;o governamentais.</p>
+<p>
+	Sem d&uacute;vida nenhuma, o Minist&eacute;rio P&uacute;blico tem sido um dos carros chefes desta revolu&ccedil;&atilde;o silenciosa que vem ocorrendo no Brasil. O velho Estado agora, renovado, come&ccedil;a a republicanizar-se e marcha em dire&ccedil;&atilde;o &agrave;s institui&ccedil;&otilde;es da sociedade civil. Mais uma vez as transforma&ccedil;&otilde;es no Brasil recome&ccedil;am a partir do Estado, de cima para baixo, s&oacute; que agora em favor da rep&uacute;blica e dos interesses da coletividade brasileira. Desta vez, &eacute; a classe m&eacute;dia intelectualizada que firma compromissos e os executa em favor de&nbsp; um Estado e de uma sociedade republicana e, contra os interesses da direita, do centro e da esquerda no espectro pol&iacute;tico brasileiro.</p>
+<p>
+	Neste momento, a PEC 37, que quer tirar o poder de investigar ao Minist&eacute;rio P&uacute;blico,&nbsp; significa uma a&ccedil;&atilde;o concertada entre as classes pol&iacute;ticas tradicionais e modernas, entre direita e esquerda, at&eacute; a OAB assume a bandeira contra as prerrogativas hist&oacute;ricas do nosso Minist&eacute;rio P&uacute;blico.</p>
+<p>
+	Parece que todos fazem um pacto anti-republicano.&nbsp; A defesa do direito exclusivo da pol&iacute;cia para realizar as investiga&ccedil;&otilde;es mascara o objetivo de &ldquo;fundo&rdquo; desta a&ccedil;&atilde;o pol&iacute;tica, Os verdadeiros motivos desta famigerada PEC 37 jamais ser&aacute; abertamente revelado.</p>
+<p>
+	Todos sabem que a estrutura social injusta da sociedade brasileira tem como uma de suas graves consequ&ecirc;ncias o crescimento generalizado da criminalidade e todos sabem da dificuldade que nossa pol&iacute;cia apresenta para fazer frente &agrave; criminalidade epid&ecirc;mica que assola nossa sociedade. A Pol&iacute;cia n&atilde;o consegue investigar os crimes que hoje lhe cabe investigar, imagine se o MP for fragilizado na fun&ccedil;&atilde;o constitucional &nbsp;de investigar e denunciar as quadrilhas contra o er&aacute;rio p&uacute;blico.</p>
+<p>
+	A sociedade brasileira, a academia, os meios de comunica&ccedil;&atilde;o, as redes sociais devem fazer uma vigorosa defesa das prerrogativas do Minist&eacute;rio P&uacute;blico, sob pena de quebrarmos os bra&ccedil;os e as pernas de uma institui&ccedil;&atilde;o que est&aacute; criando, a partir de sua a&ccedil;&atilde;o cotidiana, uma cultura republicana na sociedade brasileira.</p>
+<p>
+	A alternativa a esta a&ccedil;&atilde;o vigorosa do MP que vem trazendo novas esperan&ccedil;as a um sistema pol&iacute;tico democr&aacute;tico, sem d&uacute;vida nenhuma, seria a desesperan&ccedil;a para parcelas esclarecidas de nossa sociedade, reproduzindo-se novamente sonhos autorit&aacute;rios para buscar regenerar a nossa sociedade como ocorreu na d&eacute;cada de 1930 do s&eacute;culo XX em nosso pa&iacute;s.</p>
+<p>
+	&nbsp;</p>
+                            </p>
+                        </div>
+
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(2) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2250">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2250"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2250" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2250" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2250"/>
+        <input type="hidden" name="ID_PAGINA" value="2250"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>samir dahas (13 de junho, 2013 - 11h03)</h2>
+            </div>
+            <p>
+                Perfeita análise do que se passa por trás da Pec da Impunidade.            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>milene vidal (13 de junho, 2013 - 14h11)</h2>
+            </div>
+            <p>
+                O sr. é demais profº, parabéns pelo dom que DEUS lhe deu, o sr. nasceu pra fazer o que faz e muito bem feito. Muito orgulho  de vcs.            </p>
+        </div>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>03</div>
+            <div>jun</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=A+PEC+37:+++contra+ofensiva+patrimonialista&lang=&url=http%3A%2F%2Fmigre.me%2FeRxYr'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=A+PEC+37%3A+++contra+ofensiva+patrimonialista&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2FeRxYr&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2249"> Prefeituras pobres: um cemitério de políticos</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>03 de junho, 2013 - 04h50</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <p>
+	Estive neste final de semana em Camet&aacute;. O Prefeito Ir&aacute;cio, meu vizinho na Ilha de Cuxipeari no arquip&eacute;lado de Camet&aacute; foi me visitar e me narrou a situa&ccedil;&atilde;o daquele munic&iacute;pio.</p>
+<p>
+	O governo Valdol&iacute; deixou o munic&iacute;pio desequilibrado na rela&ccedil;&atilde;o receita despesa. Quase todas as secretarias funcionam em pr&eacute;dio alugado. At&eacute; o local onde o lixo &eacute; depositado a prefeitura paga aluguel mensal de 6 mil. Noventa por cento dos bairros &nbsp;s&atilde;o desprovidos de saneamento b&aacute;sico. H&aacute; car&ecirc;ncia de m&eacute;dicos nas ilhas e vilas.</p>
+<p>
+	Somente neste m&ecirc;s &eacute; que a merenda escolar est&aacute; sendo regularizada. O governo Valdoli deixou Camet&aacute; inadimplente com o governo federal. O IPTU tem arrecada&ccedil;&atilde;o irris&oacute;ria. Enfim, Ir&aacute;cio encontrou o caos instalado. Todos os computadores com mem&oacute;ria or&ccedil;ament&aacute;ria tinham desaparecidos.</p>
+<p>
+	A realidade de Camet&aacute; &eacute; uma amostra de pelo menos 100 prefeituras no Par&aacute;. O prefeito al&eacute;m de gestor tem de ter a capacidade de correr atr&aacute;s de conv&ecirc;nios estaduais e federais, ter forte alian&ccedil;a com deputado estadual e federal: eis o car&aacute;ter governista dos prefeitos no norte, nordeste e centro-oeste do Brasil, ou seja, por causa de recursos os prefeitos preferem aderir aos governos de plant&atilde;o do que ficar fiel ao seu partido de origem.</p>
+<p>
+	S&oacute; tem uma sa&iacute;da para estes prefeitos: informar a popula&ccedil;&atilde;o do que est&aacute; ocorrendo, criar mecanismo de governan&ccedil;a municipal para construir apoio majorit&aacute;rio na sociedade e lutar intensamente por uma reforma tribut&aacute;ria em dire&ccedil;&atilde;o aos munic&iacute;pios.</p>
+<p>
+	Recomenda&ccedil;&atilde;o: &nbsp;ser prefeito em munic&iacute;pio pobre &eacute; o caminho mais curto ao cemit&eacute;rio pol&iacute;tico. Mas parece que a maioria dos prefeitos chega &agrave; prefeitura com objetivos, que seguramente, n&atilde;o s&atilde;o os interesses da coletividade, da&iacute; a luta incessante pelo cargo de prefeito nestes munic&iacute;pios.</p>
+<p>
+	Enquanto isso, o cidad&atilde;o que vive no interior, e s&atilde;o 2/3 da popula&ccedil;&atilde;o do Par&aacute;, sofrem com aus&ecirc;ncia de Estado na esfera municipal.</p>
+                            </p>
+                        </div>
+
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(3) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2249">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2249"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2249" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2249" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2249"/>
+        <input type="hidden" name="ID_PAGINA" value="2249"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>Moisés Ferreira Pinheiro (03 de junho, 2013 - 06h08)</h2>
+            </div>
+            <p>
+                Deveras, ... essa é a realidade nua e crua, além, obviamente, cruel, muito cruel!!!            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Warken (04 de junho, 2013 - 15h08)</h2>
+            </div>
+            <p>
+                Prezado profº Edir, 
+Penso que se cumprissem leis em nosso pais, tudo seria bem mais fácil. senão, vejamos o que "reza" a Carta Magna de 88:
+"Art. 31. A fiscalização do Município será exercida pelo Poder Legislativo Municipal, mediante controle externo, e pelos sistemas de controle interno do Poder Executivo Municipal, na forma da lei.
+
+§ 1º - O controle externo da Câmara Municipal será exercido com o auxílio dos Tribunais de Contas dos Estados ou do Município ou dos Conselhos ou Tribunais de Contas dos Municípios, onde houver.
+
+§ 2º - O parecer prévio, emitido pelo órgão competente sobre as contas que o Prefeito deve anualmente prestar, só deixará de prevalecer por decisão de dois terços dos membros da Câmara Municipal.
+
+§ 3º - As contas dos Municípios ficarão, durante sessenta dias, anualmente, à disposição de qualquer contribuinte, para exame e apreciação, o qual poderá questionar-lhes a legitimidade, nos termos da lei.
+
+
+            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Anônimo  (14 de julho, 2013 - 05h44)</h2>
+            </div>
+            <p>
+                Um dos maiores problemas, no meu ver, é o excesso de municípios que o Pará tem. Dos atuais 144, o ideal seria reduzir para a casa dos 40, 40 e poucos. O impacto seria a redução brutal dos custos administrativos e consequente sobra de recursos para investimentos. FPM não é o problema: se o estado tiver um ou municípios, receberá aquele mesmo percentual. A diferença está no rateio. Cametá é expressivo, mas municípios como Magalhães Barata, Colares, Bannach, São João do Araguaia, São João da Ponta, dentre vários outros, não se justificam. Deveria haver uma "cláusula de barreira", de, por exemplo, 100 mil habitantes.             </p>
+        </div>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>03</div>
+            <div>jun</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=Prefeituras+pobres:+um+cemitério+de+políticos&lang=&url=http%3A%2F%2Fmigre.me%2FeQXih'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=Prefeituras+pobres%3A+um+cemit%C3%A9rio+de+pol%C3%ADticos&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2FeQXih&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2248"> UEPA 2014: dito e feito: Marília fez novo reitor</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>03 de junho, 2013 - 04h39</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <p>
+	Como antecipado aqui, a reitora Mar&iacute;lia Xavier emplacou a nomea&ccedil;&atilde;o do prof. Juarez Quaresma na UEPA. &nbsp;Esta candidatura oriunda do apoio pol&iacute;tico da reitora Mar&iacute;lia Xavier e da banda do PT ligada a Ana J&uacute;lia e do dep. Puty foi ungida para administrar a UEPA pelos pr&oacute;ximos 4 anos.</p>
+<p>
+	Jatene nomeou o mias votado em uma elei&ccedil;&atilde;o claramente manipulada pela m&aacute;quina da UEPA em favor da candidatura de Juarez. Publiquei aqui a carta do reitor nomeado prometendo emprego aos servidores tempor&aacute;rios. Afrontando a legisla&ccedil;&atilde;o eleitoral, fretou-se &ocirc;nibus para apanhar alunos do PARFOR pelo interior em dire&ccedil;&atilde;o aos munic&iacute;pios sedes da UEPA.</p>
+<p>
+	Mas o governador optou em respeitar a ordem do resultado eleitoral. Caso este fosse um comportamento padr&atilde;o dos governos tucanos, eu entenderia que se tratava de um comportamento coerente, mas n&atilde;o &eacute; assim, os tucanos j&aacute; nomearam at&eacute; terceiro colocado em elei&ccedil;&otilde;es para a UEPAe para as Federais. Na verdade, creio, que o governador acredita piamente em uma certa avalia&ccedil;&atilde;o que indica que Juarez e Mar&iacute;lia foram cooptados pelo governo tucano, da&iacute; este ataque de democracia na UEPA.</p>
+<p>
+	N&atilde;o adianta, o DNA da DS &eacute; sempre escorpi&ocirc;nico, na cabe&ccedil;a o reitor ser&aacute; um moderado governista, mas o corpo da gest&atilde;o estar&aacute; sendo ainda, locus de emprego f&aacute;cil aos vermelhinhos ligados a banda da DS: &eacute; o pragmatismo desmedido. A DS e o PC do B apoiaram Juarez, de forma ostensiva.</p>
+<p>
+	&nbsp;</p>
+<p>
+	Quem viver , ver&aacute;.</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+                            </p>
+                        </div>
+
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(0) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2248">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2248"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2248" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2248" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2248"/>
+        <input type="hidden" name="ID_PAGINA" value="2248"/>
+      
+    </form>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>03</div>
+            <div>jun</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=UEPA+2014:+dito+e+feito:+Marília+fez+novo+reitor&lang=&url=http%3A%2F%2Fmigre.me%2FeQWvJ'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=UEPA+2014%3A+dito+e+feito%3A+Mar%C3%ADlia+fez+novo+reitor&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2FeQWvJ&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2247"> 2014: nada de avaliações emotivas</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>27 de maio, 2013 - 18h36</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <p>
+	Muitos conhecidos tem se apresentado como verdadeiros profetas do apocalipse sobre desfechos da disputa de 2014. &Eacute; verdade que os cen&aacute;rios come&ccedil;am a ser tra&ccedil;ados com base nos nomes que come&ccedil;am a emergir.</p>
+<p>
+	As duas for&ccedil;as que se apresentam s&atilde;o de fato macro for&ccedil;as. PSDB-PSD-PPS-PTB-PR contra PMDB-PT-PDT-PCdoB j&aacute; est&atilde;o a caminho de se consolidarem. Os primeiros com a m&aacute;quina do estado mais aproximadamente 80 prefeituras e os segundos com a m&aacute;quina federal e aproximadamente 50 prefeituras.</p>
+<p>
+	Creio que &nbsp;tr&ecirc;s v&aacute;ri&aacute;veis ser&atilde;o decisivas para o resultado da disputa: a percep&ccedil;&atilde;o popular sobre o desempenho do governo Jatene, o n&iacute;vel de interven&ccedil;&atilde;o do planalto nas elei&ccedil;&otilde;es no Par&aacute; e a capacidade do PSDB em neutralizar o desgaste do sul-sudeste do Par&aacute; e de Santar&eacute;m, como sequela do plebiscito sobre a divis&atilde;o do Par&aacute;.</p>
+<p>
+	Jatene j&aacute; chega em 2013 muito melhor do que Ana J&uacute;lia chegou nas v&eacute;speras das elei&ccedil;&otilde;es de 2010.</p>
+<p>
+	Caso o governo tucano cumpra as promessas com as obras estruturais da regi&atilde;o metropolitana relacionadas &agrave; mobilidade urbana, o potencial da coliga&ccedil;&atilde;o pessedebista estar&aacute; bastante ampliado.</p>
+<p>
+	&nbsp;</p>
+<p>
+	Portanto, nada de &nbsp;paix&otilde;es nas avalia&ccedil;&otilde;es, o jogo ser&aacute; duro, dever&aacute; ter segundo turno e um terceiro candidato com boa vota&ccedil;&atilde;o poder&aacute; ser decisivo neste pleito.</p>
+                            </p>
+                        </div>
+
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(7) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2247">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2247"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2247" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2247" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2247"/>
+        <input type="hidden" name="ID_PAGINA" value="2247"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>Moisés Ferreira Pinheiro (28 de maio, 2013 - 11h20)</h2>
+            </div>
+            <p>
+                Preclaro Edir, acredito que suas avaliações são ponderadas e corretas, posto que inseriu as devidas variáveis do pleito que se avizinha. Em um Estado onde a grande populaça (com o devido respeito), ainda é massa de manobra e como gado levado ao abate, o resultado do quadro que está aí é uma grande incógnita e imprevisível, portanto. Agora, qual o motivo de você não ter comentado sobre o DEM, PRB , PSC e demais nanicos?            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Marco Barros (28 de maio, 2013 - 17h31)</h2>
+            </div>
+            <p>
+                Divulgar pesquisas é muito bom para manter a sociedade informada e difundir essa ferramenta de investigação no decorrer de todo o processo político, inclusive, anterior a campanha eleitoral. Parabéns! Marco Barros            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>VALERIA ALMEIDA (28 de maio, 2013 - 19h32)</h2>
+            </div>
+            <p>
+                Mais Dr° , em que fundamento vc diz que PTB e PR vão com  PSDB, se na coligação nacional vão com o PT E PMDB, vc esqueceu ai o PSC , PSB o primeiro não tenho duvidas vai com o PMDB E O SEGUNDO é uma ? assim sendo o PSDB só possui 03 partido de saida ? não é paixão é visão .            </p>
+        </div>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>27</div>
+            <div>mai</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=2014:+nada+de+avaliações+emotivas&lang=&url=http%3A%2F%2Fmigre.me%2FeKXiP'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=2014%3A+nada+de+avalia%C3%A7%C3%B5es+emotivas&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2FeKXiP&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2246"> 2014: jogo começa a clarear</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>26 de maio, 2013 - 18h17</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <p>
+	O jogo pol&iacute;tico no Par&aacute; come&ccedil;a a clarear, sen&atilde;o vejamos:</p>
+<p>
+	1-PMDB-PT-PDT apriori sair&atilde;o juntos.</p>
+<p>
+	2-PSDB-PSD-PPS dever&atilde;o estar na mesma coliga&ccedil;&atilde;o. PSD apoiar&aacute; Dilma no plano nacional.</p>
+<p>
+	3-PP- deve lan&ccedil;ar candidatura pr&oacute;pria em primeiro turno e apoiar Dilma no plano nacional.</p>
+<p>
+	4-PR e PTB dever&atilde;o no plano nacional apoiar apoiar Dilma e no plano estadual apoiar Jatene. Claro, depender&aacute; das negocia&ccedil;&otilde;es que venham a ser conclu&iacute;das no estado nos pr&oacute;ximos 90 dias.</p>
+<p>
+	&nbsp;</p>
+<p>
+	Uma coisa tamb&eacute;m parece certa:</p>
+<p>
+	1-M&aacute;rio Couto vem &agrave; reelei&ccedil;&atilde;o para o senado.</p>
+<p>
+	2-Marinor deve ser candidata certa ao senado.</p>
+<p>
+	3-Dudu, dependendo das alian&ccedil;as a serem constru&iacute;das poder&aacute; disputar o senado, na pior das hip&oacute;teses disputa uma vaga como deputado federal.</p>
+<p>
+	4-Paulo Rocha, se a justi&ccedil;a eleitoral permitir, vem para a disputa ao senado. Ainda existe controv&eacute;rsias se este pol&iacute;tico poder&aacute; ou n&atilde;o disputar as elei&ccedil;&otilde;es de 2014.</p>
+<p>
+	5-Ana J&uacute;lia deve disputar uma vaga &agrave; C&acirc;mara dos Deputados.</p>
+<p>
+	&nbsp;</p>
+<p>
+	Todos estes cen&aacute;rios trabalham com a id&eacute;ia de que Jatene vem &agrave; reelei&ccedil;&atilde;o.</p>
+<p>
+	&nbsp;</p>
+                            </p>
+                        </div>
+
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(1) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2246">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2246"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2246" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2246" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2246"/>
+        <input type="hidden" name="ID_PAGINA" value="2246"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>Moisés Ferreira Pinheiro (27 de maio, 2013 - 10h38)</h2>
+            </div>
+            <p>
+                Obviamente, ainda correrão muita àgua por baixo da ponte; as peças do tabuleiro político começam a movimentar-se . Nesta fase, há muitas candidaturas lançadas com o mero intuito de conseguir uma vice candidatura de um candidato realmente competitivo.            </p>
+        </div>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>26</div>
+            <div>mai</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=2014:+jogo+começa+a+clarear&lang=&url=http%3A%2F%2Fmigre.me%2FeJZBx'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=2014%3A+jogo+come%C3%A7a+a+clarear&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2FeJZBx&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2245"> Pará 2014: DN-PP quer Jefferson Lima pra governador</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>24 de maio, 2013 - 11h54</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <p>
+	A dire&ccedil;&atilde;o Nacional do Partido Progressista-PP solicitou ao PP do Par&aacute; &nbsp;que consulte o ex candidato a prefeito de Bel&eacute;m, o comunicador de TV e r&aacute;dio Jefferson Lima sobre a possibilidade vir a aceitar a candidatura a governador do Par&aacute; em 2014.</p>
+<p>
+	Jefferson vem aparecendo bem nas simula&ccedil;&otilde;es que vem se fazendo para a disputa a governador do Par&aacute;. Esta mexida de pedra vem de Bras&iacute;lia.</p>
+<p>
+	J.Lima deve reunir seu &nbsp;grupo pol&iacute;tico para analisar a quest&atilde;o e depois dar uma resposta ao presidente do PP do Par&aacute;, o ex deputado federal e ex vice governador Gerson Peres.</p>
+<p>
+	Creio que .Lima deve se tornar &nbsp;nos pr&oacute;ximos meses o nome mais cogitado para vir a ser candidato a vice na &nbsp;chapa tanto de tucanos como de pemedebistas. Lima deve ter boa aceita&ccedil;&atilde;o na regi&atilde;o metropolitana e nordeste do Par&aacute;.</p>
+                            </p>
+                        </div>
+
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(3) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2245">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2245"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2245" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2245" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2245"/>
+        <input type="hidden" name="ID_PAGINA" value="2245"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>Jefferson Lima (24 de maio, 2013 - 19h14)</h2>
+            </div>
+            <p>
+                Caro Professor Edir Veiga,
+ Quero esclarecer neste espaço que: Isso é um pedido nacional do nosso partido PP e será avaliado antes da nosso Convenção estadual que acontecerá em breve e com a possibilidade da presença do Ministro das Cidades Agnaldo Ribeiro. enquanto ao meu nome, estarei disponível ao partido pois mostrei garra e coragem no pleito municipal. está nas mãos do professor Gerson Peres a missão de me lançar Candidato ao Governo do Estado do Pará.
+
+abraços
+
+Jefferson Lima.            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>rinaldolobato (26 de maio, 2013 - 19h31)</h2>
+            </div>
+            <p>
+                e a conversa de que o PT faria um acordo com o PMDB em torno do Helder, para este ser o candidato da frente?            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Fabricio  (28 de maio, 2013 - 04h35)</h2>
+            </div>
+            <p>
+                Até onde sei, a "conversa" de Helder na Cabeça com apoio do PT procede.             </p>
+        </div>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>24</div>
+            <div>mai</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=Pará+2014:+DN-PP+quer+Jefferson+Lima+pra+governador&lang=&url=http%3A%2F%2Fmigre.me%2FeI4mL'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=Par%C3%A1+2014%3A+DN-PP+quer+Jefferson+Lima+pra+governador&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2FeI4mL&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2244"> Pará 2014: exércitos se pintam para a guerra</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>23 de maio, 2013 - 14h12</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <p>
+	Confirmad&iacute;ssimo, a alian&ccedil;a PMDB-PT j&aacute; em primeiro turno no Par&aacute;. Por certo haver&aacute; barulho dentro do PT, mas o campo majorit&aacute;rio &nbsp;bancar&aacute; esta pol&iacute;tica dentro do PT em alian&ccedil;a com a ex governadora Ana J&uacute;lia, que dever&aacute; sair para a deputan&ccedil;a federal. &nbsp;Dizem que Puty se lan&ccedil;ar&aacute; pr&eacute;-candidato dentro do PT, mas tudo n&atilde;o passaria de estrat&eacute;gia para ser notado na sociedade.</p>
+<p>
+	Creio que Ana J&uacute;lia, poder&aacute; com certa facilidade, estar entre os dois mais votados do PT. Creio que o PT dever&aacute; sentir, no Par&aacute;, o peso de ter perdido as m&aacute;quina do Estado, e dever&aacute; &quot;quebrar&quot; em 50% &nbsp;em sua bancada estadual. Dos 4 federais creio que o PT perder&aacute; &nbsp;um.</p>
+<p>
+	<b>A oposi&atilde;o</b> j&aacute; se pinta para a guerra. A quest&atilde;o &eacute;: para onde v&atilde;o Anivaldo, Dudu e Gerson Peres. Se depender dos &quot;afagos&quot; do PSDB nas elei&ccedil;&otilde;es de 2012, todos estar&atilde;o fora do arco de alian&ccedil;a para 2014. Mas o fator Jatene pode vir a alterar esse cen&aacute;rio.</p>
+<p>
+	Caso a oposi&ccedil;&atilde;o congregue estes partidos, est&aacute; ter&aacute; 70% do tem po na TV. &nbsp;Seria um massacre.</p>
+<p>
+	Sul e sudeste do Par&aacute; dever&atilde;o ser induzidos ao &oacute;dio pol&iacute;tico a partir da disputa do plebiscito sobre a divis&atilde;o do Par&aacute;. No oeste, Von, um separatista, ser&aacute; capaz de trazer votos majorit&aacute;rios para os tucanos de Santar&eacute;m?</p>
+<p>
+	At&eacute; agora os tucanos n&atilde;o mostraram carta nenhum para esta disputa no Par&aacute;.</p>
+                            </p>
+                        </div>
+
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(5) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2244">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2244"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2244" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2244" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2244"/>
+        <input type="hidden" name="ID_PAGINA" value="2244"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>alex (24 de maio, 2013 - 04h54)</h2>
+            </div>
+            <p>
+                Edir, não se esqueça que a bancada para a câmara federal do Pará aumentou, o que fará com que dificilmente alguém perca cargos, talvez até ganhe.            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Moisés Ferreira Pinheiro (24 de maio, 2013 - 10h15)</h2>
+            </div>
+            <p>
+                Acredito que os tucanos dependerão muito do Orly Bezerra em 2014!!!!!!!!!             </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Edir Veiga (24 de maio, 2013 - 12h05)</h2>
+            </div>
+            <p>
+                Não está certo que esta decisão do TSE  terá efeito automático. Haverá recursos ao supremo por parte do estados que perderiam representantes à Câmara dos Deputados.            </p>
+        </div>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>23</div>
+            <div>mai</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=Pará+2014:+exércitos+se+pintam+para+a+guerra&lang=&url=http%3A%2F%2Fmigre.me%2FeH1HT'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=Par%C3%A1+2014%3A+ex%C3%A9rcitos+se+pintam+para+a+guerra&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2FeH1HT&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2243"> Hage:  Marília-Uepa  pede e Consun rejeita impugnação</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>22 de maio, 2013 - 15h02</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <p>
+	Parece inacredit&aacute;vel mais na disputa da UEPA s&oacute; falta boi voar. Mesmo depois de ter enviado a lista tr&iacute;plice ao governador para a nomea&ccedil;&atilde;o do futuro reitor(a) da UEPA, hoje (22) a &nbsp;interventora-reitora Mar&iacute;lia Xavier convocou reuni&atilde;o do CONSUN &nbsp;com pauta espec&iacute;fica.</p>
+<p>
+	Para surpresa de todos no ato da abertura da reuni&atilde;o do CONSUN a reitora prop&ocirc;s a inclus&atilde;o de pauta de uma tema bomb&aacute;stico: a impugna&ccedil;&atilde;o da candidatura Ana Cl&aacute;udia Hage.</p>
+<p>
+	Vejam a desfa&ccedil;atez, esta mesma reitora j&aacute; enviou a lista tr&iacute;plice ao governador, e nesta lista, ocnsta o nome da prof. Ana Cl&aacute;udia Hage. O CONSUN que na sua composi&ccedil;&atilde;o tem apenas um professor divergente da reitora, &nbsp;n&atilde;o acatou esta posi&ccedil;&atilde;o estapaf&uacute;rdia encaminhada pela &nbsp;reitora.</p>
+<p>
+	Esta postura reconfirma o comportamento parcial da reitora, da m&aacute;quina administrativa e de todos os militantes do PT-DS que apoiaram ostensivamente a candidatura do prof. Juarez Quaresma.</p>
+<p>
+	E mais, para constrager o governador a reitora anunciou que convocar&aacute; o CONSUN &nbsp;PARA DAR POSSE AO NOVO REITOR SOMENTE NO DIA EM QUE TERMINA A SUA GEST&Atilde;O, ou seja no dia 29 de maio.</p>
+<p>
+	&Eacute; a arrog&acirc;ncia comandando as a&ccedil;&otilde;es na UEPA.</p>
+<p>
+	Valha-nos quem?&nbsp;</p>
+                            </p>
+                        </div>
+
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(0) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2243">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2243"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2243" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2243" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2243"/>
+        <input type="hidden" name="ID_PAGINA" value="2243"/>
+      
+    </form>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>22</div>
+            <div>mai</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=Hage:++Marília-Uepa++pede+e+Consun+rejeita+impugnação&lang=&url=http%3A%2F%2Fmigre.me%2FeFW83'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=Hage%3A++Mar%C3%ADlia-Uepa++pede+e+Consun+rejeita+impugna%C3%A7%C3%A3o&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2FeFW83&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                    </div>
+        <div class="paginacao">
+            <div class="Paginacao">
+            <!--         link Página Anterior -->
+                    <a class="left" href="/index/index/page/19"></a>
+                &nbsp;&nbsp;
+
+        <!--         Paginas Numeradas -->
+                                    <a href="/index/index/page/16" class="Num">16</a>
+                                                <a href="/index/index/page/17" class="Num">17</a>
+                                                <a href="/index/index/page/18" class="Num">18</a>
+                                                <a href="/index/index/page/19" class="Num">19</a>
+                                                <a href="/index/index/page/20" class="NumMarcado">20</a>
+                                                <a href="/index/index/page/21" class="Num">21</a>
+                                                <a href="/index/index/page/22" class="Num">22</a>
+                                                <a href="/index/index/page/23" class="Num">23</a>
+                                                <a href="/index/index/page/24" class="Num">24</a>
+                                                <a href="/index/index/page/25" class="Num">25</a>
+                            &nbsp;&nbsp;
+
+        <!--         Próximas Página -->
+
+        <a class="right" href="/index/index/page/21"></a>
+
+
+    </div>        </div>
+    </div>
+    <div class="right">
+    <div class="count_redes">
+        <div class="twitter">
+            <div>
+                <a  href="https://twitter.com/share" class="twitter-share-button" data-url="http://www.bilhetim.com.br" data-via="felipecslima">Tweet</a>
+                <script>!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0];if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src="//platform.twitter.com/widgets.js";fjs.parentNode.insertBefore(js,fjs);}}(document,"script","twitter-wjs");</script>
+
+            </div>
+            <img src="/imagem/site/lateral_direita_twitter_topo.jpg"><br/>
+        </div>
+        <div class="facebook">
+            <div>
+                <div style="border: medium none;height: 25px;margin-left: -2px;margin-top: 38px;overflow: hidden;width: 83px;" class="fb-like" data-href="http://www.bilhetim.com.br/" data-send="false" data-layout="button_count" data-width="83" data-show-faces="false"></div>
+            </div>
+            <img src="/imagem/site/lateral_direita_facebook_topo.jpg">
+        </div>
+    </div>
+<!--    <img src="/imagem/site/label_video.gif" alt="" /><br/><br/>
+    <iframe width="314" height="236" src="http://www.youtube.com/embed/dYwLBaqWdhs" frameborder="0" allowfullscreen></iframe>-->
+    <div class="bilhetim">
+        <h2></h2>
+        <img src="/imagem/site/caricatura.gif"/>
+        <p>
+            Este Blog é um espaço de informação sintética sobre fatos políticos Nacional e estadual e sobre a vida da comunidade da UFPA. 
+            Quem quiser acompanhar ensaios, artigos, debates políticos e acadêmicos deve
+            acessar <a href="/institucional/artigos/">aqui</a>.   
+        </p>
+        <br/>
+
+        <div class="clear"></div>
+    </div>
+    <div class="tema">
+    <h2></h2>
+                <a href="/institucional/temas/manter/true/ID_TAG/8" class="a4">Política</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/803" class="a1">eleições</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/2" class="a1"> Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/31" class="a0">Belém</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/792" class="a1">Pesquisa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/789" class="a1">Pesquisas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/801" class="a0">Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/799" class="a1">Ananindeua</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/781" class="a0">Brasil</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/785" class="a0">Política Internacional</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/807" class="a1">Greve</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/798" class="a1">PT</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/784" class="a1">Blog</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/879" class="a0">Resultado</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/788" class="a1">UFPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/786" class="a1">Europa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/603" class="a1">Universidades</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/796" class="a0">Candidatos</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/810" class="a1">Mensalão</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/828" class="a1">Recife</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/780" class="a1">Politica Brasil</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/797" class="a0">Partidos</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/787" class="a0">EUA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/889" class="a1">Debate</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/184" class="a0">Pará</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/833" class="a1">Lula</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/849" class="a0">Investigação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/819" class="a0">Reitor</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/836" class="a0">São Paulo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/852" class="a0">Projeto</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/886" class="a0">Governo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/855" class="a1">Encontro Internacional</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/825" class="a0">PSOL</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/893" class="a1">Horário Eleitoral</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/829" class="a0">Porto Alegre</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/845" class="a1">Opinião Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/666" class="a1">Alianças</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/802" class="a1">Código Florestal</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/821" class="a0">Protesto feminino</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/888" class="a0">Radicais</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/857" class="a0">Edmilson</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/106" class="a1">Férias</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/834" class="a0">Aliança Política</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/884" class="a1">Universidade</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/804" class="a1">Educação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/859" class="a0">Evento</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/875" class="a1">Inelegíveis</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/812" class="a0">Jordy</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/897" class="a0">UEPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/762" class="a1">Campanhas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/815" class="a1">Homens</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/865" class="a1">Ambiente</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/882" class="a1">Religião</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/800" class="a1">Copa 2014</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/868" class="a1">Portal da Amazônia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/822" class="a1">Serra</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/839" class="a1">Brasília</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/871" class="a1">Sites</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/790" class="a1">Marketing Político</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/842" class="a1">Renúncia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/858" class="a1">Crise</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/874" class="a1">Maluf</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/793" class="a1">PMDB</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/811" class="a1">CPI</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/861" class="a1">Denúncia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/877" class="a1">Aquecimento Global</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/896" class="a1">GOIANÉSIA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/814" class="a1">Emprego</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/832" class="a1">Rio de Janeiro</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/848" class="a1">Comemoração</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/864" class="a1">ONGs</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/881" class="a1">Ministro da saúde</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/817" class="a1">Real</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/835" class="a1">Ceará</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/851" class="a1">Ana Júlia Carepa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/867" class="a1">Disputa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/885" class="a1">Maneschy</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/838" class="a1">Fortaleza</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/854" class="a1">Medicina</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/870" class="a1">Fragmentação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/805" class="a1">Vestibular</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/824" class="a1">Paraná</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/841" class="a1">Helder</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/873" class="a1">Haddad</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/892" class="a1">Telefonia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/844" class="a1">Ficha Limpa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/860" class="a1">ONU</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/876" class="a1">Rio + 20</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/895" class="a1">São Domingos do Capim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/795" class="a1">Capanema</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/813" class="a1">Crítica</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/831" class="a1">Chico</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/847" class="a1">Bispo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/863" class="a1">Econimia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/898" class="a1">Marituba</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/816" class="a1">Economia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/850" class="a1">Perillo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/866" class="a1">Castanhal</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/820" class="a1">Rio Grande do Sul</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/837" class="a1">Acusação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/853" class="a1">Marabá</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/869" class="a1">Dudu</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/887" class="a1">Corrupção</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/823" class="a1">Familismo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/840" class="a1">ALEPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/856" class="a1">Escola Bosque</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/872" class="a1">Hackers</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/890" class="a1">Poliítica</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/94" class="a1">entrevista</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/791" class="a1">PSDB</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/809" class="a1">Egito</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/827" class="a1">PSTU</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/843" class="a1">Candidatura</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/894" class="a1">Pequisa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/593" class="a1">Informática</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/794" class="a1">Salinas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/830" class="a1">Ficha Suja</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/846" class="a1">Igreja</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/862" class="a1">Suestentabilidade</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/878" class="a1">OAB</a>
+    </div>    <script>
+    $(function(){
+        $("#PERIODO").change(function(){
+            $("#FRM_ARQUIVO").submit();
+        });
+    });
+</script>
+<div class="arquivo">
+    <h2></h2>
+    <form action="/institucional/periodo/manter/true" method="post" id="FRM_ARQUIVO" name="FRM_ARQUIVO">
+        <select name="PERIODO" id="PERIODO"> 
+            <option>Selecione o periodo</option>
+                            <optgroup label="2016">
+                                            <option value="10#2016">outubro</option>
+                                            <option value="9#2016">setembro</option>
+                                            <option value="5#2016">maio</option>
+                                            <option value="4#2016">abril</option>
+                                            <option value="3#2016">março</option>
+                                            <option value="2#2016">fevereiro</option>
+                                    </optgroup>
+                            <optgroup label="2015">
+                                            <option value="12#2015">dezembro</option>
+                                            <option value="11#2015">novembro</option>
+                                            <option value="10#2015">outubro</option>
+                                            <option value="9#2015">setembro</option>
+                                            <option value="8#2015">agosto</option>
+                                            <option value="7#2015">julho</option>
+                                            <option value="5#2015">maio</option>
+                                            <option value="4#2015">abril</option>
+                                            <option value="3#2015">março</option>
+                                            <option value="2#2015">fevereiro</option>
+                                            <option value="1#2015">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2014">
+                                            <option value="12#2014">dezembro</option>
+                                            <option value="10#2014">outubro</option>
+                                            <option value="9#2014">setembro</option>
+                                            <option value="8#2014">agosto</option>
+                                            <option value="6#2014">junho</option>
+                                            <option value="5#2014">maio</option>
+                                            <option value="4#2014">abril</option>
+                                            <option value="3#2014">março</option>
+                                            <option value="2#2014">fevereiro</option>
+                                            <option value="1#2014">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2013">
+                                            <option value="12#2013">dezembro</option>
+                                            <option value="11#2013">novembro</option>
+                                            <option value="10#2013">outubro</option>
+                                            <option value="9#2013">setembro</option>
+                                            <option value="8#2013">agosto</option>
+                                            <option value="7#2013">julho</option>
+                                            <option value="6#2013">junho</option>
+                                            <option value="5#2013">maio</option>
+                                            <option value="4#2013">abril</option>
+                                            <option value="3#2013">março</option>
+                                            <option value="2#2013">fevereiro</option>
+                                            <option value="1#2013">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2012">
+                                            <option value="12#2012">dezembro</option>
+                                            <option value="11#2012">novembro</option>
+                                            <option value="10#2012">outubro</option>
+                                            <option value="9#2012">setembro</option>
+                                            <option value="8#2012">agosto</option>
+                                            <option value="7#2012">julho</option>
+                                            <option value="6#2012">junho</option>
+                                            <option value="5#2012">maio</option>
+                                            <option value="4#2012">abril</option>
+                                            <option value="3#2012">março</option>
+                                            <option value="2#2012">fevereiro</option>
+                                            <option value="1#2012">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2011">
+                                            <option value="12#2011">dezembro</option>
+                                            <option value="11#2011">novembro</option>
+                                            <option value="10#2011">outubro</option>
+                                    </optgroup>
+                    </select>
+    </form>
+</div>
+                <div class="mais_lido">
+    <h2></h2>
+            <div>
+            <span class="n_1"></span>
+            <a href="/institucional/leitura/ID/2636">BELÉM 2016:  EDMILSON LIDERA </a>
+        </div>
+                    <div>
+            <span class="n_2"></span>
+            <a href="/institucional/leitura/ID/852">PM-RJ em estado de greve:  políticos em campanha podem contaminar movimento.</a>
+        </div>
+                    <div>
+            <span class="n_3"></span>
+            <a href="/institucional/leitura/ID/2113">Jefferson Lima no canal 14: alma de cidadão</a>
+        </div>
+                    <div>
+            <span class="n_4"></span>
+            <a href="/institucional/leitura/ID/2021">Belém: Nova pesquisa de intenção de votos do 2º turno</a>
+        </div>
+                    <div>
+            <span class="n_5"></span>
+            <a href="/institucional/leitura/ID/1890">Ananindeua 2012: veja corrida eleitoral</a>
+        </div>
+            
+</div>    
+        
+    
+    <div class="visitantes">
+        <!--        <h2></h2>
+                Start of StatCounter Code for Default Guide 
+                <script type="text/javascript">
+                    var sc_project=7962314; 
+                    var sc_invisible=0; 
+                    var sc_security="9e953207"; 
+                </script>
+                <script type="text/javascript"
+                src="http://www.statcounter.com/counter/counter.js"></script>
+                <noscript><div class="statcounter"><a title="tumblr stats"
+                                                      href="http://statcounter.com/tumblr/" target="_blank"><img
+                            class="statcounter"
+                            src="http://c.statcounter.com/7962314/0/9e953207/0/"
+                            alt="tumblr stats"></a></div></noscript>
+                 End of StatCounter Code for Default Guide 
+                <a
+                    href="http://statcounter.com/p7962314/?guest=1">Statitica</a>-->
+
+    </div>
+</div>
+
+
+                </div>
+                <div class="clear"></div>
+            </div>
+            <div id="RODAPE">
+<!--    <img src="/imagem/site/rodape.jpg"/>-->
+    <div>
+        <p>
+        Este Blog é um espaço de informação sintética sobre fatos políticos Nacional e estadual e sobre a vida da comunidade da UFPA. 
+        Quem quiser acompanhar ensaios, artigos, debates políticos e acadêmicos deve
+        acessar <a href="/institucional/artigos/">aqui</a>.
+        </p>
+    </div>
+    <div>
+        <ul>
+            <li><a href="/index/">Home</a></li>
+            <li><a href="/institucional/biografia/">Biografia</a></li>
+            <li><a href="/institucional/artigos">Artigos</a></li>
+            <li><a href="/institucional/fale">Fale com o Edir</a></li>
+            <li><a href="/institucional/anuncie">Anuncie Aqui</a></li>
+        </ul>
+    </div>
+    <a target="blank" href="http://libradesign.com.br">&nbsp;</a>
+</div>        </div>
+    </body>
+</html>

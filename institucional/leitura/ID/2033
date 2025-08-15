@@ -1,0 +1,823 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns:fb="http://ogp.me/ns/fb#">
+    <head>
+        <meta property="og:title" content="Bilhetim - PESQUISA 2º TURNO"/>
+<meta property="og:type" content="blog"/>
+<meta property="og:url" content="http://www.bilhetim.com.br/institucional/leitura/ID/2033"/>
+<meta property="og:image" content="http://www.bilhetim.com.br/upload/arq_arquivo/330-150.jpg"/>
+<meta property="og:site_name" content=""/>
+<meta property="fb:admins" content="felipecslima"/>
+<meta property="og:description" content=""/>
+<title>Bilhetim - PESQUISA 2º TURNO</title>
+
+        <meta name="language" content="pt-br" />
+        <meta http-equiv="imagetoolbar" content="no"/>
+        <meta http-equiv="Pragma" content="no-cache"/>
+        <link rel="shortcut icon" href="/imagem/icone/favicon.gif" type="image/gif" />
+        <link rel="alternate" type="application/rss+xml" title="Site &raquo; Feed" href="/feed/" />
+        <link href="/library/shadowbox-3.0.3/shadowbox.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="/css/site.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="/library/validationEngine2.1/css/validationEngine.jquery.css" media="screen" rel="stylesheet" type="text/css" /><script type="text/javascript" src="/library/jquery-1.5.2.min.js"></script>
+<script type="text/javascript" src="/js/bootstrap_site.js"></script>
+<script type="text/javascript" src="/library/validationEngine2.1/jquery.validationEngine.js"></script>
+<script type="text/javascript" src="/library/validationEngine2.1/languages/jquery.validationEngine-pt.js"></script>
+<script type="text/javascript" src="/library/meio.mask.js"></script>
+<script type="text/javascript" src="/library/shadowbox-3.0.3/shadowbox.js"></script>        <script>
+            $(function(){
+                $(function(){
+                    $("#BUSCA form a").click(function(){
+                        $("#BUSCA form").submit();
+                    });
+                });
+               
+                if ("indexindex"=="institucionalleitura") {
+                    $('.slide_home').cycle({
+                        fx:     'fade',
+                        timeout: 9000,
+                        pager:  '#NAV',
+                        pagerAnchorBuilder: function(idx, slide) { 
+                            return '#NAV li:eq(' + idx + ') a'; 
+                        } 
+                    });
+                }
+
+               
+            });
+            (function(d, s, id) {
+                var js, fjs = d.getElementsByTagName(s)[0];
+                if (d.getElementById(id)) return;
+                js = d.createElement(s); js.id = id;
+                js.src = "//connect.facebook.net/pt_BR/all.js#xfbml=1";
+                fjs.parentNode.insertBefore(js, fjs);
+            }
+            (document, 'script', 'facebook-jssdk'));
+        </script>
+    </head>
+    <body>
+        <div id="fb-root"></div>
+        <div id="CORPO">
+            <div id="TOPO">
+                <a href="/"><img src="/imagem/site/topo_marca.gif"></a>
+            </div>
+            <div id="MENU">
+    <ul>
+        <li class="home ">
+            <a href="/index/">&nbsp;</a>
+        </li>
+        <li class="biografia ">
+            <a href="/institucional/biografia/">&nbsp;</a>
+        </li>
+        <li class="artigo ">
+            <a href="/institucional/artigos/">&nbsp;</a>
+        </li>
+        <li class="fale ">
+            <a href="/institucional/fale/">&nbsp;</a>
+        </li>
+<!--        <li class="anuncie ">
+            <a href="/institucional/anuncie/">&nbsp;</a>
+        </li>-->
+    </ul>
+    <div class="clear"></div>
+</div>
+<div id="BUSCA">
+    <form action="/institucional/busca/manter/true" method="POST" id="FRM" name="FRM">
+        <input type="text" name="BUSCA" id="BUSCA" class="validate[required]" autocomplete="off" placeholder="Faça sua pesquisa aqui"/>
+        <a href="javascript:void(0)"></a>
+    </form>
+</div>            <div id="CONTEUDO">
+                <div id="CONTEUDO_CENTRAL">
+                                                            <div class="meio">
+    <div class="left">
+        <div class="post">
+            <div class="agrupado">
+                <div class="post_texto">
+                    <h1>
+                        PESQUISA 2º TURNO                    </h1>
+                    <h3> </h3>
+                    <h2>
+                        <img src="/imagem/site/post_home_data.gif"/>
+                        em 
+                                                    <a href="/institucional/busca/ID_TAG/31">
+                                <b>Belém</b>
+                            </a> 
+                                                    <a href="/institucional/busca/ID_TAG/803">
+                                <b>eleições</b>
+                            </a> 
+                                                    <a href="/institucional/busca/ID_TAG/789">
+                                <b>Pesquisas</b>
+                            </a> 
+                                                por Edir Veiga 
+                        <b>26 de outubro, 2012 - 18h32</b>
+                    </h2>
+                    <div class="texto">
+                        <p class="jImgFormat">
+                            <div>
+	<img src="/upload/arq_arquivo/330-400.jpg" width="400" /></div>
+                        </p>
+                    </div>
+
+
+                    
+                        <div class="galeria">
+                                                            <a rel="shadowbox[galeria2033]" href="/upload/arq_arquivo/330-400.jpg">
+                                    <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/330-60.jpg" width="69" height="60" style="margin-left:-4.5px;margin-top:0px"/></div> 
+                                </a>
+                                                    </div>
+                                        <div class="clear"></div>
+
+                    <div class="outros">
+                        <img src="/imagem/site/post_bg_outros.gif">
+                        <div class="post_outros">
+                                                            <h3>
+                                    <a href="/institucional/leitura/ID/1980"> Belém 2012: nomes mais lembrados para vereador</a><br/>
+                                    <spam class="data_post">
+                                        <img src="/imagem/site/post_home_data.gif"/>
+                                            <!--                                            <a href="/institucional/busca/ID_TAG/">
+                                                <b></b>
+                                            </a> -->
+                                                                                por Edir Veiga <b>21 de setembro, 2012 - 10h26</b>
+                                    </spam>
+                                </h3>
+                                                    </div>
+                    </div>
+                    <div class="comentario">
+    <p>(47) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2033">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2033"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2033" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2033" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/institucional/leitura/ID/2033"/>
+        <input type="hidden" name="ID_PAGINA" value="2033"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>alcemir (26 de outubro, 2012 - 19h36)</h2>
+            </div>
+            <p>
+                Isso já era previsto, não adianta ficar com baixarias o troco sempre vem nas urnas é 45 neles!!            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Felipe Augusto (26 de outubro, 2012 - 19h37)</h2>
+            </div>
+            <p>
+                A união vai vencer. É Zenaldo 45!!!            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Dam (26 de outubro, 2012 - 19h42)</h2>
+            </div>
+            <p>
+                Aahahah! Zenaldo, prefeito virtual. Edmilson, prefeito real.            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Bruno (26 de outubro, 2012 - 19h44)</h2>
+            </div>
+            <p>
+                Pesquisa com credibildade!            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>wagner pessoa (26 de outubro, 2012 - 19h45)</h2>
+            </div>
+            <p>
+                Um fraude!            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Marciliana (26 de outubro, 2012 - 19h45)</h2>
+            </div>
+            <p>
+                TUDO DE BOM!!!
+
+É ZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZZENALDO
+45555555555555555555555555555555555555555
+
+DEUS QUISER AGORA É JATENE NO GOVERNO, ZENALDO EM BELÉM E PIONEIRO EM ANANINDEUA!!! UNIÃO HISTORICA!
+
+AGORA VAI! 
+
+O//            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Alvaro (26 de outubro, 2012 - 19h45)</h2>
+            </div>
+            <p>
+                A Falsa pesquisa do psol precisa ser apurada !             </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Boris (26 de outubro, 2012 - 19h51)</h2>
+            </div>
+            <p>
+                Piadista, fala a verdade mostra o certo            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Mauro (26 de outubro, 2012 - 19h58)</h2>
+            </div>
+            <p>
+                Parabéns pela pesquisa mostra o sentimentos das ruas            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Sheila  (26 de outubro, 2012 - 20h01)</h2>
+            </div>
+            <p>
+                Parabens Dr. Edir pelo ótimo trabalho! Confio plenamente em seu trabalho!            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Sheila  (26 de outubro, 2012 - 20h02)</h2>
+            </div>
+            <p>
+                Parabens Dr. Edir pelo ótimo trabalho! Confio plenamente em seu trabalho!            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Mario Ribeiro (26 de outubro, 2012 - 20h04)</h2>
+            </div>
+            <p>
+                Muito bom prof.Edir. Acompanho suas pesquisas e são asque mais se aproximam do resultado das urnas no dia das eleições.            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>maurício leal (26 de outubro, 2012 - 20h28)</h2>
+            </div>
+            <p>
+                Então tá... vamos às urnas            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Marcelo (26 de outubro, 2012 - 20h29)</h2>
+            </div>
+            <p>
+                É o que se vê na cidade, concordo.            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>ribeiro (26 de outubro, 2012 - 20h32)</h2>
+            </div>
+            <p>
+                deixe de ser tão tendencioso, domingo está chegando e sua mentiras terão um fim.....pq a pesquisa do vox populi não veio ao ar? acho que fizeste essa pesquisa na estação das docas, vem aqui no guamá e veja quem vai ganhar, nosso bairro o juruinas a condor cremação terra firme que são os bairros mais populosos da cidade iremos dar essa vitória a edmilson
+            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Danilo Dantas (26 de outubro, 2012 - 21h14)</h2>
+            </div>
+            <p>
+                E bom você Edir , fazer uma pesquisa para reitor, para de ser rancoroso             </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>socorro rodrigues (26 de outubro, 2012 - 21h21)</h2>
+            </div>
+            <p>
+                acredito que o resultado deve dar por aí mesmo, o ED começou a perder a partir do momento em que a população tomou pé da situação de discórdia que envolve as "alianças" que ele fez: se agora já estão tropeçando nas próprias pernas imagine depois... não queremos mais prefeitos para"embargar" as obras do governo do estado  por mera vaidade e briguinhas partidárias e assim impedir o desenvolvimento de nossa cidade que é linda.            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Romulo    Vieira                          (26 de outubro, 2012 - 21h22)</h2>
+            </div>
+            <p>
+                A entrada de Lulla e Dilma na campanha de Edmilson azedaram a maionese do vermelhinho. Legal!            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>graça kahwage (26 de outubro, 2012 - 21h23)</h2>
+            </div>
+            <p>
+                dá-lhe zenaldo,o retrocesso não pode voltar.            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Benedito (26 de outubro, 2012 - 21h35)</h2>
+            </div>
+            <p>
+                dessa vez vc errou e feio ou foi grana            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Águila (26 de outubro, 2012 - 22h28)</h2>
+            </div>
+            <p>
+                Eu acho que a eleição vai ser muito disputada, não haverá candidato com uma larga margem de votos, o vencedor vai ganhar com uma diferença muito pequena. As forças estão equilibradas.
+Que vença o que Deus determinou aos homens.             </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Amadeu Correa Filho (26 de outubro, 2012 - 22h34)</h2>
+            </div>
+            <p>
+                Não poderia receber notícia melhor antes de dormir.            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>JULIO  (26 de outubro, 2012 - 22h44)</h2>
+            </div>
+            <p>
+                ZENA ZENALDO AÊÊÊ!!! COITADO DO RAIVOSO ESTAVA CRENTE QUE IRIA ROUBAR O POVO DE BELÉM DE NOVO "CONCERTEZA". HAHAHAHAH            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>FABIO (26 de outubro, 2012 - 22h46)</h2>
+            </div>
+            <p>
+                ZENA ZENALDO AI !!!!!!!!!!!!!!!!!!!!!!!!!            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>sueli bastos (26 de outubro, 2012 - 23h08)</h2>
+            </div>
+            <p>
+                legal            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>olhudo (26 de outubro, 2012 - 23h09)</h2>
+            </div>
+            <p>
+                kkkkkkkkkkkkk da até vontade de rir dessa mentira. vc errou no primeiro turno e agora quer dar uma de espetacular. ta legal kkkkkkkkkkkkkkkkk            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Igor (27 de outubro, 2012 - 00h12)</h2>
+            </div>
+            <p>
+                Infelizmente, Dilma e Lula, pela pesquisa não surtiu efeito na campanha de Edmilson, espero muito que esta pesquisa seja de caráter honesto e que domingo a população que diz votar em Zenaldo, falte! Edmilson Já!            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>luiz (27 de outubro, 2012 - 00h44)</h2>
+            </div>
+            <p>
+                mentiroso tu será desmascarado domingo e perderá a credibilidade, ja vazou a virada!            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Enzo (27 de outubro, 2012 - 01h35)</h2>
+            </div>
+            <p>
+                Prof. Edir Veiga, parabens pelo trabalho, estou acompanhando desde o primeiro turno e pude perceber que sua pesquisa tem sempre se aproximado ao máximo do real resultado.            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Fernando  (27 de outubro, 2012 - 01h36)</h2>
+            </div>
+            <p>
+                Acho que essa pesquisa está intencionada, o que eu acho uma sacanagem, mas a certeza teremos nas urnas.            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>ROGER (27 de outubro, 2012 - 03h52)</h2>
+            </div>
+            <p>
+                Zenaldo 45, prefeito de Belém.            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>alvaro belem (27 de outubro, 2012 - 09h45)</h2>
+            </div>
+            <p>
+                Achei otimo, principalmente quando uma pesquisa é feita da forma como esta: imparcial, leal, correta, independentemente de simpatia por A ou B. Parabens mais uma vez professor Edir Veiga por nos ensinar como se faz pesquisa. Nesta eu acredito e é Zenaldo 45 prefeito eleito de Belem.            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Artunio (27 de outubro, 2012 - 09h47)</h2>
+            </div>
+            <p>
+                Eu não entendo esses resultados, pois, nunca fui e não conheço ninguém que já tenha sido entrevistado, e o que se vê é o contrário desses resultados.
+ São duas a situações que podem ocorrer com os resultados: eles são manipulados a quem interessar possa ou o dono da pesquisa não conhece o lugar onde mora.             </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>nava (27 de outubro, 2012 - 11h03)</h2>
+            </div>
+            <p>
+                O que eu achei? Achei a única coisa que poderia achar. Maravilhoso!            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>O leitor (27 de outubro, 2012 - 13h43)</h2>
+            </div>
+            <p>
+                Pesquisa evidencia a falta de método científico do Instituto. Não revela o perfil do eleitor, o que induz a crer que a pesquisa foi manipulada. O Sr. Edir revela-se um instrumento na mão dos tucanos, mostrando que a conveniência dos interesses pessoais e políticos sobrepõem o que a teoria/ciência deveria provar.
+            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>maravlhoso (27 de outubro, 2012 - 13h54)</h2>
+            </div>
+            <p>
+                è maravilhoso saber que Zenaldo Coutinho vai ganhar as eleições em Belém.            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>maravlhoso (27 de outubro, 2012 - 13h54)</h2>
+            </div>
+            <p>
+                è maravilhoso saber que Zenaldo Coutinho vai ganhar as eleições em Belém.            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>sidney lalmeida (27 de outubro, 2012 - 18h35)</h2>
+            </div>
+            <p>
+                é lamentavel um homem da estirpe de edir veiga se prestar a serviço do psdb.            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Aida Carvalho  (27 de outubro, 2012 - 20h24)</h2>
+            </div>
+            <p>
+                Gosto quando fazes as tuas analises  .
+Acho que a  diferença entre os candidatos é muito maior            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>tavares (27 de outubro, 2012 - 21h25)</h2>
+            </div>
+            <p>
+                sua pesquisa esta de acordo com o ibope eo voxpopuli,mas diferente do ipespe.             </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>alvaro belem (27 de outubro, 2012 - 23h12)</h2>
+            </div>
+            <p>
+                Acabou, filho. Agora é chorar na cama que o melhor lugar.            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Eu me fiz a seguinte pergunta! O que jatene esta fazendo no nosso estado? (28 de outubro, 2012 - 02h16)</h2>
+            </div>
+            <p>
+                Formandos de medicina, honra ao merito para Allan Fonteles. A santa casa é obra da ana julia. Infelizmente vai ser estado e prefeitura sem fazer nada só o que o duciomar deixar (BRT, macro do canal da timbiras, caripunas, quintino, estrada nova, tres de maio, generalissimo, 14, paracuri)             </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>ESTUDE (28 de outubro, 2012 - 02h36)</h2>
+            </div>
+            <p>
+                sidney lalmeida , BOA NOITE !
+SUGIRO QUE ESTUDES OS TEÓRICOS DA CIÊNCIA POLÍTICA.
+PAULO             </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Paulo H. SAntos (28 de outubro, 2012 - 11h48)</h2>
+            </div>
+            <p>
+                Das vezs anteriores em que eu consultei o Bilhetim, aponto para acerto em todas elas ( pesquisa ), por isso não tenho por que não acreditar na lisura de vosso trabalho             </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Edna (28 de outubro, 2012 - 19h33)</h2>
+            </div>
+            <p>
+                Esse resultado apresentado por seu instituto, Edir, é um calaboca para os fanáticos e uma rasteira nos institutos fajutos, que manipulam os dados segundo interesses financeiros. P A R A B É N S ! !             </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Oton (28 de outubro, 2012 - 19h38)</h2>
+            </div>
+            <p>
+                Parabéns por sua pesquisa, pois foi precisa!            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Rogerio (28 de outubro, 2012 - 22h56)</h2>
+            </div>
+            <p>
+                Parabéns pela competência e profissionalismo. Se todos fossem assim a democracia agradeceria. Fatos são fatos (estatisticas), não é por que mostram um resultado que não gostamos que devemos desconstruir um profissional. Parabéns novamente e espero que quem se diz democratico não compre mais pesquisas falsas como a do Ipespe.            </p>
+        </div>
+    </div>
+
+                </div>
+                <div class="share_post">
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=PESQUISA+2º+TURNO&lang=&url=http%3A%2F%2Fmigre.me%2Fbm817'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=PESQUISA+2%C2%BA+TURNO&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2Fbm817&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                <div class="clear"></div>
+            </div>
+
+        </div>
+    </div>
+    <div class="right">
+    <div class="count_redes">
+        <div class="twitter">
+            <div>
+                <a  href="https://twitter.com/share" class="twitter-share-button" data-url="http://www.bilhetim.com.br" data-via="felipecslima">Tweet</a>
+                <script>!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0];if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src="//platform.twitter.com/widgets.js";fjs.parentNode.insertBefore(js,fjs);}}(document,"script","twitter-wjs");</script>
+
+            </div>
+            <img src="/imagem/site/lateral_direita_twitter_topo.jpg"><br/>
+        </div>
+        <div class="facebook">
+            <div>
+                <div style="border: medium none;height: 25px;margin-left: -2px;margin-top: 38px;overflow: hidden;width: 83px;" class="fb-like" data-href="http://www.bilhetim.com.br/" data-send="false" data-layout="button_count" data-width="83" data-show-faces="false"></div>
+            </div>
+            <img src="/imagem/site/lateral_direita_facebook_topo.jpg">
+        </div>
+    </div>
+<!--    <img src="/imagem/site/label_video.gif" alt="" /><br/><br/>
+    <iframe width="314" height="236" src="http://www.youtube.com/embed/dYwLBaqWdhs" frameborder="0" allowfullscreen></iframe>-->
+    <div class="bilhetim">
+        <h2></h2>
+        <img src="/imagem/site/caricatura.gif"/>
+        <p>
+            Este Blog é um espaço de informação sintética sobre fatos políticos Nacional e estadual e sobre a vida da comunidade da UFPA. 
+            Quem quiser acompanhar ensaios, artigos, debates políticos e acadêmicos deve
+            acessar <a href="/institucional/artigos/">aqui</a>.   
+        </p>
+        <br/>
+
+        <div class="clear"></div>
+    </div>
+    <div class="tema">
+    <h2></h2>
+                <a href="/institucional/temas/manter/true/ID_TAG/8" class="a4">Política</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/803" class="a0">eleições</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/2" class="a1"> Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/31" class="a1">Belém</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/792" class="a1">Pesquisa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/789" class="a1">Pesquisas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/801" class="a0">Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/799" class="a0">Ananindeua</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/781" class="a1">Brasil</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/785" class="a0">Política Internacional</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/798" class="a1">PT</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/807" class="a0">Greve</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/879" class="a1">Resultado</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/788" class="a1">UFPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/784" class="a0">Blog</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/786" class="a0">Europa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/603" class="a0">Universidades</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/796" class="a0">Candidatos</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/810" class="a0">Mensalão</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/828" class="a0">Recife</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/780" class="a0">Politica Brasil</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/797" class="a0">Partidos</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/787" class="a1">EUA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/889" class="a1">Debate</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/184" class="a1">Pará</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/666" class="a0">Alianças</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/802" class="a1">Código Florestal</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/821" class="a0">Protesto feminino</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/888" class="a1">Radicais</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/857" class="a0">Edmilson</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/106" class="a0">Férias</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/834" class="a0">Aliança Política</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/884" class="a1">Universidade</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/804" class="a1">Educação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/859" class="a1">Evento</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/875" class="a0">Inelegíveis</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/812" class="a0">Jordy</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/897" class="a1">UEPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/833" class="a0">Lula</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/849" class="a1">Investigação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/819" class="a1">Reitor</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/836" class="a0">São Paulo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/852" class="a1">Projeto</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/886" class="a1">Governo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/855" class="a1">Encontro Internacional</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/825" class="a1">PSOL</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/893" class="a0">Horário Eleitoral</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/829" class="a0">Porto Alegre</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/845" class="a0">Opinião Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/814" class="a1">Emprego</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/832" class="a1">Rio de Janeiro</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/848" class="a1">Comemoração</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/864" class="a1">ONGs</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/881" class="a1">Ministro da saúde</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/817" class="a1">Real</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/835" class="a1">Ceará</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/851" class="a1">Ana Júlia Carepa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/867" class="a1">Disputa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/885" class="a1">Maneschy</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/838" class="a1">Fortaleza</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/854" class="a1">Medicina</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/870" class="a1">Fragmentação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/805" class="a1">Vestibular</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/824" class="a1">Paraná</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/841" class="a1">Helder</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/873" class="a1">Haddad</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/892" class="a1">Telefonia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/844" class="a1">Ficha Limpa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/860" class="a1">ONU</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/876" class="a1">Rio + 20</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/895" class="a1">São Domingos do Capim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/795" class="a1">Capanema</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/813" class="a1">Crítica</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/831" class="a1">Chico</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/847" class="a1">Bispo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/863" class="a1">Econimia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/898" class="a1">Marituba</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/816" class="a1">Economia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/850" class="a1">Perillo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/866" class="a1">Castanhal</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/820" class="a1">Rio Grande do Sul</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/837" class="a1">Acusação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/853" class="a1">Marabá</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/869" class="a1">Dudu</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/887" class="a1">Corrupção</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/823" class="a1">Familismo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/840" class="a1">ALEPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/856" class="a1">Escola Bosque</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/872" class="a1">Hackers</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/890" class="a1">Poliítica</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/791" class="a1">PSDB</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/809" class="a1">Egito</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/827" class="a1">PSTU</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/843" class="a1">Candidatura</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/894" class="a1">Pequisa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/94" class="a1">entrevista</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/794" class="a1">Salinas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/830" class="a1">Ficha Suja</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/846" class="a1">Igreja</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/862" class="a1">Suestentabilidade</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/878" class="a1">OAB</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/593" class="a1">Informática</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/815" class="a1">Homens</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/865" class="a1">Ambiente</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/882" class="a1">Religião</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/762" class="a1">Campanhas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/800" class="a1">Copa 2014</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/868" class="a1">Portal da Amazônia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/822" class="a1">Serra</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/839" class="a1">Brasília</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/871" class="a1">Sites</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/790" class="a1">Marketing Político</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/842" class="a1">Renúncia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/858" class="a1">Crise</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/874" class="a1">Maluf</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/793" class="a1">PMDB</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/811" class="a1">CPI</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/861" class="a1">Denúncia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/877" class="a1">Aquecimento Global</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/896" class="a1">GOIANÉSIA</a>
+    </div>    <script>
+    $(function(){
+        $("#PERIODO").change(function(){
+            $("#FRM_ARQUIVO").submit();
+        });
+    });
+</script>
+<div class="arquivo">
+    <h2></h2>
+    <form action="/institucional/periodo/manter/true" method="post" id="FRM_ARQUIVO" name="FRM_ARQUIVO">
+        <select name="PERIODO" id="PERIODO"> 
+            <option>Selecione o periodo</option>
+                            <optgroup label="2016">
+                                            <option value="10#2016">outubro</option>
+                                            <option value="9#2016">setembro</option>
+                                            <option value="5#2016">maio</option>
+                                            <option value="4#2016">abril</option>
+                                            <option value="3#2016">março</option>
+                                            <option value="2#2016">fevereiro</option>
+                                    </optgroup>
+                            <optgroup label="2015">
+                                            <option value="12#2015">dezembro</option>
+                                            <option value="11#2015">novembro</option>
+                                            <option value="10#2015">outubro</option>
+                                            <option value="9#2015">setembro</option>
+                                            <option value="8#2015">agosto</option>
+                                            <option value="7#2015">julho</option>
+                                            <option value="5#2015">maio</option>
+                                            <option value="4#2015">abril</option>
+                                            <option value="3#2015">março</option>
+                                            <option value="2#2015">fevereiro</option>
+                                            <option value="1#2015">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2014">
+                                            <option value="12#2014">dezembro</option>
+                                            <option value="10#2014">outubro</option>
+                                            <option value="9#2014">setembro</option>
+                                            <option value="8#2014">agosto</option>
+                                            <option value="6#2014">junho</option>
+                                            <option value="5#2014">maio</option>
+                                            <option value="4#2014">abril</option>
+                                            <option value="3#2014">março</option>
+                                            <option value="2#2014">fevereiro</option>
+                                            <option value="1#2014">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2013">
+                                            <option value="12#2013">dezembro</option>
+                                            <option value="11#2013">novembro</option>
+                                            <option value="10#2013">outubro</option>
+                                            <option value="9#2013">setembro</option>
+                                            <option value="8#2013">agosto</option>
+                                            <option value="7#2013">julho</option>
+                                            <option value="6#2013">junho</option>
+                                            <option value="5#2013">maio</option>
+                                            <option value="4#2013">abril</option>
+                                            <option value="3#2013">março</option>
+                                            <option value="2#2013">fevereiro</option>
+                                            <option value="1#2013">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2012">
+                                            <option value="12#2012">dezembro</option>
+                                            <option value="11#2012">novembro</option>
+                                            <option value="10#2012">outubro</option>
+                                            <option value="9#2012">setembro</option>
+                                            <option value="8#2012">agosto</option>
+                                            <option value="7#2012">julho</option>
+                                            <option value="6#2012">junho</option>
+                                            <option value="5#2012">maio</option>
+                                            <option value="4#2012">abril</option>
+                                            <option value="3#2012">março</option>
+                                            <option value="2#2012">fevereiro</option>
+                                            <option value="1#2012">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2011">
+                                            <option value="12#2011">dezembro</option>
+                                            <option value="11#2011">novembro</option>
+                                            <option value="10#2011">outubro</option>
+                                    </optgroup>
+                    </select>
+    </form>
+</div>
+                <div class="mais_lido">
+    <h2></h2>
+            <div>
+            <span class="n_1"></span>
+            <a href="/institucional/leitura/ID/2636">BELÉM 2016:  EDMILSON LIDERA </a>
+        </div>
+                    <div>
+            <span class="n_2"></span>
+            <a href="/institucional/leitura/ID/852">PM-RJ em estado de greve:  políticos em campanha podem contaminar movimento.</a>
+        </div>
+                    <div>
+            <span class="n_3"></span>
+            <a href="/institucional/leitura/ID/2113">Jefferson Lima no canal 14: alma de cidadão</a>
+        </div>
+                    <div>
+            <span class="n_4"></span>
+            <a href="/institucional/leitura/ID/2021">Belém: Nova pesquisa de intenção de votos do 2º turno</a>
+        </div>
+                    <div>
+            <span class="n_5"></span>
+            <a href="/institucional/leitura/ID/1890">Ananindeua 2012: veja corrida eleitoral</a>
+        </div>
+            
+</div>    
+        
+    
+    <div class="visitantes">
+        <!--        <h2></h2>
+                Start of StatCounter Code for Default Guide 
+                <script type="text/javascript">
+                    var sc_project=7962314; 
+                    var sc_invisible=0; 
+                    var sc_security="9e953207"; 
+                </script>
+                <script type="text/javascript"
+                src="http://www.statcounter.com/counter/counter.js"></script>
+                <noscript><div class="statcounter"><a title="tumblr stats"
+                                                      href="http://statcounter.com/tumblr/" target="_blank"><img
+                            class="statcounter"
+                            src="http://c.statcounter.com/7962314/0/9e953207/0/"
+                            alt="tumblr stats"></a></div></noscript>
+                 End of StatCounter Code for Default Guide 
+                <a
+                    href="http://statcounter.com/p7962314/?guest=1">Statitica</a>-->
+
+    </div>
+</div>
+
+    <div class="paginacao">
+    </div>
+
+                </div>
+                <div class="clear"></div>
+            </div>
+            <div id="RODAPE">
+<!--    <img src="/imagem/site/rodape.jpg"/>-->
+    <div>
+        <p>
+        Este Blog é um espaço de informação sintética sobre fatos políticos Nacional e estadual e sobre a vida da comunidade da UFPA. 
+        Quem quiser acompanhar ensaios, artigos, debates políticos e acadêmicos deve
+        acessar <a href="/institucional/artigos/">aqui</a>.
+        </p>
+    </div>
+    <div>
+        <ul>
+            <li><a href="/index/">Home</a></li>
+            <li><a href="/institucional/biografia/">Biografia</a></li>
+            <li><a href="/institucional/artigos">Artigos</a></li>
+            <li><a href="/institucional/fale">Fale com o Edir</a></li>
+            <li><a href="/institucional/anuncie">Anuncie Aqui</a></li>
+        </ul>
+    </div>
+    <a target="blank" href="http://libradesign.com.br">&nbsp;</a>
+</div>        </div>
+    </body>
+</html>

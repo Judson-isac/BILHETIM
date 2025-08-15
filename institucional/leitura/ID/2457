@@ -1,0 +1,547 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns:fb="http://ogp.me/ns/fb#">
+    <head>
+        <meta property="og:title" content="Bilhetim - Democracia e a Politização dos Quartéis."/>
+<meta property="og:type" content="blog"/>
+<meta property="og:url" content="http://www.bilhetim.com.br/institucional/leitura/ID/2457"/>
+<meta property="og:image" content="http://www.bilhetim.com.br/upload/arq_arquivo/643-150.jpg"/>
+<meta property="og:site_name" content=""/>
+<meta property="fb:admins" content="felipecslima"/>
+<meta property="og:description" content="Apoiar politização de quartéis é sinalizar para o fim da democracia."/>
+<title>Bilhetim - Democracia e a Politização dos Quartéis.</title>
+
+        <meta name="language" content="pt-br" />
+        <meta http-equiv="imagetoolbar" content="no"/>
+        <meta http-equiv="Pragma" content="no-cache"/>
+        <link rel="shortcut icon" href="/imagem/icone/favicon.gif" type="image/gif" />
+        <link rel="alternate" type="application/rss+xml" title="Site &raquo; Feed" href="/feed/" />
+        <link href="/library/shadowbox-3.0.3/shadowbox.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="/css/site.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="/library/validationEngine2.1/css/validationEngine.jquery.css" media="screen" rel="stylesheet" type="text/css" /><script type="text/javascript" src="/library/jquery-1.5.2.min.js"></script>
+<script type="text/javascript" src="/js/bootstrap_site.js"></script>
+<script type="text/javascript" src="/library/validationEngine2.1/jquery.validationEngine.js"></script>
+<script type="text/javascript" src="/library/validationEngine2.1/languages/jquery.validationEngine-pt.js"></script>
+<script type="text/javascript" src="/library/meio.mask.js"></script>
+<script type="text/javascript" src="/library/shadowbox-3.0.3/shadowbox.js"></script>        <script>
+            $(function(){
+                $(function(){
+                    $("#BUSCA form a").click(function(){
+                        $("#BUSCA form").submit();
+                    });
+                });
+               
+                if ("indexindex"=="institucionalleitura") {
+                    $('.slide_home').cycle({
+                        fx:     'fade',
+                        timeout: 9000,
+                        pager:  '#NAV',
+                        pagerAnchorBuilder: function(idx, slide) { 
+                            return '#NAV li:eq(' + idx + ') a'; 
+                        } 
+                    });
+                }
+
+               
+            });
+            (function(d, s, id) {
+                var js, fjs = d.getElementsByTagName(s)[0];
+                if (d.getElementById(id)) return;
+                js = d.createElement(s); js.id = id;
+                js.src = "//connect.facebook.net/pt_BR/all.js#xfbml=1";
+                fjs.parentNode.insertBefore(js, fjs);
+            }
+            (document, 'script', 'facebook-jssdk'));
+        </script>
+    </head>
+    <body>
+        <div id="fb-root"></div>
+        <div id="CORPO">
+            <div id="TOPO">
+                <a href="/"><img src="/imagem/site/topo_marca.gif"></a>
+            </div>
+            <div id="MENU">
+    <ul>
+        <li class="home ">
+            <a href="/index/">&nbsp;</a>
+        </li>
+        <li class="biografia ">
+            <a href="/institucional/biografia/">&nbsp;</a>
+        </li>
+        <li class="artigo ">
+            <a href="/institucional/artigos/">&nbsp;</a>
+        </li>
+        <li class="fale ">
+            <a href="/institucional/fale/">&nbsp;</a>
+        </li>
+<!--        <li class="anuncie ">
+            <a href="/institucional/anuncie/">&nbsp;</a>
+        </li>-->
+    </ul>
+    <div class="clear"></div>
+</div>
+<div id="BUSCA">
+    <form action="/institucional/busca/manter/true" method="POST" id="FRM" name="FRM">
+        <input type="text" name="BUSCA" id="BUSCA" class="validate[required]" autocomplete="off" placeholder="Faça sua pesquisa aqui"/>
+        <a href="javascript:void(0)"></a>
+    </form>
+</div>            <div id="CONTEUDO">
+                <div id="CONTEUDO_CENTRAL">
+                                                            <div class="meio">
+    <div class="left">
+        <div class="post">
+            <div class="agrupado">
+                <div class="post_texto">
+                    <h1>
+                        Democracia e a Politização dos Quartéis.                    </h1>
+                    <h3> Apoiar politização de quartéis é sinalizar para o fim da democracia.</h3>
+                    <h2>
+                        <img src="/imagem/site/post_home_data.gif"/>
+                        em 
+                                                por Edir Veiga 
+                        <b>13 de abril, 2014 - 13h22</b>
+                    </h2>
+                    <div class="texto">
+                        <p class="jImgFormat">
+                            <div>
+	<img src="/upload/arq_arquivo/643-400.jpg" width="400" /></div>
+<p>
+	Democracia. Lutei por ela. Gosto dela. E lutarei para conserv&aacute;-la.&nbsp; Democracia &eacute; assim mesmo. No&nbsp; in&iacute;cio somos enganados pelos belos discursos. Depois, exigimos&nbsp; resultados de governo, para eleger um representante. Em seguida queremos obras mais complexas. A universaliza&ccedil;&atilde;o de educa&ccedil;&atilde;o e sa&uacute;de, j&aacute; representam &nbsp;uma luta mais conscenciosa, &nbsp;de uma sociedade&nbsp; mais cidad&atilde;. Finalmente,&nbsp; com a conquista da equidade, ou seja,de &nbsp;uma sociedade de classe m&eacute;dia, &nbsp;&nbsp;exigimos, de forma coletiva governantes de alta estirpe social e ambiental, &nbsp;e que pense estrategicamente nossa cidade, e nosso Pa&iacute;s.</p>
+<p>
+	Ainda estamos h&aacute; pelo menos algumas fases desta meta. Su&eacute;cia, Noruega, Finl&acirc;ndia j&aacute; chegaram l&aacute;. Fran&ccedil;a, Alemanha e EUA, est&atilde;o h&aacute; um degrau. Na am&eacute;rica latina estamos, sob caminhos diversos avan&ccedil;ando. A &Aacute;frica subsaariana ainda n&atilde;o conseguiu chegar ao est&aacute;gio de um Estado unificado, vive nas guerras tribais, que assolaram a Europa h&aacute; 600 anos.</p>
+<p>
+	O quero dizer, que qualquer que seja o projeto de sociedade, de qualquer sistema ideol&oacute;gico, ele deve no m&iacute;nimo ter: prote&ccedil;&atilde;o do cidad&atilde;o contra o arb&iacute;trio do governante. Governante sob dire&ccedil;&atilde;o de uma carta constitucional democr&aacute;tica. Liberdade de pensamento. Imprensa , n&atilde;o monop&oacute;lica, &nbsp;livre. Prote&ccedil;&atilde;o da propriedade. Liberdade de organiza&ccedil;&atilde;o pol&iacute;tica. Elei&ccedil;&atilde;o direta do governo ou do parlamento. Enfim, um Estado Democr&aacute;tico de Direito.</p>
+<p>
+	Enfim, considero que o liberalismo pol&iacute;tico, foi a maior conquista civilizat&oacute;ria da humanidade. Ela permitiu que a troca de governo se desse pelo voto, substituindo a guerra civil, os golpes de Estado e as conspira&ccedil;&otilde;es intradin&aacute;stica, que sempre caracteriza&ccedil;&atilde;o a transi&ccedil;&atilde;o de governo no mundo antigo, medieval e at&eacute; o Estado Absoluto Moderno.</p>
+<p>
+	Portanto, defendo a Democracia como meio e como fim em si.&nbsp; Serei sempre um conservador quando se tratar de defender a constitui&ccedil;&atilde;o democr&aacute;tica. Sei que muitas vezes temos de realizar pequenas rupturas para superar um status kuo olig&aacute;rquico, mas nossa constitui&ccedil;&atilde;o prev&ecirc; estes momentos, garante o direito &agrave; desapropria&ccedil;&atilde;o com finalidades sociais e mais coisas do g&ecirc;nero.</p>
+<p>
+	Estou fazendo esta apologia &agrave; jovem democracia mundial, que tem no m&aacute;ximo 250 anos. No Brasil, bem, aqui temos apenas 29 anos no engatinhar democr&aacute;tico, se entendermos que a Ditadura Militar caiu em 1985. Como vivi na Ditadura, sei o &ldquo;seu gosto&rdquo; e &eacute; por isso &nbsp;que n&atilde;o quero prov&aacute;-la nunca mais. Se isto for poss&iacute;vel.</p>
+<p>
+	Semana que passou, assisti a luta das pra&ccedil;as da Pol&iacute;cia Militar lutando por sal&aacute;rios. Mais n&atilde;o foi uma luta, como normalmente se trava nos quart&eacute;is. Normalmente os chefes maiores daquela For&ccedil;a Armada&nbsp; s&atilde;o informados de que as tropas est&atilde;o insatisfeitas. Os comandantes produzem um lobby e chegam at&eacute; o presidente ou governador, que&nbsp; e desenham um retrato da insatisfa&ccedil;&atilde;o e contornam a quest&atilde;o. Normalmente o governo ouve e atentamente a solicita&ccedil;&atilde;o do bra&ccedil;o armado do Estado.</p>
+<p>
+	Este tipo de a&ccedil;&atilde;o ocorre, normalmente&nbsp; &ldquo;na surdina&rdquo;, porque existe toda uma compreens&atilde;o de que os quart&eacute;is n&atilde;o podem ser politizados, sob pena de que, aquele movimento, migre para a luta pelo poder pol&iacute;tico, seja rumo &agrave;s Ditaduras&nbsp; &agrave; direita ou &agrave; esquerda. Estes movimentos normalmente des&aacute;guam numa Ditadura.</p>
+<p>
+	Estes fatos me relembraram os epis&oacute;dios, sejam da revolu&ccedil;&atilde;o Russa, seja do governo Jo&atilde;o Goulart no Brasil. Na R&uacute;ssia, a mis&eacute;ria da primeira guerra mundial conduziu o partido comunista bolchevique a conquistar as pra&ccedil;as russas e comandar a primeira revolu&ccedil;&atilde;o socialista do planeta. O Estado de guerra durou 5 anos, e ao final, sobrou uma Ditadura em nome do comunismo, por 70 anos.</p>
+<p>
+	No Brasil, a enorme crise econ&ocirc;mica, social e pol&iacute;tica da d&eacute;cada de 1960, levou os partidos pol&iacute;ticos para a luta sem limites. A paralisia congressual terminou nas ruas. A direita udenista, ap&oacute;s apelos desesperados aos quart&eacute;is, exigindo uma interven&ccedil;&atilde;o militar, veio a obter &ecirc;xito. Este pedido foi atendido, as for&ccedil;as armadas deram um golpe de Estado e ficaram no poder por 21 anos.</p>
+<p>
+	Neste artigo, quero destacar o papel que a quebra da hierarquia nos quart&eacute;is teve na queda do presidente Jo&atilde;o Goulart. Porque esta quebra de hierarquia, comandada pelo pr&oacute;prio presidente da rep&uacute;blica, veio a desmoralizar a ala legalista do comando das for&ccedil;as armadas e que defendiam solu&ccedil;&otilde;es para a crise dentro da lei.</p>
+<p>
+	Foram tr&ecirc;s epis&oacute;dio bem descritos por historiadores e cientistas pol&iacute;ticos que fulminaram com o apoio legalista a Goulart dentro dos quart&eacute;is.&nbsp; O primeiro deles ocorreu com a anistia das pra&ccedil;as que haviam invadido o congresso e feito c&aacute;rcere privado ao presidente da C&acirc;mara dos Deputados.&nbsp; Estes miliares lutavam contra a lei que os proibia de votar. &nbsp;Esta era uma lei de iniciativa do comando das for&ccedil;as armadas. Bem, o presidente, contra a opini&atilde;o dos altos comandantes do ex&eacute;rcito, marinha e aeron&aacute;utica, veio a desmoralizar a hierarquia militar com a anistia dos sublevados.</p>
+<p>
+	Um segundo epis&oacute;dio&nbsp; ocorreu quando houve um confronto entre for&ccedil;as do ex&eacute;rcito e do Comando Geral dos Trabalhadores-CGT. Neste confronto os soldados do ex&eacute;rcito reprimiram uma passeata. Jo&atilde;o Goulart, desmoralizou toda a corpora&ccedil;&atilde;o, quando exonerou o comandante do segundo ex&eacute;rcito, Peri Bevil&aacute;qua. A cada epis&oacute;dio, os comandantes legalistas iam perdendo for&ccedil;a para os comandantes que defendiam uma solu&ccedil;&atilde;o de for&ccedil;a para as&nbsp; mobiliza&ccedil;&otilde;es de massas que exigiam reformas estruturantes no Brasil.</p>
+<p>
+	O ponto alto deste confronto ocorreu quando Jango, exonerou o comandante geral do corpo de fuzileiros navais, e para o seu lugar nomeou um comandante nacionalistas, afinado com as posi&ccedil;&otilde;es do governo federal. Todos os comandantes estaduais dos fuzileiros navais, ao todo 26, soltaram uma nota, em franco desrespeito ao presidente Goulart, condenando aquela troca. Neste epis&oacute;dio, ficou claro, que as for&ccedil;as armadas&nbsp; j&aacute; n&atilde;o respeitavam o presidente como comandante supremo das for&ccedil;as armadas.</p>
+<p>
+	Enfim, para o bem ou para o mal, politizar tropas &eacute;&nbsp; acenar para o&nbsp; assassinato da democracia. &Eacute; por isso que a nossa constitui&ccedil;&atilde;o pro&iacute;be as for&ccedil;as armadas de se sindicalizarem ou fazerem pol&iacute;tica quando na ativa. Claro, o Estado Nacional deve garantir condi&ccedil;&otilde;es salariais e vida digna a estas tropas. Porque todos sabem que se o bra&ccedil;o armado se politizar, o passo seguinte, ser&aacute; o desejo pela conquista do poder pol&iacute;tico.</p>
+<p>
+	Voltando ao epis&oacute;dio da mobiliza&ccedil;&atilde;o da PM aqui no Par&aacute;, na semana passado, &eacute; digno de destaque a ousadia desta a&ccedil;&atilde;o pol&iacute;tica. Estes manifestantes sequestraram uma rodovia federal, a &uacute;nica que d&aacute; acesso a nossa capital. E quem, poderia liberar a pista naquele epis&oacute;dio? Havia&nbsp; a&nbsp; certeza de que aquela manifesta&ccedil;&atilde;o armada, terminaria em trag&eacute;dia, caso o &ldquo;choque&rdquo; fosse liberar aquela rodovia.</p>
+<p>
+	Mais, quero &nbsp;destacar tamb&eacute;m, &nbsp;a presen&ccedil;a de pol&iacute;ticos, da direita &agrave; esquerda dando total apoio &agrave;quele tipo de manifesta&ccedil;&atilde;o armada. Creio que este tipo de movimento deve ter media&ccedil;&atilde;o pol&iacute;tica sim, para evitar o confronto, mas creio tamb&eacute;m que o pr&oacute;ximo passo seria produzir uma dura legisla&ccedil;&atilde;o contra a captura de vias p&uacute;blicas por manifestantes, sejam civis ou militares. Quanto ao PM&rsquo;s revoltados, independente da justeza de suas reivindica&ccedil;&otilde;es, deveriam ser duramente enquadrados para que n&atilde;o repitam este tipo de a&ccedil;&atilde;o.</p>
+<p>
+	Tenho dito.</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+                        </p>
+                    </div>
+
+
+                    
+                        <div class="galeria">
+                                                            <a rel="shadowbox[galeria2457]" href="/upload/arq_arquivo/643-400.jpg">
+                                    <div class="img" style="width:60px;height:60px;overflow: hidden;"><img src="/upload/arq_arquivo/643-60.jpg" width="90" height="60" style="margin-left:-15px;margin-top:0px"/></div> 
+                                </a>
+                                                    </div>
+                                        <div class="clear"></div>
+
+                    <div class="outros">
+                        <img src="/imagem/site/post_bg_outros.gif">
+                        <div class="post_outros">
+                                                    </div>
+                    </div>
+                    <div class="comentario">
+    <p>(5) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2457">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2457"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2457" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2457" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/institucional/leitura/ID/2457"/>
+        <input type="hidden" name="ID_PAGINA" value="2457"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>I (13 de abril, 2014 - 16h13)</h2>
+            </div>
+            <p>
+                Suas colocações são muito pertinentes e tenho a mesma visão. 
+É importante ressaltar quem são e o que fazem as Polícias Militares. Descrevo abaixo  alguns pontos sobre a missão das PM's e adianto que sou um defensor da forma militar desta força de atuação na segurança pública. 
+a) A Constituição Federal de 1988 estabeleceu ma categoria denominada "Militares Estaduais" em seu artigo 42 da CF, sendo os atores a Polícia Militar e o Corpo de Bombeiros Militares. Assim, o constituinte deu aos militares o poder de preservar a ordem pública e zelar pela incolumidade física e patrimonial das pessoas que vivem no Estado; 
+b) No artigo 144 da CF/88 ele atribui a função de órgão de segurança pública; 
+c) Constitucionalmente, as PM's são força auxiliar e reserva do Exército Brasileiro, e nesse ponto verifica-se a estratégia militar acertada das Forças Armadas. Verifique que o contingente das PM's e BM's gira em torno de 700.000 (setecentos mil) militares no Brasil. Somado ao efetivo das Forças Armadas, o Brasil tem cerca de Um Milhão de Militares na ativa, devidamente treinados e em exercício real nas cidades brasileiras.  A qualquer momento o Exército pode incorporar as Polícias Militares e  ter um militar para cada duzentos habitantes. 
+Então, está na hora da alta política brasileira (o CN, Presidencia da Repúlica e os Governadores dos Estados) começar a respeitar os militares estaduais, dando condições dignas de vida e trabalho e, sobretudo, manter a HIERARQUIA E A DISCIPLINA nos quartéis, fazendo valer e apoiando a autoridade dos Oficiais das PM's em movimentos como o descrito em seu texto. Caso contrário, se o poder legislativo, OAB, MP e outras formas de organização da sociedade civil continuarem a se posicionar por anistias e desrespeitar os comandantes (Oficialidade), poderemos chegar a um cenário (in)esperado.            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Marcio Montoril (14 de abril, 2014 - 17h00)</h2>
+            </div>
+            <p>
+                Eu queria que você fosse no conjunto Uirapuru, Icui, e ver as condições de moradia que um soldado da PM. Horrível, simplesmente  ridículo. Cubículos de casas, financiadas pela COHAB. Como vemos, com um salário de tão baixa envergadura, como se poderia morar melhor. Pimenta meu amigo, só doi no rabo da gente, nos outros é apenas um refresco. 
+Quero deixar claro, que não estou discordando totalmente de tuas colocações quanto a questão da politização das tropas,  entendo eu, que os filhos desses ´policiais sertão politicamente muito mais avançados e isso implicará em um cuidado maior do governante manter a coorporação em condições de vida dígna para que não ocorra esse tipo de episódio.            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Walmir ( do BETTINA) (18 de abril, 2014 - 11h31)</h2>
+            </div>
+            <p>
+                Coseguirá o MEC alguma reinvidicção Pta. Dilma , que está  enrrolada  com com  caso PETROBRAS ?            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>MOISÉS (25 de abril, 2014 - 09h03)</h2>
+            </div>
+            <p>
+                Nobre Edir, sou major da PM, e é comum ouvir que polícia não pode se envolver com política, na essência, etimologicamente política e polícia tem a mesma origem, e não só isso, sempre esteve relacionado a questão do poder, e aqui no Brasil não foi diferente. Quando D.João se mudou para o Rio de Janeiro, a primeira instituição que criou em 1808 e 1809 foram foram as origens da polícia civil e militar, com o objetivo de se proteger da sociedade hostil que existia na época e vem sendo utilizada durante todo esse tempo pelo poder constituído. Acontece que em função do Estado democrático as polícias vem se afastando do poder constituído e buscando a proximidade com a sociedade, buscando uma identidade policial de Estado, o caráter militar, baseado na Hierarquia e Disciplina, não atende mais as necessidades do Estado. Tudo isso, influencia o comportamento dos militares (policiais) que estão convivendo dia-a-dia com as mazelas sociais, e portanto, também querem seus direitos garantidos. Daí nos comandantes, deveremos ter habilidades para não mais sermos chefes e sim lideranças que atuem na defesa do Estado e não de Governos. O que aconteceu foi que alguns poucos "chefes" coronéis, donos da Polícia, e ligado ao Governo do PSDB, tomaram uma atitude criada em 2006 no governo anterior de Simão Jatene e agora em 2014 tentaram consertar, sem ouvir o efetivo policial. Nesse mundo de informação não se faz mais nada por goela abaixo, ou se vai para o debate, ou acontece movimentos como que ocorreu na PMPA. Então o "duramente enquadrados" não impedirá que outros movimentos semelhantes a esse aconteçam, pois desde a constituição das atuais instituições policias sempre ocorreram movimentos de insatisfações semelhantes a este. Cabe sim fazer um debate político, juntamente com a sociedade civil organizada, sobre a Polícia que queremos!                   </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Edir Veiga (26 de abril, 2014 - 05h17)</h2>
+            </div>
+            <p>
+                Caro Moysés.
+Devemos partir do seguinte pressuposto: as forças armadas devem ser tratadas, de fato, como função de Estado. Como tal, devem ter carreira decente, compatível com sua função e política habitacional específica.
+Nesta luta eu me incluo. Seria um movimento cívico, com o apoio da sociedade, por dentro das instituições políticas, como o parlamento e o governo.  Esta luta é legítima e exige ação de grupos de pressão junto à mídia, ao congresso e ao governo.
+Porém, a função das forças policiais e militares é constitucional. São os braços e as pernas da eficácia do Democracia, da proteção das fronteiras.
+Nossas forças armadas devem ser profissionais, defensoras do Estado de Direito Democrático e regiamente controladas por hierarquias. Não pensemos que a lógica sindical e de participação política é  igual  entre assalariados do mercado e as forças armadas. Não a ação politizada nos quartéis é sinônimo de patologia grave na democracia e no sistema político. Negócio de chefe hierárquico que deve fazer política para ser obedecido pelos praças significa o fim das forças capacitadas para a  guerra. Cuidado com esta visão. Pode levar à bancarrota da democracia: ninguém controla rebelião armada.
+            </p>
+        </div>
+    </div>
+
+                </div>
+                <div class="share_post">
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=Democracia+e+a+Politização+dos+Quartéis.&lang=&url=http%3A%2F%2Fmigre.me%2FiM1N4'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=Democracia+e+a+Politiza%C3%A7%C3%A3o+dos+Quart%C3%A9is.&amp;p[summary]=Apoiar+politiza%C3%A7%C3%A3o+de+quart%C3%A9is+%C3%A9+sinalizar+para+o+fim+da+democracia.&amp;p[url]=http%3A%2F%2Fmigre.me%2FiM1N4&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                <div class="clear"></div>
+            </div>
+
+        </div>
+    </div>
+    <div class="right">
+    <div class="count_redes">
+        <div class="twitter">
+            <div>
+                <a  href="https://twitter.com/share" class="twitter-share-button" data-url="http://www.bilhetim.com.br" data-via="felipecslima">Tweet</a>
+                <script>!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0];if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src="//platform.twitter.com/widgets.js";fjs.parentNode.insertBefore(js,fjs);}}(document,"script","twitter-wjs");</script>
+
+            </div>
+            <img src="/imagem/site/lateral_direita_twitter_topo.jpg"><br/>
+        </div>
+        <div class="facebook">
+            <div>
+                <div style="border: medium none;height: 25px;margin-left: -2px;margin-top: 38px;overflow: hidden;width: 83px;" class="fb-like" data-href="http://www.bilhetim.com.br/" data-send="false" data-layout="button_count" data-width="83" data-show-faces="false"></div>
+            </div>
+            <img src="/imagem/site/lateral_direita_facebook_topo.jpg">
+        </div>
+    </div>
+<!--    <img src="/imagem/site/label_video.gif" alt="" /><br/><br/>
+    <iframe width="314" height="236" src="http://www.youtube.com/embed/dYwLBaqWdhs" frameborder="0" allowfullscreen></iframe>-->
+    <div class="bilhetim">
+        <h2></h2>
+        <img src="/imagem/site/caricatura.gif"/>
+        <p>
+            Este Blog é um espaço de informação sintética sobre fatos políticos Nacional e estadual e sobre a vida da comunidade da UFPA. 
+            Quem quiser acompanhar ensaios, artigos, debates políticos e acadêmicos deve
+            acessar <a href="/institucional/artigos/">aqui</a>.   
+        </p>
+        <br/>
+
+        <div class="clear"></div>
+    </div>
+    <div class="tema">
+    <h2></h2>
+                <a href="/institucional/temas/manter/true/ID_TAG/8" class="a4">Política</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/803" class="a0">eleições</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/2" class="a0"> Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/31" class="a0">Belém</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/792" class="a0">Pesquisa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/789" class="a1">Pesquisas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/801" class="a1">Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/799" class="a1">Ananindeua</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/781" class="a1">Brasil</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/785" class="a0">Política Internacional</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/798" class="a1">PT</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/807" class="a0">Greve</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/879" class="a1">Resultado</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/788" class="a1">UFPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/784" class="a0">Blog</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/786" class="a1">Europa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/603" class="a1">Universidades</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/796" class="a1">Candidatos</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/810" class="a1">Mensalão</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/828" class="a1">Recife</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/780" class="a0">Politica Brasil</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/797" class="a1">Partidos</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/787" class="a1">EUA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/889" class="a1">Debate</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/184" class="a0">Pará</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/666" class="a1">Alianças</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/802" class="a0">Código Florestal</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/821" class="a1">Protesto feminino</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/888" class="a0">Radicais</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/857" class="a1">Edmilson</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/106" class="a1">Férias</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/834" class="a0">Aliança Política</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/884" class="a0">Universidade</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/804" class="a1">Educação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/859" class="a1">Evento</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/875" class="a1">Inelegíveis</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/812" class="a1">Jordy</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/897" class="a1">UEPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/833" class="a1">Lula</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/849" class="a0">Investigação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/819" class="a1">Reitor</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/836" class="a1">São Paulo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/852" class="a0">Projeto</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/886" class="a1">Governo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/855" class="a0">Encontro Internacional</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/825" class="a1">PSOL</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/893" class="a1">Horário Eleitoral</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/829" class="a1">Porto Alegre</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/845" class="a1">Opinião Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/814" class="a1">Emprego</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/832" class="a1">Rio de Janeiro</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/848" class="a1">Comemoração</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/864" class="a1">ONGs</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/881" class="a1">Ministro da saúde</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/817" class="a1">Real</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/835" class="a1">Ceará</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/851" class="a1">Ana Júlia Carepa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/867" class="a1">Disputa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/885" class="a1">Maneschy</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/838" class="a1">Fortaleza</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/854" class="a1">Medicina</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/870" class="a1">Fragmentação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/805" class="a1">Vestibular</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/824" class="a1">Paraná</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/841" class="a1">Helder</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/873" class="a1">Haddad</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/892" class="a1">Telefonia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/844" class="a1">Ficha Limpa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/860" class="a1">ONU</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/876" class="a1">Rio + 20</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/895" class="a1">São Domingos do Capim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/795" class="a1">Capanema</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/813" class="a1">Crítica</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/831" class="a1">Chico</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/847" class="a1">Bispo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/863" class="a1">Econimia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/898" class="a1">Marituba</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/816" class="a1">Economia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/850" class="a1">Perillo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/866" class="a1">Castanhal</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/820" class="a1">Rio Grande do Sul</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/837" class="a1">Acusação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/853" class="a1">Marabá</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/869" class="a1">Dudu</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/887" class="a1">Corrupção</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/823" class="a1">Familismo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/840" class="a1">ALEPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/856" class="a1">Escola Bosque</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/872" class="a1">Hackers</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/890" class="a1">Poliítica</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/791" class="a1">PSDB</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/809" class="a1">Egito</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/827" class="a1">PSTU</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/843" class="a1">Candidatura</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/894" class="a1">Pequisa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/94" class="a1">entrevista</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/794" class="a1">Salinas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/830" class="a1">Ficha Suja</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/846" class="a1">Igreja</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/862" class="a1">Suestentabilidade</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/878" class="a1">OAB</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/593" class="a1">Informática</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/815" class="a1">Homens</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/865" class="a1">Ambiente</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/882" class="a1">Religião</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/762" class="a1">Campanhas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/800" class="a1">Copa 2014</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/868" class="a1">Portal da Amazônia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/822" class="a1">Serra</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/839" class="a1">Brasília</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/871" class="a1">Sites</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/790" class="a1">Marketing Político</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/842" class="a1">Renúncia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/858" class="a1">Crise</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/874" class="a1">Maluf</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/793" class="a1">PMDB</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/811" class="a1">CPI</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/861" class="a1">Denúncia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/877" class="a1">Aquecimento Global</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/896" class="a1">GOIANÉSIA</a>
+    </div>    <script>
+    $(function(){
+        $("#PERIODO").change(function(){
+            $("#FRM_ARQUIVO").submit();
+        });
+    });
+</script>
+<div class="arquivo">
+    <h2></h2>
+    <form action="/institucional/periodo/manter/true" method="post" id="FRM_ARQUIVO" name="FRM_ARQUIVO">
+        <select name="PERIODO" id="PERIODO"> 
+            <option>Selecione o periodo</option>
+                            <optgroup label="2016">
+                                            <option value="10#2016">outubro</option>
+                                            <option value="9#2016">setembro</option>
+                                            <option value="5#2016">maio</option>
+                                            <option value="4#2016">abril</option>
+                                            <option value="3#2016">março</option>
+                                            <option value="2#2016">fevereiro</option>
+                                    </optgroup>
+                            <optgroup label="2015">
+                                            <option value="12#2015">dezembro</option>
+                                            <option value="11#2015">novembro</option>
+                                            <option value="10#2015">outubro</option>
+                                            <option value="9#2015">setembro</option>
+                                            <option value="8#2015">agosto</option>
+                                            <option value="7#2015">julho</option>
+                                            <option value="5#2015">maio</option>
+                                            <option value="4#2015">abril</option>
+                                            <option value="3#2015">março</option>
+                                            <option value="2#2015">fevereiro</option>
+                                            <option value="1#2015">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2014">
+                                            <option value="12#2014">dezembro</option>
+                                            <option value="10#2014">outubro</option>
+                                            <option value="9#2014">setembro</option>
+                                            <option value="8#2014">agosto</option>
+                                            <option value="6#2014">junho</option>
+                                            <option value="5#2014">maio</option>
+                                            <option value="4#2014">abril</option>
+                                            <option value="3#2014">março</option>
+                                            <option value="2#2014">fevereiro</option>
+                                            <option value="1#2014">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2013">
+                                            <option value="12#2013">dezembro</option>
+                                            <option value="11#2013">novembro</option>
+                                            <option value="10#2013">outubro</option>
+                                            <option value="9#2013">setembro</option>
+                                            <option value="8#2013">agosto</option>
+                                            <option value="7#2013">julho</option>
+                                            <option value="6#2013">junho</option>
+                                            <option value="5#2013">maio</option>
+                                            <option value="4#2013">abril</option>
+                                            <option value="3#2013">março</option>
+                                            <option value="2#2013">fevereiro</option>
+                                            <option value="1#2013">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2012">
+                                            <option value="12#2012">dezembro</option>
+                                            <option value="11#2012">novembro</option>
+                                            <option value="10#2012">outubro</option>
+                                            <option value="9#2012">setembro</option>
+                                            <option value="8#2012">agosto</option>
+                                            <option value="7#2012">julho</option>
+                                            <option value="6#2012">junho</option>
+                                            <option value="5#2012">maio</option>
+                                            <option value="4#2012">abril</option>
+                                            <option value="3#2012">março</option>
+                                            <option value="2#2012">fevereiro</option>
+                                            <option value="1#2012">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2011">
+                                            <option value="12#2011">dezembro</option>
+                                            <option value="11#2011">novembro</option>
+                                            <option value="10#2011">outubro</option>
+                                    </optgroup>
+                    </select>
+    </form>
+</div>
+                <div class="mais_lido">
+    <h2></h2>
+            <div>
+            <span class="n_1"></span>
+            <a href="/institucional/leitura/ID/2636">BELÉM 2016:  EDMILSON LIDERA </a>
+        </div>
+                    <div>
+            <span class="n_2"></span>
+            <a href="/institucional/leitura/ID/852">PM-RJ em estado de greve:  políticos em campanha podem contaminar movimento.</a>
+        </div>
+                    <div>
+            <span class="n_3"></span>
+            <a href="/institucional/leitura/ID/2113">Jefferson Lima no canal 14: alma de cidadão</a>
+        </div>
+                    <div>
+            <span class="n_4"></span>
+            <a href="/institucional/leitura/ID/2021">Belém: Nova pesquisa de intenção de votos do 2º turno</a>
+        </div>
+                    <div>
+            <span class="n_5"></span>
+            <a href="/institucional/leitura/ID/1890">Ananindeua 2012: veja corrida eleitoral</a>
+        </div>
+            
+</div>    
+        
+    
+    <div class="visitantes">
+        <!--        <h2></h2>
+                Start of StatCounter Code for Default Guide 
+                <script type="text/javascript">
+                    var sc_project=7962314; 
+                    var sc_invisible=0; 
+                    var sc_security="9e953207"; 
+                </script>
+                <script type="text/javascript"
+                src="http://www.statcounter.com/counter/counter.js"></script>
+                <noscript><div class="statcounter"><a title="tumblr stats"
+                                                      href="http://statcounter.com/tumblr/" target="_blank"><img
+                            class="statcounter"
+                            src="http://c.statcounter.com/7962314/0/9e953207/0/"
+                            alt="tumblr stats"></a></div></noscript>
+                 End of StatCounter Code for Default Guide 
+                <a
+                    href="http://statcounter.com/p7962314/?guest=1">Statitica</a>-->
+
+    </div>
+</div>
+
+    <div class="paginacao">
+    </div>
+
+                </div>
+                <div class="clear"></div>
+            </div>
+            <div id="RODAPE">
+<!--    <img src="/imagem/site/rodape.jpg"/>-->
+    <div>
+        <p>
+        Este Blog é um espaço de informação sintética sobre fatos políticos Nacional e estadual e sobre a vida da comunidade da UFPA. 
+        Quem quiser acompanhar ensaios, artigos, debates políticos e acadêmicos deve
+        acessar <a href="/institucional/artigos/">aqui</a>.
+        </p>
+    </div>
+    <div>
+        <ul>
+            <li><a href="/index/">Home</a></li>
+            <li><a href="/institucional/biografia/">Biografia</a></li>
+            <li><a href="/institucional/artigos">Artigos</a></li>
+            <li><a href="/institucional/fale">Fale com o Edir</a></li>
+            <li><a href="/institucional/anuncie">Anuncie Aqui</a></li>
+        </ul>
+    </div>
+    <a target="blank" href="http://libradesign.com.br">&nbsp;</a>
+</div>        </div>
+    </body>
+</html>

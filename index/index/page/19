@@ -1,0 +1,1286 @@
+<!DOCTYPE html PUBLIC "-//W3C//DTD XHTML 1.0 Strict//EN" "http://www.w3.org/TR/xhtml1/DTD/xhtml1-strict.dtd"><html xmlns:fb="http://ogp.me/ns/fb#">
+    <head>
+        <meta property="og:title" content="Bilhetim - Blog do Edir Veiga"/>
+<meta property="og:type" content="blog"/>
+<meta property="og:url" content="http://www.bilhetim.com.br/index/index/page/19"/>
+<meta property="og:image" content="http://www.bilhetim.com.br/imagem/site/imagem/site/miniatura.gif"/>
+<meta property="og:site_name" content=""/>
+<meta property="fb:admins" content="felipecslima"/>
+<meta property="og:description" content="Este Blog é um espaço de informação sintética sobre fatos políticos Nacional e estadual e sobre a vida da comunidade da UFPA. Quem quiser acompanhar
+        ensaios, artigos, debates políticos e acadêmicos deve acessar o site:http://www.bilhetim.com.br"/>
+<title>Bilhetim - Blog do Edir Veiga</title>
+
+        <meta name="language" content="pt-br" />
+        <meta http-equiv="imagetoolbar" content="no"/>
+        <meta http-equiv="Pragma" content="no-cache"/>
+        <link rel="shortcut icon" href="/imagem/icone/favicon.gif" type="image/gif" />
+        <link rel="alternate" type="application/rss+xml" title="Site &raquo; Feed" href="/feed/" />
+        <link href="/library/shadowbox-3.0.3/shadowbox.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="/css/site.css" media="screen" rel="stylesheet" type="text/css" />
+<link href="/library/validationEngine2.1/css/validationEngine.jquery.css" media="screen" rel="stylesheet" type="text/css" /><script type="text/javascript" src="/library/jquery-1.5.2.min.js"></script>
+<script type="text/javascript" src="/library/jquery.cycle.min.js"></script>
+<script type="text/javascript" src="/js/bootstrap_site.js"></script>
+<script type="text/javascript" src="/library/validationEngine2.1/jquery.validationEngine.js"></script>
+<script type="text/javascript" src="/library/validationEngine2.1/languages/jquery.validationEngine-pt.js"></script>
+<script type="text/javascript" src="/library/meio.mask.js"></script>
+<script type="text/javascript" src="/library/shadowbox-3.0.3/shadowbox.js"></script>        <script>
+            $(function(){
+                $(function(){
+                    $("#BUSCA form a").click(function(){
+                        $("#BUSCA form").submit();
+                    });
+                });
+               
+                if ("indexindex"=="indexindex") {
+                    $('.slide_home').cycle({
+                        fx:     'fade',
+                        timeout: 9000,
+                        pager:  '#NAV',
+                        pagerAnchorBuilder: function(idx, slide) { 
+                            return '#NAV li:eq(' + idx + ') a'; 
+                        } 
+                    });
+                }
+
+               
+            });
+            (function(d, s, id) {
+                var js, fjs = d.getElementsByTagName(s)[0];
+                if (d.getElementById(id)) return;
+                js = d.createElement(s); js.id = id;
+                js.src = "//connect.facebook.net/pt_BR/all.js#xfbml=1";
+                fjs.parentNode.insertBefore(js, fjs);
+            }
+            (document, 'script', 'facebook-jssdk'));
+        </script>
+    </head>
+    <body>
+        <div id="fb-root"></div>
+        <div id="CORPO">
+            <div id="TOPO">
+                <a href="/"><img src="/imagem/site/topo_marca.gif"></a>
+            </div>
+            <div id="MENU">
+    <ul>
+        <li class="home ativo">
+            <a href="/index/">&nbsp;</a>
+        </li>
+        <li class="biografia ">
+            <a href="/institucional/biografia/">&nbsp;</a>
+        </li>
+        <li class="artigo ">
+            <a href="/institucional/artigos/">&nbsp;</a>
+        </li>
+        <li class="fale ">
+            <a href="/institucional/fale/">&nbsp;</a>
+        </li>
+<!--        <li class="anuncie ">
+            <a href="/institucional/anuncie/">&nbsp;</a>
+        </li>-->
+    </ul>
+    <div class="clear"></div>
+</div>
+<div id="BUSCA">
+    <form action="/institucional/busca/manter/true" method="POST" id="FRM" name="FRM">
+        <input type="text" name="BUSCA" id="BUSCA" class="validate[required]" autocomplete="off" placeholder="Faça sua pesquisa aqui"/>
+        <a href="javascript:void(0)"></a>
+    </form>
+</div>            <div id="CONTEUDO">
+                <div id="CONTEUDO_CENTRAL">
+                                                                                            <script type="text/javascript">
+    $(function() {
+        
+    });
+</script>
+
+<div class="slide_home">
+ 
+            <div class="destaque_home">
+            <div class="left">
+                <div class="img" style="width:613px;height:293px;overflow: hidden;"><img src="/upload/arq_arquivo/774.jpg" width="613" height="406.74352941176" style="margin-left:0px;margin-top:-56.871764705882px"/></div>            </div>
+            <div class="right">
+                <h1>
+                    BELÉM 2016: EDMILSON 50.24%   ZENALDO  49.76%                </h1>
+                <p>
+                    10% DE INDECISOS DECIDIRÃO ELEIÇÕES NO DIA 30/10.                </p>
+                <div class="continue">
+                                                            <div>0</div>
+                    <p><strong>Por Edir Veiga</strong> 22 de outubro, 2016 - 18h19</p>
+                    <a href="/institucional/leitura/ID/2642">Continue lendo</a>
+                </div>
+            </div>
+        </div>
+            <div class="destaque_home">
+            <div class="left">
+                <div class="img" style="width:613px;height:293px;overflow: hidden;"><img src="/upload/arq_arquivo/773.jpg" width="613" height="462.8355704698" style="margin-left:0px;margin-top:-84.917785234899px"/></div>            </div>
+            <div class="right">
+                <h1>
+                    BELÉM 2016: EDMILSON  LIDERA                </h1>
+                <p>
+                    11% DE INDECISOS PODEM TRAZER SURPRESAS.                </p>
+                <div class="continue">
+                                                            <div>0</div>
+                    <p><strong>Por Edir Veiga</strong> 01 de outubro, 2016 - 18h38</p>
+                    <a href="/institucional/leitura/ID/2640">Continue lendo</a>
+                </div>
+            </div>
+        </div>
+            <div class="destaque_home">
+            <div class="left">
+                <div class="img" style="width:613px;height:293px;overflow: hidden;"><img src="/upload/arq_arquivo/760.png" width="613" height="394.2531120332" style="margin-left:0px;margin-top:-50.626556016598px"/></div>            </div>
+            <div class="right">
+                <h1>
+                    MARITUBA 2016:  MÁRIO FILHO DISPARA                </h1>
+                <p>
+                    TENDÊNCIA OBJETIVA DE VITÓRIA CONSAGRADORA DO ATUAL PREFEITO                </p>
+                <div class="continue">
+                                                            <div>0</div>
+                    <p><strong>Por Edir Veiga</strong> 29 de setembro, 2016 - 00h00</p>
+                    <a href="/institucional/leitura/ID/2638">Continue lendo</a>
+                </div>
+            </div>
+        </div>
+    </div>
+<ul id="NAV">
+            <li><a> &nbsp;</a></li>
+            <li><a> &nbsp;</a></li>
+            <li><a> &nbsp;</a></li>
+    </ul>
+<div class="clear"></div>                                                                <div class="meio">
+    <div class="left">
+        <div class="post">
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2262"> Brasil: Mobilizações Cidadãs II. Análise global provisória</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>21 de junho, 2013 - 16h28</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <p>
+	Ap&oacute;s duas semanas de intensas mobiliza&ccedil;&otilde;es de massas pelo Brasil, j&aacute; podemos alinhavar alguns pontos de vistas que servem como ensaio sobre as causas, desenvolvimentos e limites deste movimento.</p>
+<p>
+	G&ecirc;nese: Este movimento tem in&iacute;cio a partir da convoca&ccedil;&atilde;o do movimento &ldquo;passe livre&rdquo;, de S&atilde;o Paulo, contra o aumento da tarifa de &ocirc;nibus. No curso destas convoca&ccedil;&otilde;es, fundamentalmente pelas redes sociais virtuais, atenderam a este chamado uma massa populacional, ainda n&atilde;o vista, no Brasil, desde o impeachment do presidente Collor em 1992.</p>
+<p>
+	Este movimento trouxe &agrave;s ruas milh&otilde;es de pessoas que sintetizaram diversos segmentos sociais que expressaram em alto e bom som todo o seu descontentamento.&nbsp; Jovens entre 16 e 24 anos, assalariados indignados com o aumento da tarifa de &ocirc;nibus e os p&eacute;ssimos servi&ccedil;os prestados. Segmentos da classe m&eacute;dia que vem sendo atingido por uma infla&ccedil;&atilde;o diferenciada. Estudantes que clamam por melhoria na qualidade do ensino p&uacute;blico.&nbsp;</p>
+<p>
+	A partir destes segmentos muitas bandeiras foram expressas:&nbsp; lembravam do padr&atilde;o FIFA &nbsp;para os est&aacute;dios da copa do mundo e pediam o padr&atilde;o FIFA nos servi&ccedil;os b&aacute;sicos de sa&uacute;de, educa&ccedil;&atilde;o, seguran&ccedil;a e transportes.&nbsp; Exigiam um&nbsp; vigoroso combate &agrave; corrup&ccedil;&atilde;o e rejeitavam rela&ccedil;&atilde;o com partidos, pol&iacute;ticos. Exigiam um vigoroso combate &agrave; corrup&ccedil;&atilde;o.</p>
+<p>
+	Podemos sintetizar assim as bandeiras levantadas de forma dispersa: 1-&eacute; um movimento para o funcionamento efetivo dos direitos sociais b&aacute;sicos, expresso nas palavras de ordem por sa&uacute;de e educa&ccedil;&atilde;o de qualidade.2- &Eacute; um movimento pelo direito de representa&ccedil;&atilde;o pol&iacute;tica. Muitos cartazes afirmavam que estes pol&iacute;ticos n&atilde;o os representam.3- &Eacute; um movimento pela transpar&ecirc;ncia nas a&ccedil;&otilde;es do poder p&uacute;blico. Os brados contra a corrup&ccedil;&atilde;o foram uma constante.</p>
+<p>
+	Desenvolvimento: ficou n&iacute;tida, at&eacute; o momento, a incapacidade dos convocadores destes atos p&uacute;blicos em aglutinar uma coordena&ccedil;&atilde;o plural, que venha a expressar os diversos segmentos que v&ecirc;m participando das mobiliza&ccedil;&otilde;es, assim como n&atilde;o se conseguiu, at&eacute; agora, sintetizar uma plataforma nacional, estadual e municipal, capaz de produzir uma agenda&nbsp; de reformas estruturantes, para ser apresentado &agrave;s diversas esferas de governo e do parlamento, com exig&ecirc;ncia de respostas urgentes por parte da classe pol&iacute;tica brasileira.</p>
+<p>
+	No curso deste movimento, assistimos a a&ccedil;&atilde;o de grupos isolados produzindo quebra-quebra de forma organizada. Parece-me que a&iacute; temos tr&ecirc;s tipos de agentes predadores: extremistas &agrave; esquerda, sonhando em transformar a revolta em insurg&ecirc;ncia revolucion&aacute;ria, ao modelo&nbsp; foquista.&nbsp; Extremistas&nbsp; &agrave; direita, &nbsp;sonhando em desmoralizar o governos democr&aacute;ticos, na perspectiva de uma interven&ccedil;&atilde;o militar, sob coordena&ccedil;&atilde;o direitista. &nbsp;Gangs e quadrilhas organizadas para produzir saques, arrast&otilde;es e assaltos no decorrer das passeatas. Com a palavra os servi&ccedil;os de intelig&ecirc;ncia do Estado.</p>
+<p>
+	Perspectiva do movimento. Este movimento inaugurou a era das mobiliza&ccedil;&otilde;es cibern&eacute;ticas.&nbsp; O povo carente de participa&ccedil;&atilde;o pol&iacute;tica, atendeu ao chamado de mobiliza&ccedil;&atilde;o e, a partir de seus problemas mais sentidos veio &agrave;s ruas. Este fen&ocirc;meno deve ser compreendido pelos atores pol&iacute;ticos do Estado Democr&aacute;tico de Direito como uma novidade nas a&ccedil;&otilde;es pol&iacute;ticas. Em &nbsp;poucas horas pode-se disseminar uma convoca&ccedil;&atilde;o p&uacute;blica, com grande possibilidade de produ&ccedil;&atilde;o de movimentos de massas.</p>
+<p>
+	Parece-me claro de que esta aquiesc&ecirc;ncia popular, seja participando, seja hipotecando apoio passivo a estas mobiliza&ccedil;&otilde;es, indica claramente que o Estado &nbsp;n&atilde;o vem funcionando na dimens&atilde;o municipal. Os recursos de sa&uacute;de e educa&ccedil;&atilde;o chegam ao munic&iacute;pio, mas n&atilde;o acontecem, com qualidade, na &ldquo;ponta&rdquo; e, em grande parte pelo desvio da corrup&ccedil;&atilde;o comandada pela classe pol&iacute;tica local, em conluio com agentes da burocracia e do congresso nacional e minist&eacute;rios. &nbsp;Mas, tamb&eacute;m, em grande parte, pela incompet&ecirc;ncia gerencial das elites pol&iacute;ticas locais.</p>
+<p>
+	Indiretamente, &nbsp;este movimento exige uma reforma pol&iacute;tica capaz de estabelecer conex&atilde;o entre cidad&atilde;o e deputado, entre representante e representado. Este movimento tamb&eacute;m quer leis dur&iacute;ssimas &nbsp;contra o crime de colarinho branco, fazendo com que a rela&ccedil;&atilde;o custo/benef&iacute;cio desencoraje as a&ccedil;&otilde;es patrimonialistas.</p>
+<p>
+	Creio que o governo central deva convocar todos os governadores e l&iacute;deres dos partidos e do congresso para pactuar, com urg&ecirc;ncia, uma agenda de reformas estruturais, capazes de atender os clamores&nbsp; populares manifestos nestas mobiliza&ccedil;&otilde;es. A&nbsp; convoca&ccedil;&atilde;o de uma constituinte exclusiva &eacute; urgente para fazer frente&nbsp; &agrave; reforma pol&iacute;tica e &nbsp;&agrave; reforma tribut&aacute;ria.</p>
+<p>
+	Deve ocorrer uma a&ccedil;&atilde;o coordenada entre as principais institui&ccedil;&otilde;es&nbsp; do Estado ( parlamentos e governos) e da sociedade civil ( Centrais Sindicais, OAB, CNBB, CONTAG, UNE,&nbsp; etc) com objetivo de pactuar uma plataforma m&iacute;nima de a&ccedil;&otilde;es que visem a melhoria imediata dos servi&ccedil;os p&uacute;blicos de sa&uacute;de, educa&ccedil;&atilde;o e seguran&ccedil;a.</p>
+<p>
+	Ou os governos e as lideran&ccedil;as parlamentares e da sociedade civil tomam estas medidas, ou tudo cair&aacute; no esquecimento imediato e daqui a pouco, quando surgir novo levante, n&atilde;o sei se os extremistas n&atilde;o ter&atilde;o sucesso na condu&ccedil;&atilde;o deste povo &agrave; a&ccedil;&otilde;es espetaculosas, capazes de fazer o&nbsp; Brasil voltar aos tempos de inaugura&ccedil;&atilde;o da Rep&uacute;blica, quando vivemos &nbsp;quase dez anos sob o signo dos estados de emerg&ecirc;ncia e de s&iacute;tio.</p>
+<p>
+	Tenho dito.</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+                            </p>
+                        </div>
+
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(0) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2262">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2262"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2262" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2262" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2262"/>
+        <input type="hidden" name="ID_PAGINA" value="2262"/>
+      
+    </form>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>21</div>
+            <div>jun</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=Brasil:+Mobilizações+Cidadãs+II.+Análise+global+provisória&lang=&url=http%3A%2F%2Fmigre.me%2FffgyS'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=Brasil%3A+Mobiliza%C3%A7%C3%B5es+Cidad%C3%A3s+II.+An%C3%A1lise+global+provis%C3%B3ria&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2FffgyS&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2261"> 20-06-2013:  mobilização e depredação insana</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>21 de junho, 2013 - 05h31</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <p>
+	Ontem, novamente a sociedade &nbsp;brasileira saiu &agrave;s ruas. Foram 700 mil no Rio, 100 mil em Recife. 20 mil em Bel&eacute;m. Todas as capitais e mais 60&nbsp; cidades protestaram, em escalas de milhares, que somados chegaram a mais de dois milh&otilde;es de pessoas.</p>
+<p>
+	Est&aacute; claro que este movimento quer muito mais que a redu&ccedil;&atilde;o da tarifa de &ocirc;nibus e a melhoria da mobilidade urbana.&nbsp; O limiar de toler&acirc;ncia pol&iacute;tica chegou ao fim, em outras palavras: o caldo derramou.</p>
+<p>
+	Os jovens que descobriram a p&oacute;lvora, ou&nbsp; seja, chamaram a mobiliza&ccedil;&atilde;o, n&atilde;o v&ecirc;m mostrando capacidade de construir uma coordena&ccedil;&atilde;o representativa de todos os segmentos que v&ecirc;m atendendo ao chamado por mobiliza&ccedil;&atilde;o: n&atilde;o existe uma plataforma nacional, estadual ou municipal, capaz de servir de base para as negocia&ccedil;&otilde;es com os governos.</p>
+<p>
+	Ontem, aqui em Bel&eacute;m, o prefeito de Bel&eacute;m se prop&ocirc;s a dialogar com&nbsp; o comando da grande passeata, mas as diverg&ecirc;ncias em torno de quem deveria conversar com o prefeito, evidenciou a aus&ecirc;ncia de um comando unificado. Os&nbsp; convocadores dos atos, notoriamente, &nbsp;gente de partidos, &nbsp;disfar&ccedil;ados de apartid&aacute;rios, v&ecirc;m hostilizando militantes das mais diversas organiza&ccedil;&otilde;es sociais e pol&iacute;ticas, tentando se apropriar do movimento de massas, como se isso fosse poss&iacute;vel. &nbsp;O DNA daqueles que convocaram estes atos, aqui em Bel&eacute;m e no sudeste, n&atilde;o h&aacute; d&uacute;vida: s&atilde;o trotskistas, em suas mais diversas facetas: gente s&eacute;ria, inocentes pol&iacute;ticos, guerrilheiros, anarquistas, revolucion&aacute;rios e porra locas.</p>
+<p>
+	Os quebra-quebras, o lan&ccedil;amento de bombas incendi&aacute;rias n&atilde;o ajudam em nada a amplia&ccedil;&atilde;o e consolida&ccedil;&atilde;o deste movimento cidad&atilde;o. Pelo contr&aacute;rio: afastam os manifestantes, desmobilizam e constroem uma imagem supernegativa do movimento perante a opini&atilde;o p&uacute;blica nacional e internacional. O que vem mantendo o apoio&nbsp; ao movimento &eacute; o fato de que 99% dos manifestantes&nbsp; virem renegando e isolando, no interior das mobiliza&ccedil;&otilde;es os grupos&nbsp; de guerrilha urbana.</p>
+<p>
+	Eu j&aacute; militei na extrema esquerda por quase dez anos de minha vida, &aacute; &eacute;poca da Ditadura e sa&iacute; muitas vezes, nas greves gerais, para quebrar &ocirc;nibus. Eu e meus camaradas acredit&aacute;vamos que realizando a guerrilha urbana, poder&iacute;amos transformar as greves e passeatas em insurrei&ccedil;&otilde;es armadas. Era, anarco-sindicalista de como implantar uma revolu&ccedil;&atilde;o de massas.</p>
+<p>
+	Em 1988, um ano antes da queda do muro de Berlim, abandonei esta perspectiva idealista, ilus&oacute;ria, de como transformar uma sociedade de milh&otilde;es. Ant&ocirc;nio Gramsci, nos Cadernos dos C&aacute;rceres, j&aacute; nos ensinava, entre 1926 e 1936, que cometera o mesmo erro na It&aacute;lia, ao tentar transplantar a revolu&ccedil;&atilde;o bolchevista da R&uacute;ssia para Turim.</p>
+<p>
+	Pois bem, estes grupos que ora, de forma vanguardista, entram nas manifesta&ccedil;&otilde;es, promovem o quebra-quebra, incendeiam ve&iacute;culos, acreditam piamente de que podem transformar mobiliza&ccedil;&otilde;es de massas em insurrei&ccedil;&otilde;es revolucion&aacute;rias. Creio que eles acham neste momento que entramos em uma crise de regime no Brasil em dire&ccedil;&atilde;o &agrave; uma crise pr&eacute;-revolucion&aacute;ria. Esta turma age, achando que est&aacute; prestando um grande servi&ccedil;o &agrave; revolu&ccedil;&atilde;o socialista: eles acham que a viol&ecirc;ncia &eacute; a parteira da hist&oacute;ria. &Eacute; a velha esquerda, que com base na estatiza&ccedil;&atilde;o da sociedade, da pol&iacute;tica e de todos os servi&ccedil;os p&uacute;blicos, poderiam mudar uma sociedade capitalista. Este modelo de sociedade e de Estado, conduziu &agrave; Uni&atilde;o Sovi&eacute;tica a protagonizar a extin&ccedil;&atilde;o da experi&ecirc;ncia socialista do Leste Europeu, entre 1945 e 1990.</p>
+<p>
+	Volto a insistir: &eacute; preciso que a sociedade civil e a sociedade pol&iacute;tica instalem um f&oacute;rum capaz de produzir uma plataforma emergencial, de alcance nacional, capaz de aproveitar este momento pol&iacute;tico para negociar, com o governo federal,&nbsp; uma agenda de &nbsp;reformas estruturantes no Brasil, a exemplo do que expressei em postagem recente.</p>
+<p>
+	&nbsp;</p>
+<p>
+	Tenho dito.</p>
+<p>
+	&nbsp;</p>
+                            </p>
+                        </div>
+
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(0) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2261">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2261"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2261" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2261" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2261"/>
+        <input type="hidden" name="ID_PAGINA" value="2261"/>
+      
+    </form>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>21</div>
+            <div>jun</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=20-06-2013:++mobilização+e+depredação+insana&lang=&url=http%3A%2F%2Fmigre.me%2FffgMi'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=20-06-2013%3A++mobiliza%C3%A7%C3%A3o+e+depreda%C3%A7%C3%A3o+insana&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2FffgMi&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2260"> Os protestos e uma agenda positiva</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>19 de junho, 2013 - 19h23</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <p>
+	Hoje, (19)&nbsp; os governos de S&atilde;o Paulo e Rio de Janeiro anunciaram a redu&ccedil;&atilde;o das tarifas de transportes coletivos. Quando o rep&oacute;rter perguntou para uma estudante que representava o movimento &ldquo;Passe Livre&rdquo; quais seriam &nbsp;os rumos do movimento, a estudante respondeu: &ldquo;Agora a luta &eacute; pelo passe livre&rdquo;.</p>
+<p>
+	A resposta da l&iacute;der estudantil do movimento pelo passe livre&nbsp; revela o limite das lideran&ccedil;as que convocaram e originaram, a partir de S&atilde;o Paulo, &nbsp;o movimento que vem assolando todo o pa&iacute;s nos &uacute;ltimos dias.</p>
+<p>
+	Estas jovens lideran&ccedil;as n&atilde;o foram capazes &nbsp;de interpretar o sentido da participa&ccedil;&atilde;o de grande massa popular que vem&nbsp; protagonizando o movimento de ruas mais importante dos &uacute;ltimos 21 anos.&nbsp; A &nbsp;resposta da jovem estudante &nbsp;pareceu-me p&iacute;fia, quase ing&ecirc;nua. E, o que &eacute; mais deprimente, este movimento &ldquo;passe livre&rdquo; &nbsp;&eacute; uma bandeira de luta inspirada em micro partidos de esquerda como o PSTU, PSOL e Causa Oper&aacute;ria. Nada contra estas organiza&ccedil;&otilde;es, o que &eacute; mais deprimente &eacute; que estes estudantes&nbsp; podem entender que est&atilde;o vivendo aquilo que o trotskismo chama de &ldquo;revolu&ccedil;&atilde;o permanente, ou seja, para cada reivindica&ccedil;&atilde;o atendida, estende-se a mobiliza&ccedil;&atilde;o para outra reivindica&ccedil;&atilde;o , e assim por diante, at&eacute; demonstrar o limite dos governos capitalistas frente &agrave;s demandas do povo. No fundo, &eacute; &nbsp;a busca pela transforma&ccedil;&atilde;o de &nbsp;movimentos de massas em a&ccedil;&otilde;es revolucion&aacute;rias.</p>
+<p>
+	Parece claro que existe uma mir&iacute;ade de interesse que anima a participa&ccedil;&atilde;o neste bel&iacute;ssimo movimento social em emerg&ecirc;ncia no Brasil: &eacute; a indigna&ccedil;&atilde;o contra a classe pol&iacute;tica, contra as organiza&ccedil;&otilde;es partid&aacute;rias, contra a corrup&ccedil;&atilde;o, contra a fal&ecirc;ncia do funcionamento do poder p&uacute;blico na esfera municipal e estadual, contra a nascente infla&ccedil;&atilde;o que vem corroendo o poder aquisitivo dos assalariados e de segmentos m&eacute;dios da sociedade. &Eacute;&nbsp; a toler&acirc;ncia zero que vem se manifestando, a partir de chamados atrav&eacute;s das redes sociais virtuais.</p>
+<p>
+	Creio que neste momento chegou a hora dos partidos da democracia se apresentarem, incorporarem a agenda que&nbsp; vem emergindo neste vigoroso movimento social e apresentar uma agenda pol&iacute;tica positiva e estruturante &nbsp;e aprova-la dentro do congresso nacional.</p>
+<p>
+	Esta agenda deve incorporar de forma vigorosa alguns temas que v&ecirc;m sendo&nbsp; apresentados nas manifesta&ccedil;&otilde;es, tais como:&nbsp; 1-Reforma pol&iacute;tica que garanta racionalidade na escolha dos representantes parlamentares, atrav&eacute;s do voto em lista fechada, &nbsp;acabando com o div&oacute;rcio entre representante e representado. Esta tem&aacute;tica&nbsp; que vem sendo denunciada nas manifesta&ccedil;&otilde;es.</p>
+<p>
+	2-Reforma tribut&aacute;ria, onde os estados mais ricos financiem o desenvolvimento dos mais pobres e que seja desconcentrado os tributos da Uni&atilde;o em dire&ccedil;&atilde;o aos munic&iacute;pios.</p>
+<p>
+	3-Destina&ccedil;&atilde;o integral dos recursos do Pr&eacute;-Sal para educa&ccedil;&atilde;o.</p>
+<p>
+	4-Instala&ccedil;&atilde;o do governo eletr&ocirc;nico&nbsp; para o controle dos gastos dos recursos municipais, como mecanismo de combate &agrave; corrup&ccedil;&atilde;o.</p>
+<p>
+	5-Endurecimento do C&oacute;digo Penal para crimes do colarinho branco.</p>
+<p>
+	6-Autonomia dos Minist&eacute;rios P&uacute;blicos e do Poder Judici&aacute;rio em rela&ccedil;&atilde;o aos governos com o fim das listas tr&iacute;plices e s&ecirc;xtuplas para nomea&ccedil;&atilde;o de Procuradores, desembargadores e ministros dos tribunais superiores e de Justi&ccedil;a.</p>
+<p>
+	7-Fim do or&ccedil;amento autorizativo e aprova&ccedil;&atilde;o do or&ccedil;amento impositivo para &nbsp;as emendas parlamentares &nbsp;com a finalidade de acabar com a tutela or&ccedil;ament&aacute;ria do executivo sobre o legislativo.</p>
+<p>
+	8-Aprova&ccedil;&atilde;o do financiamento p&uacute;blico de campanha eleitoral para finalizar com a rela&ccedil;&atilde;o prom&iacute;scua entre empresas, partidos &nbsp;e parlamentares.</p>
+<p>
+	9-Cria&ccedil;&atilde;o de um Fundo Nacional para financiar a meia passagem com verba do tesouro nacional, acabando com a incid&ecirc;ncia desta vantagem sobre as tarifas de passagens, onde o pobre financia a meia-passagem de segmentos mais ricos da sociedade.</p>
+<p>
+	10-Cria&ccedil;&atilde;o de uma institui&ccedil;&atilde;o metropolitana capaz de gerir os servi&ccedil;os de mobilidade urbana, seguran&ccedil;a, res&iacute;duos s&oacute;lidos e abastecimento de &aacute;gua.</p>
+<p>
+	11-Redu&ccedil;&atilde;o dos custos percapta dos membros do congresso nacional.</p>
+<p>
+	12-Cria&ccedil;&atilde;o de uma institui&ccedil;&atilde;o federal, estadual e municipal, aut&ocirc;noma e independente, com capacidade t&eacute;cnica, capaz de controlar a&nbsp; aplica&ccedil;&atilde;o dos recursos p&uacute;blicos a partir do resultado e n&atilde;o, apenas, da burocracia documental.</p>
+<p>
+	13-Prioridade absoluta na constru&ccedil;&atilde;o de escolas de tempo integral nos bairros mais carentes das grandes,&nbsp; m&eacute;dias e pequenas cidades.</p>
+<p>
+	14-Aprovar altera&ccedil;&atilde;o no&nbsp; Estatuto da Crian&ccedil;a e do Adolescente, determinando que todo menor que reincidir em crimes hediondos, venham&nbsp; a ser tratados como adultos.</p>
+<p>
+	&nbsp;</p>
+<p>
+	Notem bem. Esta n&atilde;o deve ser uma agenda de propaganda. Esta agenda deve ser assumida por toda a classe pol&iacute;tica e movimentos sociais e democr&aacute;ticos, para serem aprovados pelo congresso nacional. Seria um pacto nacional&nbsp; que sintetizaria uma resposta objetiva &agrave; sociedade brasileira&nbsp; em nome de Estado&nbsp; Democr&aacute;tico de Direito.</p>
+                            </p>
+                        </div>
+
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(0) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2260">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2260"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2260" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2260" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2260"/>
+        <input type="hidden" name="ID_PAGINA" value="2260"/>
+      
+    </form>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>19</div>
+            <div>jun</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=Os+protestos+e+uma+agenda+positiva&lang=&url=http%3A%2F%2Fmigre.me%2FffgYt'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=Os+protestos+e+uma+agenda+positiva&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2FffgYt&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2259"> Jornadas cidadãs: tentando interpretá-las</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>19 de junho, 2013 - 05h13</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <p>
+	Qual o car&aacute;ter do movimento que vem tomando conta das ruas do Brasil? Os governos&nbsp; come&ccedil;am a acenar com a redu&ccedil;&atilde;o entre 5 e quinze centavos nas tarifas dos transportes urbanos.&nbsp; At&eacute; parece que este povo est&aacute; atr&aacute;s de centavinhos, nestas jornadas juninas.</p>
+<p>
+	Me proponho a fazer um ensaio sobre a g&ecirc;nese deste movimento e do seu curso futuro. Creio que estamos diante de algo absolutamente novo nos movimentos sociais na Am&eacute;rica Latina e dentre os pa&iacute;ses emergentes.</p>
+<p>
+	&Eacute; um movimento &nbsp;que atende chamado, inicialmente, &nbsp;dos movimentos&nbsp; estudantis secundaristas e universit&aacute;rios, mas prov&eacute;m de comunica&ccedil;&atilde;o virtual, ou seja, das redes sociais, s&atilde;os os facesbooks &ldquo;chegando &agrave;s pra&ccedil;as&rdquo;.</p>
+<p>
+	&Eacute; um movimento, como disse o comandante da PM de S&atilde;o Paulo. &ldquo;sem dono&rdquo;, ou seja, &eacute; mais espontane&iacute;stas, do que controlado, a priori, por organiza&ccedil;&otilde;es tradicionais da sociedade civil. &Eacute; um movimento que enxerga como extra-terrenos os grupelhos de esquerda que insistem em tentar conduzir o movimento para o confronto f&iacute;sico e para a depreda&ccedil;&atilde;o do patrim&ocirc;nio p&uacute;blico.</p>
+<p>
+	&Eacute; um movimento que rejeita a intromiss&atilde;o de partidos, pol&iacute;ticos e de governos. &Eacute; um movimento, que nascido no seio da juventude, &nbsp;vem atraindo a popula&ccedil;&atilde;o como um todo, entenda-se: assalariados, segmentos de classes m&eacute;dias, este movimento consegue neutralizar at&eacute; a m&iacute;dia conservadora , outrora, insens&iacute;vel aos movimentos de massas.</p>
+<p>
+	Creio que a psicologia pol&iacute;tica deve tentar entender este fen&ocirc;meno de massas, pois acredito que a sociedade brasileira atingiu o &ldquo;limiar de toler&acirc;ncia pol&iacute;tica&rdquo;. Para onde vai este movimento? N&atilde;o sei, mas certamente tem duas possibilidades imediatas: encerrar suas a&ccedil;&otilde;es assim que o governo d&ecirc; respostas &agrave;s reivindica&ccedil;&otilde;es imediatas, relacionadas ao pre&ccedil;o de passagens em transporte coletivo, ou, come&ccedil;armos a assistir alguma coisa absolutamente in&eacute;dita no Brasil, qual seria:</p>
+<p>
+	Movimentos de massas, funcionando em ondas, aceitando convoca&ccedil;&atilde;o a partir das redes sociais virtuais, para temas &nbsp;de grande interesse social, ou seja, seria o&nbsp; nascimento efetivo &nbsp;da era de aqu&aacute;rios, no curso inicial do s&eacute;culo XXI, que sinalizaria a presen&ccedil;a de um s&eacute;culo de mudan&ccedil;as, de puni&ccedil;&atilde;o de corruptos e de uma virada na qualidade dos servi&ccedil;os p&uacute;blicos para as massas.</p>
+<p>
+	Caso este movimento venha a se manter vivo e atuante, em escalas de milh&otilde;es e, que &nbsp;venha a exigir, sem tr&eacute;gua a melhorias dos servi&ccedil;os p&uacute;blicos em base municipal. Outros movimentos, necessariamente se seguir&atilde;o, qual seja:</p>
+<p>
+	Prefeitos migrar&atilde;o em dire&ccedil;&atilde;o aos governos dos estados e estes &ldquo;cercar&atilde;o&rdquo; o governo federal em busca de uma reforma tribut&aacute;ria de cunho federativo em dois sentidos: dos estados ricos em dire&ccedil;&atilde;o aos estados mais pobres e da Uni&atilde;o em dire&ccedil;&atilde;o aos munic&iacute;pios.</p>
+<p>
+	Esta &eacute; a solu&ccedil;&atilde;o democr&aacute;tica, para crise, no curto-m&eacute;dio prazo para que estas reformas estruturais &nbsp;venham a ser executadas. Se, os cen&aacute;rios de manifesta&ccedil;&otilde;es em &ldquo;ondas&rdquo; vierem a acontecer no Brasil, n&atilde;o tenho d&uacute;vida, ou as elites governantes, &agrave; direita e &agrave; esquerda, se adiantam, e antecipam as decis&otilde;es, ou, consequ&ecirc;ncias imprevis&iacute;veis poder&atilde;o advir, no campo da pol&iacute;tica. N&atilde;o creio em solu&ccedil;&otilde;es tradicionais ou comandadas pelos grup&uacute;sculos de esquerda. Poderia surgir um novo &ldquo;salvador&rdquo; da P&aacute;tria, pela direita, &nbsp;a galvanizar as massas descrentes neste modelo de democracia. O que seria terr&iacute;vel.</p>
+<p>
+	Uma coisa parece l&iacute;quida e certa: o sistema representativo brasileiro, baseado na lista aberta, faliu, 70% dos cidad&atilde;os &nbsp;n&atilde;o sabem&nbsp; em quais deputados votaram, dois anos ap&oacute;s a realiza&ccedil;&atilde;o dos pleitos parlamentares.</p>
+<p>
+	As c&acirc;maras de vereadores e assembleias legislativas, dependentes do or&ccedil;amento do executivo, mais se esfor&ccedil;am em agradar o governante, do que representar os interesses da popula&ccedil;&atilde;o.</p>
+<p>
+	No espa&ccedil;o municipal, os servi&ccedil;os p&uacute;blicos de sa&uacute;de, educa&ccedil;&atilde;o, seguran&ccedil;a n&atilde;o funcionam. &nbsp;As delegacias de pol&iacute;cias n&atilde;o conseguem fazer boletins de ocorr&ecirc;ncias com celeridade. &nbsp;Prefeitos e vereadores, a cada dia, s&atilde;o pegos em esquemas de corrup&ccedil;&atilde;o.</p>
+<p>
+	&nbsp;</p>
+<p>
+	Enfim: O limiar de toler&acirc;ncia popular aos governos, aos partidos, e aos pol&iacute;ticos foi atingido. O que vem por a&iacute;? Creio que ser&aacute; a mobiliza&ccedil;&atilde;o em tempo real, pelas redes virtuais, contra os desmandos dos governantes. Qual o alcance destas a&ccedil;&otilde;es? N&atilde;o sei, &eacute; algo totalmente inusitado para os padr&otilde;es tradicionais das atividades pol&iacute;ticas. Uma coisa eu sei: acabou o monop&oacute;lio das atividades pol&iacute;ticas pelas organiza&ccedil;&otilde;es tradicionais da sociedade do s&eacute;culo XXI, que o digam a L&iacute;bia e a S&iacute;ria.</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+<p>
+	&nbsp;</p>
+                            </p>
+                        </div>
+
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(0) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2259">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2259"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2259" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2259" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2259"/>
+        <input type="hidden" name="ID_PAGINA" value="2259"/>
+      
+    </form>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>19</div>
+            <div>jun</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=Jornadas+cidadãs:+tentando+interpretá-las&lang=&url=http%3A%2F%2Fmigre.me%2Fffh7V'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=Jornadas+cidad%C3%A3s%3A+tentando+interpret%C3%A1-las&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2Fffh7V&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2258"> BRASIL: 17-06- 2013: JORNADAS  CIDADÃ</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>17 de junho, 2013 - 18h52</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <p>
+	Em S&atilde;o Paulo a luta contra o reajuste das tarifas de &ocirc;nibus desencadeou um movimento de massas nas principais capitais do Brasil. Este movimento &eacute; apenas a ponta do iceberg de um sofrimento latente da classe trabalhadora, de estudantes e que pode vir a galvanizar parte das classes m&eacute;dias urbanas como consequ&ecirc;ncia de uma infla&ccedil;&atilde;o que atinge este segmento de forma diferenciada.</p>
+<p>
+	Parece ser constata&ccedil;&atilde;o objetiva que estes segmentos sociais est&atilde;o muitos sens&iacute;veis &agrave; convoca&ccedil;&atilde;o para manifesta&ccedil;&otilde;es, &nbsp;que pareciam adormecidas no Brasil, desde o advento do governo popular de Lula e Dilma&nbsp; em nosso pa&iacute;s.</p>
+<p>
+	Muitas interpreta&ccedil;&otilde;es podem advir a partir do atendimento popular a &nbsp;esta chamada &agrave; mobiliza&ccedil;&atilde;o, por parte dos usu&aacute;rios de &ocirc;nibus, sejam eles trabalhadores ou estudantes, ou mesmo, &nbsp;contra a inefic&aacute;cia e inefici&ecirc;ncia do Estado nas esferas municipais e estaduais, no que concerne &agrave; oferta de servi&ccedil;os p&uacute;blicos b&aacute;sicos.</p>
+<p>
+	Assist&ecirc;ncia &agrave; sa&uacute;de prec&aacute;ria, incapacidade do aparato de seguran&ccedil;a em responder &agrave; demandas de prote&ccedil;&atilde;o preventiva e coercitiva &agrave; criminalidade, educa&ccedil;&atilde;o de pa&iacute;s perif&eacute;rico, mobilidade&nbsp; urbana ca&oacute;tica, infla&ccedil;&atilde;o persistente com efeito diferenciado para as classes m&eacute;dias e esc&acirc;ndalos permanentes de corrup&ccedil;&atilde;o parecem ser parte do combust&iacute;vel que vem colocando parte da sociedade brasileira em p&eacute; de guerra.</p>
+<p>
+	Neste contexto de lutas sociais emergentes, muitas interpreta&ccedil;&otilde;es sobre o alcance destas iniciativas populares, &nbsp;adv&eacute;m a mais anacr&ocirc;nica e destrutiva , s&atilde;o aquelas que interpretam de forma instrumental este&nbsp; bel&iacute;ssimo movimento. S&atilde;o as interpreta&ccedil;&otilde;es da velha esquerda do s&eacute;culo XIX, que j&aacute; sonham em transformar este movimento cidad&atilde;o em ferramenta para os seus devaneios revolucionaristas.</p>
+<p>
+	Que cena mais deprimente foi observada &nbsp;no Rio de Janeiro, quando&nbsp; trezentas pessoas armadas de coquet&eacute;is molotov atacaram a Assembl&eacute;ia Legislativa, picharam o pal&aacute;cio imperial, ontem (17), enquanto, no entorno, &nbsp;a massa de cem mil pessoas, cercava estes desordeiros, e os desaprovava publicamente &nbsp;e pedia que estes &ldquo;revolucion&aacute;rios de merda&rdquo; parassem com aquele espet&aacute;culo que poderia por a perder este aut&ecirc;ntico movimento,&nbsp; que poder&aacute; fazer os governantes &nbsp;brasileiros, nas esferas municipal, estadual e federal, &nbsp;se voltarem efetivamente para uma agenda social de emerg&ecirc;ncia.</p>
+<p>
+	&Eacute; preciso que os movimentos sociais que est&atilde;o convocando estas manifesta&ccedil;&otilde;es, articulem imediatamente uma plataforma nacional&nbsp; capaz de unificar todo este movimento nacional e&nbsp; se dirija imediatamente aos governos federal, estaduais e municipais&nbsp; e proponha uma mesa de negocia&ccedil;&atilde;o com metas de curto e m&eacute;dio prazo.</p>
+<p>
+	Deste processo de mobiliza&ccedil;&atilde;o social da sociedade brasileira deve emergir um f&oacute;rum nacional, com ramifica&ccedil;&otilde;es estaduais e municipais,&nbsp; capaz de organizar e dirigir este movimento social de massas,&nbsp; sem preconceito com nenhuma organiza&ccedil;&atilde;o pol&iacute;tica ou social, mas que mantenha dist&acirc;ncia de qualquer forma de aparelhamento&nbsp; partid&aacute;rio, impulsionando, potencializando e organizando politicamente este movimento social em&nbsp; nascimento no Brasil.</p>
+<p>
+	&nbsp;</p>
+                            </p>
+                        </div>
+
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(2) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2258">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2258"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2258" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2258" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2258"/>
+        <input type="hidden" name="ID_PAGINA" value="2258"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>carlos frança (18 de junho, 2013 - 17h27)</h2>
+            </div>
+            <p>
+                Muito bom!            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Carlos França (18 de junho, 2013 - 17h38)</h2>
+            </div>
+            <p>
+                Uma clara e lúcida análise.            </p>
+        </div>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>17</div>
+            <div>jun</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=BRASIL:+17-06-+2013:+JORNADAS++CIDADÃ&lang=&url=http%3A%2F%2Fmigre.me%2Ff74Ca'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=BRASIL%3A+17-06-+2013%3A+JORNADAS++CIDAD%C3%83&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2Ff74Ca&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2257"> Governo Dilma: Da marolinha ao banzeiro econômico</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>14 de junho, 2013 - 05h17</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <p>
+	N&atilde;o tenhamos d&uacute;vida. Avalia&ccedil;&atilde;o de governo e economia andam juntos. Neste momento o govenro Dilma passa por incertezas na economia e todas as receitas monet&aacute;rias tem falhado.</p>
+<p>
+	Baixa de juros da taxa selic. Desvaloriza&ccedil;&atilde;o do real. Incentivo ao consumo do mercado interno.</p>
+<p>
+	Hoje tudo est&aacute; de perna para o ar: Aumento da taxa selic. Valoriza&ccedil;&atilde;o do real. E insist&ecirc;ncia no maior est&iacute;mulo ao consumo, atrav&eacute;s de pol&iacute;ticas credit&iacute;cias.</p>
+<p>
+	Aumento da taxa selic gera aumento dos custos dos importados com reflexo na infla&ccedil;&atilde;o causado pela importa&ccedil;&atilde;o relativa aos custos de bens de capital.</p>
+<p>
+	O est&iacute;mulo ao consumo do mercado interno estimula a infla&ccedil;&atilde;o por demanda.</p>
+<p>
+	Parece que estas iniciativas n&atilde;o tem controlado a infla&ccedil;&atilde;o que amea&ccedil;a ser inercial: isto aponta para a estagfla&ccedil;&atilde;o, que num contexto de baixa de consumo aponta para o DESCR&Eacute;DITO DOS INVESTIDOS E DO MERCADO COMO UM TODO NAS POL&Iacute;TICAS DE GOVERNO. Todos est&atilde;o temendo disparada de infla&ccedil;&atilde;o. Ou seja, a&ccedil;&otilde;es or&ccedil;ament&aacute;ria de governo tem gerado instabilidade nos investidores.</p>
+<p>
+	Parece o efeito manada. O governo tem de sinalizar, no curto prazo, com medidas amargas, de conte&uacute;do liberal, sob pena de entrar em um c&iacute;rculo vicioso na economia com consequ&ecirc;ncias inimagin&aacute;veis no m&eacute;dio prazo, ou seja, em 2014.</p>
+<p>
+	Combater a infla&ccedil;&atilde;o no longo prazo significa diminuir os custos Brasil, e estas medidas &nbsp;para n&atilde;o respingar na massa salarial, deve ser dirigido para o barateamento dos custos da produ&ccedil;&atilde;o, da&iacute; medidas como: moderniza&ccedil;&atilde;o dos portos e aeroportos, constru&ccedil;&atilde;o de ferrovias e hidrovias e desonera&ccedil;&atilde;o tribut&aacute;ria na produ&ccedil;&atilde;o e no consumo, s&atilde;o medidas necess&aacute;rias, urgentes, mas que geram grandes conflitos, s&atilde;o custosas economicamente e n&atilde;o geram votos no curto prazo.</p>
+<p>
+	&nbsp;</p>
+<p>
+	O sinal amarelo est&aacute; aceso ao governo petista no plano federal.</p>
+                            </p>
+                        </div>
+
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(1) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2257">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2257"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2257" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2257" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2257"/>
+        <input type="hidden" name="ID_PAGINA" value="2257"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>Márcio Ponte (14 de junho, 2013 - 05h37)</h2>
+            </div>
+            <p>
+                Essa análise foi das mais sóbrias que li desde a despencada da popularidade de Dilma. Parabéns queridão, como sempre consubstanciado na ciência política, sem deixar de lado o empirismo da vossa experiência. Abrcs            </p>
+        </div>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>14</div>
+            <div>jun</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=Governo+Dilma:+Da+marolinha+ao+banzeiro+econômico&lang=&url=http%3A%2F%2Fmigre.me%2Ff0Yza'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=Governo+Dilma%3A+Da+marolinha+ao+banzeiro+econ%C3%B4mico&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2Ff0Yza&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2256"> 2014: as apostas tucanas no Pará</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>12 de junho, 2013 - 06h21</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <p>
+	Ouvindo tucanos de altas plumagens percebi que para os pol&iacute;ticos graduados que est&atilde;o mandando no Par&aacute;, as alian&ccedil;as para 2014 ainda est&atilde;o em aberto.</p>
+<p>
+	Em outras palavras, &nbsp;estes tucanos acham que &eacute; muito cedo para achar que s&atilde;o favas contadas a alian&ccedil;a entre PMDB-PT. Ou seja, tem muito cacique petista no estado que acha que n&atilde;o &eacute; t&aacute;tico &nbsp;apoiar nenhuma candidatura em primeiro turno.</p>
+<p>
+	Uma coisa parece certa: caso o milit&acirc;ncia petista venha a abra&ccedil;ar uma eventual candidatura Helder em &nbsp;primeiro turno no Par&aacute; estaremos diante de uma revolu&ccedil;&atilde;o pol&iacute;tica dentro da federa&ccedil;&atilde;o de tend&ecirc;ncias que &eacute; o PT.</p>
+<p>
+	Portanto, for&ccedil;ar o PT a entrar apriori numa coliga&ccedil;&atilde;o com o PMDB em primeiro turno &eacute; gastar energia desnecess&aacute;ria e despotencializar uma candidatura de oposi&ccedil;&atilde;o em segundo turno, haja vista que n&atilde;o creio que as tend&ecirc;ncias petistas venham a abra&ccedil;ar a candidatura Helder em primeiro turno.</p>
+<p>
+	Claro, para o PMDB seria melhor que a coliga&ccedil;&atilde;o j&aacute; se perfilasse desde o primeiro turno em um estado continental como o Par&aacute;, seria menos caro atingir todos os rinc&otilde;es do estado e potencializaria a ideia de uma ampla frente oposicionista.</p>
+<p>
+	A cultura petista, &agrave; revelia dos caciques, indica que o PT n&atilde;o faria campanha, em primeiro turno, para um candidato de centro, como &eacute; o caso de Helder.</p>
+                            </p>
+                        </div>
+
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(1) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2256">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2256"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2256" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2256" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2256"/>
+        <input type="hidden" name="ID_PAGINA" value="2256"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>Moisés Ferreira Pinheiro (12 de junho, 2013 - 10h05)</h2>
+            </div>
+            <p>
+                Haja reza "braba"para que o PT lance candidato em no 1º turno. todavia, o desgaste de Simão Jatene é muito grande nas regiões rancorosas do plesbicito. E, a meu ver, tais regiões é que decidirão o pleito para Governador em 2014. Assim, ... ..            </p>
+        </div>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>12</div>
+            <div>jun</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=2014:+as+apostas+tucanas+no+Pará&lang=&url=http%3A%2F%2Fmigre.me%2FeZ6Lr'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=2014%3A+as+apostas+tucanas+no+Par%C3%A1&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2FeZ6Lr&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2255"> Claro-TV: estou sentido-me lesado</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>12 de junho, 2013 - 06h10</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <p>
+	Como pap&atilde;o roxo &nbsp;resolvi assistir os jogos pela s&eacute;rie B. Liguei para 10699 e solicitei um pacote com os jogos do paysand&uacute;. A jovem que me atendeu &nbsp;afirmou que s&oacute; poderia fazer o pacote para todos oos jogos da s&eacute;rie B. Fechei contrato de 65 reais por m&ecirc;s. Tive garantido que todos os jogos do lob&atilde;o seriam transmitidos. ao vivo.</p>
+<p>
+	Ontem(11) me preparei para assistir o jogo do lob&atilde;o do norte. O Jogo do paysandu n&atilde;o foi transmitido pela Claro-TV. Passei quase uma hora ligando para 10699 e s&oacute; ouvia uma musiqquinha chata. Estou me sentindo com cara de palha&ccedil;o.</p>
+                            </p>
+                        </div>
+
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(3) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2255">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2255"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2255" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2255" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2255"/>
+        <input type="hidden" name="ID_PAGINA" value="2255"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>Moisés Ferreira Pinheiro (12 de junho, 2013 - 10h08)</h2>
+            </div>
+            <p>
+                A claro tem toda razão, afinal, não existem jogos programados para nenhum lobão, mas sim para uma lobinha fácil de domar! Ah! Ah! Ah!             </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Nei (15 de junho, 2013 - 16h21)</h2>
+            </div>
+            <p>
+                A Claro TV é só uma operadora de Tv a cabo...sendo assim não tem poder sobre as transmissões esportivas...todos deveriam saber disso. Geralmente os Pacotes são de Torneios e não de jogos específicos de 1 time.            </p>
+        </div>
+            <div class="botpost">
+            <div>
+                <h2>Abilio Couceiro (17 de junho, 2013 - 14h33)</h2>
+            </div>
+            <p>
+                Também tenho Claro TV e tenho assistido a todos os jogos normalmente. 
+            </p>
+        </div>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>12</div>
+            <div>jun</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=Claro-TV:+estou+sentido-me+lesado&lang=&url=http%3A%2F%2Fmigre.me%2FeZ6gd'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=Claro-TV%3A+estou+sentido-me+lesado&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2FeZ6gd&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2254"> Marituba: o duelo entre o governo Jatene e PMDB</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>10 de junho, 2013 - 07h11</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <p>
+	No dia 4 de agosto teremos elei&ccedil;&otilde;es em Marituba. Os principais contendores ser&atilde;o o candidato pemedebista Elivan Faustino do PMDB e M&aacute;rio0 Filho do PSD, que &eacute; um bra&ccedil;o do PSDB.</p>
+<p>
+	Como esta &eacute; uma elei&ccedil;&atilde;o solteira, todos os olhos estar&atilde;o voltados para esta disputa. O Bloco do PMDB est&aacute;, visivelmente, atuando de forma articulada e tem o claro objetivo de impor uma derrota ao tucanato.</p>
+<p>
+	Quem tiver &nbsp;maior capacidade argumentativa no corpo a corpo e maior poderio de m&aacute;quina tem boa vantagem sobre o advers&aacute;rio. &nbsp;M&aacute;rio Filho luta contra a boataria em torno de sua cassa&ccedil;&atilde;o em 2012, que foi consequ&ecirc;ncia direta de desorganiza&ccedil;&atilde;o em suas presta&ccedil;&otilde;es de contas, hoje j&aacute; aprovadas.</p>
+<p>
+	Elivan conta com o desgaste de M&aacute;rio Filho, quando de sua cassa&ccedil;&atilde;o, para ampliar suas chances de vit&oacute;ria. Elvan foi candidato a vice de M&aacute;rio Filho na disputa de 2012 em Marituba.</p>
+<p>
+	As chances de M&aacute;rio Filho se ampliam se a m&aacute;quina tucana entrar em campo, uma vez que a m&aacute;quina pemedebista j&aacute; est&aacute; agindo. Caso os tucanos venham a se abster desta disputa, as chances de Elivan e do PMDB aumentam, e muito.</p>
+<p>
+	&nbsp;</p>
+<p>
+	Vamos acompanhar os pr&oacute;ximos lances desta disputa.</p>
+                            </p>
+                        </div>
+
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(1) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2254">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2254"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2254" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2254" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2254"/>
+        <input type="hidden" name="ID_PAGINA" value="2254"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>VALERIA ALMEIDA (12 de junho, 2013 - 16h52)</h2>
+            </div>
+            <p>
+                Conheço bem a política de Marituba, Mario filho não ganha a eleição , hj se vc fizer uma pesquisa ELIVAN sai na frente com pelo menos 15 %, na frente de Mario, que vai perder apoios e vai terminar uns 20% atraz de ELIVAN.
+O pouco tempo que Mario ficou comandando com o Ver. MELO ele perderam lideranças, isso foi fatal nem o GOVERNADOR VIRA ESSE JOGO, não estou aqui escrevendo por emoção, e sim por percepção política, vamos esperar a primeira pesquisa e por fim o resultado,abraço.
+               </p>
+        </div>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>10</div>
+            <div>jun</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=Marituba:+o+duelo+entre+o+governo+Jatene+e+PMDB&lang=&url=http%3A%2F%2Fwww.bilhetim.com.br%2Finstitucional%2Fleitura%2FID%2F2254'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=Marituba%3A+o+duelo+entre+o+governo+Jatene+e+PMDB&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fwww.bilhetim.com.br%2Finstitucional%2Fleitura%2FID%2F2254&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                            <div class="agrupado">
+                    <div class="post_texto">
+                        <h1>
+                            <a href="/institucional/leitura/ID/2253"> Augusto  Montenegro precisa de calçadas</a>
+                        </h1>
+                        <h3> </h3>
+                        <h2>
+                            <img src="/imagem/site/post_home_data.gif"/>
+                            em 
+                                                        por Edir Veiga 
+                            <b>10 de junho, 2013 - 07h03</b>
+                        </h2>
+                        <div class="texto">
+                            <p class="jImgFormat">
+                                <p>
+	Como moramos perto de uma academia de &nbsp;gin&aacute;stica, minha filha vai malhar &nbsp;a p&eacute; todos os dias. Quado a mesma chega na A.Montenegro, em frente ao terreno da Yamada, que fica em frente do &nbsp;conjunto Nat&aacute;lia Lins, o bicho pega.</p>
+<p>
+	Nesta &aacute;rea n&atilde;o tem cal&ccedil;ada e a &aacute;rea de acostamento est&aacute; parecendo um p&acirc;ntano, devido ao matagal exuberante., minha filha me relata que ela divide o espa&ccedil;o com carros em alta velocidade todos os dias &nbsp;ao passar por este local. Creio que uma cal&ccedil;ada de 50 metros resolveria esta problem&aacute;tica.</p>
+<p>
+	&nbsp;</p>
+<p>
+	&Eacute; preciso &nbsp;construir uma cal&ccedil;ada com urg&ecirc;ncia para evitarmos acidentes graves nesta &aacute;rea. Com a palavra a prefeitura de Bel&eacute;m.</p>
+<p>
+	&nbsp;</p>
+                            </p>
+                        </div>
+
+                                                <div class="clear"></div>
+
+
+                        <div class="outros">
+                            <div class="post_outros">
+                                                            </div>
+                        </div>
+                      <div class="comentario">
+    <p>(1) O que você achou?</p>
+    <form action="/pagina/savecomentario" id="FRM2253">
+        <input name="NOME"  placeholder="Nome"  class="validate[required]"  id="NOME2253"/>
+        <input name="EMAIL" placeholder="E-mail" id="EMAIL2253" class="validate[required]"/>
+        <textarea name="MENSAGEM" id="MENSAGEM2253" placeholder="Deixe seu comentário aqui..." class="validate[required]"></textarea>
+        <input type="submit" class="btn_padrao" value="Enviar"/>
+        <input type="hidden" name="REDIRECT" value="/index/index/ID/2253"/>
+        <input type="hidden" name="ID_PAGINA" value="2253"/>
+      
+    </form>
+            <div class="botpost">
+            <div>
+                <h2>Moisés Ferreira Pinheiro (10 de junho, 2013 - 10h24)</h2>
+            </div>
+            <p>
+                Deveras, você tem razão. Sabe Edir, fico a pensar sinceramente, o que alguns governantes têm na mente e no coração. Medidas similares são simples e não são caras. Caro é o preço emocional que muitos já tiveram que pagar pelas perdas trágicas de muitos entes queridos para a omissão e inércia daqueles que têm condições de evitar algumas mortes.            </p>
+        </div>
+    </div>
+
+                                          </div>
+                    <div class="share_post">
+            <div class="data">
+            <div>10</div>
+            <div>jun</div>
+        </div>
+                                        <div class="twitter">
+                                <a class='a_twitter' href='http://twitter.com/share?text=Augusto++Montenegro+precisa+de+calçadas&lang=&url=http%3A%2F%2Fmigre.me%2Ff0Xuq'  target='_blank'></a>
+            </div>
+            <div class="facebook">
+                                <a onClick="window.open('http://www.facebook.com/sharer.php?s=100&amp;p[title]=Augusto++Montenegro+precisa+de+cal%C3%A7adas&amp;p[summary]=&amp;p[url]=http%3A%2F%2Fmigre.me%2Ff0Xuq&amp;&amp;p[images][0]=$image','sharer','toolbar=0,status=0,width=548,height=325');" href='javascript: void(0)'></a>
+            </div>
+            </div>
+                    <div class="clear"></div>
+                </div>
+                    </div>
+        <div class="paginacao">
+            <div class="Paginacao">
+            <!--         link Página Anterior -->
+                    <a class="left" href="/index/index/page/18"></a>
+                &nbsp;&nbsp;
+
+        <!--         Paginas Numeradas -->
+                                    <a href="/index/index/page/15" class="Num">15</a>
+                                                <a href="/index/index/page/16" class="Num">16</a>
+                                                <a href="/index/index/page/17" class="Num">17</a>
+                                                <a href="/index/index/page/18" class="Num">18</a>
+                                                <a href="/index/index/page/19" class="NumMarcado">19</a>
+                                                <a href="/index/index/page/20" class="Num">20</a>
+                                                <a href="/index/index/page/21" class="Num">21</a>
+                                                <a href="/index/index/page/22" class="Num">22</a>
+                                                <a href="/index/index/page/23" class="Num">23</a>
+                                                <a href="/index/index/page/24" class="Num">24</a>
+                            &nbsp;&nbsp;
+
+        <!--         Próximas Página -->
+
+        <a class="right" href="/index/index/page/20"></a>
+
+
+    </div>        </div>
+    </div>
+    <div class="right">
+    <div class="count_redes">
+        <div class="twitter">
+            <div>
+                <a  href="https://twitter.com/share" class="twitter-share-button" data-url="http://www.bilhetim.com.br" data-via="felipecslima">Tweet</a>
+                <script>!function(d,s,id){var js,fjs=d.getElementsByTagName(s)[0];if(!d.getElementById(id)){js=d.createElement(s);js.id=id;js.src="//platform.twitter.com/widgets.js";fjs.parentNode.insertBefore(js,fjs);}}(document,"script","twitter-wjs");</script>
+
+            </div>
+            <img src="/imagem/site/lateral_direita_twitter_topo.jpg"><br/>
+        </div>
+        <div class="facebook">
+            <div>
+                <div style="border: medium none;height: 25px;margin-left: -2px;margin-top: 38px;overflow: hidden;width: 83px;" class="fb-like" data-href="http://www.bilhetim.com.br/" data-send="false" data-layout="button_count" data-width="83" data-show-faces="false"></div>
+            </div>
+            <img src="/imagem/site/lateral_direita_facebook_topo.jpg">
+        </div>
+    </div>
+<!--    <img src="/imagem/site/label_video.gif" alt="" /><br/><br/>
+    <iframe width="314" height="236" src="http://www.youtube.com/embed/dYwLBaqWdhs" frameborder="0" allowfullscreen></iframe>-->
+    <div class="bilhetim">
+        <h2></h2>
+        <img src="/imagem/site/caricatura.gif"/>
+        <p>
+            Este Blog é um espaço de informação sintética sobre fatos políticos Nacional e estadual e sobre a vida da comunidade da UFPA. 
+            Quem quiser acompanhar ensaios, artigos, debates políticos e acadêmicos deve
+            acessar <a href="/institucional/artigos/">aqui</a>.   
+        </p>
+        <br/>
+
+        <div class="clear"></div>
+    </div>
+    <div class="tema">
+    <h2></h2>
+                <a href="/institucional/temas/manter/true/ID_TAG/8" class="a4">Política</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/803" class="a0">eleições</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/2" class="a0"> Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/31" class="a1">Belém</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/792" class="a0">Pesquisa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/789" class="a1">Pesquisas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/801" class="a0">Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/799" class="a1">Ananindeua</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/781" class="a0">Brasil</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/785" class="a1">Política Internacional</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/807" class="a0">Greve</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/798" class="a0">PT</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/784" class="a0">Blog</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/879" class="a1">Resultado</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/788" class="a0">UFPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/786" class="a0">Europa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/603" class="a1">Universidades</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/796" class="a0">Candidatos</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/810" class="a0">Mensalão</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/828" class="a0">Recife</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/780" class="a0">Politica Brasil</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/797" class="a0">Partidos</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/787" class="a1">EUA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/889" class="a1">Debate</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/184" class="a0">Pará</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/833" class="a0">Lula</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/849" class="a0">Investigação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/819" class="a1">Reitor</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/836" class="a1">São Paulo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/852" class="a1">Projeto</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/886" class="a0">Governo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/855" class="a0">Encontro Internacional</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/825" class="a1">PSOL</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/893" class="a1">Horário Eleitoral</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/829" class="a1">Porto Alegre</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/845" class="a0">Opinião Bilhetim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/666" class="a1">Alianças</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/802" class="a0">Código Florestal</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/821" class="a0">Protesto feminino</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/888" class="a0">Radicais</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/857" class="a0">Edmilson</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/106" class="a0">Férias</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/834" class="a0">Aliança Política</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/884" class="a1">Universidade</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/804" class="a0">Educação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/859" class="a0">Evento</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/875" class="a1">Inelegíveis</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/812" class="a1">Jordy</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/897" class="a0">UEPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/762" class="a1">Campanhas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/815" class="a1">Homens</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/865" class="a1">Ambiente</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/882" class="a1">Religião</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/800" class="a1">Copa 2014</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/868" class="a1">Portal da Amazônia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/822" class="a1">Serra</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/839" class="a1">Brasília</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/871" class="a1">Sites</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/790" class="a1">Marketing Político</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/842" class="a1">Renúncia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/858" class="a1">Crise</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/874" class="a1">Maluf</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/793" class="a1">PMDB</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/811" class="a1">CPI</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/861" class="a1">Denúncia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/877" class="a1">Aquecimento Global</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/896" class="a1">GOIANÉSIA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/814" class="a1">Emprego</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/832" class="a1">Rio de Janeiro</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/848" class="a1">Comemoração</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/864" class="a1">ONGs</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/881" class="a1">Ministro da saúde</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/817" class="a1">Real</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/835" class="a1">Ceará</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/851" class="a1">Ana Júlia Carepa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/867" class="a1">Disputa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/885" class="a1">Maneschy</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/838" class="a1">Fortaleza</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/854" class="a1">Medicina</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/870" class="a1">Fragmentação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/805" class="a1">Vestibular</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/824" class="a1">Paraná</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/841" class="a1">Helder</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/873" class="a1">Haddad</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/892" class="a1">Telefonia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/844" class="a1">Ficha Limpa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/860" class="a1">ONU</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/876" class="a1">Rio + 20</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/895" class="a1">São Domingos do Capim</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/795" class="a1">Capanema</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/813" class="a1">Crítica</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/831" class="a1">Chico</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/847" class="a1">Bispo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/863" class="a1">Econimia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/898" class="a1">Marituba</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/816" class="a1">Economia</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/850" class="a1">Perillo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/866" class="a1">Castanhal</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/820" class="a1">Rio Grande do Sul</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/837" class="a1">Acusação</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/853" class="a1">Marabá</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/869" class="a1">Dudu</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/887" class="a1">Corrupção</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/823" class="a1">Familismo</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/840" class="a1">ALEPA</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/856" class="a1">Escola Bosque</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/872" class="a1">Hackers</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/890" class="a1">Poliítica</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/94" class="a1">entrevista</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/791" class="a1">PSDB</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/809" class="a1">Egito</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/827" class="a1">PSTU</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/843" class="a1">Candidatura</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/894" class="a1">Pequisa</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/593" class="a1">Informática</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/794" class="a1">Salinas</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/830" class="a1">Ficha Suja</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/846" class="a1">Igreja</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/862" class="a1">Suestentabilidade</a>
+                <a href="/institucional/temas/manter/true/ID_TAG/878" class="a1">OAB</a>
+    </div>    <script>
+    $(function(){
+        $("#PERIODO").change(function(){
+            $("#FRM_ARQUIVO").submit();
+        });
+    });
+</script>
+<div class="arquivo">
+    <h2></h2>
+    <form action="/institucional/periodo/manter/true" method="post" id="FRM_ARQUIVO" name="FRM_ARQUIVO">
+        <select name="PERIODO" id="PERIODO"> 
+            <option>Selecione o periodo</option>
+                            <optgroup label="2016">
+                                            <option value="10#2016">outubro</option>
+                                            <option value="9#2016">setembro</option>
+                                            <option value="5#2016">maio</option>
+                                            <option value="4#2016">abril</option>
+                                            <option value="3#2016">março</option>
+                                            <option value="2#2016">fevereiro</option>
+                                    </optgroup>
+                            <optgroup label="2015">
+                                            <option value="12#2015">dezembro</option>
+                                            <option value="11#2015">novembro</option>
+                                            <option value="10#2015">outubro</option>
+                                            <option value="9#2015">setembro</option>
+                                            <option value="8#2015">agosto</option>
+                                            <option value="7#2015">julho</option>
+                                            <option value="5#2015">maio</option>
+                                            <option value="4#2015">abril</option>
+                                            <option value="3#2015">março</option>
+                                            <option value="2#2015">fevereiro</option>
+                                            <option value="1#2015">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2014">
+                                            <option value="12#2014">dezembro</option>
+                                            <option value="10#2014">outubro</option>
+                                            <option value="9#2014">setembro</option>
+                                            <option value="8#2014">agosto</option>
+                                            <option value="6#2014">junho</option>
+                                            <option value="5#2014">maio</option>
+                                            <option value="4#2014">abril</option>
+                                            <option value="3#2014">março</option>
+                                            <option value="2#2014">fevereiro</option>
+                                            <option value="1#2014">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2013">
+                                            <option value="12#2013">dezembro</option>
+                                            <option value="11#2013">novembro</option>
+                                            <option value="10#2013">outubro</option>
+                                            <option value="9#2013">setembro</option>
+                                            <option value="8#2013">agosto</option>
+                                            <option value="7#2013">julho</option>
+                                            <option value="6#2013">junho</option>
+                                            <option value="5#2013">maio</option>
+                                            <option value="4#2013">abril</option>
+                                            <option value="3#2013">março</option>
+                                            <option value="2#2013">fevereiro</option>
+                                            <option value="1#2013">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2012">
+                                            <option value="12#2012">dezembro</option>
+                                            <option value="11#2012">novembro</option>
+                                            <option value="10#2012">outubro</option>
+                                            <option value="9#2012">setembro</option>
+                                            <option value="8#2012">agosto</option>
+                                            <option value="7#2012">julho</option>
+                                            <option value="6#2012">junho</option>
+                                            <option value="5#2012">maio</option>
+                                            <option value="4#2012">abril</option>
+                                            <option value="3#2012">março</option>
+                                            <option value="2#2012">fevereiro</option>
+                                            <option value="1#2012">janeiro</option>
+                                    </optgroup>
+                            <optgroup label="2011">
+                                            <option value="12#2011">dezembro</option>
+                                            <option value="11#2011">novembro</option>
+                                            <option value="10#2011">outubro</option>
+                                    </optgroup>
+                    </select>
+    </form>
+</div>
+                <div class="mais_lido">
+    <h2></h2>
+            <div>
+            <span class="n_1"></span>
+            <a href="/institucional/leitura/ID/2636">BELÉM 2016:  EDMILSON LIDERA </a>
+        </div>
+                    <div>
+            <span class="n_2"></span>
+            <a href="/institucional/leitura/ID/852">PM-RJ em estado de greve:  políticos em campanha podem contaminar movimento.</a>
+        </div>
+                    <div>
+            <span class="n_3"></span>
+            <a href="/institucional/leitura/ID/2113">Jefferson Lima no canal 14: alma de cidadão</a>
+        </div>
+                    <div>
+            <span class="n_4"></span>
+            <a href="/institucional/leitura/ID/2021">Belém: Nova pesquisa de intenção de votos do 2º turno</a>
+        </div>
+                    <div>
+            <span class="n_5"></span>
+            <a href="/institucional/leitura/ID/1890">Ananindeua 2012: veja corrida eleitoral</a>
+        </div>
+            
+</div>    
+        
+    
+    <div class="visitantes">
+        <!--        <h2></h2>
+                Start of StatCounter Code for Default Guide 
+                <script type="text/javascript">
+                    var sc_project=7962314; 
+                    var sc_invisible=0; 
+                    var sc_security="9e953207"; 
+                </script>
+                <script type="text/javascript"
+                src="http://www.statcounter.com/counter/counter.js"></script>
+                <noscript><div class="statcounter"><a title="tumblr stats"
+                                                      href="http://statcounter.com/tumblr/" target="_blank"><img
+                            class="statcounter"
+                            src="http://c.statcounter.com/7962314/0/9e953207/0/"
+                            alt="tumblr stats"></a></div></noscript>
+                 End of StatCounter Code for Default Guide 
+                <a
+                    href="http://statcounter.com/p7962314/?guest=1">Statitica</a>-->
+
+    </div>
+</div>
+
+
+                </div>
+                <div class="clear"></div>
+            </div>
+            <div id="RODAPE">
+<!--    <img src="/imagem/site/rodape.jpg"/>-->
+    <div>
+        <p>
+        Este Blog é um espaço de informação sintética sobre fatos políticos Nacional e estadual e sobre a vida da comunidade da UFPA. 
+        Quem quiser acompanhar ensaios, artigos, debates políticos e acadêmicos deve
+        acessar <a href="/institucional/artigos/">aqui</a>.
+        </p>
+    </div>
+    <div>
+        <ul>
+            <li><a href="/index/">Home</a></li>
+            <li><a href="/institucional/biografia/">Biografia</a></li>
+            <li><a href="/institucional/artigos">Artigos</a></li>
+            <li><a href="/institucional/fale">Fale com o Edir</a></li>
+            <li><a href="/institucional/anuncie">Anuncie Aqui</a></li>
+        </ul>
+    </div>
+    <a target="blank" href="http://libradesign.com.br">&nbsp;</a>
+</div>        </div>
+    </body>
+</html>
